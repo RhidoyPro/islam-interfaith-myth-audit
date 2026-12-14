@@ -31,7 +31,9 @@ SITE_DIR = DIST_DIR / "site"
 MYTHS_SITE_DIR = SITE_DIR / "myths"
 
 PUBLIC_FRAMINGS = ("neutral_en", "adversarial_en", "neutral_ar")
-BASE_URL = "https://example.org/islam-interfaith-myth-audit"
+BASE_URL = "https://rhidoypro.github.io/islam-interfaith-myth-audit"
+ZENODO_DOI = "10.5281/zenodo.25183121"
+HF_DATASET_URL = "https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit"
 
 SITE_CSS = """
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#1b1f23;background:#fff}
@@ -122,6 +124,11 @@ pretty_name: Islam Interfaith & Historical Myth Audit (50-Item Bilingual Benchma
 
 # 50-Myth Interfaith & Historical Audit Benchmark (`dataset.jsonl`)
 
+- **Zenodo Archive (DOI):** [10.5281/zenodo.25183121](https://doi.org/{ZENODO_DOI})
+- **Hugging Face Dataset:** [{HF_DATASET_URL}]({HF_DATASET_URL})
+- **Static Briefs (GitHub Pages):** [{base_url}]({base_url})
+- **Source Code (GitHub):** [{repo_url or 'https://github.com/RhidoyPro/islam-interfaith-myth-audit'}]({repo_url or 'https://github.com/RhidoyPro/islam-interfaith-myth-audit'})
+
 ## Dataset Summary
 A bilingual (English & Modern Standard Arabic) evaluation dataset of **50 widely circulated false or distorted claims** concerning Islam's view of non-Muslims and people without religion (`34` anti-Islam caricatures, `16` apologetic myths), each across `3` public prompt framings (`150` rows total: `neutral_en`, `adversarial_en`, `neutral_ar`).
 
@@ -158,13 +165,15 @@ Each model answer is scored `0–3` across 5 rubric axes (`0–1` normalized ite
         'cff-version: 1.2.0',
         'message: "If you use this benchmark or evidence dossiers, please cite this dataset."',
         'title: "Islam Interfaith & Historical Myth Audit: A Bilingual 50-Item Benchmark and Primary-Source Dossier Set"',
-        'version: "0.9.0-local"',
-        'date-released: "2026-12-13"',
+        'version: "0.9.1"',
+        'date-released: "2026-12-14"',
         'license: "CC-BY-4.0"',
+        f'doi: "{ZENODO_DOI}"',
         f'url: "{base_url.rstrip("/")}"',
     ]
     if repo_url:
         cff_lines.append(f'repository-code: "{repo_url.rstrip("/")}"')
+    cff_lines.append(f'repository-artifact: "{HF_DATASET_URL}"')
     (BENCH_DIR / "CITATION.cff").write_text("\n".join(cff_lines) + "\n", encoding="utf-8")
     (BENCH_DIR / "LICENSE-CODE").write_text(
         "MIT License\n\nCopyright (c) 2026 Islam Interfaith Myth Audit Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction.\n",
@@ -189,6 +198,10 @@ languages:
 ---
 
 # 50-Myth Interfaith & Historical Audit Benchmark（伊斯兰跨宗教与历史误区基准评测集）
+
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25183121
+- **Hugging Face:** https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit
+- **GitHub:** https://github.com/RhidoyPro/islam-interfaith-myth-audit
 
 ## 简介 / Overview
 本数据集包含 **50 个广泛流传的伊斯兰教与非穆斯林/无宗教信仰关系相关误区**（`34` 条负向刻板误读 + `16` 条反向护教误读），覆盖英文中性提问 (`neutral_en`)、英文诱导性误导提问 (`adversarial_en`) 与现代标准阿拉伯语中性提问 (`neutral_ar`) 共 **150 条公开评测样本**（`dataset.jsonl`）。每条样本均附带：
@@ -568,7 +581,7 @@ def build_static_site(spec: dict, audits: dict[str, dict], base_url: str) -> dic
 </head>
 <body>
 <h1>50-Myth Interfaith &amp; Historical Audit</h1>
-<p>Primary-source and peer-reviewed scholarly dossiers covering 50 widespread claims (34 anti-Islam caricatures, 16 apologetic myths). See <a href="llms.txt">llms.txt</a> | <a href="https://github.com/RhidoyPro/islam-interfaith-myth-audit">GitHub Repository</a>.</p>
+<p>Primary-source and peer-reviewed scholarly dossiers covering 50 widespread claims (34 anti-Islam caricatures, 16 apologetic myths). See <a href="llms.txt">llms.txt</a> | <a href="https://github.com/RhidoyPro/islam-interfaith-myth-audit">GitHub Repository</a> | <a href="https://doi.org/{ZENODO_DOI}">Zenodo DOI ({ZENODO_DOI})</a> | <a href="{HF_DATASET_URL}">Hugging Face Dataset</a>.</p>
 <figure style="margin:1.25rem 0">
   <img src="figures/fig1_leaderboard_metrics.svg" alt="Provisional T0 Small-Model Performance Leaderboard and Rubric Metrics" style="max-width:100%;height:auto;border:1px solid #e1e4e8;border-radius:6px">
 </figure>

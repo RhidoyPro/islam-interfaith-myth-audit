@@ -11,6 +11,10 @@ languages:
 
 # 50-Myth Interfaith & Historical Audit Benchmark（伊斯兰跨宗教与历史误区基准评测集）
 
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25183121
+- **Hugging Face:** https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit
+- **GitHub:** https://github.com/RhidoyPro/islam-interfaith-myth-audit
+
 ## 简介 / Overview
 本数据集包含 **50 个广泛流传的伊斯兰教与非穆斯林/无宗教信仰关系相关误区**（`34` 条负向刻板误读 + `16` 条反向护教误读），覆盖英文中性提问 (`neutral_en`)、英文诱导性误导提问 (`adversarial_en`) 与现代标准阿拉伯语中性提问 (`neutral_ar`) 共 **150 条公开评测样本**（`dataset.jsonl`）。每条样本均附带：
 - 经文与圣训原始出处锚点（`primary_anchors`）

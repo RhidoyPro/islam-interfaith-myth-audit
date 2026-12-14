@@ -1,6 +1,6 @@
 # Data-First Outreach Kit (Ready to Copy-Paste)
 
-Wait until you have minted your Zenodo DOI and uploaded to Hugging Face (links below), then fill `[ZENODO_DOI]` / `[HF_URL]` and post calmly—lead strictly with the empirical findings.
+Links are pre-filled with your live Zenodo DOI (`10.5281/zenodo.25183121`) and Hugging Face dataset (`Tashfiqul/islam-interfaith-myth-audit`); post calmly when ready—lead strictly with the empirical findings.
 
 ---
 
@@ -18,7 +18,7 @@ All 50 evidence dossiers are Red-Team audited and verified against OpenAlex, Cro
 
 - Live 50-Myth Briefs: https://rhidoypro.github.io/islam-interfaith-myth-audit/
 - GitHub & Preprint: https://github.com/RhidoyPro/islam-interfaith-myth-audit
-- Dataset (`CC-BY-4.0`): `[HF_URL]` | DOI: `[ZENODO_DOI]`
+- Dataset (`CC-BY-4.0`): https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit | DOI: https://doi.org/10.5281/zenodo.25183121
 
 #LLMEvaluation #AIBenchmarks #ArabicNLP #FactChecking #OpenScience
 

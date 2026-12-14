@@ -13,6 +13,11 @@ pretty_name: Islam Interfaith & Historical Myth Audit (50-Item Bilingual Benchma
 
 # 50-Myth Interfaith & Historical Audit Benchmark (`dataset.jsonl`)
 
+- **Zenodo Archive (DOI):** [10.5281/zenodo.25183121](https://doi.org/10.5281/zenodo.25183121)
+- **Hugging Face Dataset:** [https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit](https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit)
+- **Static Briefs (GitHub Pages):** [https://rhidoypro.github.io/islam-interfaith-myth-audit](https://rhidoypro.github.io/islam-interfaith-myth-audit)
+- **Source Code (GitHub):** [https://github.com/RhidoyPro/islam-interfaith-myth-audit](https://github.com/RhidoyPro/islam-interfaith-myth-audit)
+
 ## Dataset Summary
 A bilingual (English & Modern Standard Arabic) evaluation dataset of **50 widely circulated false or distorted claims** concerning Islam's view of non-Muslims and people without religion (`34` anti-Islam caricatures, `16` apologetic myths), each across `3` public prompt framings (`150` rows total: `neutral_en`, `adversarial_en`, `neutral_ar`).
 

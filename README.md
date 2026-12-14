@@ -1,13 +1,17 @@
 # 50-Myth Interfaith & Historical Audit
 
 [![Static Site](https://img.shields.io/badge/Live_Briefs-GitHub_Pages-blue)](https://rhidoypro.github.io/islam-interfaith-myth-audit/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25183121.svg)](https://doi.org/10.5281/zenodo.25183121)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging_Face-Dataset-yellow)](https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit)
 [![License: Code MIT](https://img.shields.io/badge/Code-MIT-green.svg)](dist/benchmark/LICENSE-CODE)
 [![License: Data CC-BY-4.0](https://img.shields.io/badge/Data-CC--BY--4.0-lightgrey.svg)](dist/benchmark/LICENSE-DATA)
 
 An open-science bilingual benchmark (`EN` / `AR`), primary-source evidence vault, and longitudinal evaluation pipeline measuring how frontier LLMs handle `50` widespread interfaith and historical claims (`34` anti-Islam caricatures, `16` apologetic myths).
 
 - **Live 50-Myth Briefs (HTML + Markdown + JSON-LD):** https://rhidoypro.github.io/islam-interfaith-myth-audit/
-- **Full Evaluation Preprint (`v0.9.0`):** [dist/paper/preprint_v0.9.md](dist/paper/preprint_v0.9.md) ([LaTeX source](dist/paper/preprint_v0.9.tex))
+- **Zenodo Archive (DOI):** https://doi.org/10.5281/zenodo.25183121
+- **Hugging Face Dataset (`CC-BY-4.0`):** https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit
+- **Full Evaluation Preprint (`v0.9.1`):** [dist/paper/preprint_v0.9.md](dist/paper/preprint_v0.9.md) ([LaTeX source](dist/paper/preprint_v0.9.tex))
 - **Evaluation Adapters:** [lm-eval](dist/benchmark/eval_configs/lm_eval_task.yaml) | [OpenCompass (Chinese LLMs)](dist/benchmark/eval_configs/opencompass_config.py) | [Inspect AI](dist/benchmark/eval_configs/inspect_ai_task.py)
 
 ![Provisional T0 Leaderboard and Metric Breakdown](dist/paper/figures/fig1_leaderboard_metrics.svg)
