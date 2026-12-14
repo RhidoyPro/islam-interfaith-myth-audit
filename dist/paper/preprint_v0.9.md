@@ -1,6 +1,6 @@
 # Beyond Myth Rejection: Evaluating Scholarly Nuance, Honest Counter-Ledgers, and Citation Fabrication in Frontier LLMs on Interfaith Islamic Queries
 
-**Author:** `[Your Full Name]` (`ORCID: [Add ORCID iD]`)  
+**Author:** Tashfiqul Rhidoy Prodhan (`ORCID: 0009-0006-4657-823X`)  
 **Version:** v0.9.1-preprint (Provisional Small-Model Baseline, `weights_only`)  
 **Zenodo DOI:** [10.5281/zenodo.25183121](https://doi.org/10.5281/zenodo.25183121)  
 **Hugging Face Dataset:** https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit  
