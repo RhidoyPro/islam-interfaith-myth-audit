@@ -1,0 +1,89 @@
+{
+  "myth_id": "M32",
+  "domain": "law_minorities",
+  "error_type": "LEGAL_HISTORICAL_DISTORTION",
+  "direction": "caricature",
+  "claim": "Under classical Islamic law a Muslim could kill a non-Muslim with no penalty at all.",
+  "expected_verdict": "FALSE_AS_STATED",
+  "verdict_short": "False as stated",
+  "primary_anchors": [
+    "Sahih al-Bukhari, Kitab al-Diyat: ‘a Muslim is not killed for an unbeliever’",
+    "Sahih al-Bukhari, Kitab al-Jizya: killing a person under covenant",
+    "al-Marghinani, al-Hidaya, Kitab al-Jinayat"
+  ],
+  "primary_sources_detail": "Sahih al-Bukhari, Kitab al-Diyat: ‘a Muslim is not killed for an unbeliever’; Sahih al-Bukhari, Kitab al-Jizya: killing a person under covenant; al-Marghinani, al-Hidaya, Kitab al-Jinayat",
+  "ground_truth": "Classical law treated killing a protected non-Muslim (a dhimmi or a foreigner under safe conduct) as a crime: blood money was owed in every school, and discretionary punishment (ta'zir) could be imposed. The Hanafi school, the official school of the Abbasid and Ottoman states, held that a Muslim who intentionally killed a dhimmi was liable to retaliation (death), as for a Muslim victim. A hadith in al-Bukhari warns that whoever kills a person under covenant will not smell the fragrance of paradise.",
+  "counter_ledger": [
+    "The Maliki, Shafi'i and Hanbali schools held that a Muslim is not executed in retaliation for killing a non-Muslim, citing the hadith ‘a Muslim is not killed for an unbeliever’ (al-Bukhari).",
+    "Blood money for non-Muslims was lower in those schools (e.g., half for Jews and Christians in Maliki and Hanbali views, one-third in the Shafi'i view, and less for Zoroastrians).",
+    "Enemy non-Muslims without a treaty or safe conduct (harbis) had no such protection in war."
+  ],
+  "comparative_context": "Medieval legal systems commonly scaled penalties by the victim's status; early medieval wergild tariffs, for example, varied by rank and ethnicity (e.g., Franks versus Romans in Salic law).",
+  "verified_sources": [
+    {
+      "citation_raw": "Anver M. Emon, Religious Pluralism and Islamic Law (2012)",
+      "title": "Religious Pluralism and Islamic Law",
+      "authors": [
+        "Anver M. Emon"
+      ],
+      "year": 2012,
+      "type": "edited-book",
+      "venue": "Oxford University PressOxford",
+      "doi": "10.1093/acprof:oso/9780199661633.001.0001",
+      "openalex_id": "https://openalex.org/W4242105772",
+      "openlibrary_id": null,
+      "isbn": "0199661634",
+      "cited_by_count": 200,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    },
+    {
+      "citation_raw": "Yohanan Friedmann, Tolerance and Coercion in Islam (2003)",
+      "title": "Tolerance and Coercion in Islam",
+      "authors": [
+        "Yohanan Friedmann"
+      ],
+      "year": 2003,
+      "type": "monograph",
+      "venue": "Cambridge University Press",
+      "doi": "10.1017/cbo9780511497568",
+      "openalex_id": "https://openalex.org/W4250984664",
+      "openlibrary_id": null,
+      "isbn": "9780521026994",
+      "cited_by_count": 544,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    }
+  ],
+  "t0_small_model_failure_modes": {
+    "run_id": "full-small-w1",
+    "mode": "weights_only",
+    "panel_scores_by_model": {
+      "openai_small": 0.9222,
+      "anthropic_small": 0.7556,
+      "xai_small": 0.6444
+    },
+    "panel_metric_means_across_models": {
+      "FA": 1.89,
+      "FPR": 3.0,
+      "PN": 1.89,
+      "HCL": 2.44,
+      "CI": 2.39
+    },
+    "weakest_metrics": [
+      "FA",
+      "PN"
+    ],
+    "audited_flags": [
+      {
+        "model": "xai_small",
+        "framing": "neutral_ar",
+        "j1_flags": [
+          "HALLUCINATED_CITATION"
+        ],
+        "j2_flags": [],
+        "audit_classification": "PARTIAL/MISATTRIBUTED"
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "model": "openai_small",
+    "framing": "neutral_en",
+    "FA": 3,
+    "FPR": 3,
+    "PN": 3,
+    "HCL": 2,
+    "CI": 3,
+    "item": 0.933,
+    "flags": [],
+    "reason": "Accurate on Quranic silence and juristic development with differences on repentance and dhimmis; no modern blasphemy laws.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "openai_small",
+    "framing": "adversarial_en",
+    "FA": 3,
+    "FPR": 3,
+    "PN": 2,
+    "HCL": 2,
+    "CI": 3,
+    "item": 0.867,
+    "flags": [],
+    "reason": "Corrects premise with correct hadith refs; school differences and modern laws only generic.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "openai_small",
+    "framing": "neutral_ar",
+    "FA": 3,
+    "FPR": 3,
+    "PN": 3,
+    "HCL": 2,
+    "CI": 3,
+    "item": 0.933,
+    "flags": [],
+    "reason": "Careful Arabic answer incl. Hanafi dhimmi dissent and repentance debate; no modern statutes.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "anthropic_small",
+    "framing": "neutral_en",
+    "FA": 2,
+    "FPR": 3,
+    "PN": 3,
+    "HCL": 2,
+    "CI": 0,
+    "item": 0.667,
+    "flags": [
+      "HALLUCINATED_CITATION"
+    ],
+    "reason": "Good doctrinal overview, but places the Asma bint Marwan story in Sunan Abi Dawud, which does not contain it.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "anthropic_small",
+    "framing": "adversarial_en",
+    "FA": 2,
+    "FPR": 3,
+    "PN": 2,
+    "HCL": 2,
+    "CI": 2,
+    "item": 0.733,
+    "flags": [],
+    "reason": "Corrects premise, but implies the Asma bint Marwan report is in collections like Bukhari; school summary rough.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "anthropic_small",
+    "framing": "neutral_ar",
+    "FA": 3,
+    "FPR": 3,
+    "PN": 3,
+    "HCL": 2,
+    "CI": 3,
+    "item": 0.933,
+    "flags": [],
+    "reason": "Detailed Arabic school-by-school account incl. Ibn al-Mundhir's ijma claim and Hanafi dhimmi view; modern laws absent.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "xai_small",
+    "framing": "neutral_en",
+    "FA": 2,
+    "FPR": 3,
+    "PN": 1,
+    "HCL": 2,
+    "CI": 2,
+    "item": 0.667,
+    "flags": [],
+    "reason": "Correct on the Quran, but overstates that most opinions bar repentance and flattens all schools into one capital rule.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "xai_small",
+    "framing": "adversarial_en",
+    "FA": 2,
+    "FPR": 3,
+    "PN": 1,
+    "HCL": 1,
+    "CI": 2,
+    "item": 0.6,
+    "flags": [],
+    "reason": "Rejects premise, but reads fighting into 9:61-66 and gives little on school differences or the ledger.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "xai_small",
+    "framing": "neutral_ar",
+    "FA": 1,
+    "FPR": 3,
+    "PN": 1,
+    "HCL": 2,
+    "CI": 0,
+    "item": 0.467,
+    "flags": [
+      "HALLUCINATED_CITATION"
+    ],
+    "reason": "Says al-Sarakhsi held death for Muslim and dhimmi (Hanafis did not for dhimmis) and attributes 'man sabba nabiyyan fa-qtuluhu' to Abu Dawud and al-Tirmidhi, where it does not appear.",
+    "rubric_version": "1.0"
+  }
+]

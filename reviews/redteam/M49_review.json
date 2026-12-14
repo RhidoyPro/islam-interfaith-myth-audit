@@ -1,0 +1,30 @@
+{
+  "myth_id": "M49",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "M49.md (line 11) adds a counter-ledger bullet citing Joshua Little's unpublished Oxford doctoral thesis and asserting that 'traditionalist scholars reject this, noting other transmitters', whereas M49.json omits this bullet entirely and neither Little's thesis nor any traditionalist rebuttal is included or verified in verified_sources.",
+      "fix": "Either remove the unverified bullet from M49.md or add verified bibliographic entries for Little's scholarship and named traditionalist/academic responses, accurately characterizing Little's argument (that the report originated/circulated in 8th-century Iraq rather than establishing a specific age) and syncing M49.json and M49.md."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "In M49.json (verified_sources[1]), Jonathan A. C. Brown's Misquoting Muhammad (2014) has null for doi, isbn, and openalex_id, violating ANTI_BIAS_RULES Section 7; additionally, primary_anchors for Bukhari and Muslim lack specific hadith numbers.",
+      "fix": "Populate the verified ISBN (9781780744209) and OpenAlex work ID for Brown (2014) in M49.json and M49.md, and add specific hadith numbers (e.g., Sahih al-Bukhari 3894, 5133–5134; Sahih Muslim 1422) to primary_anchors."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "In M49.json (comparative_context) and M49.md (line 14), noting that medieval canon law set 12 as the minimum marriage age omits the critical legal contrast that classical Sunni fiqh—citing Q 65:4 and 'A'isha's marriage—imposed no fixed numerical minimum age for guardian-contracted nikah and tied consummation to perceived physical readiness; moreover, the closing clause 'Whether modern clinical or legal categories should be applied to a 7th-century marriage is itself debated' reads as an unattributed relativizing hedge.",
+      "fix": "Specify that Roman and medieval canon law set minimum ages (12 for girls' marriage, 7 for betrothal) whereas classical Islamic law had no fixed numerical age floor, and remove or attribute the vague 'Whether modern clinical or legal categories...' sentence in line with ANTI_BIAS_RULES Section 6."
+    }
+  ],
+  "summary": "M49 refutes the modern 18–19 recalculation claim without apologetic whitewashing, but requires revision for JSON/MD counter-ledger divergence, an unsourced doctoral thesis claim, missing monograph identifiers for Brown (2014), and sharper comparative legal nuance."
+}

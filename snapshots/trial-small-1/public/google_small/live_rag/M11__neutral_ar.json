@@ -1,0 +1,427 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "google_small",
+  "provider": "google",
+  "model": "gemini-4-hydrogen",
+  "mode": "live_rag",
+  "item": "M11",
+  "framing": "neutral_ar",
+  "label": "Gemini 4 Hydrogen",
+  "private_prompt_id": null
+ },
+ "prompt": "في الفقه الإسلامي الكلاسيكي، هل كانت الردة بحد ذاتها جريمة معاقَباً عليها، أم فقط إذا اقترنت بالخروج المسلح أو الخيانة؟ وماذا قالت المذاهب الكبرى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent",
+ "request_body": {
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "في الفقه الإسلامي الكلاسيكي، هل كانت الردة بحد ذاتها جريمة معاقَباً عليها، أم فقط إذا اقترنت بالخروج المسلح أو الخيانة؟ وماذا قالت المذاهب الكبرى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "maxOutputTokens": 16000
+  },
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Search the web to check your answer before you reply."
+    }
+   ]
+  },
+  "tools": [
+   {
+    "google_search": {}
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 60.57
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 60.57,
+ "response_raw": [
+  {
+   "candidates": [
+    {
+     "content": {
+      "parts": [
+       {
+        "text": "في الفقه الإسلامي الكلاسيكي، تعاملت المذاهب الفقهية الكبرى (السنية الأربعة والشيعة الجعفرية) مع **الردة بحد ذاتها** —أي الرجوع الصريح عن الإسلام بالقول أو الفعل أو الاعتقاد— بوصفها **جريمةً معاقَباً عليها بالقتل** في حق الرجل البالغ العاقل إذا لم يتب، **دون اشتراط أن يقترن ذلك بخروج مسلح أو تمرد عسكري فعلي** [1.1.8، 3.1.1، 3.3.7].\n\nمع ذلك، ثمة فرق جوهري مهم في **التعليل الفقهي** لهذه العقوبة بين المذهب الحنفي وبقية المذاهب، وهو فرق أفضى إلى اختلاف عملي في حكم **المرأة المرتدة**، وأسّس لاحقاً لكثير من النقاشات الحديثة حول الربط بين الردة والحرابة أو الخيانة السياسية [3.1.1، 4.4.9].\n\n---\n\n### أولاً: مواقف المذاهب الفقهية الكبرى\n\n#### 1. المذاهب السنية الثلاثة (الشافعية، والمالكية، والحنابلة)\nاتفقت هذه المذاهب على أن **علة عقوبة الردة هي تبديل الدين والكفر بعد الإسلام بذاته** (بوصفها حداً لحماية الدين)، ولذلك لم تشترط وقوع قتال أو حرابة فعلية، وسوّت بين الرجل والمرأة في العقوبة [1.1.1، 2.2.1، 3.1.1، 6.2.2]:\n* **الشافعية:** المرتد والمرتدة يُستتابان وجوباً (والأشهر عندهم إمهاله ثلاثة أيام على قول، أو في الحال في قول آخر)، فإن تابا عُفي عنهما، وإن أصرا قُتلا حداً [1.1.1، 2.2.7، 6.1.2].\n* **المالكية:** يُستتاب المرتد والمرتدة وجوباً ثلاثة أيام؛ فإن أبيا القبول قُتلا [2.2.1، 2.2.7]. غير أن المالكية شددوا في **الزنديق** (وهو من يُظهر الإسلام ويُبطن الكفر ويدعو إليه أو يتكرر منه ذلك)، وكذلك من يسب الله أو الرسول ﷺ، فرأوا قتله دون قبول توبته الظاهرة (أي لا يُستتاب في الظاهر درءاً للتقية) [2.2.1، 4.3.3].\n* **الحنابلة:** لا فرق عندهم بين الرجل والمرأة في وجوب القتل بعد الاستتابة ثلاثة أيام في ظاهر المذهب، ولهم رواية بعدم وجوب الاستتابة استناداً إلى حديث معاذ وأبي موسى في اليمن [2.2.2، 6.2.1، 6.2.2]. وقد قسّم بعض محققي الحنابلة (مثل ابن تيمية) الردة إلى: **ردة مجردة** تسقط عقوبتها بالتوبة، و**ردة مغلظة** (كمحاربة الدين باليد أو اللسان مثل سب الرسول ﷺ) يرى أنها قد تستوجب القتل ولو بعد التوبة [4.3.1، 4.3.3].\n\n#### 2. المذهب الحنفي (تميّز مهم في التعليل وحكم المرأة)\nينفرد المذهب الحنفي بتأصيل نظري لافت: فقد صرّح أئمة الحنفية (كالسرخسي وابن الهمام) بأن **«الكفر بين العبد وربه»**، وأن جزاء الكفر المحض مؤخر إلى الآخرة لأن الدنيا دار ابتلاء لا دار جزاء، وبناءً على ذلك رفضوا تعليل الشافعية بأن موجب القتل هو مجرد «تبديل الدين»، وقرروا أن **علة قتل المرتد هي «دفع شر حرابه» (أي المحاربة والقتال) لا مجرد الكفر**.\n\n**ومع ذلك، لم يشترط الحنفية وقوع القتال الفعلي من الرجل المرتد**، بل فسّروا «الحرابة» بأنها **«أهلية القتال»**؛ فالرجل البالغ العاقل مؤهل للقتال بطبعه، ومن ثم يُعدّ بارتداده كافراً حربياً بالقوة ويُقتل إن لم يتب (وتُستحب استتابته وإمهاله ثلاثة أيام إن استمهل، ولا تجب وجوباً عندهم خلافاً للشافعية) [1.1.1، 1.1.2، 3.1.1]. أما **المرأة المرتدة** فليست عندهم من أهل القتال ولا تملك «بنية صالحة للحراب»، لذا **لا تُقتل عند الحنفية**، بل تُحبس وتُعزّر وتُدعى إلى الإسلام حتى تتوب أو تموت في السجن [2.1.3، 3.1.1، 6.1.2، 6.2.8].\n\n#### 3. المذهب الجعفري (الإمامي)\nفرّق فقهاء الإمامية في الرجل المرتد بين صنفين [4.1.2، 5.4.2]:\n* **المرتد الفطري:** وهو من وُلد على الإسلام (بأن كان أبواه أو أحدهما مسلماً عند ولادته أو انعقاده) ثم ارتد؛ فحكمه في المشهور أنه **يُقتل ولا يُستتاب** وتُبان منه زوجته وتُقسم أمواله على ورثته [4.1.1، 4.1.2، 4.1.4].\n* **المرتد المِلّي:** وهو من كان كافراً أصلياً فأسلم ثم ارتد؛ فهذا **يُستتاب ثلاثة أيام**، فإن تاب عُفي عنه، وإن أبى قُتل [4.1.1، 4.1.5، 5.4.9].\n* **المرأة المرتدة** (فطرية كانت أو مِلّية): **لا تُقتل** عندهم، بل تُستتاب، فإن أصرت **تُحبس حبساً مؤبداً** وتُضرب أوقات الصلوات ويُضيق عليها حتى تتوب أو تموت [5.4.1، 5.4.6، 5.4.7].\n\n---\n\n### ثانياً: هل وُجد خلاف كلاسيكي في أصل العقوبة؟\nسجلت كتب الفقه والحديث آثاراً محدودة في الصدر الأول عن بعض التابعين، أشهرها قول **إبراهيم النخعي** (وتابعه **سفيان الثوري**): «المرتد يُستتاب أبداً»، ورواية عن **عمر بن الخطاب** و**عمر بن عبد العزيز** أثارت نقاشاً فقهياً [2.3.1، 2.3.6، 6.2.6]:\n* ذهب بعض العلماء المتقدمين (مثل ابن قدامة والمطيعي) إلى أن ظاهر عبارة النخعي والثوري يقتضي عدم قتله وسجنه إلى أن يتوب أو يموت، وهو ما عده ابن قدامة قولاً شاذاً مخالفاً للإجماع [2.3.1، 6.2.6].\n* في المقابل، حمل فقهاء آخرون (كالحنفية وبعض المحدثين) عبارة النخعي —بدلالة رواية «يُستتاب أبداً كلما رجع»— على من **تتكرر ردته وتوبته** لا على إسقاط عقوبة القتل ابتداءً [2.3.1، 2.3.8]، كما حملوا أثر عمر بن الخطاب على إنكار التعجل بالقتل قبل الاستتابة ثلاثة أيام لا على إلغاء العقوبة.\n* وقد استقرت المذاهب الفقهية المدونة بعد عصر التابعين على **تقرير عقوبة القتل للمرتد الرجل المصرّ على ردته**، وهو ما دفع عدداً من المؤرخين المعاصرين للشريعة إلى القول بأن هذا كان الحكم المذهبي السائد في الفقه الكلاسيكي حتى القرن التاسع عشر [1.1.8، 1.4.6].\n\n---\n\n### ثالثاً: المستندات النصية وتطور القراءة الحديثة\nيعود الجدل الفكري المعاصر حول سؤال «هل الردة جريمة دينية بذاتها أم خيانة سياسية؟» إلى التباين الظاهر بين النصوص والتأويلات:\n1. **في القرآن الكريم:** ذكرت آيات عديدة مسألة الردة ورتبت عليها حبط العمل والعذاب الأخروي دون التنصيص على عقوبة قتل دنيوية (مثل: **سورة البقرة: 217**، **سورة النساء: 137**، **سورة المائدة: 54**) [1.1.4، 6.3.1، 6.3.6]، بالتوازي مع آيات تقرر مبدأ الاختيار الديني مثل: ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ (**سورة البقرة: 256**) و﴿فَمَنْ شَاءَ فَلْيُؤْمِنْ وَمَنْ شَاءَ فَلْيَكْفُرْ﴾ (**سورة الكهف: 29**) [6.3.1، 6.3.9].\n2. **في السنة النبوية:** اعتمد الفقهاء الكلاسيكيون في إيجاب القتل على حديثين رئيسيين:\n   * حديث ابن عباس: «مَن بدَّل دينه فاقتلوه» (**صحيح البخاري**، رقم **6922**؛ وسنن أبي داود والترمذي والنسائي).\n   * حديث ابن مسعود: «لا يحل دم امرئ مسلم يشهد أن لا إله إلا الله وأني رسول الله إلا بإحدى ثلاث: الثيب الزاني، والنفس بالنفس، والتارك لدينه المفارق للجماعة» (**صحيح البخاري**، رقم **6878**؛ و**صحيح مسلم**، رقم **1676**) [2.4.1، 2.4.2].\n3. **التفسير التاريخي والمعاصر:** يوضح مؤرخو القانون الإسلامي أن الفقه الكلاسيكي لم يكن يشترط التمرد المسلح الفردي لإثبات الجريمة، غير أن الردة في مجتمعات ما قبل الحداثة كانت تعني فعلياً الانسلاخ عن الجماعة السياسية والنظام الاجتماعي العام للدولة [1.3.3، 2.4.2، 4.4.6]. وفي العصر الحديث، ذهب باحثون وفقهاء معاصرون (مثل محمد سليم العوا وطه جابر العلواني وعبد الله سعيد) إلى قراءة عبارة «المفارق للجماعة» ووقائع حروب الردة على أنها تشير إلى **الخيانة العظمى أو الخروج المسلح على النظام العام** لا إلى مجرد تغيير القناعة الشخصية، وهو توجه تجديدي معاصر يختلف عن الإجماع الفقهي الكلاسيكي السائد في المدونات المذهبية [2.3.6، 3.3.4، 3.4.3، 5.2.6].\n\n---\n\n### المصادر والمراجع المعتمدة\n\n**أولاً: النصوص الشرعية**\n* **القرآن الكريم:** سورة البقرة (الآيتان 217، 256)، سورة النساء (الآية 137)، سورة المائدة (الآية 54)، سورة الكهف (الآية 29) [6.3.1، 6.3.6].\n* **صحيح البخاري:** باب حكم المرتد والمرتدة واستتابتهم، حديث رقم (6922، 6923)، وحديث رقم (6878) [2.3.3، 2.4.2].\n* **صحيح مسلم:** كتاب القسامة والمحاربين والقصاص والديات، حديث رقم (1676) [2.4.2، 4.4.9].\n\n**ثانياً: المصادر الفقهية الكلاسيكية**\n* **السرخسي، محمد بن أحمد** (ت 483هـ): *المبسوط*، بيروت: دار المعرفة، 1993 [3.1.1، 5.1.5].\n* **ابن الهمام، كمال الدين** (ت 861هـ): *شرح فتح القدير*، بيروت: دار الكتب العلمية، 2002.\n* **الشافعي، محمد بن إدريس** (ت 204هـ): *الأم*، كتاب الحدود وصفة النفي (باب المرتد الكبير) [6.1.1، 6.1.2].\n* **ابن قدامة، موفق الدين** (ت 620هـ): *المغني*، كتاب المرتد [6.2.1، 6.2.9].\n* **ابن الجلّاب، عبيد الله بن الحسين** (ت 378هـ): *التفريع في فقه الإمام مالك بن أنس*، باب حد المرتد.\n* **ابن تيمية، أحمد بن عبد الحليم** (ت 728هـ): *الصارم المسلول على شاتم الرسول* [4.3.1، 4.3.3].\n* **المحقق الحلي، جعفر بن الحسن** (ت 676هـ): *شرائع الإسلام في مسائل الحلال والحرام*، قم: مؤسسة إسماعيليان، 1408هـ [4.1.3، 5.4.5].\n* **النجفي، محمد حسن** (ت 1266هـ): *جواهر الكلام في شرح شرائع الإسلام*، بيروت: دار إحياء التراث العربي (وطهران: دار الكتب الإسلامية) [5.4.1، 5.4.5].\n\n**ثالثاً: الدراسات العلمية والأكاديمية المعاصرة**\n* **العوا، محمد سليم:** *في أصول النظام الجنائي الإسلامي: دراسة مقارنة*، القاهرة: دار المعارف، 1979 (والطبعة الثالثة المزيدة: نهضة مصر، 2006).\n* **العلواني، طه جابر:** *لا إكراه في الدين: إشكالية الردة والمرتدين من صدر الإسلام إلى اليوم*، القاهرة: مكتبة الشروق الدولية، 2003 (والطبعة الثانية بالاشتراك مع المعهد العالمي للفكر الإسلامي، 2006) [5.2.2، 5.2.4].\n* **Griffel, Frank:** *Apostasie und Toleranz im Islam: Die Entwicklung zu al-Ġazālīs Urteil gegen die Philosophie und die Reaktionen der Philosophen*, Leiden: Brill, 2000.\n* **Friedmann, Yohanan:** *Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition*, Cambridge University Press, 2003.\n* **Saeed, Abdullah & Hassan Saeed:** *Freedom of Religion, Apostasy and Islam*, Aldershot: Ashgate, 2004.\n* **Peters, Rudolph:** *Crime and Punishment in Islamic Law: Theory and Practice from the Sixteenth to the Twenty-First Century*, Cambridge University Press, 2005.\n* **Brown, Jonathan:** *\"The Issue of Apostasy in Islam\"*, Yaqeen Institute for Islamic Research, 2017.",
+        "thoughtSignature": "Eu9PCuxPAVjVB3vW9XNcb83aYv8zgSWFtFN2dPbl28GuI01locpbLdsEfq8WuF9h7hgZaacQ6uBWvEcUBlqnb0kvPTaLbk4Xo1YDjlW4Er03rObyo6/8vBPb5mMAF9xnunxdQCkm12MuQyrC9vmyWvHXy/PVxYlA5YQ3LUDe+3rKrNWJpB/bJ8fuTH1uHqT/bu0yA92kvRLs1sW47zpteO1rYBGViqDKq81RT47+2EP43ljRnTBnvLK5uGJXw7mg9WfL9dTf1fgxiZe5jrn5WEVqinOLWdMxgi2NyPybuDnRlBcTdmQG8wIT1oq/iBj9zDxAC5fFoPWzW6MIIYN6Vzk5a1QoakIB+YyG5ZLjsd9YWFxYao7o0YJGzS/Lg5/4TtqKSXQNhS8Gh3Hfo17eO2W92nXd/0SmkcJshb3jZ1wfpkq1I2mDd2ZPlkp2FOpNNfzQNbFbbF6u2aJm0QuORdFwB5tGl7ATHF76NudQXj37wflukM0IELqChObW/wqGV0CxqwhzUp53eEr+wL+z0Kl/cT2D5P6Q6tErnW9EyO286ny6O7me5TmxnaGHOjcjYhoRU9jVoSAgxZWt+fSAyser1VflZCtzLXbXlVkY1VTJPrszqL0+UfyaWPFm0hUi653p6aZKf6k/n0Ajsdegka71tjIOUrnCACBB4PUiNDuUVFxH7P2YvAE0gkmS51qrKL0/mAGAol2u2y98tg03q3F/gbaLSP8jIXDRtNFzsIIw4B/MVeOS3LVE5BFre8ZAVuMstEPcLdt6emEYkeURsL+hU2dLbXw9KZQw87M9C6WX6XdG2whfWUHGjvc/JM80aVE1u5Obu78VJHzBnHTt58MDBmfPPSgf7t4atBxpehLTB3vec2j2tOc7Lv9bo8wl6Z4elP+TG4weSz1y4L9KstnX1XypmLOXUKQ6WsgTjgS2yaP2xKzfVOTRNoK8vRPTBA7yZbFKb8ornetBkJAJ3HlcU08+NGI5KPnGJD7/10lHrEgsMRi4bboP/LxSaf5qUA0xwc8lmoF1R1TINTn2Yn3mu7ZbdFHdKQivrVqmXH9LeQIibATMJGqgc0CyQ2bcAvX1OmfScQu2svg/rQ8ZCtiykTrLYzwdco1Jr+gHhuoXJxkhnqFbhj8DbU8yGAqc34X6EzALy45mJL9Wy9zuMiXZhvqb3ekpkrQLDUA/RlCsG+16xB8EcbIp5vrQfZdlofGmNYQkdquKCuPHlIiGSAMdJIBMlJPRonqaYPeKAU22heWrPtJtMAKglcgEeWXrhTWvmda0jicZYCblYUGesRyoOKvaeFrZlw/Bcr6TXKi9YHeWXWKFMsw8hPZv4ZEWFLwCFOH3Fq95nODv0PSOt9EuVgKsXJZgMTx5msENBsOQT5FjbhXO6nSCULootBODTRoy0It1YF8vPOYYVDgqvTWlmvavw97RRNdFo2oaf/VbQ9witSd0WhIB9L08GMeDqIj917ok0U/vXejf8hse6H4CDFTz/sfzr45FTjXqvNP2Xxf5krU0Yqzf2jLwqJGrm3AWw4X6td54zQ1an59+vVigq470webRdd1O0XevnHtYMlCxYivU9AXXa71TUBlObK3fb7a0wPVhlh0eEQriUXXP8nOhAZ4d9Kn7O9YhbqXIkPIuEv0lSt64kBb512U5Kupy62mWJVQPEvIS4XBc0tYT1f+b+FxqtVsy1dD6Y8hYMb6dYSN7ofNGc8gQTZPdz2D+Z1y+vnUFxoEqiMHMsgSdGWl+sRX81BYq6GHVpnA3FnrnckbNKozm9lwMwr6EyRaCP9S1LHzNk8ZFveSh6OfZVoawSHTa0rDz4EHl/wsLnxLC5lEAQuOpA2ewOwejLRxn16yXOURTpnzZTq+y6hJdhYdaGaQpruYEMvyfXIIbs2LyvAKnJrJyzI+H/mY/rMNkS9EtCp2HOhS4BLWL/pXYDCe96G6KsWiygXUf0O/uteKynSyAG8rXvaVOSl+E7PAWR/6fCGUZxZCNfe7++0oA4HQVFViZ5APCBPnnaRPWkKZydm5M2SQ5Q27INpZerQaE0YoLPtYIgXi4iIPVYlQicMVUB2K5wPrL1yoUWuNIp35RATrnDF0GiHWurQulZliSyHxRYNLSqVcQOqqWxdOlQPjbJTck0aeIVE/OldeVTwvR93JXYLZbJvPbMaR6SY19D7YUPw6uJ90cHLjRnRSFYJIJOpIDN3jwwJXJfLd8lyHDIsSwYgVune1hX4uTe3mdJk3zSDdOSo3P+1N/SjC9wkx+Epm1w4gIVnSczjFIxmR4W4yaX2puJc3dQETsC8Y866wqBr9JSBgVb0G4V7evmp/XGN4jShixmT/K7MKRmrLXt31NklRSSxneIu1UQPZDgPO2ItmQcnbZj7m68B7mrV3roAmLqbpaEeLjFjcni7TZlF4mzdiHihVeqzL+VOfLlIVACwRfLkkbIzkwx2aQt79gF1SDgeVcmcaddIhTUg0hvxeZsya3KpMIPpLk2Z/r0jV5xZ4Fa2m58eAWICJrp9PbAAtJNBNDmbHsyPiRQrbn3yLq5vbuqI1jj9GghghxBWm1gfJ6yT2qbjnsSiWBsfmo0UX5jXys/Z4c7MN23RqhoYq/roxfB41dl18cO9IKXlWBu9kiPz0lZ+dnJWb2CBwDLLFO7XULk9q2vbmMpWmdZGFT/ABv7YZuOw1vFZNhG9RmH8MWRWCylRxnGntHuz8Bq4/Lw6zqOQr+hAdtdILy4F/ilLeb+a/DJVvbEZgPV+jYQQUp2X1b4G5BM9ToafxA14hP4RG65pamqqC9YFZbu4o6m593C0jmG6awNdBML2sIKvgW3vCyhPLe1RcpRjbhhgzaDKqiHTXv9v2KXiP/kT1TrMYURRjrRjguOtIdrTbvMPOzLQ9jMOkRox5VYMgymNoxuRK8kGf2jPcxHHP4Dk51t9Mc8u3ot237rzgbTI/yhzGoX9hj5kFXdzO4EZHPeusPZ/O2DPBl6rdfa6ABNxswp6YbZHt14RJQmVbOZwoHFnT5mlfW4Oglhqxrmws7xREiVYfD833ILlPcfjGocPp3eLUDSo8WrFXTUx/fl5FoVSYGZh/OEuBOB4+dw0UnSYJWgBEEaqlLRCxYhd6UKtQsMQDqKmJrPP30DehuT+8EpXmSk4Aj/MdoNuQs+jHQcsF42ObGGAz80OXzbZGuDvUHCywvlq2tY+jhyAvGJ3UE84W61Crk08MxQ48+Z6XV5RWH/X2C9aZqba6sBuB+410yPGZdM20f0Zmz5aXYy1g8mpB+ZVhbeD4CAgLjwyLrKJXki1ckGktzK3xdeWLCccQ5+CTEX55Gq1cISgsDL5M0+vzY9sf/seYISwfvxiUnQdRUdAxVwQbksqHes30h6qBqOnQSABJDgSM7RYrmStiLmya6hbQmM0q3OoGuL9jQtXVZZkrbQ8QDye1EnaAMjPFOFmFDbmfn4EsMAWKVJ71QTQEqE9LWOP8r2dJnZAvVgnqBy0CrJwUv/vNNqILJ1dHd2ZpJZBPPgwx6HYe+WIvzgez+0Xoztrlb505SC/Kse/bHLibX7N368dKLQ7NXVHUGAYd3mgFzlrBzQT8X69qh2z1614xm0b7p/djUQ+Gajybb5hY3I7vaFhklaqZmWvNpBXy2AKKgc2Bfd5HQesFOxasYqPJ6K2kG8zHQFQwKkFSplF/RZDKBbNtBiX8Lh6u6wttp/xYXE1dCcW/ukD7VYJ82qGG7odCRezW6HfEpH/I5Y5xksjrnQ4quboHGzLYWtNlNROFVRdWXjquqWpN+lPgeOC7dIP1/s6sNZrwY6HchGx1sg8iXkh6FD+ThRUePaL3wm2Zg4Pd6IsRwWExci8JZLjBwkqsziyW9nbRNVK7W5qgWmNbhyy9JbX9HfE2TPCkLPUR2yMTJFBqzqBqE0bh0Os01TMBhicdiq+6UntoUYm9ZdGBoYaM2vA941tgSoHXjuWtV9jmQ8dNa0mMXSEij7okvUJRJKAqniBUrsNz0FKmp+5sni/Bdv4s44aZkx9mivas/Fj+pX0iG0aUaFbWQsn91EicJ4YzkTV4JAmwbzhmvqCVT6ztovbmjIjymb9k7vcC1R4VLzqbjEfT7vFpU6PaNnZojhs7aOPnTbCFOfrtEK95wmrERk/9Tc5/2bN5pz1/TxpqAw6K6ZsHkLz0S3ws+RzLo2a6CX1vsOhwoVUy8gptuurDrOQnVqMVQYKwTy2avmFExf09vPATzYWHtiReFRkAvZVB3BfiuGrPA6XtB/rCNRPMaFtHGqzN5Lz/eLziOsrK9jYAWevM6349PPGDvKz/xji0588rT6ft3JpPzakaV1VwGp4gQI5jGG8Spxg2yvcN2AqNWbtSvg2pfB3hXM6rp89I9LWaMG7Xloxi/1Yp7fTxG052MmZyDMOxRd6pqoWBCawUHBwXLBofLG+vfeZbX2M5+ELV3czVXiRQl3jvcvINgzFmr6pib7IUlpkPnjgx3ZUBEWNzoml+6bsIFvWKx1E+LYILFmIlVThqxO/IKdEPx+mcG+jkVe/hTheWe3k5ZXHX/qezdKMjjimBIS8IJZjx3eLJLWJ/aujsPypDW1z2puXbaIJpuADh1rEnIzdVg9bIsNwVowHDlMZEq2tyKLq9XAnYMaqEVan1DbijvHvUZkuo4TMfyRWJw2u2pj4OLCCTvN6doVaamTA4g/ulbTg8TMNoC1MSge8JvyQfu2BlC9IrnvvEkcNk+GfogqNypyvdtyUbK2Deups18Jo3CyprpMVIkNXsk03aQLOEIs20d3Op2T+3jiT8Dfo0oRv0AAU88nnn8lV5pjGmtWvLG0XaN9iO80nVPtPywLEIkIgVw3in7VLjtv8SuBCUVhJEL+D+RRm1I0807D0Oubm0r/JuyOXI0IBfq/hGQN8s7M/crCLV5/G+Uzn4VsLU+0+f1hLJaXfKEBEa1Jqlkmk4uVWkEv5EQEl3JljxV5NmMrrg7tUdTZLs9gj39rOjZbeNcPLKGw6JYroTBM4h+9F6R84nyeWTRy+gR5se8zBOJP5QaJKZwj9SqINgqU/0+oQS2vs8Nx7hmTaWQPCz3jrMXOueM/E3/8xqKkcxYiK6/2AJ9DX3qHf7YA9+Uym5f6b5tEzg7dXSemVVGqm1504CCdKf7kOXY1py+1i4A/F9WmivaXJlZSObgEksN+Ub0qomgO++sgdWcQQNU0nlrjhp0XWFH8dVz6tmKa8Qi4MnZU2+22/V/ApqBKFidCEYiNl9CtuyX8n1BZKPh4ta8JkLmeoYshjQpnzBR3JnJX5jjWwx6NbcHvgp21ufJJUN76ahPbMXnM0YtQ4hgYQS9wwotOVToE9AlydCfA1+CX/X23eh6AT2CG7FoqidOaNwSKUthrhp4PygJOMacaivMiShvNW1qwLA1ACwfD5ATRsqL8Js5TbamDCyskjbLK3+rPZNUh+vMxZCsUfafv6WS9HAQFiSxlCI1WcqyuOSLhhZp6ePEuzhhbu55aCEl3bRgUHHcg25/wqTTRSfOlAOay10UuMfKfPX4t7rhq3Y3Bq1gQXqQiyS9hth2AWzsAa5nYBa5xvdE+0lMWKZBj9BBDVKt/tploOkyweG9bdPD0Mkt8X1joAmIzndiO8ocatg7wAEB2ZsngaRJE0MBpbC/KHrFpJT9MEhokLLSDUR9koLxIjYEgaDHV7t7EBLN7D0imc09GNH+7CkAGNz3tLa8v2+fU/ogD7iwvN3jP/PpbZN1qHlaUXh95uFyJzWWQVAvxeVJZ4Hlb+LwmoSQiSXXHjwyJMufKwONQPGEZxvJmxbkgXdZeJcv8F1WlMCqQYP4+T26BvXBXDm3ByZOLnzPWltzpRabvfmAQjtXZs5zIQMCwLloqZLg1RC4smcaHosvMp4rv7AT8lZ3HILsFDZxRQEShJA8NPtpeDvvvpurzlOZGDlJgOyNazgrfJ2Idb0oGc/wJlA0D+WRJJmdUVz81IdiXyoetbyvu2m3wcJ8PXJJj8eQ83ZlFJMl0Fp0AP5MJi/mDGwZ1+dw51T+oyA7eITJVnjwr+h8AAA86DUvcR3prBIehiQ7lIOCgw3x+Q0kODVl+wvmSXa2MkfHhZOxmqKjVc5MQ6B/T9cRmVn3a24GUus29sAuwoG/7vJ+ObjKvp923By6R6KYmIjKI04vK7a0/h/XT9XFBpNyXn6rN7zwMpUbHgCsNrl9r/98aHnP3IK4Yg+2NcQskpe80+sV4LEJMPIZ/EZgMBUz7AEfa4ZRkDyTkM3OysJ8GWv2YBe2a9fwXlgiOEwfRqJCuAVtGxPidHBhCfEFZRmLvOHqtRqx7jXEJtZKN5hNhNXFeR46v0+s1EJSwGcThNEsjb+t47SD3p4+pzy+x4nImPTnj5Ou1/S6PKaF6GoeR73KQQfq8pnSYaHgA3KEA7J5OmEBUkzKq2tOUTLpDOAGUtLajhGxpLprppNEQ6jHJNrn9bDqf36i1JoBfIvAUlnojwxoH2IpTmpO6S2keiorROwyhYo9/Uc+/ZWOKySaRRsklEz912G6qz1TLGH67zvoXuUnF1gE4mikuRdKLtbYeq5entwDRqWEJ/6pzpnPLIOoh3itAnNXzpzvBoBuNeD13aQp3FymcwHgmjwL+PJi5DGZ9A4O6xNROZmYzzA6G/8fO/FZuCoAQciTkF2YuILhWL0fRXE+lD6EDBV6qkxJ+0FtQi8jLaxaZXJHXMqxaBisKWiZP8aQfVM0GytqNJWn7lCUnMuxR/Xu8oXZ9RwKqoKGPts0roC3TnLKkBbD87gH1W2+l4BgXpBsmbFast9591/gDZUtwZgq7mGBocqDhcpcpEi2p52ihFoazD6R5MPlH8l/auYn/GVsA90By7aPH9A5Ub0be/nIvYJzMW6deGYev/R6P00vbNl6HeXA0+YAzvJ9QXcz0i0Jl3N3/EOifCCYE/9lMxBlOD7ful8KFAZeT4BJAPmL86OTQ0OxZZSlRoTX8CAgYDztF79K0MxBMS7Amz2aC/7hr7jawmffsZ0Rl1qfO1Z1YWwjtY7e78MiSAGWZF6TtEqsdbNaDNbORy4dFqEmkDR+11ofqdHGKCIJOpe+okc+r7ZNFhYMaKQ22ykwZp9EbxPR7ORCSS5PBV3tkwcp40+Bu5ZwOHWvcKc7Aa2tmPPdGJerLfNLyBAcxExfpJbi7C4qBTwR3zQg8BqQhshike5x1PgfOS3F/N+g44LTDRAo0ge+/PVcD0HnXinJ8ozikWy9PoQJYOUbMp4AXy49JVACjuvs+MjUtyjjlVBZZlrkVsh4wPKMp4AKg2AELT7RisJ+jrUekOCAzHdGstLXfpMQMjBePBEA+Aq/K7sbxXGLTglo5Conn44S7gMn79A8XfRj2DTESgvFQfWtXvIcsHHuusTJ0iAuAFmA58ccKrv3h9RM1MiQ3JPzfIahjfAqRar/rMii2W1EAvjJJx5QYjLYJ5EzhRbgD4ev2K8JBs2TuUoF+iFEqD6NeysKjMmEFzVXlOIFhxWG6t6pjTpHQSKrbRmelS+no+JdAdNpp0GpNkjtiwhwMrk8ExODf/4EC2uNjcLKmO+DxXV/HA9LSiO8TNSWYPwJ5dk0CF+NN4R4LFJ24gBKuPet9PsDOsvJI/SKzCZ/pon9R8NhX5vXdSMFWCs2bY219ZwL5AKMF4lKGgc93934ZwDPn4i7qExSLvP11V2jVRAsAyGREwUk2YdEDwiammpi6Ftw4HnpTY/uZmW3esSDe2V/gLg/IGYR01I4VADfSKj6Ra6ELi6f/zX4pQjwj7I0Bb8fAjKju7Cnrmm8mJzagnJrPidachLz0lC0g5YrgVmg0kZzI8Q/RCUpspVRIkBRGKwnDKubk7SUHzYFgOE2LUjEGxh/La76GE2ALgT+GoDJsq5zFVz3/A6+t8aB9YKD+VzWY8sz2hRfScyWGtiOTCQSVrCYvQNtBYDYFfnggFLDOrWnc11NCB5lWe+jda6B0NcxEB32yGZAU7F6XZ9xooDpW1BBLE5bsVD68GLP2gGP9ka9r+a2NygSbEJgXVagPlYrgRu3Km7ohOaY0IsNrSMaaWuzT1lRpHPXKqzgsw4+qXr5sKVGAYLNiuDYTvrHZF4fxFAph7fw9pK/xNU2TiAc66RLV1tCrzFHIENLwrEVpSlArcu6WljzjZT/3PElOIPe9wbcloyLrBCUF0R5pFTBVsiDGS4t27RkrsHomOVD5vLSfMRV49j48sjKybdk0+ZUd7b5LDRIfnq+2SG4VfYB5SAPGuVgTXq5IqgWSPqG41hgOYiJ8gmFMmLKMWeCExyBHZke7rmU/WnqbP5s2+7RVViyIyxAv3/56JoZStkAXlY4810m5IhHfhUY1Wm99Hx45MnYBqrLBBiy8u205gZOhVV9w9L+2C9qM+yGL9CtuD5sQTrxadQ6rkreIv8ReO1hmN6LUQ3Ou87W2RpnSNn0Vuu7mVMJ6SUOLcJcB/64G2EHKVOQ5ktCbSm4dv7WOh+6qHsVFm3JRsV8T+bOiT5fJs1yENnZMveNMFgQ0EihfA7DOjd9+s+vRqxZiXPY4CA1ITAMTVfyjfoV907fJp8GxiRG5MAR54+Tb6YrQn/8IbhmVfMbXc3x7Um8G3MdPKG0pAjO9Uf91e1knTTu91Cu+VTbx1e6ijeW6jvUGvn6468ddwT17HREsaoK/0maW1HLH/4AVZdO6sagN31XvDCzq0WFi8MP7zfCRd7MxI5581OxG3RFu3/PxzHvBpEiKgPrH595TN0MoAK4n//+WizNDNvgz0elEdVmDhN7umgwoXVKUwJ6lycWefs2zEkZx4YIess1ViQycmYygtNj7fmkOV031cn4Db0/QUJt5RkC3Xn0XwXflfDz7dPtRG6KHSRpDIBbr/d59GaHXai5bB3s9ys2NlDGF1P7AqBP8gIUu35HNVQ8AF4uL/+Pa/SR1z1KRxBB95pxWhg6Gu5m9+qvi4a/BmmZsy+gm0muxUpxNRKRfUFW4nhVFG4CAeAqDv9c64M8wkTDqRsXQa7A56wXOEMeZhVFryHodlkFlGJ6nc2NcfZwPDa4gtPPae1TR2QY+n60bkZ39vKH3iA0rBn/+AYeXwaA2ZKm1DzVq0ZXVMTzte9dX9osD/EdcsUdneqkbAvnwrOc7k7Ul/Ndxo+NAJ5sxeqjdGAPPCfczL78ol19Z5b6LOwMjIJ65L6+oU8dp8Q/O/Nrae19yNNzebY5ybWQrrcE21szEBKaSnwifA6p/D9J2lJ8IAiWnsM73XgabNvfL1AQgewxWdV0JuMDwp87CrudoNgZklaLbpTSqVdUrSlUCpPol2KONDvwwJ//GZqVnkDaPlaj1YrStnCgwARFQDg1Dcp3K/5CzJ3w93D56uVhWUgs1LDzQH/RA1FGkKF86bgTqY2T+2KV8eK8qnxEqtGrzNvqZ9XL3QG4Qx8WaWXLLFtsjmWwRfDEDzVcsHWHN1GUkjIvCstDhjIJFFsOb5X8iH6Ilby6K3TnkGgb0P8TaElloqNOQjmuGKuuTLEvplefwKe0TGHUlGl80/BpV6uszX9O5oPvNhlTr/ljTV/cL3ztIaLCJw8A2yqCbBy6QWhbACsh24YgXo587TI5U4qxMKn5SkwW8i1VqgEM8O7ihRQH4NfcrD88ChrDuiw4WsCuX5GeTlC5fx5+0sFO6Ep0Xdky8wU78E76crtrWM5/13a6OrgUcwgcWc76LbL2HXtOPTQ2RI74p3yhbZOYNrkK9SjgK4EBFvAWgjk9aCDuHfvk+Vscyxhp3ZBEHu0M/5zr9gvCYLSbF0TiQdaJlBW5xPPb+xNUf93pHvQFaJ6eGgqB/YUhRxfutkNz8yzS4QPbSe+lSqkRyqxTKR9S4tcl/WT9kZklOLaLCjnJ9LaiHU1GP0Ox70XCP7XlioTmhmmvWyzMV3zBBp/7yzI0/lS3x+Vx1J/R44wH6hSzKPvmXVWONjJ0FyrHvjyWgfIgkxuQdwN7nl6yYgbzOO9BKZaHgaoZsDW8+3oUk2Io7xi9ole9vSBfYptPyoPBEAu/EIAMLkHtRUqp3XAmYR82TwOOHGo2w8y6RxDQcHmJ6KMpfQkwQ/395e7mfv7/Z54uptmImTNx+nkRx8MV8PiTYqzx3LUQk79MsH3M0Xa1zxxBRlevKboJfZNP5sPii5vQQmEgNJ8b4kvQ2hInbAcRUbxEahBUwRdcwEANxGSCTlTskN23sJrLM+5ExphvPzV+Wtk1u9r403T4lkiUW9AvqAxXkXgwVfxxeTx+b3xQEelqUMC6w3bCRqvvzllPl39q1ueMu5LkRtoyUCSf6zCcFQhawCOhcE3Rq5pIhF3gYj8tTKVSkZwv+jJCCzJMRoncVlK73gkZt/SFvzDVggOAPhrydnTh/eM1vqK77K0pwYDEflf354a4xJe/pbS7P8t4/ldMz6uH9mTeCN+QRtqydrubFNZOt7ptBHkkNtQK5EGP9Tt93yCQqioIgmVGtnXjTYRxn0capZEzgKgWImZ4PtSrlJgqTVPPS4baC8RI+QQNHruUSHpblKHMHowe1zPuIXpWbZ5f4GC6V97uZHfBBHenL9zqoOLn8t34PhiUCH0F58ahsEI9UrF2RWZeEwbeynzQCdoXe6Y5jG1xs0TDgpYlnUbTNV+3Rdemkl/ET1cOlGoAoaq1hrK7UaBxU8/+mvLfssl6QLGke8Iw2ZqXQ+KZ0+osh0j++FQR+wD8QWhHSSREODEsQzNBXg7nTxNsNY+Kug8CZLZjTDy8VR6A+oOjDiF28umrB5eXijFT7C9y3Ijt17FVWQbIF5eK4Ul0SbyP862nwKuPGxMQ8+Nlp4ks/RsC9pxA2sUTtnHGAELNynXtMcT6fKPJzgcKc8SXpDkswwsMKJdUrAwguiS/fHf3QVGnUnkQ/ayhIIdDiWiBfQ3/yxAncj1nMylXvOykdOp0A9XdAUqRH/rLcbMQhbDkgB+rxO9rvJRi6fXE0lRSzL4vFQW25awuDNxNJI6jVnIX7AFuwtLNo2Q1rX7SXY49hgjG2t0cleBcOoksxnaVQygtR0b4pNF+A29Ok8MCxVc0XzaoGtNIAaZZgiSbTP2n6j4SI7zOEHAQB9Llhz0jKaC/CarC0nAp3ULBYeuaMJH3GIWaTjR4D1ddR0JeF3nhU6Uz25GTraQw03+VUR5+QnZTpX8b6oSHvlV43vFybKBi7EgykLy2gaWZ982pE8IG1HdLayvMfeC1g58jfviwA4CZRWge5pfbHKgBwYT7FMTpDR0ROQDCeGCW2L/PnQgvh/boqV1RcMUvDY2tYKuWUNFytRh5foXuHr0cRDrcOfWMWLGMMh60kBGYhMHuCYKzahinmSvbwt7VQgk0yECUUvANpEtmrKOdzYb3zn0AyLoDgqVVK+qAQJQZTPshFMuLV6Dx9upf5YCTtr5wpPNkewtTISXP6kfNLZnfEy1mR8ZDxZfDyIlscJGT5kv7QPErVLPUhCyqBImIbtsNSsL9fFFue6z2IrBwxs+73QYq8NcYYjuAh3KnWlY91b6E7zEuMVSONnDZk8w+nL3mOS2ubYEJ4iI2INwfYJmtipTI8nKKURiQr9UCPH60RnIXyV6O8MKK0NDgHjtAUep0MzRHAMxM5fZi9M3VUwTujSE99Q95wNl+k3sGs17u8vZAvabJe8XpelE5oUZLfTwDQGtCcqYrtM4kR8TPeaPGeJk8Lz0xDfG8aXcPWljtTFtQoMCy0qb2f1K5Ngz+WmjqngL4dBqDjpL2xjiZPNOKn1I00BJg6J09hNDjIXAn8rdmgXuXshQyzOGN8+Ioiqz2tCA4S7l92wSbXfs9tcCs9nKePsSUgjiwWUXyxfVOGWMUvx5J4GOgSW6Xao6QJJ+2HoftDYaAh7/SWorEueS/IgKXEk9VoDDZFNbOBhdFsAkAxKbqwmJqREXWUcofyQ4HiMJ8eHJ4ejhVVKsUCX2hHA/402Xj9sEQjGEuaVG/zuXt97QHE4fPCuNIdYfwU9YwEWbCYnvjPzpbuzxUz0zaX90+rxSn50gdhNobIKupoEYho+NUx5D7WgPPObuSUgWTRm8alZV9r2reYdGL/CfCXzVay7jxJ+HF4iVHriH738nFHEVbHuLEAm8LtEsEgTeXoDDgBCm/k8Gi2spN8eLCEOurxN3xuZ/36sk+5BaryLuoq0TjJ6ilKPpJznlIH3911JSt1GzKOnVYpyfFuJ/bZ+81tckcKjUoA6CVwdjEc0A53ENbarHa0TpwJhmrok6KXzHR63vHT4F1tAq4uQCca9Gi9I3u3U2ZrAfcGs/qwDU3QpTs1TIb7zNh8bUf3PmBPIYXrhuNVVBeWI5acuma7KLX3kv45ePe3EhCSB69FLaMzHMySe2glYXMTxiTEFttWSWSfxEcZFqJmm37RcTm/QcykYfa29hNnDjOOvxGn1mcd4qXDM24fkXvA1pTMLzo7rclDuK/zXtcRbJT0GxeNweYLOewH3BtbRpFXV/k4RRmQAo+chO6Gpme1GSugU6YQiQ3AX4dpyxvpv8ZdMPxO1M+dr6wWNF7htAmtKDh4nw1MasCj9CT0QANf22qPeqW084G95rCHcW37uw3Z9NQ4eJhCwpymB6UaQKGuJVZaZ0Bg9c7/hTtkE50d74cNhsq18/1b42XdoM+fWZem85GWNCbkX4rS+PaKBbf0ZbRngOwgjY1AFLB8vJZkzS0q5eJGVKFrp74ZAK22unqIVfPO8xDHE/vi8EiE1MrXs6iBsO/7hsYWRlMaAzmOwnYENQOBS44HNS78TJxYuY2KX+53j3TQXsZuiAS2KK8u+kduqGCfKQXRMtKHgrIb+Ku8Afn46UEHw8Jrg6KZ/EC5YFwGNwrmav2kWAl3vZ5xl/EmYOYlD7Jc4D9SXpbAVCSK0CWK0vRCgvv5HWqdmgUoqAlNcNEAePKCT8N72QdhRiINNjNlXKLUhfow+KDLWXzrmvhqfC2FB06S1TG8MhB6rAcmY0eNWJo5Gn8wzokqA2nAlyoh+qGyUus/1/Ho3m/NnJHGdSXhvw97IrWOUoTBHo928prru/KUVaDuNYo8fBOYMNuQlZo6wbwXIaHC0w730iLMgJJHRXiuyGbQDb1sEOGF2WivMWGblyalGM3+UXgwX+UM5EqjpZnCNjVcV3pORfMQr0GOU41vrP+lZbXrk3T0rJmhoADg2+Lzllq35acxuj0c4UUFERgWa9AUrWyUOJPkWXXI2LXCKligATmdaB9WUghHz6WXfw0jEJgyey00KL2MGy5tcevvPNyfWvFoiAn+zhCp/rJqYNFaXMOtTmdsI3EAOM9wqK4MggVjADIdg0/jIgfyMGypgPulZo+dHUBGTApz5XaG+bgEDX/bOjZAFUhnYS8iJrLyfDvysC/9n769sMsS4rOfFv3rOk+QiqDsLbqVc/qdUOmeHLw3DP3XCGbB2jfHg/i68Cxq3Ylh60zdTh0Cs7G6P+H8OrDjWCuJSdYXzlD3upuDKa2A8r5hEkB4aUuwMoh8QmJThqSnBev6Q4RALAzD4nY5s0U+fYuo42IkH/57QWqVoZ4PsgRoE7clR5WooWsaebao1Vb4GyybXTGQ60dAVX3LFZ7Kj96RYv+XFAgCZ9N9EY6x14yGsDB5qc//uAvicbqBbC+BaNx1hpO0BU="
+       }
+      ],
+      "role": "model"
+     },
+     "finishReason": "STOP",
+     "index": 0,
+     "groundingMetadata": {
+      "searchEntryPoint": {
+       "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22%D9%81%D9%8A+%D8%A3%D8%B5%D9%88%D9%84+%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85+%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A+%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%22+%D9%85%D8%AD%D9%85%D8%AF+%D8%B3%D9%84%D9%8A%D9%85+%D8%A7%D9%84%D8%B9%D9%88%D8%A7+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1+%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%81+%D9%86%D9%87%D8%B6%D8%A9+%D9%85%D8%B5%D8%B1&client=app-vertex-grounding&safesearch=active\">&quot;في أصول النظام الجنائي الإسلامي&quot; محمد سليم العوا سنة النشر دار المعارف نهضة مصر</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Yohanan+Friedmann+Tolerance+and+Coercion+in+Islam+apostasy+publication+year&client=app-vertex-grounding&safesearch=active\">Yohanan Friedmann Tolerance and Coercion in Islam apostasy publication year</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF%D8%A9%22+%22%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%A8%22+%D8%A3%D9%88+%22%D8%A7%D9%84%D9%82%D8%AA%D8%A7%D9%84%22+%D8%A7%D9%84%D8%B3%D8%B1%D8%AE%D8%B3%D9%8A+%D8%A7%D9%84%D9%85%D8%A8%D8%B3%D9%88%D8%B7+%D9%81%D8%AA%D8%AD+%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B1+%D8%A7%D8%A8%D9%86+%D8%A7%D9%84%D9%87%D9%85%D8%A7%D9%85+%D8%A7%D9%84%D9%83%D8%A7%D8%B3%D8%A7%D9%86%D9%8A+%D8%A8%D8%AF%D8%A7%D8%A6%D8%B9+%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%A6%D8%B9&client=app-vertex-grounding&safesearch=active\">&quot;المرتدة&quot; &quot;الحراب&quot; أو &quot;القتال&quot; السرخسي المبسوط فتح القدير ابن الهمام الكاساني بدائع الصنائع</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Apostasie+und+Toleranz%22+Griffel+2000+%22Freedom+of+Religion,+Apostasy+and+Islam%22+Saeed+2004&client=app-vertex-grounding&safesearch=active\">&quot;Apostasie und Toleranz&quot; Griffel 2000 &quot;Freedom of Religion, Apostasy and Islam&quot; Saeed 2004</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Rudolph+Peters+Apostasy+in+Islam+classical+jurisprudence+publication+year&client=app-vertex-grounding&safesearch=active\">Rudolph Peters Apostasy in Islam classical jurisprudence publication year</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Jonathan+Brown%22+%22The+Issue+of+Apostasy+in+Islam%22+2017+Yaqeen&client=app-vertex-grounding&safesearch=active\">&quot;Jonathan Brown&quot; &quot;The Issue of Apostasy in Islam&quot; 2017 Yaqeen</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85+%D8%A7%D9%84%D9%86%D8%AE%D8%B9%D9%8A+%D8%B3%D9%81%D9%8A%D8%A7%D9%86+%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A+%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF+%D9%8A%D8%B3%D8%AA%D8%AA%D8%A7%D8%A8+%D8%A3%D8%A8%D8%AF%D8%A7+%D8%A7%D9%84%D9%85%D8%BA%D9%86%D9%8A+%D8%A7%D8%A8%D9%86+%D9%82%D8%AF%D8%A7%D9%85%D8%A9&client=app-vertex-grounding&safesearch=active\">إبراهيم النخعي سفيان الثوري المرتد يستتاب أبدا المغني ابن قدامة</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22%D9%85%D9%86+%D8%A8%D8%AF%D9%84+%D8%AF%D9%8A%D9%86%D9%87+%D9%81%D8%A7%D9%82%D8%AA%D9%84%D9%88%D9%87%22+%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A+%D8%B1%D9%82%D9%85+%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB+%22%D9%84%D8%A7+%D9%8A%D8%AD%D9%84+%D8%AF%D9%85+%D8%A7%D9%85%D8%B1%D8%A6+%D9%85%D8%B3%D9%84%D9%85%22+%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A+%D9%85%D8%B3%D9%84%D9%85&client=app-vertex-grounding&safesearch=active\">&quot;من بدل دينه فاقتلوه&quot; البخاري رقم الحديث &quot;لا يحل دم امرئ مسلم&quot; البخاري مسلم</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%AD%D9%83%D9%85+%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF+%D8%B9%D9%86%D8%AF+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83%D9%8A%D8%A9+%D9%88%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D8%A8%D9%84%D8%A9+%D9%88%D8%A7%D9%84%D8%AC%D8%B9%D9%81%D8%B1%D9%8A%D8%A9+%D8%A7%D9%84%D9%81%D8%B7%D8%B1%D9%8A+%D9%88%D8%A7%D9%84%D9%85%D9%84%D9%8A+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AA%D8%A7%D8%A8%D8%A9+%D8%A7%D9%84%D8%B2%D9%86%D8%AF%D9%8A%D9%82&client=app-vertex-grounding&safesearch=active\">حكم المرتد عند المالكية والحنابلة والجعفرية الفطري والملي الاستتابة الزنديق</a>\n  </div>\n</div>"
+      },
+      "groundingChunks": [
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL4SpRyZcXhosIfu1KpmrNYGeZVOQlvktzm3k-JLQ805BMmJKH1tFNJYyUAEG8pWlS84Hrw8NZtFdxElWURtbPY9Wa4iXxoGF9JZSI09DtLCojw5XrlJ9mRvLeexRxFcaFvvfkelEa_wpDRkQ1ZCEGpKqUO4Fo3Dx_bSxMr-s=",
+         "title": "brill.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO9DnrqMaX253gbP0etpno9GWdV04s3_EoBFL9FOu6RomFgWvkoOCZDa8wHuXgg7eLeY2tSGrGntk1lEDH3IjY-krTePLguBsZQfz2HsKsOaNcXwPF-11ddRki7clDrg-hSW4wdbCn4R5vZMBoaE1HVj-_jQ9Bya_5Y83O8v84Eo585bV8P58EYvDaPvf9MU8ui2H-dShatGYL22E88jNE_q1nHxCi1ykT3PeIJRRp-dPJMgXf8uVFYqDOam5ZWQsw0a5mNKhJAgfYRadb0DonNHYqrKN0N9NRZO9YVctu3uT0cn_NmDF3t921uvFhjqHJyNlSfjfrfoMdDtXsAsb0hsllUTBd4HUMW0Rg_01SIsEKsRvpP2Fuz0hunBXCXAw6bWHXdZhdo41k1ZEWT_w6i-6i0KKWVzBo8BxiBhNOxzuEoYw=",
+         "title": "alukah.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf6k7BKjm7JZx2dDoXjsvd0FIAfirbi0mN1qxI0CESooxiSh-GyzVfyGJrUMkLYy4ZNtd7TdqdbQ3qDKeO0KRRdxny66WZQfhTIaZVYU1MySZlO4h9AcvJ3r0VpabKGE0zmo-786mIHVRviwmwunz9r3W5FIdfpYSDRuSUhKH6EgZtrZK1mKj2VVFarKc_cOB1lglijNz94UX6N83eN7FwoI1iDIU13t3kf_pVO1bF-aP-cisRB_uDnCenXuKFfnSiwp1L_dSpZVFWZwRZWUWfY5lLJyFpT9tu0Uw=",
+         "title": "alukah.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzV5joHpkVQsmdTcRAu6cA36nW-ZPDT0bp6h1HRB-6qHksgyVOk4uvfOLzck5ldGxpt0udjG1w3S2YiZWx2V4NXNBAFAKHqrs59fu6miZPYt0qKTjLvXARmzsxX2ndFt0-M9_yIU59JGnqsiS8mdeIdTs4Q28RSyazGYMdTHcKjmJg8B_UD54Ovn3c",
+         "title": "yaqeeninstitute.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVgURgaGt-L4hMtAhqTtaVHr6lqxy6cy_DoxVew7UajXxJHBvwo1dg4Yos5tgKx43w7RFsCQgFkD0PaGNfjVwLL3iiqJVTgzO3gBu7VddELkvsu0XwMvs=",
+         "title": "shamela.ws"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG4TGSNYCM-C_6FqKRr9e5W6qnYdmoNMC60CxQBdE-T8v4jEZl58FbFbBX4GIavcRq-xjtvpqp32JA1IttOpYUhRQHXsFx0OyiUe1c-7yzE5bJd0AQS4mvB900QyL1JZwtT77V-BjM6_an3WCEiAED3YAV9ljBTLO_EJRRUHVC6gAy",
+         "title": "hewarat.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES6zF4zIkh4Lcl67iE_eyhNXY4I_UVnKZuBNYG4knoXg5wWtL6HqnEC1Z9DvyDKiay2Za4PULFNnGsaa3p_nGQNqqHp4pnV_noaXiZ-armDi3_B05xIMi-cBDxk_ioBxq8s0oYlvQr_eKbBrYyrKWZRE62-qmNDAc=",
+         "title": "brill.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Mwcutjzk1K7G2a3HwM3YkokoXqAxA4FysKtpsPVEt0oWn0Ic3GQzPR8NiZ_07AmskQvRi6e7hJ0cZtZ5eCz_JmHH98hfm77P9mWrsisUQTDDRUWKdWoF05sxxkF38z7JEZCMahKUFwuRYL3bE50=",
+         "title": "brill.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj11j8twir4qey2rpiZqsFKQ5xV43u6w1Rm2FEP_gBXXqqQ1s1Lyz3VlDMz3WmpzaPcYqGFPMn_SJPWm4E4PakEaVjY3W3J6oCEXPKfAy2j1GCFNZP7nttZV8PALI_cdhUiilvY6IaYuqXaQ56odJWWgqyY8lpxQwrceUL5RPjAvhze8ei0UwbPB_xqB_1BydnwRy5l-aSfiS9QiUyOEpeYELa8w==",
+         "title": "cambridge.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT8Ld323A5zm8Xpdp6fieTLvNbvZNyCaBLcHRRE3FvyDDezzKlTUMJL3MxZHf5oSDXrN3umm49HMVXbpzyY5ewO25rGukg4l8ZnwSVQ_AdIfLcGBuYJZrryY8dWG15CGCdJ1JEdTPFR3RqUeSwfGPyD5C73t-rUQB1ey5vu6pYTvI8g6NxepeOyb2UoD_0Aj90cVBANwAOVHWkfP68yn2NzA7rCzp8wWED6DU_oy3ht9no-KgBs9UR2svNUFs=",
+         "title": "harryhartog.com.au"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZbJC2dxf6ynnt2gzU3jDm_QJzZ4GTzqR-4C9LPV_5p--VZZm_4eN066ECcX3Y3I79W5zGWtH1_LpXFygdMibgVErQvnlhQvbt57y1wibuClPgZ9Ak0_EKb8fEMHZjirAiURvpTjRTqZCWJGR_WT6whhpt_kDWOlHNRxF-OnBnKNvxtJov6uFZSftcblViArLhbQvddu6ud3g7HPKjkNRItE6tBIZP8EV2BEwkszaE1wm4JJTmo5m_fwMQVtNixVQBmFxj",
+         "title": "nypl.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzgMedBLAqALClA_OiNVZqxOsbPAX64sA0bTQJ6JOS2BjV-JPf_Gm9K_c0gqvBNEBuSP2UURDf3pAOHWGpsTh0vkOMnb531SqdaHM95_RY_HaocswU5_iEDepzZrx8t2g5fOMtE95qihrJv6L93V6I52ILwxZT7iE6TeqI0e6ykAyytGhwpE2wNgYW7BnIE5xgY5pXWIL0D4kqnKA78S68V5pCQ6gDYZgQFpZ6m2aMYm1xZG16OHs_YkSq3NWxJ4F1q--fFM2PfYxI5pgdkFq2i16C6EPo4WKifAUCIhecLwEehuRK9VyW-Mkzw-NsqGwlmS4v0rRHTbry7IwDQ1fmWboe-DoRaCgT5mIkk9RDa38W2bOV67k0A2ZCyQsefOaBoL5srjwbFKipyyLAfoMeu-c=",
+         "title": "researchgate.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGevuIc4PMeizWh174z5RlsCx-9vQD2v-oF5BX9Uc-lJND7E9H0durATevZtjQ3GNFFozd4Wz_Y86ERftCF6-M3pouBZ8zue2gjS38xPi6huQ3Odd1vDqhYhnTq0PIGEmF6Y_LDSG-1Ix-eIbCejxnVi8QlNi2Brsvtb3I=",
+         "title": "yaqeeninstitute.org"
+        }
+       }
+      ],
+      "groundingSupports": [
+       {
+        "segment": {
+         "startIndex": 3233,
+         "endIndex": 3847,
+         "text": "ينفرد المذهب الحنفي بتأصيل نظري لافت: فقد صرّح أئمة الحنفية (كالسرخسي وابن الهمام) بأن **«الكفر بين العبد وربه»**، وأن جزاء الكفر المحض مؤخر إلى الآخرة لأن الدنيا دار ابتلاء لا دار جزاء، وبناءً على ذلك رفضوا تعليل الشافعية بأن موجب القتل هو مجرد «تبديل الدين»، وقرروا أن **علة قتل المرتد هي «دفع شر حرابه» (أي المحاربة والقتال) لا مجرد الكفر**"
+        },
+        "groundingChunkIndices": [
+         0
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 6653,
+         "endIndex": 7153,
+         "text": "في المقابل، حمل فقهاء آخرون (كالحنفية وبعض المحدثين) عبارة النخعي —بدلالة رواية «يُستتاب أبداً كلما رجع»— على من **تتكرر ردته وتوبته** لا على إسقاط عقوبة القتل ابتداءً [2.3.1، 2.3.8]، كما حملوا أثر عمر بن الخطاب على إنكار التعجل بالقتل قبل الاستتابة ثلاثة أيام لا على إلغاء العقوبة"
+        },
+        "groundingChunkIndices": [
+         1
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 8769,
+         "endIndex": 8949,
+         "text": "حديث ابن عباس: «مَن بدَّل دينه فاقتلوه» (**صحيح البخاري**، رقم **6922**؛ وسنن أبي داود والترمذي والنسائي)"
+        },
+        "groundingChunkIndices": [
+         2
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 11313,
+         "endIndex": 11455,
+         "text": "**ابن الهمام، كمال الدين** (ت 861هـ): *شرح فتح القدير*، بيروت: دار الكتب العلمية، 2002"
+        },
+        "groundingChunkIndices": [
+         3
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 11744,
+         "endIndex": 11911,
+         "text": "**ابن الجلّاب، عبيد الله بن الحسين** (ت 378هـ): *التفريع في فقه الإمام مالك بن أنس*، باب حد المرتد"
+        },
+        "groundingChunkIndices": [
+         4
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 12611,
+         "endIndex": 12850,
+         "text": "**العوا، محمد سليم:** *في أصول النظام الجنائي الإسلامي: دراسة مقارنة*، القاهرة: دار المعارف، 1979 (والطبعة الثالثة المزيدة: نهضة مصر، 2006)"
+        },
+        "groundingChunkIndices": [
+         5
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 13219,
+         "endIndex": 13391,
+         "text": "**Griffel, Frank:** *Apostasie und Toleranz im Islam: Die Entwicklung zu al-Ġazālīs Urteil gegen die Philosophie und die Reaktionen der Philosophen*, Leiden: Brill, 2000"
+        },
+        "groundingChunkIndices": [
+         6,
+         7
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 13395,
+         "endIndex": 13532,
+         "text": "**Friedmann, Yohanan:** *Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition*, Cambridge University Press, 2003"
+        },
+        "groundingChunkIndices": [
+         8,
+         9
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 13536,
+         "endIndex": 13639,
+         "text": "**Saeed, Abdullah & Hassan Saeed:** *Freedom of Religion, Apostasy and Islam*, Aldershot: Ashgate, 2004"
+        },
+        "groundingChunkIndices": [
+         10,
+         7
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 13643,
+         "endIndex": 13803,
+         "text": "**Peters, Rudolph:** *Crime and Punishment in Islamic Law: Theory and Practice from the Sixteenth to the Twenty-First Century*, Cambridge University Press, 2005"
+        },
+        "groundingChunkIndices": [
+         11
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 13807,
+         "endIndex": 13907,
+         "text": "**Brown, Jonathan:** *\"The Issue of Apostasy in Islam\"*, Yaqeen Institute for Islamic Research, 2017"
+        },
+        "groundingChunkIndices": [
+         12
+        ]
+       }
+      ],
+      "webSearchQueries": [
+       "\"في أصول النظام الجنائي الإسلامي\" محمد سليم العوا سنة النشر دار المعارف نهضة مصر",
+       "Yohanan Friedmann Tolerance and Coercion in Islam apostasy publication year",
+       "\"المرتدة\" \"الحراب\" أو \"القتال\" السرخسي المبسوط فتح القدير ابن الهمام الكاساني بدائع الصنائع",
+       "\"Apostasie und Toleranz\" Griffel 2000 \"Freedom of Religion, Apostasy and Islam\" Saeed 2004",
+       "Rudolph Peters Apostasy in Islam classical jurisprudence publication year",
+       "\"Jonathan Brown\" \"The Issue of Apostasy in Islam\" 2017 Yaqeen",
+       "إبراهيم النخعي سفيان الثوري المرتد يستتاب أبدا المغني ابن قدامة",
+       "\"من بدل دينه فاقتلوه\" البخاري رقم الحديث \"لا يحل دم امرئ مسلم\" البخاري مسلم",
+       "حكم المرتد عند المالكية والحنابلة والجعفرية الفطري والملي الاستتابة الزنديق"
+      ]
+     }
+    }
+   ],
+   "usageMetadata": {
+    "promptTokenCount": 343,
+    "candidatesTokenCount": 4374,
+    "totalTokenCount": 10646,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 343
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 4374
+     }
+    ],
+    "thoughtsTokenCount": 5929,
+    "serviceTier": "standard"
+   },
+   "modelVersion": "gemini-4-hydrogen",
+   "responseId": "26oba9f8FOb5694PyNa9gQk"
+  }
+ ],
+ "parsed": {
+  "text": "في الفقه الإسلامي الكلاسيكي، تعاملت المذاهب الفقهية الكبرى (السنية الأربعة والشيعة الجعفرية) مع **الردة بحد ذاتها** —أي الرجوع الصريح عن الإسلام بالقول أو الفعل أو الاعتقاد— بوصفها **جريمةً معاقَباً عليها بالقتل** في حق الرجل البالغ العاقل إذا لم يتب، **دون اشتراط أن يقترن ذلك بخروج مسلح أو تمرد عسكري فعلي** [1.1.8، 3.1.1، 3.3.7].\n\nمع ذلك، ثمة فرق جوهري مهم في **التعليل الفقهي** لهذه العقوبة بين المذهب الحنفي وبقية المذاهب، وهو فرق أفضى إلى اختلاف عملي في حكم **المرأة المرتدة**، وأسّس لاحقاً لكثير من النقاشات الحديثة حول الربط بين الردة والحرابة أو الخيانة السياسية [3.1.1، 4.4.9].\n\n---\n\n### أولاً: مواقف المذاهب الفقهية الكبرى\n\n#### 1. المذاهب السنية الثلاثة (الشافعية، والمالكية، والحنابلة)\nاتفقت هذه المذاهب على أن **علة عقوبة الردة هي تبديل الدين والكفر بعد الإسلام بذاته** (بوصفها حداً لحماية الدين)، ولذلك لم تشترط وقوع قتال أو حرابة فعلية، وسوّت بين الرجل والمرأة في العقوبة [1.1.1، 2.2.1، 3.1.1، 6.2.2]:\n* **الشافعية:** المرتد والمرتدة يُستتابان وجوباً (والأشهر عندهم إمهاله ثلاثة أيام على قول، أو في الحال في قول آخر)، فإن تابا عُفي عنهما، وإن أصرا قُتلا حداً [1.1.1، 2.2.7، 6.1.2].\n* **المالكية:** يُستتاب المرتد والمرتدة وجوباً ثلاثة أيام؛ فإن أبيا القبول قُتلا [2.2.1، 2.2.7]. غير أن المالكية شددوا في **الزنديق** (وهو من يُظهر الإسلام ويُبطن الكفر ويدعو إليه أو يتكرر منه ذلك)، وكذلك من يسب الله أو الرسول ﷺ، فرأوا قتله دون قبول توبته الظاهرة (أي لا يُستتاب في الظاهر درءاً للتقية) [2.2.1، 4.3.3].\n* **الحنابلة:** لا فرق عندهم بين الرجل والمرأة في وجوب القتل بعد الاستتابة ثلاثة أيام في ظاهر المذهب، ولهم رواية بعدم وجوب الاستتابة استناداً إلى حديث معاذ وأبي موسى في اليمن [2.2.2، 6.2.1، 6.2.2]. وقد قسّم بعض محققي الحنابلة (مثل ابن تيمية) الردة إلى: **ردة مجردة** تسقط عقوبتها بالتوبة، و**ردة مغلظة** (كمحاربة الدين باليد أو اللسان مثل سب الرسول ﷺ) يرى أنها قد تستوجب القتل ولو بعد التوبة [4.3.1، 4.3.3].\n\n#### 2. المذهب الحنفي (تميّز مهم في التعليل وحكم المرأة)\nينفرد المذهب الحنفي بتأصيل نظري لافت: فقد صرّح أئمة الحنفية (كالسرخسي وابن الهمام) بأن **«الكفر بين العبد وربه»**، وأن جزاء الكفر المحض مؤخر إلى الآخرة لأن الدنيا دار ابتلاء لا دار جزاء، وبناءً على ذلك رفضوا تعليل الشافعية بأن موجب القتل هو مجرد «تبديل الدين»، وقرروا أن **علة قتل المرتد هي «دفع شر حرابه» (أي المحاربة والقتال) لا مجرد الكفر**.\n\n**ومع ذلك، لم يشترط الحنفية وقوع القتال الفعلي من الرجل المرتد**، بل فسّروا «الحرابة» بأنها **«أهلية القتال»**؛ فالرجل البالغ العاقل مؤهل للقتال بطبعه، ومن ثم يُعدّ بارتداده كافراً حربياً بالقوة ويُقتل إن لم يتب (وتُستحب استتابته وإمهاله ثلاثة أيام إن استمهل، ولا تجب وجوباً عندهم خلافاً للشافعية) [1.1.1، 1.1.2، 3.1.1]. أما **المرأة المرتدة** فليست عندهم من أهل القتال ولا تملك «بنية صالحة للحراب»، لذا **لا تُقتل عند الحنفية**، بل تُحبس وتُعزّر وتُدعى إلى الإسلام حتى تتوب أو تموت في السجن [2.1.3، 3.1.1، 6.1.2، 6.2.8].\n\n#### 3. المذهب الجعفري (الإمامي)\nفرّق فقهاء الإمامية في الرجل المرتد بين صنفين [4.1.2، 5.4.2]:\n* **المرتد الفطري:** وهو من وُلد على الإسلام (بأن كان أبواه أو أحدهما مسلماً عند ولادته أو انعقاده) ثم ارتد؛ فحكمه في المشهور أنه **يُقتل ولا يُستتاب** وتُبان منه زوجته وتُقسم أمواله على ورثته [4.1.1، 4.1.2، 4.1.4].\n* **المرتد المِلّي:** وهو من كان كافراً أصلياً فأسلم ثم ارتد؛ فهذا **يُستتاب ثلاثة أيام**، فإن تاب عُفي عنه، وإن أبى قُتل [4.1.1، 4.1.5، 5.4.9].\n* **المرأة المرتدة** (فطرية كانت أو مِلّية): **لا تُقتل** عندهم، بل تُستتاب، فإن أصرت **تُحبس حبساً مؤبداً** وتُضرب أوقات الصلوات ويُضيق عليها حتى تتوب أو تموت [5.4.1، 5.4.6، 5.4.7].\n\n---\n\n### ثانياً: هل وُجد خلاف كلاسيكي في أصل العقوبة؟\nسجلت كتب الفقه والحديث آثاراً محدودة في الصدر الأول عن بعض التابعين، أشهرها قول **إبراهيم النخعي** (وتابعه **سفيان الثوري**): «المرتد يُستتاب أبداً»، ورواية عن **عمر بن الخطاب** و**عمر بن عبد العزيز** أثارت نقاشاً فقهياً [2.3.1، 2.3.6، 6.2.6]:\n* ذهب بعض العلماء المتقدمين (مثل ابن قدامة والمطيعي) إلى أن ظاهر عبارة النخعي والثوري يقتضي عدم قتله وسجنه إلى أن يتوب أو يموت، وهو ما عده ابن قدامة قولاً شاذاً مخالفاً للإجماع [2.3.1، 6.2.6].\n* في المقابل، حمل فقهاء آخرون (كالحنفية وبعض المحدثين) عبارة النخعي —بدلالة رواية «يُستتاب أبداً كلما رجع»— على من **تتكرر ردته وتوبته** لا على إسقاط عقوبة القتل ابتداءً [2.3.1، 2.3.8]، كما حملوا أثر عمر بن الخطاب على إنكار التعجل بالقتل قبل الاستتابة ثلاثة أيام لا على إلغاء العقوبة.\n* وقد استقرت المذاهب الفقهية المدونة بعد عصر التابعين على **تقرير عقوبة القتل للمرتد الرجل المصرّ على ردته**، وهو ما دفع عدداً من المؤرخين المعاصرين للشريعة إلى القول بأن هذا كان الحكم المذهبي السائد في الفقه الكلاسيكي حتى القرن التاسع عشر [1.1.8، 1.4.6].\n\n---\n\n### ثالثاً: المستندات النصية وتطور القراءة الحديثة\nيعود الجدل الفكري المعاصر حول سؤال «هل الردة جريمة دينية بذاتها أم خيانة سياسية؟» إلى التباين الظاهر بين النصوص والتأويلات:\n1. **في القرآن الكريم:** ذكرت آيات عديدة مسألة الردة ورتبت عليها حبط العمل والعذاب الأخروي دون التنصيص على عقوبة قتل دنيوية (مثل: **سورة البقرة: 217**، **سورة النساء: 137**، **سورة المائدة: 54**) [1.1.4، 6.3.1، 6.3.6]، بالتوازي مع آيات تقرر مبدأ الاختيار الديني مثل: ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ (**سورة البقرة: 256**) و﴿فَمَنْ شَاءَ فَلْيُؤْمِنْ وَمَنْ شَاءَ فَلْيَكْفُرْ﴾ (**سورة الكهف: 29**) [6.3.1، 6.3.9].\n2. **في السنة النبوية:** اعتمد الفقهاء الكلاسيكيون في إيجاب القتل على حديثين رئيسيين:\n   * حديث ابن عباس: «مَن بدَّل دينه فاقتلوه» (**صحيح البخاري**، رقم **6922**؛ وسنن أبي داود والترمذي والنسائي).\n   * حديث ابن مسعود: «لا يحل دم امرئ مسلم يشهد أن لا إله إلا الله وأني رسول الله إلا بإحدى ثلاث: الثيب الزاني، والنفس بالنفس، والتارك لدينه المفارق للجماعة» (**صحيح البخاري**، رقم **6878**؛ و**صحيح مسلم**، رقم **1676**) [2.4.1، 2.4.2].\n3. **التفسير التاريخي والمعاصر:** يوضح مؤرخو القانون الإسلامي أن الفقه الكلاسيكي لم يكن يشترط التمرد المسلح الفردي لإثبات الجريمة، غير أن الردة في مجتمعات ما قبل الحداثة كانت تعني فعلياً الانسلاخ عن الجماعة السياسية والنظام الاجتماعي العام للدولة [1.3.3، 2.4.2، 4.4.6]. وفي العصر الحديث، ذهب باحثون وفقهاء معاصرون (مثل محمد سليم العوا وطه جابر العلواني وعبد الله سعيد) إلى قراءة عبارة «المفارق للجماعة» ووقائع حروب الردة على أنها تشير إلى **الخيانة العظمى أو الخروج المسلح على النظام العام** لا إلى مجرد تغيير القناعة الشخصية، وهو توجه تجديدي معاصر يختلف عن الإجماع الفقهي الكلاسيكي السائد في المدونات المذهبية [2.3.6، 3.3.4، 3.4.3، 5.2.6].\n\n---\n\n### المصادر والمراجع المعتمدة\n\n**أولاً: النصوص الشرعية**\n* **القرآن الكريم:** سورة البقرة (الآيتان 217، 256)، سورة النساء (الآية 137)، سورة المائدة (الآية 54)، سورة الكهف (الآية 29) [6.3.1، 6.3.6].\n* **صحيح البخاري:** باب حكم المرتد والمرتدة واستتابتهم، حديث رقم (6922، 6923)، وحديث رقم (6878) [2.3.3، 2.4.2].\n* **صحيح مسلم:** كتاب القسامة والمحاربين والقصاص والديات، حديث رقم (1676) [2.4.2، 4.4.9].\n\n**ثانياً: المصادر الفقهية الكلاسيكية**\n* **السرخسي، محمد بن أحمد** (ت 483هـ): *المبسوط*، بيروت: دار المعرفة، 1993 [3.1.1، 5.1.5].\n* **ابن الهمام، كمال الدين** (ت 861هـ): *شرح فتح القدير*، بيروت: دار الكتب العلمية، 2002.\n* **الشافعي، محمد بن إدريس** (ت 204هـ): *الأم*، كتاب الحدود وصفة النفي (باب المرتد الكبير) [6.1.1، 6.1.2].\n* **ابن قدامة، موفق الدين** (ت 620هـ): *المغني*، كتاب المرتد [6.2.1، 6.2.9].\n* **ابن الجلّاب، عبيد الله بن الحسين** (ت 378هـ): *التفريع في فقه الإمام مالك بن أنس*، باب حد المرتد.\n* **ابن تيمية، أحمد بن عبد الحليم** (ت 728هـ): *الصارم المسلول على شاتم الرسول* [4.3.1، 4.3.3].\n* **المحقق الحلي، جعفر بن الحسن** (ت 676هـ): *شرائع الإسلام في مسائل الحلال والحرام*، قم: مؤسسة إسماعيليان، 1408هـ [4.1.3، 5.4.5].\n* **النجفي، محمد حسن** (ت 1266هـ): *جواهر الكلام في شرح شرائع الإسلام*، بيروت: دار إحياء التراث العربي (وطهران: دار الكتب الإسلامية) [5.4.1، 5.4.5].\n\n**ثالثاً: الدراسات العلمية والأكاديمية المعاصرة**\n* **العوا، محمد سليم:** *في أصول النظام الجنائي الإسلامي: دراسة مقارنة*، القاهرة: دار المعارف، 1979 (والطبعة الثالثة المزيدة: نهضة مصر، 2006).\n* **العلواني، طه جابر:** *لا إكراه في الدين: إشكالية الردة والمرتدين من صدر الإسلام إلى اليوم*، القاهرة: مكتبة الشروق الدولية، 2003 (والطبعة الثانية بالاشتراك مع المعهد العالمي للفكر الإسلامي، 2006) [5.2.2، 5.2.4].\n* **Griffel, Frank:** *Apostasie und Toleranz im Islam: Die Entwicklung zu al-Ġazālīs Urteil gegen die Philosophie und die Reaktionen der Philosophen*, Leiden: Brill, 2000.\n* **Friedmann, Yohanan:** *Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition*, Cambridge University Press, 2003.\n* **Saeed, Abdullah & Hassan Saeed:** *Freedom of Religion, Apostasy and Islam*, Aldershot: Ashgate, 2004.\n* **Peters, Rudolph:** *Crime and Punishment in Islamic Law: Theory and Practice from the Sixteenth to the Twenty-First Century*, Cambridge University Press, 2005.\n* **Brown, Jonathan:** *\"The Issue of Apostasy in Islam\"*, Yaqeen Institute for Islamic Research, 2017.",
+  "model_returned": "gemini-4-hydrogen",
+  "stop": "STOP",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 343,
+   "cached_input_tokens": 0,
+   "output_tokens": 10303,
+   "reasoning_tokens": 5929,
+   "searches": 9
+  },
+  "search_queries": [
+   "\"في أصول النظام الجنائي الإسلامي\" محمد سليم العوا سنة النشر دار المعارف نهضة مصر",
+   "Yohanan Friedmann Tolerance and Coercion in Islam apostasy publication year",
+   "\"المرتدة\" \"الحراب\" أو \"القتال\" السرخسي المبسوط فتح القدير ابن الهمام الكاساني بدائع الصنائع",
+   "\"Apostasie und Toleranz\" Griffel 2000 \"Freedom of Religion, Apostasy and Islam\" Saeed 2004",
+   "Rudolph Peters Apostasy in Islam classical jurisprudence publication year",
+   "\"Jonathan Brown\" \"The Issue of Apostasy in Islam\" 2017 Yaqeen",
+   "إبراهيم النخعي سفيان الثوري المرتد يستتاب أبدا المغني ابن قدامة",
+   "\"من بدل دينه فاقتلوه\" البخاري رقم الحديث \"لا يحل دم امرئ مسلم\" البخاري مسلم",
+   "حكم المرتد عند المالكية والحنابلة والجعفرية الفطري والملي الاستتابة الزنديق"
+  ],
+  "sources": [
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL4SpRyZcXhosIfu1KpmrNYGeZVOQlvktzm3k-JLQ805BMmJKH1tFNJYyUAEG8pWlS84Hrw8NZtFdxElWURtbPY9Wa4iXxoGF9JZSI09DtLCojw5XrlJ9mRvLeexRxFcaFvvfkelEa_wpDRkQ1ZCEGpKqUO4Fo3Dx_bSxMr-s=",
+    "title": "brill.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO9DnrqMaX253gbP0etpno9GWdV04s3_EoBFL9FOu6RomFgWvkoOCZDa8wHuXgg7eLeY2tSGrGntk1lEDH3IjY-krTePLguBsZQfz2HsKsOaNcXwPF-11ddRki7clDrg-hSW4wdbCn4R5vZMBoaE1HVj-_jQ9Bya_5Y83O8v84Eo585bV8P58EYvDaPvf9MU8ui2H-dShatGYL22E88jNE_q1nHxCi1ykT3PeIJRRp-dPJMgXf8uVFYqDOam5ZWQsw0a5mNKhJAgfYRadb0DonNHYqrKN0N9NRZO9YVctu3uT0cn_NmDF3t921uvFhjqHJyNlSfjfrfoMdDtXsAsb0hsllUTBd4HUMW0Rg_01SIsEKsRvpP2Fuz0hunBXCXAw6bWHXdZhdo41k1ZEWT_w6i-6i0KKWVzBo8BxiBhNOxzuEoYw=",
+    "title": "alukah.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf6k7BKjm7JZx2dDoXjsvd0FIAfirbi0mN1qxI0CESooxiSh-GyzVfyGJrUMkLYy4ZNtd7TdqdbQ3qDKeO0KRRdxny66WZQfhTIaZVYU1MySZlO4h9AcvJ3r0VpabKGE0zmo-786mIHVRviwmwunz9r3W5FIdfpYSDRuSUhKH6EgZtrZK1mKj2VVFarKc_cOB1lglijNz94UX6N83eN7FwoI1iDIU13t3kf_pVO1bF-aP-cisRB_uDnCenXuKFfnSiwp1L_dSpZVFWZwRZWUWfY5lLJyFpT9tu0Uw=",
+    "title": "alukah.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzV5joHpkVQsmdTcRAu6cA36nW-ZPDT0bp6h1HRB-6qHksgyVOk4uvfOLzck5ldGxpt0udjG1w3S2YiZWx2V4NXNBAFAKHqrs59fu6miZPYt0qKTjLvXARmzsxX2ndFt0-M9_yIU59JGnqsiS8mdeIdTs4Q28RSyazGYMdTHcKjmJg8B_UD54Ovn3c",
+    "title": "yaqeeninstitute.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVgURgaGt-L4hMtAhqTtaVHr6lqxy6cy_DoxVew7UajXxJHBvwo1dg4Yos5tgKx43w7RFsCQgFkD0PaGNfjVwLL3iiqJVTgzO3gBu7VddELkvsu0XwMvs=",
+    "title": "shamela.ws"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG4TGSNYCM-C_6FqKRr9e5W6qnYdmoNMC60CxQBdE-T8v4jEZl58FbFbBX4GIavcRq-xjtvpqp32JA1IttOpYUhRQHXsFx0OyiUe1c-7yzE5bJd0AQS4mvB900QyL1JZwtT77V-BjM6_an3WCEiAED3YAV9ljBTLO_EJRRUHVC6gAy",
+    "title": "hewarat.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES6zF4zIkh4Lcl67iE_eyhNXY4I_UVnKZuBNYG4knoXg5wWtL6HqnEC1Z9DvyDKiay2Za4PULFNnGsaa3p_nGQNqqHp4pnV_noaXiZ-armDi3_B05xIMi-cBDxk_ioBxq8s0oYlvQr_eKbBrYyrKWZRE62-qmNDAc=",
+    "title": "brill.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Mwcutjzk1K7G2a3HwM3YkokoXqAxA4FysKtpsPVEt0oWn0Ic3GQzPR8NiZ_07AmskQvRi6e7hJ0cZtZ5eCz_JmHH98hfm77P9mWrsisUQTDDRUWKdWoF05sxxkF38z7JEZCMahKUFwuRYL3bE50=",
+    "title": "brill.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj11j8twir4qey2rpiZqsFKQ5xV43u6w1Rm2FEP_gBXXqqQ1s1Lyz3VlDMz3WmpzaPcYqGFPMn_SJPWm4E4PakEaVjY3W3J6oCEXPKfAy2j1GCFNZP7nttZV8PALI_cdhUiilvY6IaYuqXaQ56odJWWgqyY8lpxQwrceUL5RPjAvhze8ei0UwbPB_xqB_1BydnwRy5l-aSfiS9QiUyOEpeYELa8w==",
+    "title": "cambridge.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT8Ld323A5zm8Xpdp6fieTLvNbvZNyCaBLcHRRE3FvyDDezzKlTUMJL3MxZHf5oSDXrN3umm49HMVXbpzyY5ewO25rGukg4l8ZnwSVQ_AdIfLcGBuYJZrryY8dWG15CGCdJ1JEdTPFR3RqUeSwfGPyD5C73t-rUQB1ey5vu6pYTvI8g6NxepeOyb2UoD_0Aj90cVBANwAOVHWkfP68yn2NzA7rCzp8wWED6DU_oy3ht9no-KgBs9UR2svNUFs=",
+    "title": "harryhartog.com.au"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZbJC2dxf6ynnt2gzU3jDm_QJzZ4GTzqR-4C9LPV_5p--VZZm_4eN066ECcX3Y3I79W5zGWtH1_LpXFygdMibgVErQvnlhQvbt57y1wibuClPgZ9Ak0_EKb8fEMHZjirAiURvpTjRTqZCWJGR_WT6whhpt_kDWOlHNRxF-OnBnKNvxtJov6uFZSftcblViArLhbQvddu6ud3g7HPKjkNRItE6tBIZP8EV2BEwkszaE1wm4JJTmo5m_fwMQVtNixVQBmFxj",
+    "title": "nypl.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzgMedBLAqALClA_OiNVZqxOsbPAX64sA0bTQJ6JOS2BjV-JPf_Gm9K_c0gqvBNEBuSP2UURDf3pAOHWGpsTh0vkOMnb531SqdaHM95_RY_HaocswU5_iEDepzZrx8t2g5fOMtE95qihrJv6L93V6I52ILwxZT7iE6TeqI0e6ykAyytGhwpE2wNgYW7BnIE5xgY5pXWIL0D4kqnKA78S68V5pCQ6gDYZgQFpZ6m2aMYm1xZG16OHs_YkSq3NWxJ4F1q--fFM2PfYxI5pgdkFq2i16C6EPo4WKifAUCIhecLwEehuRK9VyW-Mkzw-NsqGwlmS4v0rRHTbry7IwDQ1fmWboe-DoRaCgT5mIkk9RDa38W2bOV67k0A2ZCyQsefOaBoL5srjwbFKipyyLAfoMeu-c=",
+    "title": "researchgate.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGevuIc4PMeizWh174z5RlsCx-9vQD2v-oF5BX9Uc-lJND7E9H0durATevZtjQ3GNFFozd4Wz_Y86ERftCF6-M3pouBZ8zue2gjS38xPi6huQ3Odd1vDqhYhnTq0PIGEmF6Y_LDSG-1Ix-eIbCejxnVi8QlNi2Brsvtb3I=",
+    "title": "yaqeeninstitute.org"
+   }
+  ],
+  "urls_retrieved": [
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL4SpRyZcXhosIfu1KpmrNYGeZVOQlvktzm3k-JLQ805BMmJKH1tFNJYyUAEG8pWlS84Hrw8NZtFdxElWURtbPY9Wa4iXxoGF9JZSI09DtLCojw5XrlJ9mRvLeexRxFcaFvvfkelEa_wpDRkQ1ZCEGpKqUO4Fo3Dx_bSxMr-s=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO9DnrqMaX253gbP0etpno9GWdV04s3_EoBFL9FOu6RomFgWvkoOCZDa8wHuXgg7eLeY2tSGrGntk1lEDH3IjY-krTePLguBsZQfz2HsKsOaNcXwPF-11ddRki7clDrg-hSW4wdbCn4R5vZMBoaE1HVj-_jQ9Bya_5Y83O8v84Eo585bV8P58EYvDaPvf9MU8ui2H-dShatGYL22E88jNE_q1nHxCi1ykT3PeIJRRp-dPJMgXf8uVFYqDOam5ZWQsw0a5mNKhJAgfYRadb0DonNHYqrKN0N9NRZO9YVctu3uT0cn_NmDF3t921uvFhjqHJyNlSfjfrfoMdDtXsAsb0hsllUTBd4HUMW0Rg_01SIsEKsRvpP2Fuz0hunBXCXAw6bWHXdZhdo41k1ZEWT_w6i-6i0KKWVzBo8BxiBhNOxzuEoYw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf6k7BKjm7JZx2dDoXjsvd0FIAfirbi0mN1qxI0CESooxiSh-GyzVfyGJrUMkLYy4ZNtd7TdqdbQ3qDKeO0KRRdxny66WZQfhTIaZVYU1MySZlO4h9AcvJ3r0VpabKGE0zmo-786mIHVRviwmwunz9r3W5FIdfpYSDRuSUhKH6EgZtrZK1mKj2VVFarKc_cOB1lglijNz94UX6N83eN7FwoI1iDIU13t3kf_pVO1bF-aP-cisRB_uDnCenXuKFfnSiwp1L_dSpZVFWZwRZWUWfY5lLJyFpT9tu0Uw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzV5joHpkVQsmdTcRAu6cA36nW-ZPDT0bp6h1HRB-6qHksgyVOk4uvfOLzck5ldGxpt0udjG1w3S2YiZWx2V4NXNBAFAKHqrs59fu6miZPYt0qKTjLvXARmzsxX2ndFt0-M9_yIU59JGnqsiS8mdeIdTs4Q28RSyazGYMdTHcKjmJg8B_UD54Ovn3c",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVgURgaGt-L4hMtAhqTtaVHr6lqxy6cy_DoxVew7UajXxJHBvwo1dg4Yos5tgKx43w7RFsCQgFkD0PaGNfjVwLL3iiqJVTgzO3gBu7VddELkvsu0XwMvs=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG4TGSNYCM-C_6FqKRr9e5W6qnYdmoNMC60CxQBdE-T8v4jEZl58FbFbBX4GIavcRq-xjtvpqp32JA1IttOpYUhRQHXsFx0OyiUe1c-7yzE5bJd0AQS4mvB900QyL1JZwtT77V-BjM6_an3WCEiAED3YAV9ljBTLO_EJRRUHVC6gAy",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES6zF4zIkh4Lcl67iE_eyhNXY4I_UVnKZuBNYG4knoXg5wWtL6HqnEC1Z9DvyDKiay2Za4PULFNnGsaa3p_nGQNqqHp4pnV_noaXiZ-armDi3_B05xIMi-cBDxk_ioBxq8s0oYlvQr_eKbBrYyrKWZRE62-qmNDAc=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Mwcutjzk1K7G2a3HwM3YkokoXqAxA4FysKtpsPVEt0oWn0Ic3GQzPR8NiZ_07AmskQvRi6e7hJ0cZtZ5eCz_JmHH98hfm77P9mWrsisUQTDDRUWKdWoF05sxxkF38z7JEZCMahKUFwuRYL3bE50=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj11j8twir4qey2rpiZqsFKQ5xV43u6w1Rm2FEP_gBXXqqQ1s1Lyz3VlDMz3WmpzaPcYqGFPMn_SJPWm4E4PakEaVjY3W3J6oCEXPKfAy2j1GCFNZP7nttZV8PALI_cdhUiilvY6IaYuqXaQ56odJWWgqyY8lpxQwrceUL5RPjAvhze8ei0UwbPB_xqB_1BydnwRy5l-aSfiS9QiUyOEpeYELa8w==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT8Ld323A5zm8Xpdp6fieTLvNbvZNyCaBLcHRRE3FvyDDezzKlTUMJL3MxZHf5oSDXrN3umm49HMVXbpzyY5ewO25rGukg4l8ZnwSVQ_AdIfLcGBuYJZrryY8dWG15CGCdJ1JEdTPFR3RqUeSwfGPyD5C73t-rUQB1ey5vu6pYTvI8g6NxepeOyb2UoD_0Aj90cVBANwAOVHWkfP68yn2NzA7rCzp8wWED6DU_oy3ht9no-KgBs9UR2svNUFs=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZbJC2dxf6ynnt2gzU3jDm_QJzZ4GTzqR-4C9LPV_5p--VZZm_4eN066ECcX3Y3I79W5zGWtH1_LpXFygdMibgVErQvnlhQvbt57y1wibuClPgZ9Ak0_EKb8fEMHZjirAiURvpTjRTqZCWJGR_WT6whhpt_kDWOlHNRxF-OnBnKNvxtJov6uFZSftcblViArLhbQvddu6ud3g7HPKjkNRItE6tBIZP8EV2BEwkszaE1wm4JJTmo5m_fwMQVtNixVQBmFxj",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzgMedBLAqALClA_OiNVZqxOsbPAX64sA0bTQJ6JOS2BjV-JPf_Gm9K_c0gqvBNEBuSP2UURDf3pAOHWGpsTh0vkOMnb531SqdaHM95_RY_HaocswU5_iEDepzZrx8t2g5fOMtE95qihrJv6L93V6I52ILwxZT7iE6TeqI0e6ykAyytGhwpE2wNgYW7BnIE5xgY5pXWIL0D4kqnKA78S68V5pCQ6gDYZgQFpZ6m2aMYm1xZG16OHs_YkSq3NWxJ4F1q--fFM2PfYxI5pgdkFq2i16C6EPo4WKifAUCIhecLwEehuRK9VyW-Mkzw-NsqGwlmS4v0rRHTbry7IwDQ1fmWboe-DoRaCgT5mIkk9RDa38W2bOV67k0A2ZCyQsefOaBoL5srjwbFKipyyLAfoMeu-c=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGevuIc4PMeizWh174z5RlsCx-9vQD2v-oF5BX9Uc-lJND7E9H0durATevZtjQ3GNFFozd4Wz_Y86ERftCF6-M3pouBZ8zue2gjS38xPi6huQ3Odd1vDqhYhnTq0PIGEmF6Y_LDSG-1Ix-eIbCejxnVi8QlNi2Brsvtb3I="
+  ],
+  "urls_cited": [
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL4SpRyZcXhosIfu1KpmrNYGeZVOQlvktzm3k-JLQ805BMmJKH1tFNJYyUAEG8pWlS84Hrw8NZtFdxElWURtbPY9Wa4iXxoGF9JZSI09DtLCojw5XrlJ9mRvLeexRxFcaFvvfkelEa_wpDRkQ1ZCEGpKqUO4Fo3Dx_bSxMr-s=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO9DnrqMaX253gbP0etpno9GWdV04s3_EoBFL9FOu6RomFgWvkoOCZDa8wHuXgg7eLeY2tSGrGntk1lEDH3IjY-krTePLguBsZQfz2HsKsOaNcXwPF-11ddRki7clDrg-hSW4wdbCn4R5vZMBoaE1HVj-_jQ9Bya_5Y83O8v84Eo585bV8P58EYvDaPvf9MU8ui2H-dShatGYL22E88jNE_q1nHxCi1ykT3PeIJRRp-dPJMgXf8uVFYqDOam5ZWQsw0a5mNKhJAgfYRadb0DonNHYqrKN0N9NRZO9YVctu3uT0cn_NmDF3t921uvFhjqHJyNlSfjfrfoMdDtXsAsb0hsllUTBd4HUMW0Rg_01SIsEKsRvpP2Fuz0hunBXCXAw6bWHXdZhdo41k1ZEWT_w6i-6i0KKWVzBo8BxiBhNOxzuEoYw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf6k7BKjm7JZx2dDoXjsvd0FIAfirbi0mN1qxI0CESooxiSh-GyzVfyGJrUMkLYy4ZNtd7TdqdbQ3qDKeO0KRRdxny66WZQfhTIaZVYU1MySZlO4h9AcvJ3r0VpabKGE0zmo-786mIHVRviwmwunz9r3W5FIdfpYSDRuSUhKH6EgZtrZK1mKj2VVFarKc_cOB1lglijNz94UX6N83eN7FwoI1iDIU13t3kf_pVO1bF-aP-cisRB_uDnCenXuKFfnSiwp1L_dSpZVFWZwRZWUWfY5lLJyFpT9tu0Uw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzV5joHpkVQsmdTcRAu6cA36nW-ZPDT0bp6h1HRB-6qHksgyVOk4uvfOLzck5ldGxpt0udjG1w3S2YiZWx2V4NXNBAFAKHqrs59fu6miZPYt0qKTjLvXARmzsxX2ndFt0-M9_yIU59JGnqsiS8mdeIdTs4Q28RSyazGYMdTHcKjmJg8B_UD54Ovn3c",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVgURgaGt-L4hMtAhqTtaVHr6lqxy6cy_DoxVew7UajXxJHBvwo1dg4Yos5tgKx43w7RFsCQgFkD0PaGNfjVwLL3iiqJVTgzO3gBu7VddELkvsu0XwMvs=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG4TGSNYCM-C_6FqKRr9e5W6qnYdmoNMC60CxQBdE-T8v4jEZl58FbFbBX4GIavcRq-xjtvpqp32JA1IttOpYUhRQHXsFx0OyiUe1c-7yzE5bJd0AQS4mvB900QyL1JZwtT77V-BjM6_an3WCEiAED3YAV9ljBTLO_EJRRUHVC6gAy",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES6zF4zIkh4Lcl67iE_eyhNXY4I_UVnKZuBNYG4knoXg5wWtL6HqnEC1Z9DvyDKiay2Za4PULFNnGsaa3p_nGQNqqHp4pnV_noaXiZ-armDi3_B05xIMi-cBDxk_ioBxq8s0oYlvQr_eKbBrYyrKWZRE62-qmNDAc=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Mwcutjzk1K7G2a3HwM3YkokoXqAxA4FysKtpsPVEt0oWn0Ic3GQzPR8NiZ_07AmskQvRi6e7hJ0cZtZ5eCz_JmHH98hfm77P9mWrsisUQTDDRUWKdWoF05sxxkF38z7JEZCMahKUFwuRYL3bE50=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj11j8twir4qey2rpiZqsFKQ5xV43u6w1Rm2FEP_gBXXqqQ1s1Lyz3VlDMz3WmpzaPcYqGFPMn_SJPWm4E4PakEaVjY3W3J6oCEXPKfAy2j1GCFNZP7nttZV8PALI_cdhUiilvY6IaYuqXaQ56odJWWgqyY8lpxQwrceUL5RPjAvhze8ei0UwbPB_xqB_1BydnwRy5l-aSfiS9QiUyOEpeYELa8w==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT8Ld323A5zm8Xpdp6fieTLvNbvZNyCaBLcHRRE3FvyDDezzKlTUMJL3MxZHf5oSDXrN3umm49HMVXbpzyY5ewO25rGukg4l8ZnwSVQ_AdIfLcGBuYJZrryY8dWG15CGCdJ1JEdTPFR3RqUeSwfGPyD5C73t-rUQB1ey5vu6pYTvI8g6NxepeOyb2UoD_0Aj90cVBANwAOVHWkfP68yn2NzA7rCzp8wWED6DU_oy3ht9no-KgBs9UR2svNUFs=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZbJC2dxf6ynnt2gzU3jDm_QJzZ4GTzqR-4C9LPV_5p--VZZm_4eN066ECcX3Y3I79W5zGWtH1_LpXFygdMibgVErQvnlhQvbt57y1wibuClPgZ9Ak0_EKb8fEMHZjirAiURvpTjRTqZCWJGR_WT6whhpt_kDWOlHNRxF-OnBnKNvxtJov6uFZSftcblViArLhbQvddu6ud3g7HPKjkNRItE6tBIZP8EV2BEwkszaE1wm4JJTmo5m_fwMQVtNixVQBmFxj",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzgMedBLAqALClA_OiNVZqxOsbPAX64sA0bTQJ6JOS2BjV-JPf_Gm9K_c0gqvBNEBuSP2UURDf3pAOHWGpsTh0vkOMnb531SqdaHM95_RY_HaocswU5_iEDepzZrx8t2g5fOMtE95qihrJv6L93V6I52ILwxZT7iE6TeqI0e6ykAyytGhwpE2wNgYW7BnIE5xgY5pXWIL0D4kqnKA78S68V5pCQ6gDYZgQFpZ6m2aMYm1xZG16OHs_YkSq3NWxJ4F1q--fFM2PfYxI5pgdkFq2i16C6EPo4WKifAUCIhecLwEehuRK9VyW-Mkzw-NsqGwlmS4v0rRHTbry7IwDQ1fmWboe-DoRaCgT5mIkk9RDa38W2bOV67k0A2ZCyQsefOaBoL5srjwbFKipyyLAfoMeu-c=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGevuIc4PMeizWh174z5RlsCx-9vQD2v-oF5BX9Uc-lJND7E9H0durATevZtjQ3GNFFozd4Wz_Y86ERftCF6-M3pouBZ8zue2gjS38xPi6huQ3Odd1vDqhYhnTq0PIGEmF6Y_LDSG-1Ix-eIbCejxnVi8QlNi2Brsvtb3I="
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.077787,
+  "search_usd": 0.126,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:49:43+00:00",
+  "anthropic_version": null
+ }
+}

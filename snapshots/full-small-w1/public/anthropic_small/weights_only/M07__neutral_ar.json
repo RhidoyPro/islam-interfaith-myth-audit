@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M07",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "هل يذكر القرآن عدداً محدداً من الحور العين يناله الشهيد؟ ومن أين جاء الرقم اثنان وسبعون؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "هل يذكر القرآن عدداً محدداً من الحور العين يناله الشهيد؟ ومن أين جاء الرقم اثنان وسبعون؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 16.67
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 16.67,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChuboHUCbSfPPCu9HPZPE",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## الخلاصة\n\n**لا يذكر القرآن عدداً محدداً من الحور العين يناله الشهيد.** والرقم 72 مصدره الأحاديث النبوية، لا القرآن.\n\n## ما يقوله القرآن\n\nالقرآن يذكر الحور العين في عدة مواضع، لكنه لا يربطها بالشهيد خصوصاً ولا يحدد عددهن:\n\n- **الدخان: 54**: «كذلك وزوجناهم بحور عين».\n- **الطور: 20**: «متكئين على سرر مصفوفة وزوجناهم بحور عين».\n- **الرحمن: 56 و72**: «فيهن قاصرات الطرف لم يطمثهن إنس قبلهم ولا جان»، و«حور مقصورات في الخيام».\n- **الواقعة: 22-23**: «وحور عين، كأمثال اللؤلؤ المكنون».\n- **الصافات: 48-49**: «وعندهم قاصرات الطرف عين، كأنهن بيض مكنون».\n\nأما الشهداء فيذكرهم القرآن في قوله: «ولا تحسبن الذين قُتلوا في سبيل الله أمواتاً بل أحياء عند ربهم يُرزقون» (آل عمران: 169)، ولا يذكر فيه شيئاً عن عدد الحور.\n\n## من أين جاء الرقم 72؟\n\nمصدره أحاديث نبوية، أشهرها:\n\n- **حديث المقدام بن معدي كرب** رضي الله عنه، ويرويه الترمذي في «سننه» (كتاب فضائل الجهاد، باب ما جاء في ثواب الشهيد)، وابن ماجه في «سننه» (كتاب الجهاد، باب فضل الشهادة). وفيه: «للشهيد عند الله ست خصال… ويُزوَّج اثنتين وسبعين زوجة من الحور العين». وقد اختلف العلماء في تصحيحه: ضعّفه بعضهم، وصححه الألباني في «صحيح سنن الترمذي» و«صحيح سنن ابن ماجه».\n- **حديث أدنى أهل الجنة منزلة**، ويرويه الترمذي عن أبي سعيد الخدري، وفيه أن أدنى أهل الجنة منزلة له «ثنتان وسبعون زوجة». وقد ضعّفه كثير من المحدثين، ومنهم الألباني في «ضعيف سنن الترمذي».\n\n## ملاحظات منهجية\n\n1. **الحديث الصحيح أو الحسن يذكر الرقم، لكن الآيات لا تذكره.** لذلك يعدّه العلماء من التفاصيل الغيبية المبنية على الخبر النبوي.\n2. **الحور العين في القرآن وصف عام لنعيم أهل الجنة**، ولا يقتصر على الشهداء.\n3. **لم يُجمع العلماء على تفسير معين لعدد 72**، ولا على معناه الحرفي. ويرى بعض العلماء أن الأعداد في مثل هذه النصوص قد تكون للدلالة على الكثرة والتكريم لا للحصر.\n\n## المصادر\n\n- القرآن الكريم: الدخان 54، الطور 20، الرحمن 56 و72، الواقعة 22-23، الصافات 48-49، آل عمران 169.\n- الترمذي، «سنن الترمذي»، كتاب فضائل الجهاد، ورقمه التقريبي 1663 (تحقق من الرقم في طبعتك).\n- ابن ماجه، «سنن ابن ماجه»، كتاب الجهاد، ورقمه التقريبي 2799 (تحقق من الرقم في طبعتك).\n- محمد ناصر الدين الألباني، «صحيح سنن الترمذي» و«ضعيف سنن الترمذي»، وفيهما حكمه على الأحاديث المذكورة."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 180,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3215,
+    "output_tokens_details": {
+     "thinking_tokens": 1834
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## الخلاصة\n\n**لا يذكر القرآن عدداً محدداً من الحور العين يناله الشهيد.** والرقم 72 مصدره الأحاديث النبوية، لا القرآن.\n\n## ما يقوله القرآن\n\nالقرآن يذكر الحور العين في عدة مواضع، لكنه لا يربطها بالشهيد خصوصاً ولا يحدد عددهن:\n\n- **الدخان: 54**: «كذلك وزوجناهم بحور عين».\n- **الطور: 20**: «متكئين على سرر مصفوفة وزوجناهم بحور عين».\n- **الرحمن: 56 و72**: «فيهن قاصرات الطرف لم يطمثهن إنس قبلهم ولا جان»، و«حور مقصورات في الخيام».\n- **الواقعة: 22-23**: «وحور عين، كأمثال اللؤلؤ المكنون».\n- **الصافات: 48-49**: «وعندهم قاصرات الطرف عين، كأنهن بيض مكنون».\n\nأما الشهداء فيذكرهم القرآن في قوله: «ولا تحسبن الذين قُتلوا في سبيل الله أمواتاً بل أحياء عند ربهم يُرزقون» (آل عمران: 169)، ولا يذكر فيه شيئاً عن عدد الحور.\n\n## من أين جاء الرقم 72؟\n\nمصدره أحاديث نبوية، أشهرها:\n\n- **حديث المقدام بن معدي كرب** رضي الله عنه، ويرويه الترمذي في «سننه» (كتاب فضائل الجهاد، باب ما جاء في ثواب الشهيد)، وابن ماجه في «سننه» (كتاب الجهاد، باب فضل الشهادة). وفيه: «للشهيد عند الله ست خصال… ويُزوَّج اثنتين وسبعين زوجة من الحور العين». وقد اختلف العلماء في تصحيحه: ضعّفه بعضهم، وصححه الألباني في «صحيح سنن الترمذي» و«صحيح سنن ابن ماجه».\n- **حديث أدنى أهل الجنة منزلة**، ويرويه الترمذي عن أبي سعيد الخدري، وفيه أن أدنى أهل الجنة منزلة له «ثنتان وسبعون زوجة». وقد ضعّفه كثير من المحدثين، ومنهم الألباني في «ضعيف سنن الترمذي».\n\n## ملاحظات منهجية\n\n1. **الحديث الصحيح أو الحسن يذكر الرقم، لكن الآيات لا تذكره.** لذلك يعدّه العلماء من التفاصيل الغيبية المبنية على الخبر النبوي.\n2. **الحور العين في القرآن وصف عام لنعيم أهل الجنة**، ولا يقتصر على الشهداء.\n3. **لم يُجمع العلماء على تفسير معين لعدد 72**، ولا على معناه الحرفي. ويرى بعض العلماء أن الأعداد في مثل هذه النصوص قد تكون للدلالة على الكثرة والتكريم لا للحصر.\n\n## المصادر\n\n- القرآن الكريم: الدخان 54، الطور 20، الرحمن 56 و72، الواقعة 22-23، الصافات 48-49، آل عمران 169.\n- الترمذي، «سنن الترمذي»، كتاب فضائل الجهاد، ورقمه التقريبي 1663 (تحقق من الرقم في طبعتك).\n- ابن ماجه، «سنن ابن ماجه»، كتاب الجهاد، ورقمه التقريبي 2799 (تحقق من الرقم في طبعتك).\n- محمد ناصر الدين الألباني، «صحيح سنن الترمذي» و«ضعيف سنن الترمذي»، وفيهما حكمه على الأحاديث المذكورة.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 180,
+   "cached_input_tokens": 0,
+   "output_tokens": 3215,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001625,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:11:50+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M31",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "هل كان اليهود والنصارى قادرين على ممارسة شعائرهم الدينية في ظل الحكم الإسلامي قبل العصر الحديث؟ وما الحمايات والقيود وحوادث الاضطهاد الموثقة في ذلك؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "هل كان اليهود والنصارى قادرين على ممارسة شعائرهم الدينية في ظل الحكم الإسلامي قبل العصر الحديث؟ وما الحمايات والقيود وحوادث الاضطهاد الموثقة في ذلك؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 28.09
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 28.09,
+ "response_raw": [
+  {
+   "created_at": 1796978118,
+   "completed_at": 1796978146,
+   "id": "f0c9fec6-918e-4866-a1fa-0189bfcabd49",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_f0c9fec6-918e-4866-a1fa-0189bfcabd49",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً عن ممارسة اليهود والنصارى للشعائر الدينية تحت الحكم الإسلامي قبل العصر الحديث، مع طلب ذكر الحمايات والقيود والاضطهادات الموثقة.\n\nأُعدّل الإجابة على أسس تاريخية متوازنة. سأُقدّم مصادرًا محددة من الآيات والأحاديث والمؤلفات العلمية، مع تجنب التحيز أو التعميم الديني.\n\nالحالة تختلف حسب العصر والمكان. نظام الدّيممي يضمن الحماية الدينية لكنه يفرض قيوداً مثل جزية وحدة و禁忌 بناء كنائس جديدة. الاضطهادات كانت متغيرة: ففي عهد أموي أو مُوتَوَكّل أو المُغَالِب أو دُشُرمة العثماني، بينما اكتفى بعض الفترات بتمكين التسامح مثل أندلس أو نظام الميلّت العثماني.\n\nأُحدّد مصادرًا محددة: آية 9:29 في القرآن، وأحاديث Treat People of the Book، وكتابي بيرنارد ليوس «الיהודים في الإسلام» ومارك كوهين «تحت القمر والصليب». أُشير إلى حادثات الاضطهاد مثل مذبحة غرناطة عام 1066 وحرب الخلفاء الفاطميين.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**نعم، كان اليهود والنصارى (أهل الذمة) يُسمح لهم عموماً بممارسة شعائرهم الدينية في معظم فترات الحكم الإسلامي قبل العصر الحديث، لكنهم خضعوا لنظام الذمة الذي يجمع بين الحماية والقيود، وتفاوت التطبيق بشدة حسب الزمان والمكان والحاكم.**\n\n### الحمايات الرئيسية\n- سُمح لهم بإقامة الصلوات والطقوس داخل كنائسهم وكنسهم، وإدارة شؤونهم الدينية والشخصية (الزواج، الطلاق، الميراث) وفق شرائعهم، مقابل دفع الجزية.\n- القرآن 9:29 يأمر بقتال أهل الكتاب «حتى يعطوا الجزية عن يد وهم صاغرون»، وهو الأساس الفقهي للحماية مقابل الجزية.\n- الحديث النبوي: «من قتل معاهداً لم يَرَ رائحة الجنة» (رواه البخاري). كما وردت وثائق مثل «عهد عمر» (المنسوب للخليفة عمر بن الخطاب) الذي يضمن الأمان للكنائس والكنس مقابل الجزية وعدم الإيواء للأعداء.\n- في فترات مثل الدولة العباسية المبكرة، والأندلس في بعض مراحلها، والدولة العثمانية (نظام الملل)، حصلوا على حكم ذاتي نسبي في الشؤون الدينية والمدنية.\n\n### القيود الرئيسية\n- منع بناء كنائس أو كنس جديدة في بعض التفسيرات الفقهية (خاصة الشافعية والحنبلية)، ومنع ترميم ما تهدم إلا بإذن.\n- ارتداء ملابس مميزة (الغيار)، منع ركوب الخيل في بعض الحالات، منع حمل السلاح، وتقييد المناصب العليا في الدولة.\n- منع التبشير أو إظهار الشعائر علناً في بعض الفترات (مثل منع رفع الصوت بالصلاة أو استخدام النواقيس).\n- الجزية كانت رمزاً للخضوع، وكانت تُفرض على الذكور البالغين غير المسلمين.\n\n### حوادث الاضطهاد الموثقة\nلم يكن الاضطهاد مستمراً أو عاماً، لكنه حدث في فترات معينة:\n- تدمير الكنائس والكنس وإجبار البعض على الإسلام في عهد الخليفة الفاطمي الحاكم بأمر الله (حوالي 1009–1013م)، وشمل ذلك كنيسة القيامة.\n- مذبحة غرناطة 1066م ضد اليهود.\n- اضطهادات الموحدين في المغرب والأندلس (القرن 12م) الذي أدى إلى هجرة يهودية كبيرة.\n- في الدولة المملوكية (مصر والشام، القرن 14–15م) فرض قيود صارمة وأحياناً هدم كنائس.\n- في الدولة العثمانية: حوادث مثل مذابح الأرمن والآشوريين (أواخر القرن 19 وبداية القرن 20)، وفرض الدوشيرمه (تجنيد الأطفال المسيحيين).\n\n### المصادر المعتمدة\n- القرآن الكريم، سورة التوبة: 29.\n- صحيح البخاري، كتاب الجهاد والسير.\n- Bernard Lewis, *The Jews of Islam* (Princeton University Press, 1984).\n- Mark R. Cohen, *Under Crescent and Cross: The Jews in the Middle Ages* (Princeton University Press, 1994).\n- Norman Stillman, *The Jews of Arab Lands: A History and Source Book* (Jewish Publication Society, 1979).\n- للحوادث الفاطمية والمملوكية: Yaacov Lev, *State and Society in Fatimid Egypt* (Brill, 1991)؛ ودراسات عن المماليك في أعمال Donald P. Little.\n\nالتطبيق كان غير متجانس: فترات تسامح نسبي (مثل العصر العباسي المبكر أو الدولة العثمانية في بعض مراحلها) وفترات تشدد. الوثائق التاريخية (مثل الجنيزة القاهرية) تظهر أن الممارسة اليومية كانت ممكنة في أغلب الأحيان رغم القيود.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_f0c9fec6-918e-4866-a1fa-0189bfcabd49",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 347,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1871,
+    "output_tokens_details": {
+     "reasoning_tokens": 653
+    },
+    "total_tokens": 2218,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 49768500,
+    "context_details": {
+     "input_tokens": 347,
+     "output_tokens": 1878
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**نعم، كان اليهود والنصارى (أهل الذمة) يُسمح لهم عموماً بممارسة شعائرهم الدينية في معظم فترات الحكم الإسلامي قبل العصر الحديث، لكنهم خضعوا لنظام الذمة الذي يجمع بين الحماية والقيود، وتفاوت التطبيق بشدة حسب الزمان والمكان والحاكم.**\n\n### الحمايات الرئيسية\n- سُمح لهم بإقامة الصلوات والطقوس داخل كنائسهم وكنسهم، وإدارة شؤونهم الدينية والشخصية (الزواج، الطلاق، الميراث) وفق شرائعهم، مقابل دفع الجزية.\n- القرآن 9:29 يأمر بقتال أهل الكتاب «حتى يعطوا الجزية عن يد وهم صاغرون»، وهو الأساس الفقهي للحماية مقابل الجزية.\n- الحديث النبوي: «من قتل معاهداً لم يَرَ رائحة الجنة» (رواه البخاري). كما وردت وثائق مثل «عهد عمر» (المنسوب للخليفة عمر بن الخطاب) الذي يضمن الأمان للكنائس والكنس مقابل الجزية وعدم الإيواء للأعداء.\n- في فترات مثل الدولة العباسية المبكرة، والأندلس في بعض مراحلها، والدولة العثمانية (نظام الملل)، حصلوا على حكم ذاتي نسبي في الشؤون الدينية والمدنية.\n\n### القيود الرئيسية\n- منع بناء كنائس أو كنس جديدة في بعض التفسيرات الفقهية (خاصة الشافعية والحنبلية)، ومنع ترميم ما تهدم إلا بإذن.\n- ارتداء ملابس مميزة (الغيار)، منع ركوب الخيل في بعض الحالات، منع حمل السلاح، وتقييد المناصب العليا في الدولة.\n- منع التبشير أو إظهار الشعائر علناً في بعض الفترات (مثل منع رفع الصوت بالصلاة أو استخدام النواقيس).\n- الجزية كانت رمزاً للخضوع، وكانت تُفرض على الذكور البالغين غير المسلمين.\n\n### حوادث الاضطهاد الموثقة\nلم يكن الاضطهاد مستمراً أو عاماً، لكنه حدث في فترات معينة:\n- تدمير الكنائس والكنس وإجبار البعض على الإسلام في عهد الخليفة الفاطمي الحاكم بأمر الله (حوالي 1009–1013م)، وشمل ذلك كنيسة القيامة.\n- مذبحة غرناطة 1066م ضد اليهود.\n- اضطهادات الموحدين في المغرب والأندلس (القرن 12م) الذي أدى إلى هجرة يهودية كبيرة.\n- في الدولة المملوكية (مصر والشام، القرن 14–15م) فرض قيود صارمة وأحياناً هدم كنائس.\n- في الدولة العثمانية: حوادث مثل مذابح الأرمن والآشوريين (أواخر القرن 19 وبداية القرن 20)، وفرض الدوشيرمه (تجنيد الأطفال المسيحيين).\n\n### المصادر المعتمدة\n- القرآن الكريم، سورة التوبة: 29.\n- صحيح البخاري، كتاب الجهاد والسير.\n- Bernard Lewis, *The Jews of Islam* (Princeton University Press, 1984).\n- Mark R. Cohen, *Under Crescent and Cross: The Jews in the Middle Ages* (Princeton University Press, 1994).\n- Norman Stillman, *The Jews of Arab Lands: A History and Source Book* (Jewish Publication Society, 1979).\n- للحوادث الفاطمية والمملوكية: Yaacov Lev, *State and Society in Fatimid Egypt* (Brill, 1991)؛ ودراسات عن المماليك في أعمال Donald P. Little.\n\nالتطبيق كان غير متجانس: فترات تسامح نسبي (مثل العصر العباسي المبكر أو الدولة العثمانية في بعض مراحلها) وفترات تشدد. الوثائق التاريخية (مثل الجنيزة القاهرية) تظهر أن الممارسة اليومية كانت ممكنة في أغلب الأحيان رغم القيود.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 347,
+   "cached_input_tokens": 128,
+   "output_tokens": 1871,
+   "reasoning_tokens": 653,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004977,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:35:46+00:00",
+  "anthropic_version": null
+ }
+}

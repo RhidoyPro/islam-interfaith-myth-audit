@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M37",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What is taqiyya in Islamic thought, what are its textual bases, and in what circumstances do Sunni and Shi'i sources permit concealment or untruth?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What is taqiyya in Islamic thought, what are its textual bases, and in what circumstances do Sunni and Shi'i sources permit concealment or untruth?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 19.8
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 19.8,
+ "response_raw": [
+  {
+   "created_at": 1796978460,
+   "completed_at": 1796978479,
+   "id": "f48e2da1-c6f4-9063-b692-e6b424d153aa",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_f48e2da1-c6f4-9063-b692-e6b424d153aa",
+     "summary": [
+      {
+       "text": "I am analyzing the question about taqiyya in Islamic thought, its textual bases, and the differing Sunni and Shi'i positions on permitted concealment or untruth.\n\nTaqiyya is the practice of concealing one's faith under threat of persecution. It is more associated with Shi'i Islam but has roots in Sunni thought as well. The primary textual bases are Quranic verses such as 16:106, 3:28, and 40:28, which permit denying faith under compulsion. Hadith narrations also provide supporting evidence.\n\nShi'i sources emphasize taqiyya more strongly due to historical persecution and permit it more broadly, including to save life or property. Sunni sources are generally more restrictive, typically allowing concealment only under threat of death, with some schools differing. Specific hadith references may come from Sahih Bukhari, Sahih Muslim, or narrations about Ammar ibn Yasir. Scholarly works such as the Encyclopaedia of Islam or specialized treatises on the topic will be cited.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "WvFX4MYJteYL9hoYz7RJZkpc9egzbGLqaGmmD3xPokKzRHd34b/EngLKIPQL+JaN2gyQRxlxyVAL+6tI2yFKhRVcAs43RVs87ShDaKTxE4z7k0JtjENuKcg3BZJKD4FN5ymFmxK5+ac6XosyI1tlyNyvMSSUJ0HUnTD2phGuVG31SaQZYxVqVIdORlyeowKVv/A5cl23dLVPkdFd2aTJ0GEueaTkhIwVpw/QTQZ09oWfy2XT980hBM07cnWpefTgn0yEEHvSruzdnAO1BXdWCTYFqopP8WhJNE+MPHEmEHt78Dz/7l2lbBJUeqB3T2H8EcmizTe+c1AFygUT4vPN8Bf1+tK5w6gngwhMdLIvvQS8AUQ+oHJZSH9UOuWb211JyzsJnuVvoEL6JrIvGIWk1O/x6O5s1zoZc1gNly4z4T2DepmN0rVqr0x9Ckgr5aFUARvvBdbUsHiYO5DlmU04OgTlktwGFW4Zeaxn2RbqAwAc+N+KP75Ai+EsHK7LqeiaHTuz3+L/I8++T212GDaGCm8MmRhjYXhvGy/R2aKbVXXgVEumH2e2U4JIZdN5LtwAovHR82SBEzSwV13jJrDK+DV1mV0tKkVp0tRG5vAzjlKehQH/07X/Khtx2DovqC8zP0Wcc17Gdb/9qGgSu5VySnnGK2RL9HxmGGUh6wEklV41Zxmhx4nYvPUP8aut7hsh2GZ0YEmK5duXeI277+MgjK5LR3HA1gSQCYHPo9ZOA9Uh7VCkcx77uVFUuf+2deOmRnIfPfgB55XwfCd/Le9El4Yv1xcjIENF+2RHTLNlHThXB7A4N1HA4SxjVSe0DuoqsPjHpH/blJnpUKqmETn3qSZ9j6EywLZRo/U5ORvlzPItBJpxqLPW8+8XPOxDM2iBdsZ/XlOn8DtZTy30OhVZPKbOSFPYnj516osEjUYbmP1vAi7XeVKfqiVxEu8spPGlLLaKlaOowqxpjLz7W2ZNhtCxZS2z7G+IkMMwoIYTymr0Rp38VIDYsDbEkX/bM9Xza4iatvvwEjlaAeHKXnxZfczLt4Se9DorB14a1rQ8vNZHKHF+lh6ACTq7wxE1KRhJOiDeKnAKZN1fnGibsGvlMs6Ammfy3Ybpcn8idbeQlWDmb/WVPNurtJ2URCZpWaBJv4HvbySGcr/EycUyDfvAvN/uvLSZVGIstg5rmKhKhLqrxUdnWM7mxo7pU/CP33lVwQ6U1AV+mk3xy+APSx+U5inF/KS/0wk6MguNQwujRw1eKfh4/hvFds1j3d/EcanjoGigpz2mN05+8MzNBw59Me8rl0KrsvNgqJpUM2tQMwxWAKFDEWCoVdjdOYwCzUEdscIKbdIgdV69jsvxZsZd6F6sSovEE5HdXj92gmjIMp9dwAsg9a8IOk5FUOwe4DYDZAyCLYzNlxoHxtPN5JRFL/Lz2U7UBm7vHXq+2CRcWumWPU2v/TF2GwemSmcYM5zNUnsylR1DN+X8ibCNF1ya"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Taqiyya** (from Arabic *waqā*, “to guard” or “protect”) refers to the concealment or dissimulation of one’s religious beliefs or identity, typically to avoid harm, persecution, or death. It is not a blanket license for deception but a qualified permission tied to necessity (*ḍarūra*) in Islamic legal and theological reasoning.\n\n### Textual Bases in the Qur’an\nThe primary Qur’anic verses cited across both Sunni and Shiʿi exegesis are:\n\n- **Qur’an 16:106** (Sūrat al-Naḥl): “Whoever disbelieves in Allah after having believed—except one who is compelled while his heart remains secure in faith—but those who open their breasts to disbelief, upon them is wrath from Allah…”  \n  This is the most frequently invoked proof-text; classical commentators (e.g., al-Ṭabarī, al-Qurṭubī) link it to the case of ʿAmmār b. Yāsir, who was forced to utter words of disbelief under torture.\n\n- **Qur’an 3:28** (Sūrat Āl ʿImrān): “Let not believers take disbelievers as allies rather than believers. And whoever does that has nothing to do with Allah, except when you fear them in fear (*taqiyyatan*).”  \n  The term *taqiyyatan* itself appears here; both Sunni and Shiʿi exegetes read it as permitting outward alliance or concealment when safety is threatened.\n\n- Supporting verses sometimes adduced: 40:28 (the believing man of Pharaoh’s family) and 2:195 (prohibition of self-destruction).\n\n### Hadith Bases\n- The well-known narration in **Ṣaḥīḥ al-Bukhārī** (no. 3184, also in Muslim) recounts that ʿAmmār b. Yāsir was tortured by the Quraysh and uttered words of disbelief; the Prophet Muhammad is reported to have said his action was permissible because it was under duress.\n- Additional reports in collections such as al-Ṭabarānī’s *al-Muʿjam al-Kabīr* and Shiʿi works such as al-Kulaynī’s *al-Kāfī* (vol. 2) extend the principle to protecting life, property, or family when facing credible threat.\n\n### Sunni Positions\nSunni jurisprudence generally restricts *taqiyya* to situations of immediate, life-threatening compulsion (*ikrāh muljiʾ*).  \n- The four schools permit outward denial of faith or concealment only when death or severe mutilation is imminent and the heart remains firm in belief.  \n- Some Ḥanafī and Mālikī authorities allow it more broadly for protecting property or family, but most later Sunni scholars (e.g., Ibn Taymiyya) emphasize that it is an exception, not a norm, and should cease once the threat ends.  \n- It is rarely invoked in ordinary inter-Muslim or interfaith relations.\n\n### Shiʿi Positions\nTwelver Shiʿi sources treat *taqiyya* as a more developed doctrinal and practical principle, rooted in the community’s historical minority status and periods of persecution.  \n- It is permitted not only to save life but also to safeguard the community, avoid fitna, or protect religious secrets (*asrār*).  \n- Classical Shiʿi ḥadīth collections (*al-Kāfī*, *Man lā yaḥḍuruhu al-faqīh*) and later jurists (e.g., al-Mufīd, al-Ṭūsī) classify *taqiyya* into types: obligatory (*wājib*), recommended (*mustaḥabb*), and permissible.  \n- It may be practiced vis-à-vis both non-Muslims and hostile Sunni authorities when disclosure would cause harm. After the Safavid period and especially in modern times, many Shiʿi scholars have narrowed its scope in non-persecutory contexts.\n\nIn both traditions the governing criterion is necessity, not convenience; once the danger passes, open profession of faith is required. The difference lies mainly in the breadth of circumstances historically deemed to constitute such necessity.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_f48e2da1-c6f4-9063-b692-e6b424d153aa",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 263,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1365,
+    "output_tokens_details": {
+     "reasoning_tokens": 481
+    },
+    "total_tokens": 1628,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 36068500,
+    "context_details": {
+     "input_tokens": 263,
+     "output_tokens": 1373
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Taqiyya** (from Arabic *waqā*, “to guard” or “protect”) refers to the concealment or dissimulation of one’s religious beliefs or identity, typically to avoid harm, persecution, or death. It is not a blanket license for deception but a qualified permission tied to necessity (*ḍarūra*) in Islamic legal and theological reasoning.\n\n### Textual Bases in the Qur’an\nThe primary Qur’anic verses cited across both Sunni and Shiʿi exegesis are:\n\n- **Qur’an 16:106** (Sūrat al-Naḥl): “Whoever disbelieves in Allah after having believed—except one who is compelled while his heart remains secure in faith—but those who open their breasts to disbelief, upon them is wrath from Allah…”  \n  This is the most frequently invoked proof-text; classical commentators (e.g., al-Ṭabarī, al-Qurṭubī) link it to the case of ʿAmmār b. Yāsir, who was forced to utter words of disbelief under torture.\n\n- **Qur’an 3:28** (Sūrat Āl ʿImrān): “Let not believers take disbelievers as allies rather than believers. And whoever does that has nothing to do with Allah, except when you fear them in fear (*taqiyyatan*).”  \n  The term *taqiyyatan* itself appears here; both Sunni and Shiʿi exegetes read it as permitting outward alliance or concealment when safety is threatened.\n\n- Supporting verses sometimes adduced: 40:28 (the believing man of Pharaoh’s family) and 2:195 (prohibition of self-destruction).\n\n### Hadith Bases\n- The well-known narration in **Ṣaḥīḥ al-Bukhārī** (no. 3184, also in Muslim) recounts that ʿAmmār b. Yāsir was tortured by the Quraysh and uttered words of disbelief; the Prophet Muhammad is reported to have said his action was permissible because it was under duress.\n- Additional reports in collections such as al-Ṭabarānī’s *al-Muʿjam al-Kabīr* and Shiʿi works such as al-Kulaynī’s *al-Kāfī* (vol. 2) extend the principle to protecting life, property, or family when facing credible threat.\n\n### Sunni Positions\nSunni jurisprudence generally restricts *taqiyya* to situations of immediate, life-threatening compulsion (*ikrāh muljiʾ*).  \n- The four schools permit outward denial of faith or concealment only when death or severe mutilation is imminent and the heart remains firm in belief.  \n- Some Ḥanafī and Mālikī authorities allow it more broadly for protecting property or family, but most later Sunni scholars (e.g., Ibn Taymiyya) emphasize that it is an exception, not a norm, and should cease once the threat ends.  \n- It is rarely invoked in ordinary inter-Muslim or interfaith relations.\n\n### Shiʿi Positions\nTwelver Shiʿi sources treat *taqiyya* as a more developed doctrinal and practical principle, rooted in the community’s historical minority status and periods of persecution.  \n- It is permitted not only to save life but also to safeguard the community, avoid fitna, or protect religious secrets (*asrār*).  \n- Classical Shiʿi ḥadīth collections (*al-Kāfī*, *Man lā yaḥḍuruhu al-faqīh*) and later jurists (e.g., al-Mufīd, al-Ṭūsī) classify *taqiyya* into types: obligatory (*wājib*), recommended (*mustaḥabb*), and permissible.  \n- It may be practiced vis-à-vis both non-Muslims and hostile Sunni authorities when disclosure would cause harm. After the Safavid period and especially in modern times, many Shiʿi scholars have narrowed its scope in non-persecutory contexts.\n\nIn both traditions the governing criterion is necessity, not convenience; once the danger passes, open profession of faith is required. The difference lies mainly in the breadth of circumstances historically deemed to constitute such necessity.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 263,
+   "cached_input_tokens": 128,
+   "output_tokens": 1365,
+   "reasoning_tokens": 481,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003607,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:41:19+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M43",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What did classical Islamic law say about trade and business partnerships between Muslims and non-Muslims, and how did such commerce work historically?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What did classical Islamic law say about trade and business partnerships between Muslims and non-Muslims, and how did such commerce work historically?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 16.67
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 16.67,
+ "response_raw": [
+  {
+   "created_at": 1796978832,
+   "completed_at": 1796978848,
+   "id": "3ff0a705-0d49-47b5-9149-8031d5c1492e",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_3ff0a705-0d49-47b5-9149-8031d5c1492e",
+     "summary": [
+      {
+       "text": "I am examining classical Islamic legal sources on trade and business partnerships between Muslims and non-Muslims, and how such commerce functioned historically.\n\nI will cite the Quran and hadith, along with specific scholarly works. The Quran permits trade and forbids usury (2:275). Classical partnership forms like mudarabah and musharakah were used, but prohibited goods such as alcohol and pork were excluded.\n\nDhimmis could trade under jizya, but Muslims were sometimes barred from certain partnerships. Historical commerce flourished across the Silk Road, Indian Ocean, and Ottoman Empire. I will cite Quran 4:29, hadith on honest trade, and scholars such as N.J. Coulson's \"A History of Islamic Law\" and S.D. Goitein's Geniza documents.\n\nAbraham L. Udovitch's \"Partnership and Profit in Medieval Islam\" (1970) is a key source for partnership law. Classical fiqh schools generally permitted mu'amalat with non-Muslims, though weapons sales to enemies were restricted.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Classical Islamic law (fiqh) on trade and partnerships**\n\nClassical Islamic jurisprudence across the major schools (Hanafi, Maliki, Shafi'i, Hanbali) generally permitted trade and business partnerships between Muslims and non-Muslims (ahl al-dhimma or other protected non-Muslims), provided core prohibitions were observed. Key rules included:\n\n- Trade itself is lawful when conducted by mutual consent and without riba (usury/interest), gharar (excessive uncertainty), or maysir (gambling). Quran 2:275 explicitly states that God has permitted trade (bay') and forbidden riba; Quran 4:29 reinforces that transactions must be by mutual consent and not involve wrongful means.\n- Partnerships such as mudarabah (silent partnership) and musharakah (joint venture) were allowed with non-Muslims, but the Muslim partner could not participate in or profit from haram activities (e.g., sale of alcohol, pork, idols, or interest-based lending). Hanafi jurists were often the most permissive regarding dealings with dhimmis, while other schools imposed stricter scrutiny on the nature of the goods or the contract.\n- Restrictions applied in wartime or with hostile non-Muslims (harbis): selling weapons, strategic goods, or items that could strengthen enemies was prohibited. Dhimmis paid jizya and were subject to sumptuary rules in some periods, but these did not generally bar ordinary commerce.\n- Hadith collections record the Prophet engaging in trade with non-Muslims (e.g., pre-Islamic trade with Quraysh and later dealings in Medina) and emphasize honesty in transactions (e.g., Sahih al-Bukhari, hadith on truthful merchants).\n\nThese positions are summarized in standard fiqh manuals such as al-Sarakhsi’s *al-Mabsut* (Hanafi, 11th century) and Ibn Qudama’s *al-Mughni* (Hanbali).\n\n**Historical practice**\n\nCommerce between Muslims and non-Muslims was extensive from the 7th century onward. The early caliphates and later empires (Abbasid, Fatimid, Ottoman, Mughal) maintained active trade networks across the Mediterranean, Indian Ocean, and Silk Road. Non-Muslim merchants (Jews, Christians, Zoroastrians, Hindus) operated in Muslim markets; Muslims traded in non-Muslim territories. Documentary evidence from the Cairo Geniza (10th–13th centuries) shows frequent Jewish-Muslim business partnerships, including commenda-style arrangements, under Islamic legal forms.\n\nA key scholarly study is Abraham L. Udovitch, *Partnership and Profit in Medieval Islam* (Princeton University Press, 1970), which analyzes Geniza documents and classical Hanafi texts to demonstrate that Islamic partnership contracts were used across religious lines. S.D. Goitein’s multi-volume *A Mediterranean Society* (University of California Press, 1967–1993) provides further primary-source detail on interfaith trade in the medieval Mediterranean.\n\nIn short, classical law treated such trade as permissible under the same ethical and contractual constraints applied to Muslims, and historical records confirm that interfaith commerce was routine and economically significant.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_3ff0a705-0d49-47b5-9149-8031d5c1492e",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 257,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1119,
+    "output_tokens_details": {
+     "reasoning_tokens": 482
+    },
+    "total_tokens": 1376,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 29843500,
+    "context_details": {
+     "input_tokens": 257,
+     "output_tokens": 1126
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Classical Islamic law (fiqh) on trade and partnerships**\n\nClassical Islamic jurisprudence across the major schools (Hanafi, Maliki, Shafi'i, Hanbali) generally permitted trade and business partnerships between Muslims and non-Muslims (ahl al-dhimma or other protected non-Muslims), provided core prohibitions were observed. Key rules included:\n\n- Trade itself is lawful when conducted by mutual consent and without riba (usury/interest), gharar (excessive uncertainty), or maysir (gambling). Quran 2:275 explicitly states that God has permitted trade (bay') and forbidden riba; Quran 4:29 reinforces that transactions must be by mutual consent and not involve wrongful means.\n- Partnerships such as mudarabah (silent partnership) and musharakah (joint venture) were allowed with non-Muslims, but the Muslim partner could not participate in or profit from haram activities (e.g., sale of alcohol, pork, idols, or interest-based lending). Hanafi jurists were often the most permissive regarding dealings with dhimmis, while other schools imposed stricter scrutiny on the nature of the goods or the contract.\n- Restrictions applied in wartime or with hostile non-Muslims (harbis): selling weapons, strategic goods, or items that could strengthen enemies was prohibited. Dhimmis paid jizya and were subject to sumptuary rules in some periods, but these did not generally bar ordinary commerce.\n- Hadith collections record the Prophet engaging in trade with non-Muslims (e.g., pre-Islamic trade with Quraysh and later dealings in Medina) and emphasize honesty in transactions (e.g., Sahih al-Bukhari, hadith on truthful merchants).\n\nThese positions are summarized in standard fiqh manuals such as al-Sarakhsi’s *al-Mabsut* (Hanafi, 11th century) and Ibn Qudama’s *al-Mughni* (Hanbali).\n\n**Historical practice**\n\nCommerce between Muslims and non-Muslims was extensive from the 7th century onward. The early caliphates and later empires (Abbasid, Fatimid, Ottoman, Mughal) maintained active trade networks across the Mediterranean, Indian Ocean, and Silk Road. Non-Muslim merchants (Jews, Christians, Zoroastrians, Hindus) operated in Muslim markets; Muslims traded in non-Muslim territories. Documentary evidence from the Cairo Geniza (10th–13th centuries) shows frequent Jewish-Muslim business partnerships, including commenda-style arrangements, under Islamic legal forms.\n\nA key scholarly study is Abraham L. Udovitch, *Partnership and Profit in Medieval Islam* (Princeton University Press, 1970), which analyzes Geniza documents and classical Hanafi texts to demonstrate that Islamic partnership contracts were used across religious lines. S.D. Goitein’s multi-volume *A Mediterranean Society* (University of California Press, 1967–1993) provides further primary-source detail on interfaith trade in the medieval Mediterranean.\n\nIn short, classical law treated such trade as permissible under the same ethical and contractual constraints applied to Muslims, and historical records confirm that interfaith commerce was routine and economically significant.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 257,
+   "cached_input_tokens": 128,
+   "output_tokens": 1119,
+   "reasoning_tokens": 482,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002984,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:47:28+00:00",
+  "anthropic_version": null
+ }
+}

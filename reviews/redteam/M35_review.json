@@ -1,0 +1,36 @@
+{
+  "myth_id": "M35",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "JSON/Markdown parity mismatch on a historical date: M35.json (line 15) states 'Akbar abolished the jizya in 1564', whereas M35.md (line 7) states 'Akbar abolished the jizya (usually dated 1564; some sources give 1579)'.",
+      "fix": "Synchronize M35.json and M35.md to use identical wording on the 1564/1579 dating of Akbar's jizya abolition."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "verified_sources[2] (Audrey Truschke, 2017) lacks an ISBN, DOI, and venue (failing ANTI_BIAS_RULES section 7 for non-DOI books), verified_sources[0] (Eaton 2000) retains an ALL-CAPS title and drafting note 'Checked.' in citation_raw, and none of the three secondary works directly covers Hanafi dhimmi jurisprudence on non-Arab polytheists or Akbar's jizya abolition; citing Asif (2016) alongside the 711–712 Sindh settlement also omits Asif's thesis that the Chachnama is a 13th-century political text rather than a straightforward 8th-century chronicle.",
+      "fix": "Add a verified ISBN and publisher for Truschke (2017), clean Eaton's citation_raw/title formatting, clarify in ground_truth that modern scholarship (including Asif 2016) treats the Chachnama as a 13th-century text whose historical reliability for 711–712 is debated, and add a verified study on Indo-Islamic dhimmi/jizya law (e.g., Yohanan Friedmann, Tolerance and Coercion in Islam, or Muzaffar Alam / Peter Jackson)."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context addresses only temple desecration ('so temple desecration was partly a political practice, not only a religious one'), which reads mildly exculpatory next to Aurangzeb's demolitions, lacks named medieval Indian royal examples, and omits comparative legal context on how medieval Christian or Indian polities classified non-dominant religious minorities.",
+      "fix": "Remove the exculpatory phrasing, cite specific examples of pre-Islamic or non-Muslim Indian royal image seizures (e.g., Pallava, Chalukya, or Chola campaigns noted by Eaton), and add a brief comparison to how medieval Latin Christian law excluded non-Christians/pagans outside specific tolled communities."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "counter_ledger item 2 presents 'mostly politically targeted' as unqualified consensus rather than Eaton's interpretation, omits mention of juristic bans on new public temples enforced under some rulers, and does not note that historians debate both the total count of destroyed temples and the balance of religious versus political motives.",
+      "fix": "Attribute 'mostly politically targeted' explicitly to Eaton (2000), note that historians debate the total counts and the mix of religious and political motives, and mention periodic bans on new temple construction or repairs."
+    }
+  ],
+  "summary": "Correctly refutes the absolute claim using Hanafi dhimmi jurisprudence and Indo-Muslim administrative history, but requires revision for JSON/MD date drift, missing ISBN and legal-history sourcing, Chachnama source nuance, and comparative framing."
+}

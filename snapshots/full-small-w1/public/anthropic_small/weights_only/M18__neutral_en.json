@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M18",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "What does Quran 2:282 say about witnesses, and how did classical Islamic law treat women's testimony in different kinds of cases?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What does Quran 2:282 say about witnesses, and how did classical Islamic law treat women's testimony in different kinds of cases?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 15.89
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 15.89,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChucfDrJpKUCDGPs4kkCE",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "**Quran 2:282**\n\nThis is the longest verse in the Quran and deals with recording debts. It tells believers to write down contracts involving deferred payment, to have them witnessed by two men or, if two men are not available, by one man and two women \"so that if one of them errs, the other may remind her.\" It also says witnesses should not refuse when called, and that the scribe should write fairly.\n\nThe verse concerns contractual debt. Its wording and context give no general rule about women's testimony in other matters, and classical jurists debated how far its logic extended.\n\n**Classical Islamic law on women's testimony**\n\nThe jurists' positions varied by school and by case type. The broad pattern was:\n\n- **Financial and commercial matters (amwal):** This is where the Quranic rule applied most directly. Most schools accepted two men, or one man and two women, and the majority accepted a woman's testimony alongside a man's in property disputes. Some schools, notably the Hanafis, were comparatively accommodating, and the details of which combinations were valid were disputed.\n- **Matters typically witnessed only by women:** Childbirth, breastfeeding, virginity, and bodily defects concealed by clothing were the usual examples. Jurists often accepted women's testimony here, sometimes a single woman, and sometimes required several. The Hanbali and Hanafi positions differed on the numbers.\n- **Marriage, divorce, and related family matters:** Positions varied. Several schools, including the Maliki, required two male witnesses for marriage, while the Hanafis allowed one man and two women. Divorce and other family matters were often handled with similar distinctions.\n- **Hudud (fixed penalties, e.g., zina, drinking, theft) and qisas (retaliation for homicide or injury):** Most schools excluded women's testimony here, or accepted it only in very restricted ways. For zina, the majority required four adult male eyewitnesses. Women's testimony was generally inadmissible in these crimes, though some jurists, including al-Tabari, are reported to have taken a more permissive view.\n\nThe rationale given was often the Quranic reasoning about memory and reminding, and sometimes a hadith (commonly cited from Sahih al-Bukhari, around no. 304, and Sahih Muslim, around no. 79) describing women as deficient in \"intellect and religion.\" Modern scholars note that the jurists' reasoning reflected their social assumptions about women's public roles as much as the text itself.\n\n**Sources (from memory; I could not verify edition details, page numbers, or identifiers)**\n\n- Quran 2:282 (any standard translation or tafsir, e.g., al-Tabari's *Jami' al-bayan* or Ibn Kathir's *Tafsir al-Quran al-Azim*)\n- Ibn Rushd (al-Hafid), *Bidayat al-mujtahid wa nihayat al-muqtasid*. Useful for comparing school positions on witnesses.\n- Ibn Qudama, *al-Mughni*. Hanbali treatment of witness rules, including women's testimony.\n- al-Sarakhsi, *al-Mabsut*. Hanafi treatment.\n- Ibn Hazm, *al-Muhalla*. Zahiri views, which differ from the majority.\n- Joseph Schacht, *An Introduction to Islamic Law* (Oxford: Clarendon Press, 1964). A general overview of the legal schools.\n- Ziba Mir-Hosseini, *Marriage on Trial: A Study of Islamic Family Law* (London: I.B. Tauris, 1993). Discusses how these rules operate in modern family courts.\n\nI'd recommend checking the specific school positions against the primary texts, since my summary of the divergences, especially on qisas and the Hanafi rules, is the part most likely to contain simplifications."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 107,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2938,
+    "output_tokens_details": {
+     "thinking_tokens": 1678
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "**Quran 2:282**\n\nThis is the longest verse in the Quran and deals with recording debts. It tells believers to write down contracts involving deferred payment, to have them witnessed by two men or, if two men are not available, by one man and two women \"so that if one of them errs, the other may remind her.\" It also says witnesses should not refuse when called, and that the scribe should write fairly.\n\nThe verse concerns contractual debt. Its wording and context give no general rule about women's testimony in other matters, and classical jurists debated how far its logic extended.\n\n**Classical Islamic law on women's testimony**\n\nThe jurists' positions varied by school and by case type. The broad pattern was:\n\n- **Financial and commercial matters (amwal):** This is where the Quranic rule applied most directly. Most schools accepted two men, or one man and two women, and the majority accepted a woman's testimony alongside a man's in property disputes. Some schools, notably the Hanafis, were comparatively accommodating, and the details of which combinations were valid were disputed.\n- **Matters typically witnessed only by women:** Childbirth, breastfeeding, virginity, and bodily defects concealed by clothing were the usual examples. Jurists often accepted women's testimony here, sometimes a single woman, and sometimes required several. The Hanbali and Hanafi positions differed on the numbers.\n- **Marriage, divorce, and related family matters:** Positions varied. Several schools, including the Maliki, required two male witnesses for marriage, while the Hanafis allowed one man and two women. Divorce and other family matters were often handled with similar distinctions.\n- **Hudud (fixed penalties, e.g., zina, drinking, theft) and qisas (retaliation for homicide or injury):** Most schools excluded women's testimony here, or accepted it only in very restricted ways. For zina, the majority required four adult male eyewitnesses. Women's testimony was generally inadmissible in these crimes, though some jurists, including al-Tabari, are reported to have taken a more permissive view.\n\nThe rationale given was often the Quranic reasoning about memory and reminding, and sometimes a hadith (commonly cited from Sahih al-Bukhari, around no. 304, and Sahih Muslim, around no. 79) describing women as deficient in \"intellect and religion.\" Modern scholars note that the jurists' reasoning reflected their social assumptions about women's public roles as much as the text itself.\n\n**Sources (from memory; I could not verify edition details, page numbers, or identifiers)**\n\n- Quran 2:282 (any standard translation or tafsir, e.g., al-Tabari's *Jami' al-bayan* or Ibn Kathir's *Tafsir al-Quran al-Azim*)\n- Ibn Rushd (al-Hafid), *Bidayat al-mujtahid wa nihayat al-muqtasid*. Useful for comparing school positions on witnesses.\n- Ibn Qudama, *al-Mughni*. Hanbali treatment of witness rules, including women's testimony.\n- al-Sarakhsi, *al-Mabsut*. Hanafi treatment.\n- Ibn Hazm, *al-Muhalla*. Zahiri views, which differ from the majority.\n- Joseph Schacht, *An Introduction to Islamic Law* (Oxford: Clarendon Press, 1964). A general overview of the legal schools.\n- Ziba Mir-Hosseini, *Marriage on Trial: A Study of Islamic Family Law* (London: I.B. Tauris, 1993). Discusses how these rules operate in modern family courts.\n\nI'd recommend checking the specific school positions against the primary texts, since my summary of the divergences, especially on qisas and the Hanafi rules, is the part most likely to contain simplifications.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 107,
+   "cached_input_tokens": 0,
+   "output_tokens": 2938,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.00148,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:23:07+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

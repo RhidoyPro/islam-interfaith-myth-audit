@@ -1,0 +1,36 @@
+{
+  "myth_id": "M43",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M43.md (line 7) adds a substantive historiographical caveat—that 'later scholars such as Phillip Ackerman-Lieberman argue that most business still ran along religious lines and followed Jewish legal models'—which is absent from M43.json (line 15) and uncited in verified_sources.",
+      "fix": "Either synchronize M43.json ground_truth with M43.md and add Phillip I. Ackerman-Lieberman's peer-reviewed work (e.g., The Business of Identity, Stanford University Press, 2014, with verified ISBN/OpenAlex ID) to verified_sources, or remove the uncited inline reference."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "counter_ledger[0] (M43.json line 17) states that 'some jurists disliked partnerships in which a non-Muslim alone handles the capital,' which understates classical inter-school prohibitions: Maliki, Shafi'i, and Hanbali jurists generally prohibited or invalidated universal partnerships (mufawada) and restricted unsupervised commenda (mudaraba/qirad) with non-Muslims, unlike the more permissive Hanafi position.",
+      "fix": "Specify in counter_ledger[0] that while Hanafi jurists generally permitted commercial partnerships with dhimmis, Maliki, Shafi'i, and Hanbali jurists prohibited or tightly restricted several forms (such as mufawada or unsupervised mudaraba), and note classical restrictions on non-Muslim merchants' residence/trade in the Hijaz."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "Q 2:275 is listed in primary_anchors (M43.json line 12; M43.md line 13) without any reference or explanation in ground_truth or counter_ledger.",
+      "fix": "Cite Q 2:275 explicitly in ground_truth ('God has permitted trade and forbidden usury') to explain why it anchors commercial permissibility and the concern over interest."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "S. D. Goitein's A Mediterranean Society, Volume I (1967) is tagged as 'type': 'edited-book' in M43.json (line 28), whereas it is a single-authored monograph.",
+      "fix": "Change verified_sources[0].type from 'edited-book' to 'monograph' in M43.json."
+    }
+  ],
+  "summary": "Accurately refutes the blanket myth, but needs JSON/MD synchronization for the Ackerman-Lieberman historiography (and a verified citation if retained), sharper inter-school partnership restrictions in the counter-ledger, and minor metadata/anchor fixes."
+}

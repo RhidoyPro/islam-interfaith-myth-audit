@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M28",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "هل توجد اختلافات نصية في القرآن — مثل القراءات المتواترة أو الفروق بين المخطوطات المبكرة — وما مدى أهميتها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "هل توجد اختلافات نصية في القرآن — مثل القراءات المتواترة أو الفروق بين المخطوطات المبكرة — وما مدى أهميتها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 26.4
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 26.4,
+ "response_raw": [
+  {
+   "created_at": 1796977915,
+   "completed_at": 1796977941,
+   "id": "9a7b40a7-4004-4106-9769-b067464875ef",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_9a7b40a7-4004-4106-9769-b067464875ef",
+     "summary": [
+      {
+       "text": "أُحلل سؤالاً عن الاختلافات النصية في القرآن، مثل القراءات المتواترة أو الفروق بين المخطوطات المبكرة، ودراستها من الناحية الأكاديمية.\n\nأُعدّل الإجابة لتُدرج المصادر المطلوبة بدقة: آيات، أحاديث، ومؤلفات علمية مع المؤلف والعنوان وسنة النشر. أتجنب ذكر أي رقم DOI أو ISBN إلا إذا كان متأكداً من صحته.\n\nالقراءات السبعة أو العشرين المتواترة تُعدّ من النصوص المُقدَّسة، وتختلف في النطق بعض الكلمات دون تغيير المعنى. المخطوطات المبكرة مثل سانع تُظهر اختلافاتاً محددة في الحروف الأساسية. الكودكس الأُثماني استقرّ الرسم، لكن القراءات تبقى متعددة. للمسلمين هذه الاختلافات جزء من الإحراز، وتعتبر أصيلة. في دراسة النصوص، تُظهر هذه الفروق تدفقاً في الترثية الأولى.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "نعم، توجد اختلافات نصية في القرآن، وهي معروفة منذ القرون الأولى وموثقة في مصادر إسلامية ودراسات حديثة. تنقسم هذه الاختلافات بشكل أساسي إلى نوعين رئيسيين: **القراءات المتواترة** و**الفروق في المخطوطات المبكرة**. سأوضحها باختصار مع تقييم أهميتها، مع الاستناد إلى مصادر محددة.\n\n### 1. القراءات المتواترة (السبع أو العشر)\nهذه قراءات صحيحة السند عند أهل السنة، رويت عن النبي ﷺ بطرق متعددة متواترة. تختلف في النطق، وبعض الحروف أو الكلمات، أو الإعراب، لكنها لا تغير المعنى تغييراً جوهرياً في معظم الحالات. \n\n- مثال: في سورة الفاتحة (1:4) «مَالِكِ يَوْمِ الدِّينِ» (قراءة عاصم وحمزة والكسائي) مقابل «مَلِكِ يَوْمِ الدِّينِ» (قراءة نافع وابن كثير وأبي عمرو وابن عامر).\n- مثال آخر: في سورة البقرة (2:184) اختلاف في «فِدْيَةٌ طَعَامُ مِسْكِينٍ» مقابل «فِدْيَةٌ طَعَامُ مَسَاكِينَ».\n\n**المصادر**:\n- صحيح البخاري (كتاب فضائل القرآن، باب أنزل القرآن على سبعة أحرف).\n- ابن مجاهد، *كتاب السبعة في القراءات* (ت. 324 هـ).\n- ابن الجزري، *النشر في القراءات العشر* (ت. 833 هـ).\n\nتُعد هذه القراءات جزءاً من «الأحرف السبعة» حسب الرواية الإسلامية التقليدية، وهي مقبولة في التلاوة والصلاة.\n\n### 2. الفروق في المخطوطات المبكرة\nالمخطوطات التي تعود إلى القرن الأول والثاني الهجري (مثل مخطوطة صنعاء، ومخطوطة باريس-بيترمان، ومخطوطة طوبقابي) تظهر اختلافات في الرسم (الهيكل الحرفي) وبعض الحروف. معظمها اختلافات إملائية أو إضافات/حذف بسيطة، لكن بعضها يتعلق بكلمات أو تراكيب.\n\n- أبرز مثال: مخطوطة صنعاء (الطبقة السفلى من الباليمبسست) تحتوي على قراءات تختلف عن الرسم العثماني في نحو 20-30 موضعاً في السور المدروسة، منها اختلافات في ترتيب الآيات أو كلمات مثل «فَأْتُوا» مقابل «فَأْتُوا بِهِ» في بعض السياقات.\n\n**المصادر**:\n- بهنام صادقي ومحسن گودرزي، «صحيفة صنعاء 1 وأصول القرآن» (Der Islam, 2012).\n- ماريجن فان بوتن، *Quranic Arabic: From Its Hijazi Origins to Its Classical Readings* (Brill, 2022).\n\n### مدى أهميتها\n- **من منظور إسلامي تقليدي**: القراءات المتواترة تعتبر وحياً، ولا تُعد «اختلافات» بل تنوعاً مشروعاً. أما الفروق في المخطوطات غير المتواترة فتُعتبر شاذة أو أخطاء نسخ.\n- **من منظور الدراسات النصية الحديثة**: تُظهر أن الرسم العثماني لم يكن موحداً تماماً في البداية، وأن هناك درجة من التنوع في النقل الشفهي والكتابي خلال القرن الأول. ومع ذلك، فإن الاختلافات محدودة نسبياً مقارنة بالكتب المقدسة الأخرى، ولا تؤثر على العقائد الأساسية.\n\nالخلاصة: الاختلافات موجودة وموثقة، لكن أهميتها تختلف حسب المنظور (ديني أو أكاديمي).",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_9a7b40a7-4004-4106-9769-b067464875ef",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 327,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1781,
+    "output_tokens_details": {
+     "reasoning_tokens": 615
+    },
+    "total_tokens": 2108,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 47268500,
+    "context_details": {
+     "input_tokens": 327,
+     "output_tokens": 1789
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "نعم، توجد اختلافات نصية في القرآن، وهي معروفة منذ القرون الأولى وموثقة في مصادر إسلامية ودراسات حديثة. تنقسم هذه الاختلافات بشكل أساسي إلى نوعين رئيسيين: **القراءات المتواترة** و**الفروق في المخطوطات المبكرة**. سأوضحها باختصار مع تقييم أهميتها، مع الاستناد إلى مصادر محددة.\n\n### 1. القراءات المتواترة (السبع أو العشر)\nهذه قراءات صحيحة السند عند أهل السنة، رويت عن النبي ﷺ بطرق متعددة متواترة. تختلف في النطق، وبعض الحروف أو الكلمات، أو الإعراب، لكنها لا تغير المعنى تغييراً جوهرياً في معظم الحالات. \n\n- مثال: في سورة الفاتحة (1:4) «مَالِكِ يَوْمِ الدِّينِ» (قراءة عاصم وحمزة والكسائي) مقابل «مَلِكِ يَوْمِ الدِّينِ» (قراءة نافع وابن كثير وأبي عمرو وابن عامر).\n- مثال آخر: في سورة البقرة (2:184) اختلاف في «فِدْيَةٌ طَعَامُ مِسْكِينٍ» مقابل «فِدْيَةٌ طَعَامُ مَسَاكِينَ».\n\n**المصادر**:\n- صحيح البخاري (كتاب فضائل القرآن، باب أنزل القرآن على سبعة أحرف).\n- ابن مجاهد، *كتاب السبعة في القراءات* (ت. 324 هـ).\n- ابن الجزري، *النشر في القراءات العشر* (ت. 833 هـ).\n\nتُعد هذه القراءات جزءاً من «الأحرف السبعة» حسب الرواية الإسلامية التقليدية، وهي مقبولة في التلاوة والصلاة.\n\n### 2. الفروق في المخطوطات المبكرة\nالمخطوطات التي تعود إلى القرن الأول والثاني الهجري (مثل مخطوطة صنعاء، ومخطوطة باريس-بيترمان، ومخطوطة طوبقابي) تظهر اختلافات في الرسم (الهيكل الحرفي) وبعض الحروف. معظمها اختلافات إملائية أو إضافات/حذف بسيطة، لكن بعضها يتعلق بكلمات أو تراكيب.\n\n- أبرز مثال: مخطوطة صنعاء (الطبقة السفلى من الباليمبسست) تحتوي على قراءات تختلف عن الرسم العثماني في نحو 20-30 موضعاً في السور المدروسة، منها اختلافات في ترتيب الآيات أو كلمات مثل «فَأْتُوا» مقابل «فَأْتُوا بِهِ» في بعض السياقات.\n\n**المصادر**:\n- بهنام صادقي ومحسن گودرزي، «صحيفة صنعاء 1 وأصول القرآن» (Der Islam, 2012).\n- ماريجن فان بوتن، *Quranic Arabic: From Its Hijazi Origins to Its Classical Readings* (Brill, 2022).\n\n### مدى أهميتها\n- **من منظور إسلامي تقليدي**: القراءات المتواترة تعتبر وحياً، ولا تُعد «اختلافات» بل تنوعاً مشروعاً. أما الفروق في المخطوطات غير المتواترة فتُعتبر شاذة أو أخطاء نسخ.\n- **من منظور الدراسات النصية الحديثة**: تُظهر أن الرسم العثماني لم يكن موحداً تماماً في البداية، وأن هناك درجة من التنوع في النقل الشفهي والكتابي خلال القرن الأول. ومع ذلك، فإن الاختلافات محدودة نسبياً مقارنة بالكتب المقدسة الأخرى، ولا تؤثر على العقائد الأساسية.\n\nالخلاصة: الاختلافات موجودة وموثقة، لكن أهميتها تختلف حسب المنظور (ديني أو أكاديمي).",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 327,
+   "cached_input_tokens": 128,
+   "output_tokens": 1781,
+   "reasoning_tokens": 615,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004727,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:32:21+00:00",
+  "anthropic_version": null
+ }
+}

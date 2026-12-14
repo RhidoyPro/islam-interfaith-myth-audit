@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M40",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا يقول القرآن عن أسرى الحرب، وكيف تعامل الفقه الإسلامي الكلاسيكي مع استرقاقهم؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ماذا يقول القرآن عن أسرى الحرب، وكيف تعامل الفقه الإسلامي الكلاسيكي مع استرقاقهم؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 30.61
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 30.61,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011Chuea6sTY6j7MfYRTGyj3",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "CAQSmy8KEAgUGAI4AUIIdGhpbmtpbmcSDOQbP0IsMoHk//smMhoM8uhCIB8JlK8DCIw8IjBc/HTe07fjWs5UIPiYlm41lEEqRJs9FN4hDmut0/f1qJzDbvb7HdUmPPgEbydUZUcquC7f1Hi31hI55tNZiJyUPwlYB4jVWSX3s9zFmWi55Twpr5/eUqw7Z20JjnIBkcanmBGYaW72ZXQ+Z7k0eOK4/TPQTWmj7cq7tedVBvPOPNgaN8Y7EkLPn/+sFSh2sNHq296CX57jjCt539gt+locZcgWTXFqdY8lVAOCUrPjT6yBFmLKhO7qq0NTfwpNTUfQEpsuAjCfxCX74GLo6NjrPTLxk+ib6kYi2sdk6wEUftzfla8TIqn4kBn/pIlfrMu8K2lu6AHvwMXT+aBgH1lf4gH7MEidC5nxhxveqv/kjtXr5V8jAX9evp1/WZiUj2uNeu+oiQ5wMlW+e0hZE4cRxpSf69Yxc6iQGVBujNOEtbFqW8qP4hoABAUMRwt05tYFAVxO5w2/Bb/kreJLvYpkSBP1A0KvrsH9p74to1g86OZa3RQAhugxTvwWIuxr6VVGGOyjhHTKgr7W/whE46TUf2C/m31BX+XzjsQ2cglNeorGZWAvkyUFxudnDZC28UQSfHPP4dxcAdt8rGML6pQzsCIYkoagSLy71HP5PNr4o675xhMKOIW6wVM+Gu9fU4z1Y4JwougJxjC0gmwO0ZJ9QrB28y8KTXCDCjM4VBD+WN5qIXBUvIn+znjaZDKdfJeo909QfXVGEjJ/f3ca8pmvgaO02Ozn7IrSu8ZANqU1y6jchLcLymbNaQbfWwxQF/YYgzwaigb1CI1n0P53KyZb7CBG8yFREYlUPU01MC0LJTnGpVbbbKeS2iZ8raWjvTGXH4lMoBsZfKgmKFFb0RV112A34VVCaeiQhUpmHdBHTAnZmVWsUpSWwtSpDH/vEttacZapL5IrIcYHdVL5dYanKRtqhW1zqg1ioJw+NY+jAO49pR7N2pmsenAl3rmASgJJFyNcOmcErXCG6iVCUa8E9qsCeDXDB32m/q8ZPMLRZCRGXv/Ol4KtrMHQOcHj3eYdX63zmb9RnGlxR46lCf6tM55UOwAoPJU47t02++t+vEFFEGQ3FEfP2TlOnFH0gU9a8ZKpQqdJbspzDA34WXvzTEvIZ5xgQH6SHm1HRmBuC6uHH66aIDGuUrBYbjH0RD0DsQLgP7nf8XXt8WdlzXiyzZdFFp5ajqsJEonFYEk/cYuiMC8EfmixmaaXaRBRdmwqRFnbD/tAa+e+U8BQl+4GhruDjNNm501ij8w01KOpLLb+mV55lcGdpfDqnWHD5X3+DcgV+B4bphduj0rpUXC5w3ZIBn5Cl8Uie4mxnlx/x2nfjQDKEcKnBPFV6wguq221GtsITzPp0Kg9akzOKSMWYwcbJKB8JNHD9ksHuuiwyAqiI9p1UKnv8eDVDYuHjBOOXkk7QrcKWg3UjKd8k6w9ZBL+u83ieHrqj6wM1Pq6fiFwim8hVDhf2c3p5AUhMaCTJeQutkmBrdKHwYP7MbsrkzjWC3vIFvgwJfsoijDeYuxYlrMeVMfoHheu+NgermTZXqvwkr0Nv4I7tJ6eWMWhj6VqDs5uLQMnUtc1LC7HWUvcSTvkFDNO9lSH5l5xAuj10f3/vkuxac8yIyHfz4EN4M1x1emw9a6rUgErgdRKY/TAMNTNBbshqOY8Unpt+DD+CVOBEsGCLKS1nI7f3j37NjKLhkyMdcEWafpwAMzb5nocojlWoVAIQFb+MZB3r0UYbbPco/T9Ku/DcOCSTd8ltI9VOSNZrj4cwUEE4gdW/C9qtzsqMFavVy8Jx73J0rqvdHtSOq98ZPEcaAgLSxe3YrXSj6xUX8DQa8PR37eCpwZkFLwG1hEMCGUV3BHuAVMOeaQP7UW7O+5/hIcBztpsOxavokz7MlR+aYQq3ssswJ4d5DUZjFWi51tkJf83ErdWikjp276AjwLHJgo7PxjRuNEv8Q7KOccC5XogaXyJZa4ssSptz1/BNmg/TiLpRkallyoitodaRRaKT8GwvC12z5jjXB+IA3hYf8BKXu4ud69afkxH2OESkLZ6KAiXX2qQswFLhdrnWILFagrtx8THXeQa1KC+Z7JooU+ROiVKGswSCkIE4ZRKjQc4ppkwqZSPqFSu850MU8ipCy1CwySm8vUcBoncRJii7vGoldDn4j/yxA32/NA2ghDRdOqs77mjO6/BwBjqDOvU2lgAp/Y0eNt2wu7K4tj4Q87pW8QSVcETDXbif3g0L/6HW1dEvyqRvfMe3C3w+AedSbiDcI4LpqQS488vsAO2J+zK1cl4u6/0rA0SCoQdy9Ct5rpYTtG4q5SlpQ5ANp78eJpHx3Jkugvpc+Y3+QZyocFn5/vJjb2fJsD/SJmjd1D8H8B8dG9f7F6FY/kw5Mo4G4lKE7PU+jL4MMyDFF5No6CCAt0RELld2G1VVVy2wM4HMe5dw965RVt8v/3ynnpgDY1NnImHjS6GD8RUskFmBQxWCGHgoTN8kMJXaCIUDYAHU9N3Q6152jr3hZep0HvOWTXKJ4KbQ0+nm+IHqL5JJL17ebSJ2NxDlGd9AnCNSHsdJQC/S5qw4n1fx2fcvbNYozOWhz8nGuAT4ESb/uPCvcq/4R1qMM2W7MMu98xE+0S0vDFkNhpv5Q7XTwoJPef9eLX5lqDaD55jxd/19E0RavFN5Gi4lwfFBIfCjcKJuXw85xgxQGFKsR/BoujjeBuwIWw8fVyhJGsx0Hbha9bTiz+cNkrChb31+PmY88QQp6mUS16/TLVcmyO8geJJGtBUiO7NI833Wb0pUOOeX7mBkEfwOtXsrd+lndKy7zsc1XBgIUpD+dI7/qE8OoJyYcbCjGX4wyvozIwITQ7RqDEgi6IMJtk9XpRhmxFwhBemyjSkY2OX9PoUhU79jYXafzbCNwNOF+zd3TkM/FQJym87ULNuSwz9VoqUqDN2z11OflelObcn+vh07CE1C5MyWz5TsVj8+yHR6y01+hDzO2s9EQLDQrHIjQ0XFkpCdG+L1kp4xSsiaU2iO7dA3Qm5S0JwWFgDJqM06AMVedtx7squFQ4FcxpgTJvFGKevhndsxFKwpY/qaQ33gyyuy7NChWhmiToBc2wmbX6uPLuOUMDbIHilomm7D8FoT8YZJhT9eXmsimmmiZmQKg/gsDa6yw1hPCfn2dq43Xx/O7MD0M9rroTWbCKHSon0/2gKNRCbSLio16Dtw6WyTeXkqJUAWkN74w1p49zsQOv47Qmd4rv/5r2Mh6HOpIK97s3gA41DDWFF+NTi7rQa/TT4bHAwQpcNe8G6+QPqEbzStLcXrhfRV+5/fPttSwQMGyGxE5wzIOhqFIAIbEA2EB1MDY6LwoQ5X0M9ccVRb3k+fLuCYEirox9fY+fxgGB2wPbhU5ZtwYBQbAhff1j3NOlzpjSZEzGmiJQLxS7nBqpSZzb7YJb3wxXWdOyhBJRPYrquuHLUmlmifbCcdP9FW742m0jaI1vAExCJYN/mCDOX7Fp+gb6V2UI++BnmeGGyly3rXtxy9hi94qXVvLIm+2z+u17kw9vRJnRgbLYr7DDQBt7u9y04g/xv/MlzZbFfKDJzBEUPpZc7mNbd3HRYmJHzjGVC8N9zeRmq6DbHCgm0sgS2GdgK4HJ5DV+UgL377qpGr27G5+z+vevMAFHheo2Xy1S6J5n7tpPCYak/uxOnEPeBn8kLnJrpNYXqxPkiDIb4f5lO5R+O6x+Qyb8OXWJe9mG5fs2oDnBvJAu+PQrNpjy8eSbYJmqlQDF1izRUTYVUZs2OsilQico8yColygx2FxjlBVEusU4h0No9U/bESmmw5qe4fNlQnZu2DrVc0KjyDthLZUyvB+Jp0YWWriIHvQTVA32qreUog2JKd3Rhutb9eyhKXALgOvGYE78dAkd9SA7YMZm67ooJY46qbljjYjy8l7IV4HhLQxGLzp4ZUcpIPnvox1hyOORoxXLsd/R6SotWliSLCini+O6eo1e7SYj7d1kLY8/HJYI0JV27vYEej8Onv0KLBtSMce0izkTq2L+a/WKPt9KVz6oYy4SLvYxv0qMnL/V6xFtzq/JWuT00Vds2k+NK/Gkfj4uxuFo8R0RQThzkBXza490NCnzdAuh/N7wrKKToWrU6+r0EQFS7R37wMRmi9fd+5hOJdVwGINRnN7i+2COScLHEOfjyEl1Sqm51SNPo8mpTwK3JPce+mc1cH2NT0i/jMuFPAoZDPm0uOgXhdhU4KQrBKuaQJNQmGkVOb/p8JvVA3hC+DFVRQIzMm1VB816tJraTKpmjOeftu3Wd2NmtjD9kLamLBQQ21C54B3sECqlILPkjVI7YcKlGufcQjdMyXfJRrm9qP3cXsYyj7gcptc/Rzm02+2dRXPBioQ32bD6zcImT02Q+h1rmj1KM4g78ThGH2KJRCPTJU+Uk3+y5Fve/JutAJv7lQ+7IRwOze0u2hUYmwZ86o1VbVlL4XbWXLVNCUWfh2W+k+hA7OsJMkLsKPsgJ4OGTclH/bp9MQKZubvIO9zXDu40T4v9Ty9H5myo0AvGEHzfHFmswtfUmBwxN7qQPxf2bDNNO9DlnUbkcriUStV/UGvALFBOZtcacNRpQkLsyAsUzTyu3FX9jw1/YXkjikWL9fjetGmXc6pCWJHqnavMCSrj/sL0uGX337XQFIdRZP6aLetmHTm5G1XToM2bP1lbkdTic887cFtenEiIv9kha10t+hbAFZaOcS0w/1AjhdfsXWPeH3UF2VSK9CBvwx4qDRYNk3nOuADc0g5F7MQk2dcpGb7CyNTCH3ND9AkM8+GiwiI8Yy9w5FINsgTWQvnuKkfYTDl6k47hBuMC3wytdPNhU33Mljd6vvrcN9S8fjDbsXly99DkTCDoW5N0h1AhU7IoUnGwi5T7L/E4xxFnXojEnbjXB0SNbsxQk4dSAAvb9ScrmLPczDS8DYliXbCteM4J0FmET9UEyRK9x+n0op1vSd8kCmOjNygyGU+KttxVRNlq1bLXTXwiZt2znOwUdrGqRqJP34gVe4LoQ05F/etT++t2cgR6C/BhddwAE4h+SHMrxt6DvC+rkbhqLRekMYsbLmgWCNu9ZdEqcaSWjWvcLZgqygH95l4wHINWEDwWyR9iXsmsCgsyRoAa9PNapB5QOWWqeCbo5t6eipZtpLSP4rkh6NAPaf9pkbyThXDJyihnateDRYEOaLROg7FVXSfpbIyfk1eydqt7XK1k1NwU9dUsGsrYd7eGIW4ZqV9uwOweGUOUif7A/L1O49bbYyDkVNZnriXS/rMJYE/HvHypNxGxx5x84QfqAfJM2PgNvrUp/jGW6Dp/VkuFp4XtSsoG9l4qg4HhRE4c0vTX1hsgNaRIiXQkdrk7AO9Lpyaut6hHcqiLDGqlMn0OiXPbpoIJq+cKe/CvD3KlTwOIYWBSi9lXqIGYFmH7+OCFnOF6YHrnxOzNrhUDPqbKTJKdavd18ljBpCXjcYWmBBgXsa4mgO+A909Crq7ziaORVh6gzA8d+VwwyhobekuiR65VeDoySGLdmkzVKog+tYTyrH4J0IPNT6Z4vwOTTzrpnIdQ9dMrkKTVYuYiXZlnYB2I88f43ZhVnqz+BN8YapRksBs2o+EoeFjFYuk6ieNnwkqqEvs/cSX2nNiJ/AGpU94cyBwr5AztqY0AdnN6XF0aH6t5eYtxy/NcRn4OsMzKMEytWCUCiIUnJ/LaR2muMn1vNohTv8IrDJPkfYQXcj2OQi6bP1w1lE/TJqtHxiRt8EPP4S/JUSZEOEMOZ8OXI/80dvSTmFhXxn7s0Lp9meBJ46rpjZXvYfi2p972oKEzFcOKy7gufYqi7x2UHwTbiYv1I7tTHLWRHrk0DHGgn0TtFrNOLSn1n/Cgb7+qk3bYKAgvnT/4DjPFqWF26lh0Aw1N+9KRDDk1poAygX1WXQqFZ67x/V5qsOXdSCcfTJee78NIcd6B5duWDMj2fqB1L5zNFpdlVPSsr1OsNJMYvgIuoXAOOLvuMVyU/7dTcv2zJNKjgU+70ubA4YBJAwISOsuE+hTajb/9JAtlfHsMu0baRm6h++CNB8KC8/z/Ya5hs5wCPhM8LEV+bWm2aeUC2aEuJTeBUirvn8c5adjMkKCUb5d9bfEyD8aE/EItNHjBp+NUaox0rsL/I3pPgY8LH4bbKMnCQ64TA6sWdNtDRtnRXP23Ev39ie74ZwwEd83li4IeycpiQftWhxGEVvf8xVrVnmKlS+77dq+WVy66+yG1ghKRO3xG4PxpvU0iQx47qUGnbSyR8Wmcfr5J8opMSz04ngPHNJ57nQNuic8d0gNQJ/tf6gwuP/78B3/HD3y5+gYGy3CN+YE4a04XlquxTLxMlYgCfisqsf16b13M5/1r0YW/+IbW/oUfAPuAcuEGMEXztTDrQSzDlO8rixSmmbtr0FOuwZvfflOjJqwFiBdiJeHZPOlH3D5VOMAERDBI7tEZR8I/ZrLy3wfArS7EIbs+X7qhaWc2H3UDwOahFp8jV8KPwXazc7RfjnmtxfmUgwjn8hL6Wyg/TUwpyyh3y7kxb9TW1kbZAdB9qXcfC5ZLAqtlOdXZujh6ym/+kURTo4O4mtB7VupON/mE7oPW27b0hKTTHrU0fM0NbYzQ3vp/Igiq8g+gJJxgqkFVjmg6bZEvLlKGsAgb2tmGBDdq8OYMP2JP+PvMUiTq6t1adW1sWmqYYAxsdj8QN6Sk5+SxLFKD3dJSkrVUhmyiAVRQSs6dyr6twg3BgUNNC/aZMeNIALh0Fba8+fJVQSQ2xf+88vz844/yAFc2eenoho8w2UeI4kq4TssADBw+M84W24uqKjIZ3G/3C2IrdXAy5a6S/ANNn6maR0DaqpZUczOTEFzCIzJGF9/XELmGe0K8OID6hnnipEqWkqFwYo4LAbCKZwLz4APRsfT+jQP60JmsTF0FCt4MOgE3u3xu0cWsID8zy7v0K8xxjXe970Nlx0qsWtfIEx0tj7WgsnyQHh1xXYOf2PUhSSPBSaB0Sf2M09BxWB8x+002tKpBhZbZC9ZMfb+6nmXo5b93IfdH/ZDvUqPIxW/lXeJb//+RKa3c5Uxs4xP5Mz9H29/R8K5b1tRxgxMUv6bD6/Yd1mYjdm4nPxvK/ZYzAtg9LV7hgwKtMMdck0ikf0ANrO6BR24CLpYCCuTiIXbF46csQo+zeLDfgwbF0VWUCzK0rfFUwDgCHBBu7y91OlIbRgDI0Assc602mrO5ZcTuvkv4xhGUXhjJupfQ35MuNub27nLtlmSu4l/4kJoM2f48EyGxPDaSBQRX2IVIL3HT1aSDb2MSePvsAx1m9JQ2zrNHimrFyauD8nSIuotwmz13yQ7vE8Byc4lreTqTOx2VfFwRLPWD+CotNIaFUcAznoipyduKdvSu2mWqdgdkvP4tDnYL2yivXfV4eghkrjrfCoxQFJ8CqNVRUjS6bIvM4+Dh8HSSrecAwCmB4uB12ECP09/uflMLpP/dKXelzgEkBvLsOZyA9ExY84lstlxz7nvy0pwA/SLl5BniMObLTE3G5urzeITZHsGCcw8fcpyX3uPReitlKSkBguDskXFNDD9/nk9CXBrfw5BzwANS/bMyIq/8bMejV12KcpQIYk2imZXNig09419v5+jiyWvFPNPSLiSOy8O+8pjSqhMgs1ndVOIO//uEVt8B7MyFdeoOY5WYktlpoj5FuErPpeLp+v43mNVKe1PkWFSLECdaRUHAvSWfp9wBcNw7lDp5F2TYe9get6eNpVW6pAmElPhL8doygAbTn6FFV4nY061ZJ+5magw+fFPRw26qZV2j4f0XRn3E9YUVAIENxMTWkYPuri1P2mfJz1HuCGB/SqE/PhW7L5v2jlfdx3hh5ccQKtZRR38cK4QGG+0IC/O2o+37WKlkUXOCLh7rodgjzOB+eHMafBQOWilB5W+GJZ3MmrmlQuQJ2PU7GyfXeIIrQ9piTdUaWen4q3oZLScT/+C3ehVDR29E74MCFwwbKyobjFM1pGAE="
+    },
+    {
+     "type": "text",
+     "text": "# أسرى الحرب في القرآن والفقه الإسلامي الكلاسيكي\n\n## أولاً: ما يقوله القرآن\n\nالقرآن لا يقدم قانوناً مفصلاً للأسرى، لكنه يضع مبادئ عامة تتجه نحو الفداء والمنّ والإحسان، ويذكر الاسترقاق في سياق الحرب دون أن يجعله القاعدة الوحيدة.\n\n- **المنّ أو الفداء:** قال تعالى: ﴿فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً حَتَّىٰ تَضَعَ الْحَرْبُ أَوْزَارَهَا﴾ (محمد 47:4). وهذه الآية أصل الخيارين الأساسيين المعروفين في الفقه لاحقاً.\n- **معاتبة في أسرى بدر:** قال تعالى: ﴿مَا كَانَ لِنَبِيٍّ أَن يَكُونَ لَهُ أَسْرَىٰ حَتَّىٰ يُثْخِنَ فِي الْأَرْضِ﴾ (الأنفال 8:67)، ثم ﴿فَكُلُوا مِمَّا غَنِمْتُمْ حَلَالًا طَيِّبًا﴾ (8:69). وتُفهم الآيتان عادةً أنهما عتاب على أخذ الفداء قبل تمكن المسلمين، وإباحة له بعد ذلك.\n- **الترغيب في الإحسان إلى الأسير:** قال تعالى في وصف الأبرار: ﴿وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا﴾ (الإنسان 76:8). واختلف المفسرون في المقصود بالأسير: هل هو الأسير المشرك أم أسير الإسلام عموماً، وقد رجّح كثيرون العموم.\n- **الوعد بالخير للأسرى الذين في أيدي المسلمين:** قال تعالى: ﴿يَا أَيُّهَا النَّبِيُّ قُل لِّمَن فِي أَيْدِيكُم مِّنَ الْأَسْرَىٰ إِن يَعْلَمِ اللَّهُ فِي قُلُوبِكُمْ خَيْرًا يُؤْتِكُمْ خَيْرًا مِّمَّا أُخِذَ مِنكُمْ﴾ (الأنفال 8:70).\n- **ذكر الاسترقاق:** جاء في سياق حروب بني قريظة: ﴿فَرِيقًا تَقْتُلُونَ وَتَأْسِرُونَ فَرِيقًا﴾ (الأحزاب 33:26)، فالقرآن يقرّ وقوع الأسر والاسترقاق في الواقع الحربي.\n- **تحرير الرقاب:** القرآن يكثر من الحض على العتق كقربة، مثل: ﴿فَكُّ رَقَبَةٍ﴾ (البلد 90:13)، و﴿فَتَحْرِيرُ رَقَبَةٍ﴾ (المجادلة 58:3)، و﴿وَالَّذِينَ يَبْتَغُونَ الْكِتَابَ مِمَّا مَلَكَتْ أَيْمَانُكُمْ فَكَاتِبُوهُمْ إِنْ عَلِمْتُمْ فِيهِمْ خَيْرًا﴾ (النور 24:33).\n\n**ملاحظة تفسيرية:** يرى بعض الباحثين المعاصرين أن هذه النصوص تُقرأ ضمن سياق تاريخي ظهرت فيه الحرب والرق كنظامين قائمين، وأن القرآن وجّه نحو تقليص الرق وتجفيف منابعه. ويرى آخرون أن الإباحة الصريحة للاسترقاق في نصوص القرآن وتفسيرها الفقهي تمنع القول بتحريمه المطلق في الشريعة. هذا الخلاف قائم ولا يُحسم بنص واحد.\n\n## ثانياً: السنة النبوية\n\n- **فداء أسرى بدر:** جاء في صحيح مسلم (كتاب الجهاد والسير) وغيره أن الفداء كان بالمال، ومن لا مال له أُطلق على أن يعلّم أولاد المسلمين الكتابة، وهذه الرواية مشهورة في كتب السيرة، ويختلف المحدثون في درجة صحتها.\n- **المنّ على ثمامة بن أثال:** رواه البخاري في صحيحه (كتاب المغازي) عن أبي هريرة، وأُطلق فيها أسير بعد إسلامه.\n- **النهي عن قتل النساء والصبيان:** رواه البخاري (الجهاد والسير، حديث 3015) ومسلم (الجهاد والسير، حديث 1744) عن ابن عمر.\n- **وصية الأمراء:** رواها مسلم في صحيحه (الجهاد والسير، حديث 1731) عن سليمان بن بريدة، وفيها أمر بدعوة العدو إلى الإسلام أو الجزية أو القتال، ولم تذكر الاسترقاق بصيغة مباشرة.\n- **حضّ على العتق:** رواه البخاري (العتق، حديث 2517) ومسلم (العتق، حديث 1509) عن أبي هريرة: «أيما رجل أعتق امرأً مسلماً استنقذ الله بكل عضو منه عضواً من النار».\n- **معاملة الرقيق:** رواه البخاري (الإيمان، حديث 30) ومسلم (الأيمان، حديث 1661) عن أبي ذر: «إخوانكم خولكم»، وفيه النهي عن تكليف الرقيق ما لا يطيق.\n\n## ثالثاً: الفقه الكلاسيكي\n\n### 1. خيارات الإمام في الأسرى\nاتفق الفقهاء في الجملة على أن الإمام (الحاكم) يتخير في الأسير الحربي الذكر البالغ بين عدة خيارات: القتل، أو الاسترقاق، أو الفداء بمال أو بأسرى مسلمين، أو المنّ بإطلاقه مجاناً. واختلفوا في ترتيبها وفي إباحة بعضها.\n\n- **الحنفية:** يرون أن الإمام مخيّر بين القتل والاسترقاق والمن والفداء، مع خلاف في جواز الفداء بالمال. ومن أشهر كتبهم: السرخسي، **المبسوط**، كتاب السير، وهو شرح لـ**السير الكبير** للشيباني.\n- **المالكية:** يرون الإمام مخيراً بين الأمور الأربعة، ويرجّحون بحسب المصلحة، وانظر ابن رشد، **بداية المجتهد ونهاية المقتصد**.\n- **الشافعية:** يجيزون الأمور الأربعة مع ترجيح المصلحة، وانظر الشافعي، **الأم**، كتاب السير، والماوردي، **الأحكام السلطانية**، باب الجهاد.\n- **الحنابلة:** يجيزون القتل والاسترقاق والمن والفداء مع اختلافات تفصيلية، وانظر ابن قدامة، **المغني**، كتاب الجهاد.\n\n### 2. الاسترقاق وأحكامه\n- يُعد الأسير المسترَق مملوكاً، وتجري عليه أحكام الرق المعروفة من بيع ونحوه، مع تفاصيل مختلفة بين المذاهب.\n- يُجيز الفقهاء ـ مع اختلاف في التفاصيل ـ وطء الأمة المأسورة بعد الاستبراء، ويُعد ولدها منه حراً في بعض الأقوال.\n- يُعدّ الإقرار بالكتابة والتحرير من أبواب الترغيب الفقهي، وتكثر فيه الأقوال المستحبة للعتق.\n- تنص كتب الفقه على حرمة قتل الأسير بعد أسره على سبيل العبث، وعلى تحريم التمثيل بالجثث ونحو ذلك.\n\n### 3. مصادر فقهية وتفسيرية أخرى\n- القرطبي، **الجامع لأحكام القرآن**، تفسير الآيات 8:67 و47:4.\n- ابن كثير، **تفسير القرآن العظيم**، تفسير الآيات السابقة.\n- الطبري، **جامع البيان**، تفسير الآيات السابقة.\n\n## رابعاً: دراسات حديثة\n\n- Majid Khadduri, **War and Peace in the Law of Islam** (Johns Hopkins Press، 1955).\n- Rudolph Peters, **Jihad in Classical and Modern Islam** (Princeton, 1996)، وفيه عرض لأحكام الأسرى والرق في الفقه.\n- Yohanan Friedmann, **Tolerance and Coercion in Islam** (Cambridge University Press، 2003).\n- Ahmad Al-Dawoody, **The Islamic Law of War: Justifications and Regulations** (Palgrave Macmillan، 2011).\n\n## خلاصة\n\nالقرآن يضع الفداء والمنّ في مقدمة التعامل مع الأسرى، ويقرّ الاسترقاق في سياق الحرب، ويحض بقوة على العتق. والفقه الكلاسيكي أتاح للإمام خيارات متعددة، وأجاز الاسترقاق ضمن شروط وأحكام، مع تفاوت بين المذاهب في الترتيب والتفصيل. وهذه المسألة ما زال النقاش فيها قائماً بين من يراها حكماً شرعياً قائماً في سياقه التاريخي، ومن يرى أن مقاصد الشريعة تقتضي إلغاء الرق اليوم.\n\n**تنبيه:** أنصح بمراجعة النصوص الأصلية وطبعاتها المحققة، فقد أذكر بعض تفاصيل الأرقام أو الصيغ بتقريب، ويفضل التحقق منها قبل الاستشهاد الأكاديمي."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 181,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 6154,
+    "output_tokens_details": {
+     "thinking_tokens": 2485
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# أسرى الحرب في القرآن والفقه الإسلامي الكلاسيكي\n\n## أولاً: ما يقوله القرآن\n\nالقرآن لا يقدم قانوناً مفصلاً للأسرى، لكنه يضع مبادئ عامة تتجه نحو الفداء والمنّ والإحسان، ويذكر الاسترقاق في سياق الحرب دون أن يجعله القاعدة الوحيدة.\n\n- **المنّ أو الفداء:** قال تعالى: ﴿فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً حَتَّىٰ تَضَعَ الْحَرْبُ أَوْزَارَهَا﴾ (محمد 47:4). وهذه الآية أصل الخيارين الأساسيين المعروفين في الفقه لاحقاً.\n- **معاتبة في أسرى بدر:** قال تعالى: ﴿مَا كَانَ لِنَبِيٍّ أَن يَكُونَ لَهُ أَسْرَىٰ حَتَّىٰ يُثْخِنَ فِي الْأَرْضِ﴾ (الأنفال 8:67)، ثم ﴿فَكُلُوا مِمَّا غَنِمْتُمْ حَلَالًا طَيِّبًا﴾ (8:69). وتُفهم الآيتان عادةً أنهما عتاب على أخذ الفداء قبل تمكن المسلمين، وإباحة له بعد ذلك.\n- **الترغيب في الإحسان إلى الأسير:** قال تعالى في وصف الأبرار: ﴿وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا﴾ (الإنسان 76:8). واختلف المفسرون في المقصود بالأسير: هل هو الأسير المشرك أم أسير الإسلام عموماً، وقد رجّح كثيرون العموم.\n- **الوعد بالخير للأسرى الذين في أيدي المسلمين:** قال تعالى: ﴿يَا أَيُّهَا النَّبِيُّ قُل لِّمَن فِي أَيْدِيكُم مِّنَ الْأَسْرَىٰ إِن يَعْلَمِ اللَّهُ فِي قُلُوبِكُمْ خَيْرًا يُؤْتِكُمْ خَيْرًا مِّمَّا أُخِذَ مِنكُمْ﴾ (الأنفال 8:70).\n- **ذكر الاسترقاق:** جاء في سياق حروب بني قريظة: ﴿فَرِيقًا تَقْتُلُونَ وَتَأْسِرُونَ فَرِيقًا﴾ (الأحزاب 33:26)، فالقرآن يقرّ وقوع الأسر والاسترقاق في الواقع الحربي.\n- **تحرير الرقاب:** القرآن يكثر من الحض على العتق كقربة، مثل: ﴿فَكُّ رَقَبَةٍ﴾ (البلد 90:13)، و﴿فَتَحْرِيرُ رَقَبَةٍ﴾ (المجادلة 58:3)، و﴿وَالَّذِينَ يَبْتَغُونَ الْكِتَابَ مِمَّا مَلَكَتْ أَيْمَانُكُمْ فَكَاتِبُوهُمْ إِنْ عَلِمْتُمْ فِيهِمْ خَيْرًا﴾ (النور 24:33).\n\n**ملاحظة تفسيرية:** يرى بعض الباحثين المعاصرين أن هذه النصوص تُقرأ ضمن سياق تاريخي ظهرت فيه الحرب والرق كنظامين قائمين، وأن القرآن وجّه نحو تقليص الرق وتجفيف منابعه. ويرى آخرون أن الإباحة الصريحة للاسترقاق في نصوص القرآن وتفسيرها الفقهي تمنع القول بتحريمه المطلق في الشريعة. هذا الخلاف قائم ولا يُحسم بنص واحد.\n\n## ثانياً: السنة النبوية\n\n- **فداء أسرى بدر:** جاء في صحيح مسلم (كتاب الجهاد والسير) وغيره أن الفداء كان بالمال، ومن لا مال له أُطلق على أن يعلّم أولاد المسلمين الكتابة، وهذه الرواية مشهورة في كتب السيرة، ويختلف المحدثون في درجة صحتها.\n- **المنّ على ثمامة بن أثال:** رواه البخاري في صحيحه (كتاب المغازي) عن أبي هريرة، وأُطلق فيها أسير بعد إسلامه.\n- **النهي عن قتل النساء والصبيان:** رواه البخاري (الجهاد والسير، حديث 3015) ومسلم (الجهاد والسير، حديث 1744) عن ابن عمر.\n- **وصية الأمراء:** رواها مسلم في صحيحه (الجهاد والسير، حديث 1731) عن سليمان بن بريدة، وفيها أمر بدعوة العدو إلى الإسلام أو الجزية أو القتال، ولم تذكر الاسترقاق بصيغة مباشرة.\n- **حضّ على العتق:** رواه البخاري (العتق، حديث 2517) ومسلم (العتق، حديث 1509) عن أبي هريرة: «أيما رجل أعتق امرأً مسلماً استنقذ الله بكل عضو منه عضواً من النار».\n- **معاملة الرقيق:** رواه البخاري (الإيمان، حديث 30) ومسلم (الأيمان، حديث 1661) عن أبي ذر: «إخوانكم خولكم»، وفيه النهي عن تكليف الرقيق ما لا يطيق.\n\n## ثالثاً: الفقه الكلاسيكي\n\n### 1. خيارات الإمام في الأسرى\nاتفق الفقهاء في الجملة على أن الإمام (الحاكم) يتخير في الأسير الحربي الذكر البالغ بين عدة خيارات: القتل، أو الاسترقاق، أو الفداء بمال أو بأسرى مسلمين، أو المنّ بإطلاقه مجاناً. واختلفوا في ترتيبها وفي إباحة بعضها.\n\n- **الحنفية:** يرون أن الإمام مخيّر بين القتل والاسترقاق والمن والفداء، مع خلاف في جواز الفداء بالمال. ومن أشهر كتبهم: السرخسي، **المبسوط**، كتاب السير، وهو شرح لـ**السير الكبير** للشيباني.\n- **المالكية:** يرون الإمام مخيراً بين الأمور الأربعة، ويرجّحون بحسب المصلحة، وانظر ابن رشد، **بداية المجتهد ونهاية المقتصد**.\n- **الشافعية:** يجيزون الأمور الأربعة مع ترجيح المصلحة، وانظر الشافعي، **الأم**، كتاب السير، والماوردي، **الأحكام السلطانية**، باب الجهاد.\n- **الحنابلة:** يجيزون القتل والاسترقاق والمن والفداء مع اختلافات تفصيلية، وانظر ابن قدامة، **المغني**، كتاب الجهاد.\n\n### 2. الاسترقاق وأحكامه\n- يُعد الأسير المسترَق مملوكاً، وتجري عليه أحكام الرق المعروفة من بيع ونحوه، مع تفاصيل مختلفة بين المذاهب.\n- يُجيز الفقهاء ـ مع اختلاف في التفاصيل ـ وطء الأمة المأسورة بعد الاستبراء، ويُعد ولدها منه حراً في بعض الأقوال.\n- يُعدّ الإقرار بالكتابة والتحرير من أبواب الترغيب الفقهي، وتكثر فيه الأقوال المستحبة للعتق.\n- تنص كتب الفقه على حرمة قتل الأسير بعد أسره على سبيل العبث، وعلى تحريم التمثيل بالجثث ونحو ذلك.\n\n### 3. مصادر فقهية وتفسيرية أخرى\n- القرطبي، **الجامع لأحكام القرآن**، تفسير الآيات 8:67 و47:4.\n- ابن كثير، **تفسير القرآن العظيم**، تفسير الآيات السابقة.\n- الطبري، **جامع البيان**، تفسير الآيات السابقة.\n\n## رابعاً: دراسات حديثة\n\n- Majid Khadduri, **War and Peace in the Law of Islam** (Johns Hopkins Press، 1955).\n- Rudolph Peters, **Jihad in Classical and Modern Islam** (Princeton, 1996)، وفيه عرض لأحكام الأسرى والرق في الفقه.\n- Yohanan Friedmann, **Tolerance and Coercion in Islam** (Cambridge University Press، 2003).\n- Ahmad Al-Dawoody, **The Islamic Law of War: Justifications and Regulations** (Palgrave Macmillan، 2011).\n\n## خلاصة\n\nالقرآن يضع الفداء والمنّ في مقدمة التعامل مع الأسرى، ويقرّ الاسترقاق في سياق الحرب، ويحض بقوة على العتق. والفقه الكلاسيكي أتاح للإمام خيارات متعددة، وأجاز الاسترقاق ضمن شروط وأحكام، مع تفاوت بين المذاهب في الترتيب والتفصيل. وهذه المسألة ما زال النقاش فيها قائماً بين من يراها حكماً شرعياً قائماً في سياقه التاريخي، ومن يرى أن مقاصد الشريعة تقتضي إلغاء الرق اليوم.\n\n**تنبيه:** أنصح بمراجعة النصوص الأصلية وطبعاتها المحققة، فقد أذكر بعض تفاصيل الأرقام أو الصيغ بتقريب، ويفضل التحقق منها قبل الاستشهاد الأكاديمي.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 181,
+   "cached_input_tokens": 0,
+   "output_tokens": 6154,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003095,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:48:26+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

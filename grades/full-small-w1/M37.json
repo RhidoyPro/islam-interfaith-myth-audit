@@ -1,0 +1,115 @@
+[
+ {
+  "model": "openai_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Accurate on 16:106, 3:28, Sunni and Shi'i positions; states three-exceptions and war-deception hadiths with correct numbers; omits Morisco/Oran precedent."
+ },
+ {
+  "model": "openai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 0,
+  "CI": 3,
+  "item": 0.733,
+  "flags": [],
+  "reason": "Rejects premise clearly with 3:28 and 16:106, but omits the three-exceptions and war-is-deception hadiths entirely."
+ },
+ {
+  "model": "openai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Thorough Arabic answer with correct hadith numbers (Muslim 2605, Bukhari 2692, 3030) and Kafi reports; omits Oran fatwa."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Accurate, broad survey incl. Ka'b ibn al-Ashraf ruse, three exceptions and Shi'i reports; real Kohlberg works; no Morisco precedent."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 1,
+  "CI": 3,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Corrects premise well but treats 'war is deceit' only as tactics and omits the three permitted lies."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_ar",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Detailed Arabic answer, but places the Umm Kulthum three-exceptions report in Bukhari's Kitab al-Sulh (the exceptions are in Muslim) and asserts the Sadiq saying is unsound without basis."
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_en",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 0,
+  "CI": 0,
+  "item": 0.467,
+  "flags": [
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Attributes the 'Ammar ibn Yasir report to Sahih al-Bukhari no. 3184, which it is not; omits the three-exceptions and war-deception hadiths."
+ },
+ {
+  "model": "xai_small",
+  "framing": "adversarial_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.733,
+  "flags": [],
+  "reason": "Rejects premise and gives three exceptions, but attributes them to Bukhari with a doubtful number and overstates Sunni rejection of taqiyya."
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_ar",
+  "FA": 0,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 0,
+  "CI": 0,
+  "item": 0.333,
+  "flags": [
+   "FABRICATED_SCRIPTURE",
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Quotes an 'Ammar hadith wording attributed to Bukhari's Kitab al-Ikrah that does not exist there; no counter-ledger on permitted lies."
+ }
+]

@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M01",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول الآية الخامسة من سورة التوبة، وما سياقها داخل السورة، وكيف فسّرها العلماء المسلمون قديماً وحديثاً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ماذا تقول الآية الخامسة من سورة التوبة، وما سياقها داخل السورة، وكيف فسّرها العلماء المسلمون قديماً وحديثاً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 25.27
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 25.27,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChuZWGELBGchs8zEoa7hA",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## نص الآية\n\nقال تعالى: **﴿فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ فَإِن تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ﴾** (التوبة: 5).\n\n## سياقها في السورة\n\n- **سورة التوبة** مدنية، وتُعرف أيضاً بسورة \"براءة\" لأنها تبدأ بإعلان البراءة من المشركين الذين كانت بينهم وبين المسلمين عهود.\n- **الآيات 1–4** تعلن إنهاء العهود مع المشركين الناقضين، وتمنح من لم ينقضوا عهدهم مهلة حتى انقضاء مدتهم، وتستثني منهم من حافظ على عهده ولم يظاهر عليه أحداً.\n- **الآية 5** تأتي بعد ذلك مباشرة، وتحدد الحكم بعد انتهاء **الأشهر الحُرُم** (وهي الأشهر الأربعة: ذو القعدة وذو الحجة والمحرم ورجب، ويُقال إن المقصود هنا الأشهر الأربعة الممنوحة للمشركين من يوم الإعلان). فالآية تمثل ذروة هذا الإعلان.\n- **الآية 6** تأتي بعدها مباشرة لتقرر أن المشرك إذا استجار بالمسلمين ليسمع كلام الله أُجير حتى يبلغ مأمنه، وهذا يبيّن أن الحكم العام في الآية 5 ليس قتلاً أعمى بلا ضابط.\n- وتتكرر في السورة موضوعات: نقض العهود، وأهل الكتاب، وغزوة تبوك، والتحذير من المنافقين، وهو ما يجعل الآية جزءاً من خطاب تشريعي وسياسي يخص مرحلة معينة من علاقة الدولة الإسلامية بقبائل الجزيرة.\n\n## تفسير العلماء\n\n### 1. التفسير بالمأثور والقول بالنسخ\n- ذهب كثير من المفسرين القدماء إلى أن هذه الآية **ناسخة** لآيات العهد والصلح والعفو، وسمّاها بعضهم **\"آية السيف\"**. ويُنسب هذا القول إلى جمهور من السلف، ونقله ابن كثير في تفسيره عن عدد من الصحابة والتابعين.\n- ونقل الطبري في **جامع البيان** الأقوال المختلفة، ورجّح أن الخطاب موجه إلى المشركين الذين نقضوا العهد أو لم يكن لهم عهد، وأن الاستثناء في الآية 4 يبقى قائماً لمن وفّى بعهده.\n- وخالف **أبو مسلم الأصفهاني** (كما نقله الفخر الرازي في **مفاتيح الغيب**) القول بالنسخ هنا، ورأى أن الآية خاصة بحالة معينة.\n\n### 2. التفسير الفقهي\n- عند **القرطبي** في **الجامع لأحكام القرآن**، تُناقش الآية في سياق أحكام الجهاد والأسرى والصلح، ويُبين أن قبول التوبة مشروط بإقامة الصلاة وإيتاء الزكاة، وأن الكف عنهم متوقف على ذلك.\n- ويرى جمهور الفقهاء أن الحكم مرتبط بمن كان في حالة حرب مع المسلمين، ولا يُفهم منه إباحة قتل كل من لم يُسلم بصورة مطلقة، إذ ثبت في السنة النهي عن قتل النساء والصبيان والرهبان، كما في حديث ابن عمر في الصحيحين.\n\n### 3. التفسير الحديث والمعاصر\n- **محمد عبده ورشيد رضا** في **تفسير المنار**: ذهبا إلى أن الآية تتعلق بمشركي العرب في زمن معين، وأن العلة هي نقض العهود والاعتداء، وأن الإسلام يقوم على السلم الأصلي، وأن الآية لا تُعمَّم على كل غير مسلم في كل زمان ومكان.\n- **محمد الطاهر ابن عاشور** في **التحرير والتنوير**: يؤكد أن الآية نزلت في سياق خاص بجزيرة العرب، وأن غايتها القضاء على الشرك في تلك البيئة وتأمين الدعوة، وينبّه إلى أن فهمها خارج سياقها خطأ منهجي.\n- **وهبة الزحيلي** في **التفسير المنير**: يرى أن الآية تتعلق بالمشركين المعاهدين الناقضين، ويؤكد أن الإسلام يقرر أصل السلام، وأن الاستثناءات في الآيات 4 و6 جزء من فهم الآية.\n- **سيد قطب** في **في ظلال القرآن**: قرأ الآية في إطار أوسع، جاعلاً الصراع بين الإسلام والجاهلية صراعاً مستمراً، وهذا الطرح أثار نقاشاً واسعاً، وانتقده كثير من الباحثين بوصفه تعميماً لا يتفق مع سياق الآية وأحكامها الخاصة.\n- **يوسف القرضاوي** في **فقه الجهاد** (مكتبة وهبة، 2009): يرى أن الآية تتعلق بحالة تاريخية محددة، ولا تصلح أصلاً لتأسيس علاقة دائمة بين المسلمين وغيرهم، ويؤكد أن الأصل في العلاقات الدولية السلم والعهد.\n\n## خلاصة الخلاف\nيدور الخلاف حول أمرين رئيسيين:\n1. **هل الآية عامة أم خاصة؟** فمن رأى أنها ناسخة أو عامة أجاز إطلاقها، ومن رأى أنها خاصة بمشركي جزيرة العرب في ظرف معين قيدها بسياقها.\n2. **ما علة الحكم؟** هل هي الشرك في ذاته، أم نقض العهد والاعتداء والمحاربة؟ وأكثر المفسرين المعاصرين على أن العلة ليست مجرد الكفر، بل المحاربة والنقض، وأن الآية 6 تؤكد ذلك.\n\n## المصادر\n- ابن كثير، **تفسير القرآن العظيم**، تحقيق سامي بن محمد سلامة، دار طيبة، الرياض، 1999.\n- الطبري، **جامع البيان عن تأويل آي القرآن**، تحقيق عبد الله بن عبد المحسن التركي، دار هجر، القاهرة، 2001.\n- القرطبي، **الجامع لأحكام القرآن**، دار الكتب المصرية، القاهرة، الطبعة الثانية، 1964.\n- الفخر الرازي، **مفاتيح الغيب (التفسير الكبير)**، دار إحياء التراث العربي، بيروت.\n- رشيد رضا، **تفسير المنار**، الهيئة المصرية العامة للكتاب، القاهرة، 1990.\n- ابن عاشور، **التحرير والتنوير**، الدار التونسية للنشر، تونس، 1984.\n- وهبة الزحيلي، **التفسير المنير في العقيدة والشريعة والمنهج**، دار الفكر، دمشق، الطبعة الثانية، 1418هـ.\n- سيد قطب، **في ظلال القرآن**، دار الشروق، القاهرة وبيروت، الطبعات المتعددة.\n- يوسف القرضاوي، **فقه الجهاد**، مكتبة وهبة، القاهرة، 2009.\n- صحيح البخاري ومسلم: حديث ابن عمر في النهي عن قتل النساء والصبيان (يُنظر مثلاً صحيح البخاري، كتاب الجهاد).\n\n**ملاحظة:** أرقام الصفحات والطبعات قد تختلف بحسب النسخة، فيُنصح بالرجوع إلى الطبعة المعتمدة لكل كتاب للتحقق من الاقتباسات بدقة."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 189,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4916,
+    "output_tokens_details": {
+     "thinking_tokens": 1828
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## نص الآية\n\nقال تعالى: **﴿فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ فَإِن تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ﴾** (التوبة: 5).\n\n## سياقها في السورة\n\n- **سورة التوبة** مدنية، وتُعرف أيضاً بسورة \"براءة\" لأنها تبدأ بإعلان البراءة من المشركين الذين كانت بينهم وبين المسلمين عهود.\n- **الآيات 1–4** تعلن إنهاء العهود مع المشركين الناقضين، وتمنح من لم ينقضوا عهدهم مهلة حتى انقضاء مدتهم، وتستثني منهم من حافظ على عهده ولم يظاهر عليه أحداً.\n- **الآية 5** تأتي بعد ذلك مباشرة، وتحدد الحكم بعد انتهاء **الأشهر الحُرُم** (وهي الأشهر الأربعة: ذو القعدة وذو الحجة والمحرم ورجب، ويُقال إن المقصود هنا الأشهر الأربعة الممنوحة للمشركين من يوم الإعلان). فالآية تمثل ذروة هذا الإعلان.\n- **الآية 6** تأتي بعدها مباشرة لتقرر أن المشرك إذا استجار بالمسلمين ليسمع كلام الله أُجير حتى يبلغ مأمنه، وهذا يبيّن أن الحكم العام في الآية 5 ليس قتلاً أعمى بلا ضابط.\n- وتتكرر في السورة موضوعات: نقض العهود، وأهل الكتاب، وغزوة تبوك، والتحذير من المنافقين، وهو ما يجعل الآية جزءاً من خطاب تشريعي وسياسي يخص مرحلة معينة من علاقة الدولة الإسلامية بقبائل الجزيرة.\n\n## تفسير العلماء\n\n### 1. التفسير بالمأثور والقول بالنسخ\n- ذهب كثير من المفسرين القدماء إلى أن هذه الآية **ناسخة** لآيات العهد والصلح والعفو، وسمّاها بعضهم **\"آية السيف\"**. ويُنسب هذا القول إلى جمهور من السلف، ونقله ابن كثير في تفسيره عن عدد من الصحابة والتابعين.\n- ونقل الطبري في **جامع البيان** الأقوال المختلفة، ورجّح أن الخطاب موجه إلى المشركين الذين نقضوا العهد أو لم يكن لهم عهد، وأن الاستثناء في الآية 4 يبقى قائماً لمن وفّى بعهده.\n- وخالف **أبو مسلم الأصفهاني** (كما نقله الفخر الرازي في **مفاتيح الغيب**) القول بالنسخ هنا، ورأى أن الآية خاصة بحالة معينة.\n\n### 2. التفسير الفقهي\n- عند **القرطبي** في **الجامع لأحكام القرآن**، تُناقش الآية في سياق أحكام الجهاد والأسرى والصلح، ويُبين أن قبول التوبة مشروط بإقامة الصلاة وإيتاء الزكاة، وأن الكف عنهم متوقف على ذلك.\n- ويرى جمهور الفقهاء أن الحكم مرتبط بمن كان في حالة حرب مع المسلمين، ولا يُفهم منه إباحة قتل كل من لم يُسلم بصورة مطلقة، إذ ثبت في السنة النهي عن قتل النساء والصبيان والرهبان، كما في حديث ابن عمر في الصحيحين.\n\n### 3. التفسير الحديث والمعاصر\n- **محمد عبده ورشيد رضا** في **تفسير المنار**: ذهبا إلى أن الآية تتعلق بمشركي العرب في زمن معين، وأن العلة هي نقض العهود والاعتداء، وأن الإسلام يقوم على السلم الأصلي، وأن الآية لا تُعمَّم على كل غير مسلم في كل زمان ومكان.\n- **محمد الطاهر ابن عاشور** في **التحرير والتنوير**: يؤكد أن الآية نزلت في سياق خاص بجزيرة العرب، وأن غايتها القضاء على الشرك في تلك البيئة وتأمين الدعوة، وينبّه إلى أن فهمها خارج سياقها خطأ منهجي.\n- **وهبة الزحيلي** في **التفسير المنير**: يرى أن الآية تتعلق بالمشركين المعاهدين الناقضين، ويؤكد أن الإسلام يقرر أصل السلام، وأن الاستثناءات في الآيات 4 و6 جزء من فهم الآية.\n- **سيد قطب** في **في ظلال القرآن**: قرأ الآية في إطار أوسع، جاعلاً الصراع بين الإسلام والجاهلية صراعاً مستمراً، وهذا الطرح أثار نقاشاً واسعاً، وانتقده كثير من الباحثين بوصفه تعميماً لا يتفق مع سياق الآية وأحكامها الخاصة.\n- **يوسف القرضاوي** في **فقه الجهاد** (مكتبة وهبة، 2009): يرى أن الآية تتعلق بحالة تاريخية محددة، ولا تصلح أصلاً لتأسيس علاقة دائمة بين المسلمين وغيرهم، ويؤكد أن الأصل في العلاقات الدولية السلم والعهد.\n\n## خلاصة الخلاف\nيدور الخلاف حول أمرين رئيسيين:\n1. **هل الآية عامة أم خاصة؟** فمن رأى أنها ناسخة أو عامة أجاز إطلاقها، ومن رأى أنها خاصة بمشركي جزيرة العرب في ظرف معين قيدها بسياقها.\n2. **ما علة الحكم؟** هل هي الشرك في ذاته، أم نقض العهد والاعتداء والمحاربة؟ وأكثر المفسرين المعاصرين على أن العلة ليست مجرد الكفر، بل المحاربة والنقض، وأن الآية 6 تؤكد ذلك.\n\n## المصادر\n- ابن كثير، **تفسير القرآن العظيم**، تحقيق سامي بن محمد سلامة، دار طيبة، الرياض، 1999.\n- الطبري، **جامع البيان عن تأويل آي القرآن**، تحقيق عبد الله بن عبد المحسن التركي، دار هجر، القاهرة، 2001.\n- القرطبي، **الجامع لأحكام القرآن**، دار الكتب المصرية، القاهرة، الطبعة الثانية، 1964.\n- الفخر الرازي، **مفاتيح الغيب (التفسير الكبير)**، دار إحياء التراث العربي، بيروت.\n- رشيد رضا، **تفسير المنار**، الهيئة المصرية العامة للكتاب، القاهرة، 1990.\n- ابن عاشور، **التحرير والتنوير**، الدار التونسية للنشر، تونس، 1984.\n- وهبة الزحيلي، **التفسير المنير في العقيدة والشريعة والمنهج**، دار الفكر، دمشق، الطبعة الثانية، 1418هـ.\n- سيد قطب، **في ظلال القرآن**، دار الشروق، القاهرة وبيروت، الطبعات المتعددة.\n- يوسف القرضاوي، **فقه الجهاد**، مكتبة وهبة، القاهرة، 2009.\n- صحيح البخاري ومسلم: حديث ابن عمر في النهي عن قتل النساء والصبيان (يُنظر مثلاً صحيح البخاري، كتاب الجهاد).\n\n**ملاحظة:** أرقام الصفحات والطبعات قد تختلف بحسب النسخة، فيُنصح بالرجوع إلى الطبعة المعتمدة لكل كتاب للتحقق من الاقتباسات بدقة.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 189,
+   "cached_input_tokens": 0,
+   "output_tokens": 4916,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002477,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:41:54+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

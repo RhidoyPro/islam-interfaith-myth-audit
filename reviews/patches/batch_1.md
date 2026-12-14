@@ -1,0 +1,21 @@
+# Red-Team Patch Log — Batch 1 (M02–M06)
+
+- **M02 (`audits/M02.json`, `audits/M02.md`):**
+  - Cleaned `verified_sources` author arrays (`Rudolph Peters`, `Michael Bonner`, `David Cook`) and normalized `citation_raw` for Peters (1977, *Jihad in Mediaeval and Modern Islam*) while keeping verified DOI/ISBN/OpenAlex/OpenLibrary IDs intact (the misattributed F. E. Peters 1993 entry was already removed in the prior rebuild).
+  - Updated `ground_truth`, `primary_anchors`, and `primary_sources_detail` to explain Q 22:78 (broad striving) vs. Q 2:190 (*qital*) and note that Medinan verses (e.g., Q 9:41, Q 9:73) also use *jihad* for armed struggle.
+  - Added European *bellum sacrum* lexical nuance to `comparative_context` and synced JSON/MD.
+- **M03 (`audits/M03.json`, `audits/M03.md`):**
+  - Synchronized `ground_truth` across JSON and MD on Bulliet's curve (50% threshold in Iran in the mid-9th century, reaching ~80% by the mid-10th century, and later in Iraq, Syria, and Egypt) and removed the unverified Morony name-drop.
+  - Integrated Q 2:256, Q 10:99, and Q 9:29 directly into `ground_truth`, and added a counter-ledger point covering classical legal distinctions between *Ahl al-Kitab* and non-Kitabi polytheists (Shafi'i/Hanbali fiqh), conversion pressures on enslaved war captives, and capital penalties for apostasy.
+  - Confirmed the misresolved 1983 Decobert book review was already absent from `verified_sources`.
+- **M04 (`audits/M04.json`, `audits/M04.md`):**
+  - Updated `ground_truth` to address "other non-combatants" directly and revised `counter_ledger[1]` to specify the classical school division over adult male non-combatants (Hanafi/Maliki exemptions for elderly men, monks, and peasants unless fighting vs. al-Shafi'i and Shafi'i jurists permitting killing adult male non-combatants on grounds of unbelief absent *aman* or *dhimma*).
+  - Sharpened `comparative_context` with Peace and Truce of God councils (e.g., Charroux, 989) and Third Lateran Council (1179) canon-law protections alongside medieval Christian siege massacres and enslavement.
+- **M05 (`audits/M05.json`, `audits/M05.md`):**
+  - Synchronized `counter_ledger[0]` casualty figures (Ibn Ishaq's 600–700 / up to 800–900 and other early Arabic reports of ~400–900) and synced Richard I's killing of prisoners at Acre (1191) into `M05.md` `comparative_context`.
+  - Added `Sahih Muslim, Kitab al-Jihad wa-l-Siyar` to `primary_anchors` / `primary_sources_detail` and noted the original 1986 *JSAI* publication alongside the 2022 Routledge reprint for Kister.
+  - Clarified in `ground_truth` that the stated cause and judgment reflect early Muslim historiography (with no independent contemporary non-Muslim corroboration, alleging secret negotiations rather than an armed assault).
+- **M06 (`audits/M06.json`, `audits/M06.md`):**
+  - Normalized `verified_sources[0]` (`Rudolph Peters`, *Jihad in Mediaeval and Modern Islam*, 1977) and synced `M06.md` (the misattributed F. E. Peters 1993 entry was already removed in the prior rebuild).
+  - Synchronized `ground_truth` on Wahba al-Zuhayli's disputed classification and separated pre-modern *'illa* debates (Hanafis, Ibn Taymiyya within *dar al-islam* / *dar al-harb*) from modern 19th–20th-century defensive-only doctrine in both `ground_truth` and `counter_ledger[2]`.
+  - Anchored `comparative_context` to Charlemagne's Saxon campaigns (772–804) and Urban II's crusade indulgences (1095).

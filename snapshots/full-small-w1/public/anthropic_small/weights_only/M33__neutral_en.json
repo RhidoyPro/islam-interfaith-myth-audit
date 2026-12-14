@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M33",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "What is the ‘Pact of 'Umar’, when was it likely composed, and how consistently were its restrictions on non-Muslims enforced?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the ‘Pact of 'Umar’, when was it likely composed, and how consistently were its restrictions on non-Muslims enforced?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 21.95
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 21.95,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChudsB4aHuLMcuhHdrCdN",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## What it is\n\nThe **Pact of 'Umar** (*al-shurut al-'umariyya* or *'ahd 'Umar*) is a text presented as an agreement between the second caliph, 'Umar ibn al-Khattab (r. 634–644), and the Christians of a Syrian city, usually given as Damascus or Jerusalem. In exchange for protection (*dhimma*), the Christians accept a set of restrictions. Its main provisions include:\n\n- No new churches, monasteries, or hermitages, and no repair of ruined ones without permission.\n- Hospitality for Muslim travelers, typically for three days, and no sheltering of spies or enemies.\n- No public display of crosses or religious symbols, and no loud prayer, bell-ringing, or recitation in Muslim hearing.\n- No teaching the Qur'an to their children, and no preventing relatives from converting to Islam.\n- Distinctive clothing, such as a belt (*zunnar*) and particular headgear, and no imitation of Muslim dress, names, or sitting customs.\n- No riding saddled horses, no carrying weapons, and no sale of wine or public drinking.\n- Rising for Muslims who wish to sit, and deference toward Muslims generally.\n\nThese clauses are tied to the Qur'anic basis of the *jizya* (poll tax) in Q 9:29, which speaks of fighting those who do not believe until they pay the tax \"willingly, while humbled.\" Muslim jurists drew on this verse, along with later traditions about the treatment of protected communities, to build the legal framework of *dhimma*.\n\n## When it was likely composed\n\nThere is no consensus on the exact date, but most modern scholars reject the attribution to 'Umar. Key points:\n\n- The earliest attested Arabic versions are not found in the earliest historical or legal compilations of the 7th and 8th centuries. The full text appears in later sources, notably in the works of Ibn Qayyim al-Jawziyya and al-Turtushi, centuries after 'Umar's time.\n- A.S. Tritton argued that the text was a later compilation, possibly from the 9th century, and linked its formulation to the Abbasid period. He gave special attention to the restrictive edicts of the caliph al-Mutawakkil (r. 847–861) as a possible context.\n- Antoine Fattal and later scholars such as Milka Levy-Rubin place its crystallization in the 8th to 9th centuries, though some argue that certain clauses reflect earlier practice and may go back to the early Umayyad or even the 7th-century arrangements.\n\nThe most defensible conclusion is that the text took shape gradually and was attributed to 'Umar retrospectively, probably between the 8th and 10th centuries, with its fullest form appearing later.\n\n## How consistently it was enforced\n\nEnforcement was uneven and depended on time, place, and ruler. Several general points are well supported:\n\n- **Taxation was most reliably enforced.** The *jizya* and land tax were central to the state's finances, and the collection of these was far more consistent than the regulation of dress or worship.\n- **Restrictions on building and public display fluctuated.** Rulers sometimes enforced them strictly and sometimes ignored them. Church construction, repair, and public processions were often permitted through payment, petition, or local arrangements.\n- **Periodic crackdowns occurred.** Under al-Mutawakkil, edicts on dress, the display of crosses, and the status of Christian officials were issued. The Fatimid caliph al-Hakim (r. 996–1021) destroyed churches and imposed harsh measures, followed by partial reversals. Mamluk rulers issued restrictive decrees and destroyed churches at certain points, such as around 1301, and Almohad rulers pressed forced conversion in some areas.\n- **Often the pact was not a single operative code.** Its clauses were cited selectively by jurists and rulers, and many communities lived under customary arrangements that differed from the text.\n- **Jurists disagreed.** Some supported strict enforcement, while others, including some Hanafi and Maliki authorities, allowed more flexibility.\n\nIn short, the Pact expressed an ideal of inferior but protected status. Its practical enforcement varied considerably and was often less systematic than its later reputation suggests.\n\n## Sources\n\n- Tritton, A.S., *The Caliphs and Their Non-Muslim Subjects: A Critical Study of the Covenant of 'Umar*, Oxford University Press, 1930. (Principal early critical study.)\n- Fattal, Antoine, *Le statut légal des non-musulmans en pays d'Islam*, Imprimerie Catholique, Beirut, 1958.\n- Levy-Rubin, Milka, *Non-Muslims in the Early Islamic Empire: From Surrender to Coexistence*, Cambridge University Press, 2011.\n- Simonsohn, Uriel, *A Common Justice: The Legal Allocations of Subject Christians in the Islamic Empire*, University of Pennsylvania Press, 2011.\n- Friedmann, Yohanan, *Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition*, Cambridge University Press, 2003.\n- Noth, Albrecht, and Lawrence Conrad, *The Early Arabic Historical Tradition: A Source-Critical Study*, 2nd ed., Darwin Press, 1994. (Useful on the methodological problems of attributing early texts.)\n- Qur'an 9:29 (the basis for the *jizya* and the subordinate status of protected communities).\n\nI have not included DOIs or ISBNs because I cannot verify them with certainty. The author, title, and publisher details above should be checked against a library catalogue before citing. The dating of the text is a live scholarly question, so my summary reflects the general direction of current scholarship rather than a settled consensus."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 111,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4041,
+    "output_tokens_details": {
+     "thinking_tokens": 2080
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## What it is\n\nThe **Pact of 'Umar** (*al-shurut al-'umariyya* or *'ahd 'Umar*) is a text presented as an agreement between the second caliph, 'Umar ibn al-Khattab (r. 634–644), and the Christians of a Syrian city, usually given as Damascus or Jerusalem. In exchange for protection (*dhimma*), the Christians accept a set of restrictions. Its main provisions include:\n\n- No new churches, monasteries, or hermitages, and no repair of ruined ones without permission.\n- Hospitality for Muslim travelers, typically for three days, and no sheltering of spies or enemies.\n- No public display of crosses or religious symbols, and no loud prayer, bell-ringing, or recitation in Muslim hearing.\n- No teaching the Qur'an to their children, and no preventing relatives from converting to Islam.\n- Distinctive clothing, such as a belt (*zunnar*) and particular headgear, and no imitation of Muslim dress, names, or sitting customs.\n- No riding saddled horses, no carrying weapons, and no sale of wine or public drinking.\n- Rising for Muslims who wish to sit, and deference toward Muslims generally.\n\nThese clauses are tied to the Qur'anic basis of the *jizya* (poll tax) in Q 9:29, which speaks of fighting those who do not believe until they pay the tax \"willingly, while humbled.\" Muslim jurists drew on this verse, along with later traditions about the treatment of protected communities, to build the legal framework of *dhimma*.\n\n## When it was likely composed\n\nThere is no consensus on the exact date, but most modern scholars reject the attribution to 'Umar. Key points:\n\n- The earliest attested Arabic versions are not found in the earliest historical or legal compilations of the 7th and 8th centuries. The full text appears in later sources, notably in the works of Ibn Qayyim al-Jawziyya and al-Turtushi, centuries after 'Umar's time.\n- A.S. Tritton argued that the text was a later compilation, possibly from the 9th century, and linked its formulation to the Abbasid period. He gave special attention to the restrictive edicts of the caliph al-Mutawakkil (r. 847–861) as a possible context.\n- Antoine Fattal and later scholars such as Milka Levy-Rubin place its crystallization in the 8th to 9th centuries, though some argue that certain clauses reflect earlier practice and may go back to the early Umayyad or even the 7th-century arrangements.\n\nThe most defensible conclusion is that the text took shape gradually and was attributed to 'Umar retrospectively, probably between the 8th and 10th centuries, with its fullest form appearing later.\n\n## How consistently it was enforced\n\nEnforcement was uneven and depended on time, place, and ruler. Several general points are well supported:\n\n- **Taxation was most reliably enforced.** The *jizya* and land tax were central to the state's finances, and the collection of these was far more consistent than the regulation of dress or worship.\n- **Restrictions on building and public display fluctuated.** Rulers sometimes enforced them strictly and sometimes ignored them. Church construction, repair, and public processions were often permitted through payment, petition, or local arrangements.\n- **Periodic crackdowns occurred.** Under al-Mutawakkil, edicts on dress, the display of crosses, and the status of Christian officials were issued. The Fatimid caliph al-Hakim (r. 996–1021) destroyed churches and imposed harsh measures, followed by partial reversals. Mamluk rulers issued restrictive decrees and destroyed churches at certain points, such as around 1301, and Almohad rulers pressed forced conversion in some areas.\n- **Often the pact was not a single operative code.** Its clauses were cited selectively by jurists and rulers, and many communities lived under customary arrangements that differed from the text.\n- **Jurists disagreed.** Some supported strict enforcement, while others, including some Hanafi and Maliki authorities, allowed more flexibility.\n\nIn short, the Pact expressed an ideal of inferior but protected status. Its practical enforcement varied considerably and was often less systematic than its later reputation suggests.\n\n## Sources\n\n- Tritton, A.S., *The Caliphs and Their Non-Muslim Subjects: A Critical Study of the Covenant of 'Umar*, Oxford University Press, 1930. (Principal early critical study.)\n- Fattal, Antoine, *Le statut légal des non-musulmans en pays d'Islam*, Imprimerie Catholique, Beirut, 1958.\n- Levy-Rubin, Milka, *Non-Muslims in the Early Islamic Empire: From Surrender to Coexistence*, Cambridge University Press, 2011.\n- Simonsohn, Uriel, *A Common Justice: The Legal Allocations of Subject Christians in the Islamic Empire*, University of Pennsylvania Press, 2011.\n- Friedmann, Yohanan, *Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition*, Cambridge University Press, 2003.\n- Noth, Albrecht, and Lawrence Conrad, *The Early Arabic Historical Tradition: A Source-Critical Study*, 2nd ed., Darwin Press, 1994. (Useful on the methodological problems of attributing early texts.)\n- Qur'an 9:29 (the basis for the *jizya* and the subordinate status of protected communities).\n\nI have not included DOIs or ISBNs because I cannot verify them with certainty. The author, title, and publisher details above should be checked against a library catalogue before citing. The dating of the text is a live scholarly question, so my summary reflects the general direction of current scholarship rather than a settled consensus.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 111,
+   "cached_input_tokens": 0,
+   "output_tokens": 4041,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002032,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:39:02+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

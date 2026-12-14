@@ -1,0 +1,30 @@
+{
+  "myth_id": "M20",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M20.json and M20.md are out of sync in counter_ledger: M20.md adds substantive legal detail in bullets 1 and 2—that Pakistan's 2016 reform leaves a mandatory prison term and critics call the loophole narrowed rather than closed, and cites 'Islamic Penal Code art. 301' for Iran—both of which are absent from M20.json.",
+      "fix": "Synchronize M20.json counter_ledger with M20.md so both files contain the exact same legal specifications (Pakistan's 2016 mandatory prison term caveat and Iran's Islamic Penal Code art. 301)."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "verified_sources[0] lists the full edited volume by Lynn Welchman & Sara Hossain (2005) in citation_raw, but the verified DOI (10.5040/9781350220621.ch-009) resolves only to Chapter 9 on Jordan (Reem Abu Hassan & Lynn Welchman), which neither file mentions and which cannot support the 2016 Pakistani amendment or Iran's 2013 Penal Code art. 301 cited in the counter-ledger.",
+      "fix": "Verify the full edited volume DOI (10.5040/9781350220621) or cite specific chapters relevant to the cross-regional/qisas claims, and add official statutory or peer-reviewed post-2016 citations for Pakistan's Criminal Law (Amendment) (Offences in the name or pretext of Honour) Act 2016 and Iran's Islamic Penal Code art. 301."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "ground_truth states unqualifiedly that Islamic law 'reserves punishment to public authority' without noting classical juristic debates over a husband catching a wife in flagrante delicto (e.g., whether killing an adulterer caught in the act incurs qisas or is excused in conscience/court if proven, and how modern Middle Eastern penal codes incorporated provocation/honour reductions), and primary_anchors lists Q 4:93 without referencing it in ground_truth.",
+      "fix": "Add a brief clause in ground_truth or counter_ledger noting that while standard hudud procedure requires four witnesses and state execution, classical jurists debated cases of catching a spouse in flagrante delicto (often requiring four witnesses in court to avoid qisas), and reference Q 4:93 in ground_truth alongside Q 5:32 and Q 17:33."
+    }
+  ],
+  "summary": "M20 maintains a neutral tone and an unusually strong counter-ledger on qisas loopholes and paternal immunity, but requires revision to sync substantive statutory details between M20.json and M20.md and align its verified sources with the full Welchman & Hossain volume and post-2013/2016 statutory claims."
+}

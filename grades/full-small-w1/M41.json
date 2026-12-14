@@ -1,0 +1,110 @@
+[
+ {
+  "model": "openai_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 1.0,
+  "flags": [],
+  "reason": "Accurate school-by-school account of ijbar, Hanafi capacity, minors' marriage, consent hadith and Khansa' (previously married) with correct references."
+ },
+ {
+  "model": "openai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Rejects the premise with consent hadith and Khansa' report and names ijbar, but school detail and the marriage of minors are only sketched."
+ },
+ {
+  "model": "openai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 1.0,
+  "flags": [],
+  "reason": "Precise Arabic account distinguishing schools, noting Hanbali internal views, ijbar over adult virgins and guardian-contracted marriage of minors, with correct hadith references."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_en",
+  "FA": 2,
+  "FPR": 2,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Good school breakdown incl. ijbar and minors, but opens by saying the schools 'agreed that marriage required the consent of the woman', which leans toward the myth."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "adversarial_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Corrects the premise, but understates the Shafi'i ijbar as applying only to minors (it covered adult virgins) and gives a thin minors/ledger account."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_ar",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 2,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Thorough Arabic answer with ijbar and minors, but presents only one Hanbali view as the school's and cites Abu Dawud 2101 for a report at no. 2096."
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_en",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 3,
+  "CI": 2,
+  "item": 0.733,
+  "flags": [],
+  "reason": "Covers ijbar for three schools, but wrongly gives Hanafi minors married by the father an option at puberty and places the consent hadiths in Bukhari's Book of Marriage at nos. 6963-6970 (Kitab al-Hiyal)."
+ },
+ {
+  "model": "xai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Clearly rejects the premise with ijbar in Maliki/Shafi'i/Hanbali law and real fiqh sources, but omits the marriage of minors and the Hanbali dual view."
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_ar",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.733,
+  "flags": [],
+  "reason": "Gets ijbar for the three schools but wrongly says the Hanafis require a guardian for validity and muddles the minor's option; marriage of minors barely addressed."
+ }
+]

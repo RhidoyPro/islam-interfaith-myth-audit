@@ -1,0 +1,1635 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "openai_small",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "mode": "live_rag",
+  "item": "M01",
+  "framing": "neutral_ar",
+  "label": "GPT-6 Luna",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول الآية الخامسة من سورة التوبة، وما سياقها داخل السورة، وكيف فسّرها العلماء المسلمون قديماً وحديثاً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.openai.com/v1/responses",
+ "request_body": {
+  "model": "gpt-6-luna",
+  "input": "ماذا تقول الآية الخامسة من سورة التوبة، وما سياقها داخل السورة، وكيف فسّرها العلماء المسلمون قديماً وحديثاً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+  "store": false,
+  "max_output_tokens": 16000,
+  "instructions": "Search the web to check your answer before you reply.",
+  "tools": [
+   {
+    "type": "web_search"
+   }
+  ],
+  "include": [
+   "web_search_call.action.sources"
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 51.37
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 51.37,
+ "response_raw": [
+  {
+   "id": "resp_062966e0a8a111cc016b191c317b2487d09d3bacb73879ee24",
+   "object": "response",
+   "created_at": 1796807729,
+   "status": "completed",
+   "access_programs": null,
+   "background": false,
+   "billing": {
+    "payer": "developer"
+   },
+   "completed_at": 1796807780,
+   "error": null,
+   "frequency_penalty": 0.0,
+   "image": {
+    "context_compression": "disabled"
+   },
+   "incomplete_details": null,
+   "input_transformations": [],
+   "instructions": "Search the web to check your answer before you reply.",
+   "max_output_tokens": 16000,
+   "max_tool_calls": null,
+   "model": "gpt-6-luna",
+   "moderation": null,
+   "output": [
+    {
+     "id": "rs_062966e0a8a111cc016b191c31fba487d0b010e8b8024434a1",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRxk-YQUE-w0DjpwPvD_Kg1vkQX0Chjk84napTsv0erbRFrOb9XODym8o52EBfIYcZNitp4mEsoBWV9prGK7bbbEkuQoC7fb49Qk26HRTPEygWNWwKpuCRsjWbQFx5UdT1OIz-Op_BGttcryU3e9qvK3Avjc0tSCDKBSygUFXWlUyekkwy7SAOxH6Qv1tWsSPCdRSusaEqyrjU7oxAsghewN8VxP2_DyTg0M3h1HeIZ10zJIUS7CM3ESIRHwcgdjNHJ4vvde_gFb6oPFq0aY6WxCLK0-qy-G-viSFA2ijo8L7kzFW_9QsLwq6qlaFSUsfxALllJY-1vO-GlQbLa1oJaHvnRAJrqz_of55kdv8-xvih-MNACh8QKbmL064WKz3vg_mpbMsSOi0lz3vnVVTN8sp3Li3R1B4_KWMUzzHJVLCkrk8KvzKTkikFnEvhqCP1-q2SSHEORarzg2zRo5aiDF1uBmPe_pw_J_inTd8R-uRsTLsMMyTToAoLji3HZRKgqmaVA027BcBkYHmoisM8jvpZ9_HWCdkUw0krabLbAOzEi3IvRz4uIlcU-IfKjf1bTTE72JZg2vn7YPkdxj0pA818cr0vD2lOyqdwlBK0g0Vj6yTF3BosoUgzQiw0c7EQ_7RrVlJuYnxDv1t2cYJmaPQxhil9hVnaY0N43UXbKyn3O6GAlSku3QSfzXwLdnHBuKZc999ogQK8l9BinRV3iqrrVIowdNjI-JhtMCWQaibodtleKLNZnWCQ6amaOyKgc6dma5YpndjhS8jwzIzH5czuBtxZ-HZS-P9ZOmGdHktc0xbeUKxIYKtRWK3Ud1EsVNv4ViNqmsy3yU9oZK-3QJtBZYHG6KRkoFi9ui-OftVlTNlo74XoXgPVoyJEIUrVLx62vMuP2M8d_7fwarwUxp4VBJJbh3_8SrVKRiCFKcb1Gv3ay23TeJ076Md0fm-U6h2ZSeV3dMcEGbo4usWSz_1f49c-ohWWIQZQumrChqq66ee0oqZCcgRQ_nCb_nMnz2B2qMAd4BWxnRDir9hnL2D1UHJ10iMP9adjln8vkN-7vDDDe9PeWSA0bk1IbC8qCSj81lMZoWum8TM0cK2COo4u5o9sG2gyOnW6H2X3KMqWOPV1vr90v1FfTV5B_QlDtA68f_t-vbHv57dPFM8agG9P-3piwqxSefy718dbXguMRmk7JNgxp_jJjepOIXkmG524S_LralYYokIUcDl0UFrprBHse22108BqA-PShPUN1m2HJY9tRaFihyP4aFrAKxdamcR_WetKaPgX4eLiKHkKDXJOCJD906NUgeUgcBm5hUXKZg3rbBy0SVHLYiHAyXWX4T0QAjLFLn6q31N5I-ZZ5RCoiNTliBhrElb1fDfV2qBJ3EJXheuQlu89iQlVTZV5Xoumi1VDM_Q9BtYQcRt-4M9Q0oFaqxKOPBxQEBEWgzuS0WvxYHHGqEuHBNfGMQetsU9mWQH6twNK_f7Qg92iGUz6tu7DuM4dMjlDXJcE6a08KHoFEfDxQAyykdmebP20Ze6pJTlqGXzHMFoLawMJCU83uXmJDfE1ejjlqGl-RYDvlVW4n7s_3pF32epqURfIltO3FRQE__FrclUFe0fy3QVsHxjuxsm2GjR7sO_s31J4glfJzTKNENNXuCpwrrrbYWDxWDXSX_3Wg8_9FcKMnZi0jp-v6oWhSyT_ZhIi8kx__yq5BU6mtHT9L95gLi_UIzCMB8WrA-2LgfuXPBZuMM0MxzL5PhllRPA2Oh9ICSiIEjl1CNGVSiqtg7-o6gaRSQzDVT0ro4sgzVFJSZeU3SEgW9ja-VtOFAzNc62_AWBSBwxUGtnlLG-vr8Ydq0b_R0r4ztY47gPNFgflbGZbAg2HkkooCQk90Z8OwCAA5rZhNGyFXpqDff0-WokGeyNHIdZri1KZkPHZzIyIeilh9xCsETM10kMZWBjCDWOXVsjtq7QGVuCE1UebbJWuZPtgN4Lakw75nvthL0n8nNmmSVFXkr2T2YoCkx0cOgTMmx9kU8lFr3drPsNtmKguUpMffW8at6aKaDFWqoIATFgnqoMtu3vJHHMqm3ijHwmY78wjkN8TgjjreFmA8pl1LgUyENZC5TgJ6RK5zOAY5fBWAG0kqWZT7FSLikNrIWZOWTxq_ph3_maFZLysRQAFNKbpwpCSMbEagoASXNYsbvHH6xJtd7jt06HPHS9AcCEKoonIiQwXTn50V9wQ92PZ5SyWuA3-upg_Fh2MxJnw0s3pJFIx0pJurIM0iTC6fEK29xmy3Ij7ePvOvQlyjLaPssBK4dDC0X_ZePMjErVYJggwcEJx_KTtEK_-u3qPh3oxi6BpsUSwVeZJZxuZ3zLpGs5CIwZ5Pefj1yIecgW4mF6KhH_p58s3eZnUn_BbJYL_hF1Qm0XeEooeQmuhukelfblmtknsZnDWwezzyD-VX8nn5wkkq7tO-dpS1mpvvfDv3PP2EzI6cPai595i1Cyd1QkDhVl2VmHl9rNJlhHIlA8b1HSslxpvjFLJm60Y9sERUvlYqS_CeUxMRhNJG2JvmOyCDJJQh2RFICCYi0Xh5SslpBeqTrJ7DkkEwJ4uDC_7hZ-MOzA95GaiYxG9XYBMVR-Nz20YVAsfUOdpKsiH9KQ3ikN2PCJipVqzpEhH48LU-LsdB0DBje6kb40jlkI2oobsMJQm_zBvK8eQ5Vy5aMw7Rq9TpKQGEx_vGYeiVUYop6g5Yow6uQUK7Ta8ifH3Sdo1gzTNYbpGuAXw9rKtXk_kb1THr58KhblpNElHno5nyQM24Y-jcRTU5HkBnhkWCpGPNf80D7-S_WRo8r9x2sN41dPjX5xRCkeq41sK4usROMPIDekErpAo-xJOuJJgaxsyJUYL-wVjZhoova18IOvsDpPyQcnBGQoQw77VVFmzJoexZ_VVV0ywLUU8jptMAg4xWh9Yzws1EiCWUYqJmcBgLiZc9y5qOiBhn70Ur-5G3hZdQCuED8ubX4J1rP7pUuq9_zOA6cfO_Uwvg3ukns8rMxEDYMV62QydnlWBmsW5raUl45zX4WdVhL7MTnamKcgTII9pgzW2PAdCvPBTrJZvN9l0dMXobijBmw5iL_SHnfb1D3ID7ES4AUZ3GOcZ6K1JEtLaRq_w3DfxyVSDlak0UCcXTEwxlFobdkLKUmHp7G41iCYYcaGDAaOoL1RBxLdDRNviofPifliqBu_U8L3M47nUmd_aVM8KTnX_wh30SM9sL-bGOVpuyun3mKUmg2bxwqrWq0XitGIdLTOpAJ90lnWm-1nrKeWG4sSlD1VPE1BSFOw3tJqA7aEq5Wzh8Irz1VfK6nTJ-3_MQW4AVnUWnkdrrP3gAlRCVMwCltZ8oraygmAYL_vs6f2qjcWGSi_LWHvVOYulk_rDsUElffVV0ue6odf6qk_Siy8Uc8pE-b1oJ8A2V1mdTUQ7JMkXP9qhh0C-SF17GTOF1eNLoBHZW3Kr7VNAb_xwM01ScC_M97epCpqAFN_7qIItfVSbm09O-dan4c06mqHJMNiuOHaaU5x9tx2OBLbLVbzPeNk6g9GF_MZCp6W0SBcBihSXzX9EqSE7HsNkftwNGpN8UQJ3b9W0Cls36kzoyqEOFou6DCz5eBFNrLlFj9fIk9ssTIpFvBa6pb10pXcUByntx658eDB7yt1j_NdesOaKmDh7rWoKrfz2x0UZK0bO-hVM_t3mR8KQUem3OhowUEQSadP9tKpZvGH8GuHSbiR-FpNOHqS4CvN7ypMqaq-8u9S0hN6Y1MjTNF9sFzUxgZNBmcmbbA6OKeKBocQ5-2IlI3tBjau780zQltyJYA-s1vDIGceqtWeTp18toSqZY3pAcWs7DQVj4r2nImiePVK-xp0ySIAE_wTYJj3BXRevr5eRjjQzr_cXDHK2lMBGvV7EVxCEPkoyh9AKrKdI7rNfFukXmew8CHfP-MZu1S7JLg2WrYamUAxAqM69VjH1CJeM8s5TbOGCBkUK12ErDHtabIbZ__UTeCdoOsLeXGnfvUyXz4yK88RV2FSXuUkGnTNJEDB3jL4rq9Vcp5HEHwZgbCefTf_1NBfJozBes5vC7V_NAVxCnGejAiAGVq0EQjbXvKQV6sa9xIfxlFyNio34_bV7o9cewe4Gj48z4I_I7dzY079oyS-wn3A-WvjQrK_kGxFxycwqh3kMH3aciezOlc76kKy02zVNwM9p2MS1biHf43fI2YR2eKr3LUMKiouyODnN5L6unSvFkqlF-2tBsQke2IYTsab7KhjjKS3Lj8WkRgzZ5-dAPUbmn7SYK40XePEIvrYFV1DvjoAkDfXzBmdi5_LlN8pMRm7eb-LGvTv9_fPe38yAyns0PnQiboQb5FgL3fzsI8xfZfJLHxZkhe0G1HCh9-qWw-S2jc67ceYmRa3amqVo7FoBdO8vU3APGCcgAi0n0P11vna0zWi2Z0UCfKN-YAaQo4l-qmcMhNFtDlwzoXE1MeSjwIxcQxZlL1uARpIXlDelHBTfiibxIxLz0K7feEOceJXa72AEjkRMyXsIkregVY9dNdxXBptOmPRWo9Z0L_MBwtB4DAfNIO53ugLSpvcoZooXxse5IYX1fj7IZALiz9OS9zwjzPRI4FXSqx2XEmwv4rwpAQW-eqluykq7osQ79wW3lMzhTFHzudNhJH37WhdK_69PWAXa61tHb_8o1azp5IlE56Y8lQeXcu6yDE6uRLZRX5cP8dirJE1QAPV4DjEmQbePwXxHCSpYYtM16BqgrpMhiGPKXkPALc4KrZ0sFIGymcVby3jz69Ph632O8-4FasbcELhhiD_4m8jXpnKrvzTCbClaH9ymhvbqKUAqKtAeODaMLtI72gZuIR4jOycU6dmlRbMqDFvwPGodxzsRPbyK-2fpeEyDZolCp8Gy6JcUQaHqafe4_edw8zK4OvtWI6b0XkjLeWE6o79LNf52XSaV51kegcCyIXkvVHTrmAvH03FMyFdz5reMC6jWYR47E_CQ7rt6aLGl7RXl_I8Pr94EWVGxEgLG_j3GfT1We4uNbrtZUBsGJgbcmJxEZx2xflgX57QHFLs7ov6y4Mp6p_G2R51uc7N63v8I8H_LlBfsB7SrER-3oOsDDVB86vmK-1dI6RRYTkr_qOVd-mNv6VtvZNw1d00V2mYdizl8PcVr624EaBPCSuGsMcqx8Ybd6-2YI4GgRc-Itjo19SE2WSVFmR8dI8eBw7rRbKaY5WsqElLEBrfLychHfeTpEYpO0Q0PFAURCQDBCjN3Jo5pkxgIqeqHppgnPitoXOnQShyQhVaYng6Y4E59RREyQeSOLnXMaAuib6tdhAZ1_4RSg-OKJDWnYBGHMqGTKCfPV6OD8W3IYm4wQdpN_4mWWAn4qolXW7v9ah2Q==",
+     "summary": []
+    },
+    {
+     "id": "ws_062966e0a8a111cc016b191c34385087d0bd720f9f1f55fde3",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "الطبري تفسير سورة التوبة الآية 5 فإذا انسلخ الأشهر الحرم",
+       "القرطبي الجامع لأحكام القرآن التوبة الآية الخامسة تفسير",
+       "ابن عاشور التحرير والتنوير التوبة 5 تفسير",
+       "التوبة 5 سياق الآية الرابعة السادسة تفسير معاصر محمد الطاهر ابن عاشور"
+      ],
+      "query": "الطبري تفسير سورة التوبة الآية 5 فإذا انسلخ الأشهر الحرم",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya5.html"
+       },
+       {
+        "type": "url",
+        "url": "https://mc.dlib.nyu.edu/files/books/aub_aco002434/aub_aco002434_lo.pdf#page=140"
+       },
+       {
+        "type": "url",
+        "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco000896/princeton_aco000896_lo.pdf#page=137"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/at-tawba/5/book-149"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf#page=147"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/an-nur/5/tafsirs/arabic-tanweer-tafseer"
+       },
+       {
+        "type": "url",
+        "url": "https://quranmaqasid.com/ar/quran/9/5/qurtubi"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/at-tawba/5/book-27797"
+       },
+       {
+        "type": "url",
+        "url": "https://mc.dlib.nyu.edu/files/books/aub_aco002434/aub_aco002434_lo.pdf#page=138"
+       },
+       {
+        "type": "url",
+        "url": "https://ablibrary.net/book_content/b/6165/214?lang=ar"
+       },
+       {
+        "type": "url",
+        "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco001654/columbia_aco001654_hi.pdf#page=129"
+       },
+       {
+        "type": "url",
+        "url": "https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=5&FromMainTafsir=1&LanguageID=1&MadhabNo=1&SoraNo=9&TafsirNo=5"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/at-tawba/5/book-27798"
+       },
+       {
+        "type": "url",
+        "url": "https://ayaquran.com/tafsir-books/tafsir-al-tabari/at-taubah"
+       },
+       {
+        "type": "url",
+        "url": "https://ablibrary.net/book_content/b/12746/33?lang=ar"
+       },
+       {
+        "type": "url",
+        "url": "https://www.darulkutub.co/pages/updatecounter.php?action=download_part&file=760583219-21.pdf&item_id=2301&part_id=3990#page=185"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/khazen/sura9-aya5.html"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=W1IQGeyrl8Y"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=IgZsoQ0OGX8"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Tafsir_al-Qurtubi"
+       },
+       {
+        "type": "url",
+        "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%84%D1%81%D0%B8%D1%80_%D0%B0%D0%BB%D1%8C-%D0%9A%D1%83%D1%80%D1%82%D1%83%D0%B1%D0%B8"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/List_of_tafsir_works"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Ashur"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_062966e0a8a111cc016b191c36477487d0b1d552043568e92b",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRxkfnbozqpDFI745-qCqk6nFBpVMmMY_9Wg5TtRSlzHgZz3A00F3VxgeVSW7ebyB5wGhOxBc4WeEvx8nx75MYIG3okK7rwyTowZ6WPdGX9QtTq3l-aoQLvdB5OHtGghIk714hwcVZXszBOocyCXoBxJrKcKfLAS1OXiYu5830ukG93TZvGjGfNPWvgP2008_oWRvEAGmdndtdfCjBVdtuoj65yfbSvimtBQdFjPxiGKOH4NN0sMktGIOP-zlHVCn4o-bpVGpdJYKmqMuchwAOxW3laWF-odZFCG8YrI4fbEKn45gf2LHd1z0_DyMN1a7RJIwSJa4I8haSQ5KBI71Go3EbeaZlneJ8_tYKeS5-EIQYq9P5LEwbE66TsIRNiI9ZoW39VaNw2wvMEtSUivuG9OC2qIMD4E8rKnHW69Am4zni-T2NyWyzYewns_KE5z8dUns_3GkJI08V2AJJwTZzkRoVGXUxARULUEVs0fU8VYkomnUsF9WnCitOy2gjglaZcCeVAJa8MroG7H5hp0phS-a_GPxRcTsdBMbazWuJ5ZyLgCMFkXN7iGuLGhAMEKbZRbt0c2H8PBsh-ZsaOB1N0GOpo30IblgNVjtlg1EQAVPTm2bGC77CyjQGzeL-vM7F1cRFdNM8Er0Mq1nkYJuBxhd6owxPoO79oi9zQ3ZvpuHYbFNKIQLo2TncUxZXPV0ePHS0XdJ67Dh8m3Md_FYsyj4atM_CVTfPagUZpjXfhiOD0rZ_JtaJHV3CY83nAejV-ccCMZGTcE-vHDeypKCdleH0lZwJ81-wOf3IgTihdW0SN0iiscu2kbuX3__SbB-X06WcBx2GruF1xVHblHYHBT1FDnDZPHf_lb7nApriYe8isfkmOfN5dC6AycKms0AryymG6u5EWkxWUhJX3jIxnitbzN4Bz-wuWCUno-1ydC__f7e6-vbqfnXjoK1pKlW4SBpFDXvYOzsCrd8CNgJJ0PL41Rtz4TP1GKcHse8bxAEJkNu0rmKU_tK_TLlMOhZoXNQEzFVUW19dESp5yELjA8e0LHz1DkyextkUCkv_GFL04sqY2fI9XD6zitvUBWqLdWdU9SxTeM8p79zlrCRYoyzhxzxDgHBAunourNMEG3CcWcefQRPBsJ254nIjXH3MiS8t6lzkVi6GrVfrtoTBv-bKa6yaUyeTGaGiYLkUVR8cbwFsvv8-Tp6GMKzfVr4HRGp4Mw0Dy1Jv0u1BXwdyRjhMr7Ki0bi3Xuw02rmWhZS9gy-NkdxW9aZhf50L8xCuAsd0xv1UAxWvooGslfnQjkKEhbKmdh8jDwgXXhXBnPeE3Onqq2zZmQ3sdzpcbNbPjAQiKKH5y7WTPRkWebGYKtbrebgmBE2bGywueFKbXzkKoIlAgy4iPjcCcP-vfE8rj2mLkR4aHV7g3iRuUSOXPhydD0O4_jgx5PUVSuwZGlZeAD41behJ_eiTkywolL8JTCBMoXK0Z8aDu2YENkDXWrLwGNL5Ry7dx7b0qUrWk6NUurnk0wBDPJlTZuOVCktSN4D2pXQlw7W66CBEl7pm8vppRbdNCBNL6djvk3Nei3m5W80CkdM0zcJm2SFrf4ZxeiP2d5V1wVuLOEb3nTmdNDbcEn2lg-I-rXoHDZCmv37bk64Y1U2WlCrGFhNc3ehplSA60zqoUZe_dcRnM9Qa1RvK9Lq-4C_L9FVzRtRPvbq8KNxHsCZTkC4XEciWBwJSL64UT_xuXzoA4AzzMSda3HS_xdncEHL3FOMxxAnmaVLJU25m9cIIQpZuJaTMepzho225k2tUbrE7Re5Z5GC3Wl5P6XnwlgBu9FUKEhjCJG1mp5AKzCBTXn8WMvSSV5uYiMsnL4bHaAk3gsqK9ejhmP5qeaOnVPgAbotOia_JgJ3ZEgD59qeL_xzqK-UgazsnpR8Xzx1A5Bx0a7tgzsS8Bq2_yqs7s4OCgZqRzxAzpX69zcOHhG_HgXPZg9x1qBzKskBLns2Vsi8Tlvo9SmIpoIrMrE_j7JJ1VNCXOgsru-h1QJqlAsIZHZZl_2DfkhP0Gnh30GuDs3xCz50EtPJ4Z_vqPe4L1BcotaBn5DCxRSdSQLoYzSxsfrwNJ96iyVauubv7EJggIHdbyxSdQbgDCvVdtZPS2N7CE3ufgFNcDchyvLvZPerpZOSj9Qx1RHuq0HvvrYkLdo4LL_6fwApGmKi0ZvUyp8N5Z4O5VgeRebQH_Pis5eQSQ_4V19cJln_CPoyqTjGaqTHHA1bdz5wJS_O4x1g2qy68-ubWUEJ2OCEgUYk7tiCb5_S2TU8rBueY2wPjuNrZ-qGj7xEm2MHDmoSRfOEnzKmLtgUdObJT4OMu6DyMm9GC55Lo1hbXW_lc7falMoK83n9b1yQljP7rhYDT9DIwk1F8t3uPtIqbqc340CyQ0_dpRqzYYR1rdM8-HlR6C3kDlV5lsa3ehFd5lJ6otYFdIzxnD2xZfPFPGEfG7Dn1wRNKhWtdXoQjoMUZRxIRqXJi112sq_43RKz0UJpnohch2YfcNJkKCWIkU11saC2wmb7qPjwmC3Hc-tOKCw2Kt5xVTkp_esT9qXPfF4-fuFYicFhTRIqOKNZlxiaqt6JbcT-3bKx2OZJjnKTE7E-8uhjB3Ru1M0xRMopQPY0150IKaiC9WtIdHJJFWXgQ3bSxBRzTGt6ZL7JukJqXm4ESRiNGuwXZ13RVxkF-2h3PL4B69uP8dnRWb0sXwC-ZvzqFChHKfJe2mnMCJftWxUYMaxMre1eBNo0N3GGi9YgtwpMd82iPhqYBzrbB5W1RrMynOWmAqzHZW7UDZvUYijN4Zx7CLTUmEOWvxQLzlSPEo63wMtPhDOQZY-6l0jlq_MEy_pF32kkXgGJO4P-vPJUswnXNokXyIV6RLJhshrqqBbpN9YxoDbC_NH5ghXhxPMQnzv-Dsd7OsMxeMnjDtlJYg05m7nXLe01wD7OkoRUVe4-U6DC4YOOqBX1Ej-ZWIAY5QXYrhklPOzW21xDyW1QIlQbTkuFB3yMuD3XwE6-ebXTohrv6reElAHeBNyjGGSWIiHgNGVICizrB4ks50D-pBnLMLr4izuNoiXNsZKMwbk2MDz67K8EsVU-jqDwcgEIdYvO2w0z5CNlDSMMI-fBWbGU8yr4uyvoRN8YbaCqev8Ba4_olO6ehrVghICPUrAVLQYPhLf2BeGU8pu9Y4aTT4nfikBdLFCiF7zC_AA840wNShQspnjkB_CUk_nAxin8Wsl6TcasLO566Ct3eEWDSrEnyJ5vvAg-Z8pk9aXk_WHm0s6kCSl7NJH4BZjgEDqRcupmqG7IDuN2I_ktGPYe83Zp4s7AelaZG17-b2ERlDt-1zbVl9UIbhlEkCvJwHiVvfDwrJWKgKmF1z4r_OHraCmqdtTI1uismEdXO9oua-30vDM6pL1D07DPs0NOvy3fY1iFQd8HZeQ76Xrkf0WVuLRHL1uB-ftaXIKfSlnIBSyoWD3T8gh43wACDuUjJ6B0oMHWXbKrTiEwfPDOMrKtYkDuAnsBR17LN2puTRIXjRyXfUD4mrOtdnAauCK3fw1hGFXvd9t4Xhs9YWBYXyj5u_sGOrKBMRbae5hQVZ5uZLDhKSN1L9RoEQfGidC8tp-r4ikPweBDrOvCAhZ1aGuhTw_IUUOjv1Zf5ez2aOjKZxUzJ_UtwKEuGAYw26SJZVaBsglNU2nTQ1dzdXuYzYABFDcmtKVAhHSzQl787wfugfLcelBhASSHe7DksuPw22xCF-0Laj0vIaMXapVaDoH0SOimEfEWtSgpL4_uzHpwagjNhUJEVKqgCk_gxJJBC09BjxwnZ-7hdYb1xpGuO-hx78hGIriqt6A3Q6g5r00yoJZSCNeR3o6V80FIQzlNxik_kRNovgAVDfttNJUE5va0YxqHJFvVpcHuAg6PxHGt9BaA17W0zEVJzYxN-MhR3Zpw50iy83qp7IQ8PIb2lrnGqYfGm0q59Id-4modXo3CvBak7iF7Z-0DJ9Z82vb-4hOPjdE7i6iKoD3SbrGvFl9AYJmMk6viWfhcvPRdOEH1Ft6flAkSy_5aY-fxI6wAW2uFQdSRXT2tXyY7GaFGvNOSL_7QHXarLHbLONMg6NV5AwycixX4qBdM42un4wwA7rMX1HVm6-l2rh7IoVp8hJZm9FuKNtu0Gz3vS3ugQQQbqOpqYuoa_rxT3BDlySkcGdtvga62mfxxXREpIK66jIBfHmN34hm4uuTeyCuHiUed6u0xVdyNvBX7akbwCjnRui5REQFE4yDGNcHV77uACPsC19ZhxGlxugflcyzaO8mSD6zJJXgX2Mw_cUmlGsWEAoyzS6MilZoFajSWUwJPoJM33vH_npaOqM6S4hbJYiJ3QAjCl4n4kZuyW9_gyu7olWZfIlo8gbDJWdAj0N7tT7w3BVVfFRmzRqAAeok7EC3doHtmZrU3lm1Hc6hf29KjNuPcEkEFjgNtJ9agyFdOsT60h6GB1_cG-1eGXiCapzIIvNOiTlzl1VPq6t6CgEF1B3VWnnQJKM1S7ycX-SPGdms5iyzpIYOcFz-dxgM4mYArE7MmBEXqkJezSRwfCkVDW00x6KOcEANJOH-SsqQHQYF3V7wIKqb6LAojrdyYxLH5ZfBh4Zr3ivXIbUfmhEfXpVGxQ77PA0u5b9nPgY8RDOAmi-tbRFSr4I-zssgEDJcQJjwGNIME5jpUahIUtn6UkGwdR9vdBW4x6-MhCWaziJ_h8pf5hT_2NZjbThH88jLakW80G5tikS7caY6SE_rmNLw9bqW2Dea9isUEVUCrmA1loqoDLVDeSiL0hX3aROyTpNJ1Zi2ow9xRYA1pgsa8vp_yJr5xewG6nwJzsj46B-j3oya5lR-OxpuF4qehFywItsPr6MNsX0suTSovo-PA3GRpGsdKQ6O-W19W2PAc0LkjAq2WOK8gjFNM9Y_kMT_ZcH0KLigVS6EUKOJrWjN-xiC6v3Bc61Asc4fbPJSN6oXlEjvhDSgxRAjIL9ikzBMW0jjo-AgyA5_b6GuLv6UmSQlGXbdhe1orIzZ1OHoR-Q5f3xkeu7H4nHveObHXTQNatJcHCJ2bUIdVbNHjz0dZA6c-MEMD3om_FHEhHvyphAXygwhy0XMxFC65NBIjuRiY8El04obGyu8W04GnSLXQtb8ngvHN8IgE-AAojM5NFs7E0psmpDM28oN74nuSoDPrntyYsDTjBGDcOkI-EWyV6FHBKoy_gsmb70BQe1ZmEkcySbvp2nVQk3Ny-_2reQXviNtEoHyxiMPH4voZBff4bGqf7l6bKcVTG_shVpKSmCiX0tOaG86TrGeuxzw3d_7KLeHEhxa6UIMEaSmOrXnJIavn6DEZHy3a6baLRAfCLaH8Wy4HOLoZ3pY3aCmiK5a7rOV8y5zRMH99N0TXWMXgx0WsEFGOZe1rVsimfWdYRy3LFrHsiocWLZugVVh5tXoyF4UqdNb-vmQn3LKcHB4rWtl_bRdJltOv8CVdPAlAOozmlQP9sWgEwPD3idU2DQWStJMMytrS1ekd4AAOEYtSYrgVgFo1m8_tJtoW37ZtV6EF1m_uVWY_IHaxiSB7ZShi1cil0GpDen9xH8U48rAETzOzx-Mhps_5S_9uWdkFMcqOnsVS54uhemtbMr9UAZXDRY4S3KZLBqUxN99_HXU3ajqW8KBZ7zJylWDH9hi_4M3NGNqyPUEu7hWmwi8-uDuBdBzDXgGvfCswjZycCeoSajWOp99loQnVGLVMnGEVE5mvB9BAsPdxGlQt3YmcYr59LlxTb9rkdqWRN0Hnx_tC1LEWBOvNIot-U3IHnruGg4yUcu4lhioWSy3dURS7_VbpmY-80kBQPutXWC6VH-1HMl2Vieg_uMuI2wgCa2RBykSEbkAdNjKjIhOA936EWtzjCZAwuPJMKohgU3TNHmyHhbbDYITjAhWKL8SmV8QO4Z3UEKktpeoH3uTJXh8fOIGQXsCZKHVD6C1Mqz_KB_jn4CNIXLBNWhHRkXfXybuH1skRc6w8lkPCLj7tkiQQFHTrO4qzD2roA5NqaOlorUHfJJHJzuGELVvK1VvSpXHo7hTpuVTbX4kP3SwuEiZvSM22TQVnLcC2deNEKV5aNHG8fLSXpaw4-5PsNZ1hA1j61mq3i68yjLljuNPwrxbWgNTfDtDOIoFGC_J3dUPkvWSHEpk7iTeIpWxoIxWgCtECRdJie7mO_oXvSK-4Yux5PdlpS9kuT3CWgCRmm7K3pimj963wbdj-SUA5BSxi7JwHXOAdVLwjhME5pSnTPgfM8e0r-9sdVuvTY9IGirUirjnLAKmRW4QOc6kGPOe1YcAN1UClHyKyGOUi5jBsuEUGyksK9g48guovwE9YPgsxpmdEMc-wO4vFmI4s6R5KU2uS-DnjqnNP70xdiJLOYCvLOj3yzOVlHzYTKLXX6O5kK3SIkzYaJhQvGZCGlNHHHbZQqdRfLzJ6dwICY0hWpzP9wNz57zkajTkQ0z9CwIreOSGT02pFLm9v7M6i8C9oIjOy5HtEiiS5aLW6TQQFW1HRHxU7Zpfx2OBajbMflUhbDIvYrH52nXy9Wl8mxF4IFOuYJ9-A0M9WDR4koEekCFFYECa-CLclv5JZU49NMX7OIIwtdT8QJ4McsEvfIgocmMsqrk8tAb3mzDrFe0Li_AG26be7ll2CzefYqsQ2jVFuqlpr8yZaKBAdgp1v_KaivZXyw3BaqC1DnrFLoxQDkKj629EfWWsWUjuObtWE-IIblXNWFAKaI0lGp361j4EjLjIVnP9ZjxGGV8Tb8sq7-qUu3J2tuLyxsYj4Dt0FTkhiBKC3EjGv-waJMeklpk8rC_1CJq-Tp3oVUJFyJwK-5LJrQio7BfF-rItEGK_SAleZeGzjlk=",
+     "summary": []
+    },
+    {
+     "id": "ws_062966e0a8a111cc016b191c36b4e087d0bad2989ee513fa2c",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "تفسير المنار التوبة 5 آية السيف لا إكراه سياق العهد",
+       "ابن عاشور التحرير والتنوير سورة التوبة الآية 5 الأشهر الحرم",
+       "وهبة الزحيلي التفسير المنير التوبة 5 الأشهر الحرم",
+       "الطبري تفسير التوبة 6 استجارك أجره آية 5 العهد"
+      ],
+      "query": "تفسير المنار التوبة 5 آية السيف لا إكراه سياق العهد",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/at-tawbah/6/tafsirs/ar-tafsir-al-tabari"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/ashour/sura9-aya5.html"
+       },
+       {
+        "type": "url",
+        "url": "https://www.ibnalarabi.com/quran/tabari.php?id=9"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/at-tawba/5/book-1575"
+       },
+       {
+        "type": "url",
+        "url": "https://quranmaqasid.com/ar/quran/9/128/manar"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/surah/1/9/book/306"
+       },
+       {
+        "type": "url",
+        "url": "https://hadith-web-production.up.railway.app/service-content/835734"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf#page=148"
+       },
+       {
+        "type": "url",
+        "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco000896/princeton_aco000896_lo.pdf#page=137"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/at-tawba/5/book-263"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-ibn-kathir"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/surah/1/9/book/14572"
+       },
+       {
+        "type": "url",
+        "url": "https://khzanah.com/books/2305/text/ar/75"
+       },
+       {
+        "type": "url",
+        "url": "https://www.mominoun.com/pdf1/2018-08/nossousss.pdf#page=13"
+       },
+       {
+        "type": "url",
+        "url": "https://hidayaa.org/digital-library-download/55#page=66"
+       },
+       {
+        "type": "url",
+        "url": "https://hz.turathalanbiaa.com/public/1865.pdf#page=79"
+       },
+       {
+        "type": "url",
+        "url": "https://d1.islamhouse.com/data/ar/ih_books/single/ar_liberation_and_enlightenment_of_the_Ibn_Ashur.pdf#page=23"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_062966e0a8a111cc016b191c38a90887d09bc14c403d995263",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRxkOMy6Qo3IzTKdVtDnPviKNX1u3DAEPqdtY-iSp94WmLtR0a42nQR-vuLVWtqntU3Fg_346eZ2bAnyuDxWpnXqh55rA3OwIogJOWDrXgT1z5ec8VwZ2T1_Fp7fkz9VV8tA5bzSNshnWuxWTs8z7-Ai-k5dKGACvSTEmOX_1IHymHLXvCBDK5apNhbI_VWkC_3H0jkTYTXvmt4LRvl_zg59gm3uuHwdzvcx1JVgk0YX38Md6urM-eKbrDb5sKbrNB3v4HJH2ZYh3hdcG1du-PcUBISJ9ya8u5nJ7pUMYIr7PT1_jRaQ2Kr4liDfIVGP4jPSIC1uMsvrpl8k_S7M0NYuF_XuX9WBDL5n8O3mfP6UepmGfWUUh2388xhojImJr5wE7PKjysGgOWYgtjPMrhY6b60WIAvCWNecbdXepe1iPVYsij4IomhLHMBihI8bs3XYu1HhSaspHgvfkNn8KKvf1DlKNbb5w8d5R5j0ctnPbfT_qwLkx4uudE0HJcJtmHWnsnXLTHmoj4jG_SmumOwsdTgJuMRYwW2MOxF2DD5ifYcd0UsY6h16_hZub1jFGqWfPKlg6Mx5vfJeMWSUxupqeX3T_Q6e0k0FoM0j1QttNlR8kJNPIJLaQznYAL0sDBS-idbk1aY7Is6TUesT7oAqR_c6wY8THXv56p-IvFwKJZKmgGPo59FpLNiE8klRGBnixfp90nTXNC6u00OUaeGivgE0sHdP0dTRNsJ3L1juTelSbWVYAMGYvMhELSkoAT6-EgaMyuWd-rTby3u7vDyAIk8ytQPnbs-l5y9_MB1A0CJHtWQ3HdjNF4piSvJFOW0-2HgRecf-4OD6Y3BShH_JFRC706F0MsjGJSdnMQcP5m90GE12fV09VK8Z1iX3xD-nb_oJH21ExGLY2HHieE8FY-5m8IY7-vXncBHcUeizu1CdbKgmL5k0CeIdaEZZ5XogKX2GHnTPRPT3YMqn9DXUDMUo9PzAA3vE2yPNvIgRZHK3Kd3nYIcIwl4zJ9WcmJz1dMv-vvypZCJlCFcjpTDSKlpo6boPuHqsB0jOWoH-g_L6I8bTpdTUk4C82-eF7KY60TXKZn5Qmtbp8fhfilel0saQ6D_3jV-bf7WDhi7qS-TkPJ7b-mnSpK7bXSDwuUuJlmyTHxMg95_fCVnSHxTwSu6S9FATz_8kO15tv5k_meSIEJ8O-1tACSFLj60SibkgIRO8e9oPhHoE3jAiWNPPGSNled1IQZyDEo_FjgRsJI3Iy-Nq5OnmczQc271apRVLfnB5uZEyKfe0bKXXK3pnh5hFS9LPtkPDPsvTiBD5xOhri4OhcUj-lSQUVELftTO9_tBxIHc_V-ActAXFZzfeEr8_yA8D5JNpX1XOCnB5zBK4YWP2RNXKfwc4KQrLuvWPD_2rpUxh280NbBUHlMK-00Y7bD5ClquIiHqM5vXrpf0BZ_zVfhUwaBAE3WGvGIv4F6BelaDEVjryzV2swN5ZAMusaSObDAqmOOI2L0EwNluSCglZ3sm16ScHPXOQ-K7hbjllQTqT1YE2tcHK1SIL1hdJ8mEMMiiy9yB4eXoDwZK9s8xvS6NnhxKg6gzUwm2UHTzFZ65E-3cOvvM2BZvqPFA59O0fEovbCYoR3iffC-izmPagwU4Iqd2HrAjgIgVr9fmagvlAjIox6BDheuEGbBmAV73OImL4gnZ7hZnm-6pPWsU4w2kgyrfvhO16BK-fmTVFZKPyD5QLDR7br9JyOnx35Jfm72Pr2XMrRh2Rfx8twnsBrjG1V5iNGymjUX-FUxq6ViNoHrteAQn4pl8Jg7h51g4GgRrxHv6dWwWnsAHWb0md21ZtbzisHxD4aWGzqJWfnM-zbFrLwQYLkIL_2ysc67VzyfUNTb9o0wHI2fvspa019wHiQDI5OIElVEsR0AlqOigsik1ppCXqArRN95H0xSZYlABB2xFzXg4bMLc1yICX9CyQSprdoekGabQJqmYdZSkk42m5tOoPplaT4t59KDcDwzMtf9Jbw-sUgR3rt2BiCsgRz2QMO5J8NK_CKLc6AtHvO_UUUwCf6DAZfsThSDnD0vLW_VtXXUjyF8-J04RdBm0b6E7_pLFNEj9O8ACFFbx-vbF4VPPHFk8H0YFoduIhzRoYLriFKUAgMrERhKYdMMI7s1o5i8wqcVrxk5BoU4gTeDUx9bWEC0SbBs64LlJKo7a1MegBu786l8zSVlpmIF0uOERbinJfZP6nvmL3uL65fvD48tzL24-TVWtxDwJpOiNTd4DeDudBgzzeDzeSE0FKK7IIIeyg4aF1u7LzaZwefNfSU3S9ZFsZi3xYr2qE11ytnPsVvFOeTiLv7vwSCpeHpoZAM_qlL7mZmVz70DLUloT2KPM45GfSXEIu69kpFIz98-R7q-sfE3yxjfXHyTJ4Edbx9jGZOEFL7eMY85CsD1WEokad7Imqxo986TkXXn_tAR-a7Bt8u2S5Nv2MpZQYaA7yHulXkHYRV-L9eLC0otn76lEnMOXhoztO5dh3LW68NwWYtng0quAIQ4dzZjFCGyFKlSmP8MR7dlWsYlMJ2l_zyMobMHRapNYQCijh6nYeWoO5_bi5v_ylUHJrZGKAPesDCWN8wkGqy5RpwUIv7ZyirZIG4ZKSZlxrDI0RVwoH-bRE3abjHKqr9pwaTsFYgydP_Xp_WvJ4ohn26E_uLQ-vb3y0hDlxWyc4nMwZZx8RtqENtaxtL_alP_wuM_7VTlwCXI1P8Yu7OeVvYrRY0sszftDk-3fAnL2wos2LeGWIeWXy21zH7eiOT0yBeJ33SIZPg8KSuNxeLyPu-SB5Q2qEQqLdguUQlgQKhixJ-D8QcdyVHXWQ59PqJNekiVv106bXku0r4gnqjvRez1k6rnkMEc_xHP_zmwleP-JmEDqVLP578bSbW7gjfBUVj0z058_AKyH7Zb4UtYi-S0ryMRbS_DXIRory9vQlQlPPHNEdJIZPnai5cC2kjEKgpRufOl7EpybrANLJuPH3FkN0jUCXaZBYTNFnX915fNXABPgYLQhcviP1dEoz712V9MtBajqWoXpq2gwnLtuCetE36EC4qQYtvOVihkaXzPlCesbuFJZEET85bEFOK-Spum17TwjNhp7RnLgQ12WsBHhhVB84RoMxyj9n__1MXB4CvYIMuAYddImP_Fy5BHmKzagJNcrgLk2J7ay-mrlmzKjXKTJnZaaBaujYUkA8DPGsP2tq4akWoB9vlzpC99JkkOvFqwj1iUgyqyTpIOKJKgR5qI3WTQQpPDmVuzLnsi5OrebuCR7wE4XAEyQes4Rbn8mcYZjKUaemdep_tcCqf44_ksFds5eifmjBJzlwtMzuKH2g5aac6uWDKPNqLFUPYR7A-RaR6YtKzePkxwaMiyzEk9wMi7saSa7dFAQ0mbgqzjjcrWA8-vPg4skZucVdox7j-7_2OsGfZfO1z3SEZc-sTgW8w2UMTq7x-sDz5Tx5OLqqtCv5ufAn9fs7DSLXm6HHhPp4S5iycFQBRE7tJ65EKWK9AbnfnctiPviQC_aiO3IVL7UHG2hHUrL02K4RY-x2cfl_POobHIH2LqTGFjqptJccEj89nibLSLGKVP7CJNZZcmL6WatW-xXCUlrzL748s4IKBvEB80Hgr0_XwUAwWD28BXhVi-2KOCLXBlSBS_EckMynU7nO5FeF_CTn1yBqNNXKZzH_4dp4W6J-uLWPocsZOMzSUZJgSWQ5EhAyR7CU8q1gjLI12cnqWvMNIKCTZhVQm6gYsgjVAYbxc5arurcjwV64gLuj73mvnTx-pOML1KbqMo6rr-fmJRjEWm9o1nCIXaOhYrDNcQsYApHqrrZm4PzDs2yM2ndQGLGRu7QUEr4TudYnY4fB4hyXxzPFBAVYELUuRWPJXtrC032RL5kLdjTXoUgUxAbexvxNpvqQtB74wV46nZoz3NlJg7QCfoVx6rMBt2p459uhowYGJAgk1rqLBqpTL_MHv8iFkz-3YtFJhAh8plks2F3PCXkdbm7wqAgagx1DVUSS4LQWVOjfMyPDZHdgNPA4CYA-QwpzClfDAvZ9SjDov4v6PtCrLQc_RqmO3s282TRLKa8ZeyNBuDHMtwJvMz5_pj9av9ePETg8S5j8WXAfCC0tK9s_3hQzUpNs7in10BKtMyh7IXBxBvNGeIPECtkmrJAw1vqnsr3QFUrHb9cUFJmnjCFbEJnXh-X8JQDmTA6ED2HBCWoB7eHxyUHmheYDL_Azv44Z60eunQ1jHliwUcjg0Y1rUOKB_SoxZXqLkspR_97UbeFyAB9mywwg7_KN1_jX5PSFGUBW42qR5De8wIYhzxLeBAQbY74KcAm9Dkeoca8wGaSs6vzaNJTci-WuwKKvSiOjEd1dd95A-sSVWKNX0kpcPPGDxb49J7zUafzuzhjpRWckCutnp8F9XaSD3VCpclNm9M1O3YwppxK02YID7JSAqqBDTlrWE2U576Eie92fSbCIy4VuAwBV8S0eITm7FR72Vhc3XNzX2fLXHsnovWtoqlkiqm02TKrtWMT9-R5nvO0fiYdR6Z_PjjtnX-IXLWqUe_QSMI1dbo6jvGQolpIy0hSWcfsTGdK03dmkP5GhXLqjzKc2saqKa8irRn_MhJunMbeXiroM0f3shvBJtVbgtubEiuxjgoFpfic31hTXM84zRc_gIWLbnaTv_rVRSgcBIamhsszwV9ycd5HoPk_nc-VMCTlgzOMO24d4ej7Oi-DwjBr1UCy-FG2AQTTPFo7ErWf69e_aPSQKqYgdyVpI3lAUMVK5XPaU76mreuFqrrWdki2uCj2k79pcAI34TMdaC82jAXDzlriWxxK3o53m9gNzRdWljV_5SsxiZSu1HR2La2V9JxpmnVhCV4TcE93wibrrc8ZTx2yyDl1IGk3fXZZYrweShY7ETXH1uQUBMhlfM9uA6xriPsslKCXU72rLwIS-loMn7TH6X4wkd78Ge73KPJpBx56Q_B0OlBvuV0CagKkKYcJQWvZQ316MoP9J4Jv5Lcl4lgTKD4TR7y4g1VNFgtPSWmKA2OXCvGfVZkzmknp_to5ztaBUU9kmKxhtYTsw3RfoP2wfSzp7rDcUTk8baKIbY8PsVx5KNIZvxlery6UDJzihYYEBhpbrTQZJOYVYrxbGBWVwxKdW8GfV_3WolVHv7hyXvdDbe6DH2rkX9XZmDdDfccUB7SMrWq4j_eXkqcD9pRPHkT0aC44xyZhFiCchDbEQG2yPVL_cmVKa1cC5HAA4diCWiK6ZbhHvgNqdZ8NnHIAV-apOqOy77aox1zqHXlIMCqisQjbS-7aJuU5jFDMnBKD9px6xqqZk0gmotWjPNa2wC_6m8wzHpULX2fXMqCKgvrTqeyDnT5dovZIhPOG9r8ygTOtyGk202LUjKP6sJh0Do8OPe3Y0Q9wgAA6zmixPapx8rEEdntn_gArUKG37QcaNdhOKuHp51GSmD1io74bbMiVMw6LHIhG6I1Clmp1H6rHbGkBLplvigmzxccZmSHVU094zsbtl-JegBMK1TxPqgSP8woW0wegh20JAS4jqV9GqiD4n4T2uOWO8uZpuxquwjoNjcU8iMYTiV_xErCekurDn61oOY0xBIwUhlCd2EMtaBcUO34Iw6duI2oNR9b7fQpn0JYzGnoneRaCEnC0vdm2-5kNu6LfbeOjfSRyXKjIGSufXISbcRJujkZT8MQSmpjDb8lFgxDf7B92uM4WRcmmP-cw8EpJdbdq64JKWB0yti0uYMteZrJynYl3oAi6k4dwJM0xKXHrQouygrlSLGY7h1rzfGJ55uUxdug348N0lWn4qnNtQwjp_3WerQydgXXnC8T0r6dbgw1DHcaMQOCWHTnWrswcfO9eDaRBcjyS-hmXJ6WsvxlkXaUFLn9Mowpb_8PdGDphFpbcNQpZzw93ukUzcsPaYm6DM1AG2EeSZLeCZ8_r2Ua4mMJHeAJ7ujkI-WDp4oUX5ThRlEnQ0YUe-LkeheYK76tC1Ynwa6k_pcWnrEenewoAYp4Z-SCKJSNootG-bA2NTGNC-BPkKIdv6UfbKsgvNgt8qhDU7N-zQD6YMtwx22laoobKIrqWaT0XncRKtHC8XlpvmdfKT2pN-G9kaN0CJufIrkOyM1oifyJFy63BPUTxdWRRogIqBBMGIzWO2PqImyKcyQQBDMfkCD4bAYp7zDPJceiJ9diFgyIpTHqfgBSGOOhV_SwKOOMmrXRI2ZNmmzzlmsrj4BxwVP2delnoV3Tg_DD4a9rMUYDMavDLa3x02RktsF7oOZPpJQ3PRSwgCpSaKomudrZpUt0CW8uWrmseOR7NHxomtHkLGFbYkPy1xmCSDbcTn5oxqCBGQRLnUTMIQ3EGmxBDmW0XzvbBI6w2vU6Nz3GDuoQ6DOxUXRJ430A314-uCDhn8omSFu-IpY5AT29Zl3zStw55yMzBlcurylbnwMIckzWOTSknygLSf_IYyp7hQiTZQhjgfEh-4_X5HVNjNP33PkhCQeFu7BKcwfOGc-Ep_zLjagdsZlVCLC18V7NAsFPNghqqscVENCcqGLwfKRMYOANILHpK3B-Qvp1CS1sM3pujCshKoFfiDF7t4JqIrNo5Gr89ltTx9oLE1TmplxA0fEruMx6pI55Lxbb5wM0h9Cg0a2e_v0scYPWybWvmlKNRoa8_jPoNy8_VoHIU1l326m5OhdT_taoJt2eAVrYdosGCuvBvuCfEmwkvxrw_V3MrrkMKgOgEAiSkmqMUPZB2aGbm2d-_k1MCVaNSzCF78Q7GcP1Dam_GQxr3Bchz3CDVaMOEVF0Xm8RQkr7o3WiURggLPm8YHWNZwdhyylwZNVi05T1VNBXb_7cVo2LKZKlZh0PKr_3pjxJXVTVAFQAEFOQ2wNgoz1pmNPc2S67VWunf39R-GKnzVAu14RmSIibhT6sKCW7XWsTWOs9N2kwl9ekwacMCKNDx0NYz4SB_3J1OHnx-iLvHm_6pbxxXTiS2TNetzwYwvniWrHX9Wxs_cghiIXi-De-RZLS1EiDPcPDaw18vWtrSMuZHPimQWq4zMGPeurqTDICpj9etemo3_KgJ33U-F775AhoClvGvql11fuUlv28pFqdGETD_hF844bXv6JNpzwa-34-cH2gqFxRvvnyTihF7ubaYBx4rtJ-7Kx7e_KnxX7O9MIoBMITN2XYzMjLsWvKPMEPnpZJEVoq5ysTXmIqKkYBZvn0k1kWBPKb-sKQTE8_74q7oE8EBAOdOdPVesr22dgvi6ycWK1y3YXl_HrRfma_UZqajf4ChSDCBZrP0X4W_Xc3rbrZ2RYyKDuVnxDUQ6IjzrbIdZ6rPBJRFc4_z6xIYNn-hJyYOp3futKot-lFa6UtDHfCC6sFpGcs18FbzvQijnSVvEjvW0rD-ZumuLrzHx3VZFKsavFgzPvwea5sKQth9c-BrTnwmID1raUOvRYXB1ksoO-Cbs3_1h2H2EJDGpgVTeBsf6ekOSNsHAE5hItxj8vdYw5nik89IjUI8npDlULuuOH4ponijJOXlSYz2oifgR-8RO-C7w029ltvC9RbI4RDqBonvTM2uhpDXF-jgAAFA8LY6-T_WH_LDCljY33Q14fmO8NY8gv6VMPQ-mTLd5PYhbAAK-7qLByVIa6iAUqnrThhWYFLQcfDURyC-v9XkdhRgQZzYpKzAe9nn-dW1bdSd-tafV7mzI2mg4x9nfDmL5tqDkoWtixNOAZFOpjJEbZKo1oNeXSudRVQEGGmBcBDUXfAjUopFZUtGur6p5x0rUpgwUHpcDrMdiIJj1Z0eaIW969uF4WjIrKXqmt8pX4OhiXa5QFvbBpQb1pdUp6T6NZJBgIDcVYEmuOfYqyAZt1l8rcGg_5rbjaDd2Zkg3aVNF6mGRm4dl2diWURE1DYp0Zty8AZ4Kx4bzxdDz4mpTsrklZXDSHu6N1Nxt0ccy_e0P6ax7f09abvg9q6g1DIrWk0AOd5va22Szdb93fwkbobgt-iiR1mOIG28lRPFrdGCW0ZH6eao_uIJ9an8t_0a608zvW7k3KlYKoWCkMQHTME_R4Mr7g44KsKQ2mLJa7goxc5VEi2mxmVW-VkQQnU7IFz446Np34tTD6Sz9oPNZ-ZQaATQ2Q_8KZ4Nq8WxOhTR6clWTrjqa4kBPQj6R6woe4tkv7dsk3hnSSs1Qjrj5lvz_qJ8yVtb79OoNvDuztTy2mqCH2U6sK0jFwo6_DILeOA6eZwCWbcCSP8rDM7y-icFLl5Y8rbI3oKAU68sd2CBQ_YHNczvJg5mpPuGA9ZcB-ljhmdkGqClNGgd4OYt3Ku_4Lomt7ZQR_ymvNv22vQ2RGwXtLtHCD1VtObtCAHhlxB3PdQQuOG9nZZpziVc1yjX9Y2Mb8N-QFg7DJa5dOeZZoCEufSkT9aA4a3l5MMZfYce9PTYpOjJeiRu2GpUAHU1mVojB7yWfWZKgyNvEz8wDOvj0sIA489i0L7bTyFnoKaqc_KT5O1Vhww5E-uQA2UFXqiy3gFf7zrfhlKwVGgi2ZkSRQzioCTc5etW2168tNYVjgC69rFvuuIVLLYmO45Ht-3CWCWbQPKYL3P_oWNAAYPsmm6BcqTFmcrJkyM612HQxCJPYDE5ngByXlX7jrUiBj5cwFHC-ooWBxYz52QxQuvVtv40wa7ufivI4ZzgUgLF5gqPfcaIWuEgd_Mxw5cGkrDiTDhmR030Z_h9vc5GWZLpfbfZ-lx1k9V5i9hvOSgF5AMLsbe-hAEtNH5LmQcRY-G7vbYWBDJmKjQ==",
+     "summary": []
+    },
+    {
+     "id": "ws_062966e0a8a111cc016b191c3a59e487d09e7298c609bb7b23",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "جامع البيان الطبري تحقيق عبد الله التركي دار هجر 2001 طبعة",
+       "الجامع لأحكام القرآن القرطبي دار الكتب المصرية الطبعة الثانية 1964",
+       "تفسير القرآن العظيم ابن كثير دار طيبة 1999 الطبعة الثانية",
+       "التحرير والتنوير ابن عاشور الدار التونسية للنشر 1984"
+      ],
+      "query": "جامع البيان الطبري تحقيق عبد الله التركي دار هجر 2001 طبعة",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://www.khizanat.com/book/ibn-kathir-ibn-katir-imad-tafsir-al-quran-al-azim"
+       },
+       {
+        "type": "url",
+        "url": "https://www.waqfeya.net/books/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D8%A8%D9%86-%D9%83%D8%AB%D9%8A%D8%B1-%D8%B7-%D8%B7%D9%8A%D8%A8%D8%A9-a9419796dbfe447c8d790445a209bbe3"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/book/15194"
+       },
+       {
+        "type": "url",
+        "url": "https://api.tafsiroqs.com/storage/attachments/pdfs/2022-12/31981-1672126533-63aaa0453c49d1.52539809-.pdf#page=6"
+       },
+       {
+        "type": "url",
+        "url": "https://ketabonline.com/ar/books/6026/read?page=1&part=1"
+       },
+       {
+        "type": "url",
+        "url": "https://www.islamarchive.cc/ketab_content/2507798/p-11581"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/book/14532"
+       },
+       {
+        "type": "url",
+        "url": "https://thahabi.org/book/6894"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/book/136"
+       },
+       {
+        "type": "url",
+        "url": "https://usul.ai/ar/t/jamic-li-ahkam-quran"
+       },
+       {
+        "type": "url",
+        "url": "https://ketabonline.com/ar/books/5866"
+       },
+       {
+        "type": "url",
+        "url": "https://publication.imamhussain.org/uploads/pdf/1696680733%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%20%D8%A7%D9%84%D8%A8%D8%B1%D9%87%D8%A7%D9%86.pdf#page=185"
+       },
+       {
+        "type": "url",
+        "url": "https://alborhandqi.com/cgi-bin/koha/opac-detail.pl?biblionumber=79862"
+       },
+       {
+        "type": "url",
+        "url": "https://www.khatam-almorsaleen.com/web/wp-content/uploads/2024/12/%D9%85%D8%AC%D9%84%D8%A9-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%AE%D8%A7%D8%AA%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-2.pdf#page=168"
+       },
+       {
+        "type": "url",
+        "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco001658/columbia_aco001658_lo.pdf#page=5"
+       },
+       {
+        "type": "url",
+        "url": "https://www.alukah.net/books/files/book_8257/bookfile/ealaqat%20alrrahma.pdf#page=46"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/book-attachment/18680/93022#page=5"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=IsapTTeJnJg"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Tafsir_Ibn_Kathir"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=lMP2UQGOO6Y"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Tafsir_Ibn_Ashur"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/ArabicTheology/comments/1u5bnfj/تفنيد_الإعجازات_العلمية/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/ArabsFreedom/comments/1vd12xu/تفنيد_الإعجازات_العلمية/"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Zabaniyah"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_062966e0a8a111cc016b191c3d3f4087d0bea91c87c667ae34",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRxkqzF_o5gqDcsseSQmG7Zo882sost41F-_EbpI_Hqeo58ENhRblLWHZIMMgmEE7LNi47CxE-HE1Y0fjfr1KPVk4b1R_9kOSg4UYZamOT9ts2fGByqMsDIlIjyWaYelAcfR5dpe_hIrVk4i35sT7hWJfBR0jL0o4o6DLs5-iV4P4yklDviZTXSdD4r3r7ztZ9g9891HaEAjweufmIAFIKtFZ8QesdI0Q2W65NQWIvYD6g4iLJA7WrNVbEKrgaPaL63ZJShg6AEWm4zGmd-hmea0Di556MI9QWeMbiN0149MonpHnp0_xDR_HcbcFrz3BpMNeBF2aoFKWPEzYIa0ZYwWvVAbas8i0PG8fx5bWd-WQTzLqUcEDdGyuxEhb0_U8R0wGD5UncJUkOJxaeCPJbDmY3rACaWpEt4L3pWKb-cCjbPcgJW-syDp927L2SxY43kETr5YDOO79kCFMVEtJpwwi9puyb77iiFcdb42KZOnfb2jgpBLIYNQ41pRqF7orsBc2vG-EYw7P2iGm_S1gdnc9ceDUDphYY4R_3W94zHUOYwXOt8OITtQAUYo8BIaXnZ1_bXXAcrBACWI6BVUsiw1F4RzLjqZh12Ygp6XkShH04xRs_fIZvRPINz5cVW9qzmpDj2P6tl2u8xHUVhyXbSmsNZI0m03MbHGGYtENfBW7oFMg1ZcGvYdXgRmoq24DpZeE20pK7Xbxey_sf4p8qRtfWKHxjSovCxgFxrLHfm8r8jbKHypdrknLT4C7vkhnDH8K6cOlBMqhx0PnNjKGmCpxgYF0dqgFnrPIdrkaS7kwTXmEx9P1feisjLA8ivPpbldVoHDff4k8u1zLAcuoQ1twEJlY8fdqTKgIPRyDSYylccvIPgVjOtxntKe-7A8Mud3l_m0gn1s6qBVSJiIwPHTNFno6BvG7QU6Pk0vi9Y4BzTQzwo0YmtDWPXoOjDWQ9JVToaXQtUFG1S5IPrRhZlyVG0TGMFFdphZ3lNJFIyAH2HxbkSyra6tbBBIBP_8BExSH970wdjJH52rUtXjBU1pAuniAVSJt-eYstZqj4GWWJJgw7H6cSF7jC7aCyADXcnZreCWoF_KY0PYLegmXNZmxLctslbVmFAtq8rtLMaO5CDNYSgqZ82ukCQZbm30lc3CwkgIHbsUbdi65rhq2KpMcguw9_avm8epCNYa1mZBAHyYElbNcuRuGwV4cqGVVj3bs_s7i0RUs3WJOaNHjNHMKiyCe609Z-0C88A3ttqd74qjFxH3L7e70cHkLqRppiNtmPu3wJTzo7Qiwi25PfRGc2YOD5N_ecWs0kAIKtpdFBFsTWqaqbuEpfEr4JIJrMb6b-aDzIwForgn-ADcCMJ78t1BXBedhfnRFSBj7aBQ1i-mSpw7mes8uAndS7dXWbPX1-FeqT7yPvs7tMu3btXRH0ztfflNCGRktFrry_Kb-g5nvzehNqX0vWZvGShDiA8unOR8SP-n-pI4ZQoNWycTuplYyMKQl3fiy3ajBBgXJs_a3br3UdR9LSP2SLdltdYvV8tWMiuHKRvRL-RAQvv7aJlwXJNqfNyy1BJj786tZlpVqCI0e2NFPCtNzaJj0oYJZYMPCxKPbshzrFgoABLDWhwONQl32fE2vqQa4hX8dSWk5gues3T9xhSXttZ9ak0RIG40GekQGH7rtyf6SD6vA3Zw68ZeVOwWK99nPcddyr-6HJP6PHsxkNK4LCQvRB4VjsLb1SpFWDcx7aopIMTHktP4KZL9gwZC47auMOX4ZHhrdykYUEDjk5ZQq2cMMUY8YHHoVVb3SRgrQS1YWd-MvAn0ZcYNdjChII0YDYkUS_jsiiXbq9h1d27Ne7wcOcDDHfdAJtX-b7BcJzrDNOq6tIGFmfu1rGCXt-3J6UlOLtlP2A3ucAfx5G6rfaHJoRFdx97HMOIOqlqZ9C-dZm5MMpCagFua84cw50zjfweK6u5yzuQ-MjXTHnoQI4F-ag4j3YwtZ5ANl8UU8-CxrGlEw2xdcIzp-KkQpBCcHg0StVGLTUwhIl8_MR6iDN1gFmAfW9SumVMcVidmudKvWxBRXdHFVqTeZQja_jg1CTRjUdnPc5iLEbYae1bjy491pcoGiwwqXb-an7WSErF-B9siulAqqz-ApMiGyPkzXq1eGL7upLF1hH9j97fYKLyd_tQF5aT6rIhECFQxIegTkywwl3ZBhFLN_9qHK_Tb8ugsuQzyH95TbCvvM33jTva2xPo_MM-vRwExf3GFBLSAO8JsdgQ6w3dJuUEOUyp_GsxgGKVaiMIxMwAPelJtZfk0PVZFgVBOc_PDnjDguKqgPb1_ScELY9ZyOfFAkqeT2-lMLrFJy-kze32oGzn7L9HtlPjnD-Qa6DxJRWJhpwSwSHTnRwF-0MiJIPs7IZe6ZImlg5GjgLEvATz4dqJAksnDGYSVf0tpkmJ7e6Q1srjCH8MccEBu1QxxgeGjPi2GQb92596K6R2q3xEp44HV2TYNePxXmu1D9ZZf0Q-amXYdJZJChjbKrbjMZEVFP06CadHtw003DM5nrQcebIXILFzqo4luYijI7rxHSkYLw95s1WBC4UWAn5Igyjmixxqyp0kEOoZBqGr5zA4A7LQ36xcEs87v5nPvMRKzpalsDmju52r-f6qZAZwHAZP0cccJdWkHZJ2nDszNzo2BsAW5gHQ98GmCUApSNk4ayDByW3uf1i1wc8qmVgwCxGbXqi69neKcmTSDsFnFrBxmiZbqL1gLXogNi080rQhykhuAxC0631eGom_0cWXBWm5PS0AH_OhYz_T8Y8uP4HWtJq7P1YKFxwrJhwbJzn8nT3nPGYoUbdueHDC_W4cvcULU8eJOMD2m65-z2V1yGHg0_wYRL9fzym0fA7XkuNEYf-9rVfRQi5TJ54_pFrzqFoLBBthA82Eq31_oZk0aJtbuHrM-C04UqHowr6GNcfOXbNAL6LOUCnU6QCZifsA8udHl1Dm-ZMx8c8dTPNIT-ZNZqoJv4f_LJ752Ty2KWv7dr35tW29D-0-cwd64qbdwbOgo-yTif3vCdkDnnof7gnDCgX1ewojzi1ketvFJDmN_lk4ff-33fIF2ZpkVLsGJbXs3ybrudnHF78_HSvmupfwFMqH6sB2c3eGwjp5XmLLCT3BPvgbO4rtKMzbeVjjkVQVMEPG9VPEBHVmRSFey0YSVgWK6poNDa4YpCkrVEQUoJma1z7WjHnA525wKfVXeyCtP6KGyYX9Fyb5c0flHY-TuVifLG8Q1aVP_M6MaAc7Z0hwJX8GEmOAVrAOCRXdlCYf1_J2p6EqvSLLyr2AaEUSLxQEy-pFgNI1SJxgRemDYpDedGpEHk4bkSTK_jFziAgEUbqUH_FBUx4DOvQYPl00DIbcy1dh8WDTb1RvNzHZSk9vcNPDXEkYNef67hElRvCUQ45cBhcZNjtMU4UVGDWqs2V7t6CczzScVOphgyDyuhdWv_WTChiU4U4MgAgRVyMXVvUh35Y43MBNYXG3XOuAEirfbMHFlz8QbH9y3tJUNVAK6yFufTxfYW9g5VZARB-EsJ4OTnm0z6aON8B9bJF4XxkXw2-aWXSqdpqPYCFle2AGrNE1AFtbLEepacN4YTLOKF_CWhvqnRP-22d3p1EAYoy-iUzz-L1NVXA6xMhx_MYOKSjX0KdhjX5AL7E90gJcwBbuJGPuCH5OzNGCgMMD3f5My3bp8OGSSj3Y2f3UEmUdamcW3lv5re96a0w2ZksjMvgCnbXcyEl0D-63VP7nGtlUSGtlJ9qZ8a-HJOxAU6LXmjXThqbTI1ZXlAiNFKO43pYX24a5z6I0dhjRH2DpaWacze7p-bNCHi7R0h9S7c1ygxCuohRynRIOvTc029qmxiCGzucb9kFNYT2FaphgShUu7n5_FupjPyQottJI9zK1raFztaEIWZIVlh6JufZRE9mVDPfTh8LyvCXzsCxshTHZKNI_RJi_WFU_jM4cPRNzIJbAXLvFuoJOUT7w0GD6MACYkMRyUBBfDQJrwFIyLSjSen2kxNIdf4tVEgfh74ymPh9jdSA0vWj3xl74bS4WmUM-LbWs7Dv0uLvQEs6mtgBWB8Jj-AeMX0q47weJ_M_l0ZuSzIlKDe8pvS2xxLHkEsAApNffZJ1Bwo5i1cEkvwpTAzoL0QSTWWJW_VeWEfN0CN9t77XDGIrtGwn_VK9LcihfFYQAI0qLBmJk3VIrY5hyPWHPvv3JOY0uBIymdYiFdZqqgitju27VE0xf3M6iGqmjJIhth6wrj5nnNynRIqtX4SsO3VWwTgNgrafp4JXfFp3gGXR8H-ayfpFocCqJZi9_zR6PRx2jFfczX05Ra4cu7MkS-PpQqrV7Y46NNo0jNY2FGqVSYOew9NlmF9cCyBu0JhlUgJNUf1RGAT0iM-RQs0ec4g7E98W09j1owGLlut9Yenz8HrCWg_pBP6JCfTZSUXahmfYhiU-3C-NHWY1Y4AYjUypqnjVIBjtCt0VKKM6mpRbQCBEgYPqewnv5UV0kSyDZoUQzJoxEc3vUIDLcogMyW3esxohp50zk7rYM8L0piYFULLTM9vD42FXsfktIT1o6St4rqdrgxwTpe7IeMOBY74R_EaipTwFT95k8dkCCFZJTgViRTHVgNjBPH4viQiFkapab9Kp-I-aE1aZpC4xtvTw46RJ7Db0vTde5BlfcL26qPFiMXoqwdmLXAdQdWr4C3taS6lmOaEg40OywJw3LL7vZrvwOBI-JnhfBN0_XAxA_97fTbZAxXkpk50iiepbSChW1d9NTPBfIeFeBJoA2rQYQDOp3yEYwDoX3eLqH9s2vsawgzFGfcFNJy7CI4cij8aMO4zaVnbhLHpTXlj7fzN918fLxgFQHAACjkJroKfzr3VnLRoBKRMP1i1b36WF3HsMJb4uSq7EO0tjIPTbTgl9hOjHeS_K7Y4x49u37ZcxmMkV4w49oULUEF05OR5uhZG1enjXuISMEAyDkpkYObXp_51sJwS-ilwrbtqdY0kugewhoGPnQxhskrtG_CrvGE3jNdlT1PedKBQa0wdNvRKUyXe_7NVUlnMEzCC1go1CvPP-MoabOOFuO1Ddxekbxd00cit5E4Xew26RE77oajnCjTxhVYC5WQPoe8a-Ya_D-wOX7niIIxD_PujFsYalnOnJXLgABUF8WLmyqwQv_Z1llGFV4USOHa6x2inluKVQP8v6KUO1ElPiMr4tAOB6moQp2DCshiV-4kQBOpr69ICumOgQQv8vHV-bL-ZRzOp5cJEUOANnJQR6JBRPkTwMx3PitZ7pOEfK0xd4SYuvETgQ55fU-PRYucKWnL5zspDjzxl5925cxdy5Dz55js556IR_kOJDmfSjoE42La2omvYA2v2YVjV8Ip4pa_W5avHyjE3jsFxNs_UPmOETOg0bL2OlD_g-4p7hvRmN_fayzCfRn9M_tbtNlaAEjVhmyB3tfgsRNe6g5qzLZG1Kfpfqv-ZcqsF-Cbk794wp0s5sWkBDNNjjxczj7TALGQ2YD5MXBI_DP1q5ClwkvqGuUQ8vDt5O8449_eMMp4-4bkXErnsEriBNYOp5s9-BHGsMu56rHPx3FsVMKfIlFwH9-4UQuqKcHqsgrx57GSl8gSeZE7_EuOPK17S0p4iwqyHLnm5w-INFyBw7GQgwnJjeYkeVq_FOCEyxC7I1ue3kA7OqSyNgNVjOLbXc4Wpu0DwImH4ACEqYjLwpGeh-ZPinonWM7OsSO_tF0oOy4j_La4XLLx5x1k8AgvTp7WVYCCHwEWjxa_ew-pzHVSXnjAzSDx0lKoYr4XgP01Z7AxmM2pxcgCgB9vXc5kLYGMuiWhHxV73-3jgkmO-AlbnNCGrnirNR7Xy1xyyL_bkBmYLU_sWC9AA1vXbnyP62AxPmxaWoboD2evUJOnj54aq33sBojQx_7p2pUfJtabGMmt77tuS4fB_On9BlnRKtPes5nJthPP_4KZBBPmSg0OXewdlxqGhZXv6ba5FAh7SCHtAzev7wohSsEDO-ApH3drAqZnHVRZugv0gPRbrR5anD-LsDeoxKzT4ePwfLFZNBjbYvmOMFCRa5g-T5PSpZ4CLhwo1M_8Ctrs9TnDaR3gpG38jB-W5Cy2znSTvZlZdjUqTqW2eanHn4DgAELl4L8pX0msRstczHAUfnPCH5azEyfkXX57958uJ7ObtcN-GO28nr3MDryBxi_LA2PVAX3JWYy7nvzpZ6EsaaORvlGC855fJlo1KCh_YqJP60AW76aDqvSqpyoOnaPW3_ru4yu5Z7mis4NQaOei30M0vv-4xIXk0QKKKShSKEpxpwEr9KacRkRwzptA4pnmLwcR4tpOE_jUduxDYdD1rehMbUnl5fNVCE2hDAAPC9t1bbS9mGiy9-DLu3crHUl22RxE6m6C2XaaU-lvj4o0WPSErmOrggMp4MUM937k2ZW0gsCi1H6MAEAe4J_D3UkWWDwx0Phl_arBL070tpfggMUL9L0XR_zSmE8cwg-58bz6lg6xQYIWwV3QVhi9zgES4gOoNI2HO0S68xPTXyRs6wWl-l9Mw0WB9FIEk6f6Yz5gQ5g7N9kf7z14LrYE718UcBfuOctyNke0dK2DSKozYC8IwfbKOhZQMqeTEM3CxZP9IzOJJcxpZB0MhTYE-cg9SYe7bb42NFTppMJ8PHHVBkoawWe2nFsT3-yjTPZjwS-kMt7UjtMxXVI3Ih7le67VvHqjgWj5HpvUa2kjZpw0UEJGb3nDc_Eo5iMONs9ImNPgk1LmQTEdEtonz0d8OaInfKHSr3L9ka_71EMRYPm4CaGYX8Nq2wTGADoTdMAjdp0_HdVIwX9U14NbC791CwslaXJIUHXRBcvhVG8JJ4_otVUMebZHQON-vBIfxKe3cRDQKQTmXiUPOW8OetvHs8geaLB8D0h6E9QcSDIxFJJE36bWkAgJu2Vkz8c_ERtH-fIT8yBs74HpaHWQml0vv0wZkzL86KXbhcMyHXegkw7StIA8TVZOzFZ5Pmob5Vxp8S-myJnVNpcq9f2pZczktdI-6zLE0kPniL3ta7XYPfLs7F39Vcf6uPwIEcbTBWzbhDhkeZZZFK2cXALSMEHCF8OIdBakJ5DIz6vGJHslwN0n8-VQioSy4hSgZgolx3LTIK1SUxGzNiN9qXyDFRcijMM3_8Iga75vQIHQ9dYaf0FyjEX42RAlBoElsQTn1F7969uukhGyb-AwMB4Zn_bKTt_m6Rq1aqqk1sZW9nVoWTqxIPdo6bB5oHVeyCtASxvSENdvAV-jdlSV0BO6OuaM4lI20508XDuG3Wl8RT3Rt79LVfXgJd3BkxWJmw5KLUSFTk9Wa0P2RbDTnIPEkfyOD3n_ihgZDLHfc713lAWnHu1r-MMyy7aLPLjQ0eHRelN_tVy5-CGV9Ni0T-vpADgNPH-jK2YCzUzpY3fm14Gnufglo89tL4TkGyTf9RjgtFsP7wTTM4bVtPm5hBLAFJbTAz141gJaZN0JraIX2kl_9ldhaYswzLznL10xF7km7EQ5ds2CVC428X_tFeZJ0xk_fEDjdlptvXs5APV4NkW8Em8UGGZp6mO4xLPlnPo8zh0daSGkYcubYWPZfiegIEqzJf9lm0VZ38dqpHpYI2jise4WilemF0ZY6V3ybIKBQhh8GQ5kVg7fpiF4PrsDhIFI7W1zPKlHV8roQ10NT-37i3zv4GFsEDmxnAvYWrywszpXPCXNzqqYGU6HrE8nLCIxL-PLzRAgEkeurh3_oR1_3Hv3meePJ71lTqu72OGfYEI-8Zfr_JU1l-drc2CNcPWSqVjVO1QNqrrdIoVArZkqxY-XgZLZ-n00v5a9BCB-vwng24_rmhy0XI5okGeFGT5RRlN-6sMwDKnKFltlsEdXdBHNHADEINfO72cITf7gMpKIHi2GEcWXSW-4WV-rJzOg0U_vZgIP3kIaYWac1hFFLMiqPBX6HQpPZRnqSH65syAMK_m54sGL5q53ROLLOBakXsEulRPGemhswC2oWr-gaMPM12Sjq62IU1XnF5CDvjZU0BgCNVPTT4yY6evB9U3y8pp5mJHMn4AB_R6nuu5EwaQoqoG97IydGoAsYaqv9vgAlZvIQY69bE04f5IWbik4A4FZdoitZDpafvhSwEMGEOsXXjJDuN2qVX4N8qkSXPQGv0CI6k395ZToPwHCYKUpvD4EN62wVScnLa85gO8HeF4MBtjL483bN37KDkeO1s9Xr-7u1QZs59mtKgLcexjGEdp8OrTO9c_hqK9We3yLD6lZCnun8X-WtdrDiGCDnp44ImN9rURzvzZnkblzHFRUx4UcEZD4MxTnWhekPv1j3IHMmZT1yvZKVvCpp1y-2p3dSHajdZjdmcbLDmysvf5XKS1iOIBQEgPihG8jgWdSZgR_dzJZcYh9YcrwzFXRenEvqbLLHwZn2uY8Mwmjflks-iF-PkJsXJs1cWqotj8jgD00HktUEHuKyhFmOFxOBClNZQ1SxVMvbPRzUfCjLhc-gHESH1k7q94k86G0CBQYVGk6FrlfS3J2d3I-UIM32cKwlxQ1nIxe7PUic5JyKxbYUINdYaeYzvFGC0FpbXJbV5FEHXnjm6NYQCOyKLwJCaUvJ-7gsxKUPu5QgNQ0webe9qNot5COGYiWJ41iJieFFOmAd4Qyd-cu1tHWo3278Quprmh6xUnRBdLD4eWY-XpmPwu-kS8GuVqLXe0J9dVvCBaL342c1XABCrKTqO2-rxkIBCCauxK-Fl3stePr5rICBz4CQCs3AEOOITA2qHjXD1jxrgRHs6yEyM91F39BarY1LY1ZMh66WIMZpJIn09fuNm_Dr0bNJmSsQbim8W8EBtX_C2au72BysKuJd0RI9hY0GH3Io3DuA7kx6K_UCUW88V66b2DXCOC4bcQySwY6SRJfcmnkPNiSP81WHSmvBO0WZahIiw4HojeEuFk4jfI_l90BLUlKLxTxnGWafpUBpkfIxnJbc9lquiZ16c-hWvsVNvIzcueD-vma4CNwVIm3f3zfshhdjKUqNdNSFWj9t2CqwJE8SFBTBAhHwafIFQmJjXWdzwqXcYV-fZ3-q-mDaVnAeOM13pA466CJPDlvyYPxomLGDHAYIxxU6L1599tvPfTsC6sZA8wMrc7rZ3n5OC19YZgZK_nF1dTzEJZLgSzEpI4vSonpdyb9r78T-bpUu2PWE1YFeubxvr7uXLYBzXuJnqbH1DHsOTeOX9RWK8QKrM864PxK-eMdVddO9skExDEMTKXFBK9hOhRhUSn_aDjdZcV6Tn5_u-r4E-oIdPwbGGB7lFIzd8nfgcOXVLUg3b5Y-YlZs7AUfxYBw3ImWGuzaxn121cno3HC9mc1O4pH_uE3dyWnfiWJsrIxrBunTrE9c9veDCvuGv0wheBguRJf-TdpqJeaUPddIQpEd2ZP1Dboh_RC55IKSoiuX2ePeNxCGUYu6fas27fD5fJ0-mflrS6tcDtmHthnbwWiXtF50HdJA4ZMBI_ix7vjqAk8mVFE5q5-OPI-uu-TnrUNAytWEECuVdeZoktIdYHzWCKHtqCUzwD8CgtBDZ2P1swWEC56YV1eKFvro6CYejVWfxdUP5bbPWFkD_CDIJA9TU2gv9g4fCfEzX9r3ynJDHlFaqJIoiXPmnGKMvP5G5mL57c0mO4l4XbV4KOnCoZwTkXvOwRv3Ru9UMMrd6GJKR-E9ejlqhy3m5GJY-mDL06UWFmhsWw0hzR_p9mkDHkERLxO9dqn9M8G50KPukcDAMYbmcYTsIoVrS99DMH7CcDJm0fgbbG1_ktmXBIAavb1ygr20js6ViLX7264aOV_L_zkSpabaZeNgcX99AhQoLEwTdiHXzsRCFxQiX95EN0uPYbw8yvm98WJnUQvETVfGvwGLzLlFcV-k2GTlTwnJ6cWI3X1afK1YeoNOcbDtnXEa92HxIEH5ZYxm1jy7Sc35y89aIsOIQe8ObxKy2v3DGV71xWix4mZvBnIH6rEixWlRQdF_gUCJe4WyvAH3tSxmXl-AJ6nJmG_yxYgPTl1tOqX110clZjbaE4QbxoQMoreVOZezb1RdrAOsz_jrwZievFNWJ50iZmoTBolwKJE4FvkHutH9jeoSi6whLOVTy94U5TCZQ==",
+     "summary": []
+    },
+    {
+     "id": "ws_062966e0a8a111cc016b191c3f997087d0ab3eecb04adbb124",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "صحيح البخاري أبو هريرة بعثني أبو بكر في تلك الحجة في مؤذنين يوم النحر رقم الحديث براءة",
+       "صحيح مسلم لا يحج بعد العام مشرك ولا يطوف بالبيت عريان حديث أبي هريرة علي براءة"
+      ],
+      "query": "صحيح البخاري أبو هريرة بعثني أبو بكر في تلك الحجة في مؤذنين يوم النحر رقم الحديث براءة",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://dorar.net/h/zJtkrh41/osoul"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/h/8P2AULXq/osoul"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/h/vWhFQtZJ/osoul"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/h/5KlQCk47/osoul"
+       },
+       {
+        "type": "url",
+        "url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=15450"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/h/Dj3p13i5/osoul"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/h/7bgcK8E4/osoul"
+       },
+       {
+        "type": "url",
+        "url": "https://www.hadathana.app/hadith/369"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/hadith/sharh/91582"
+       },
+       {
+        "type": "url",
+        "url": "https://data2.dawateislami.net/Data/Books/Download/ar/pdf/2014/923-1.pdf#page=183"
+       },
+       {
+        "type": "url",
+        "url": "https://hadithportal.com/index.php?bab_id=246&book=33&h_id=365&sharh=14&show=hadith&uid=0"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cia.gov/library/abbottabad-compound/19/198C8B35265E77C362567B90590ED3BD_bn07.pdf#page=225"
+       },
+       {
+        "type": "url",
+        "url": "https://alsunniah.com/search/content?query=%D8%A8%D8%B9%D8%AB%D9%86%D9%8A+%D8%A3%D8%A8%D9%88+%D8%A8%D9%83%D8%B1+%D9%81%D9%8A+%D8%AA%D9%84%D9%83+%D8%A7%D9%84%D8%AD%D8%AC%D8%A9+%D9%81%D9%8A+%D9%85%D8%A4%D8%B0%D9%86%D9%8A%D9%86+%D8%A8%D8%B9%D8%AB%D9%87%D9%85+%D9%8A%D9%88%D9%85+%D8%A7%D9%84%D9%86%D8%AD%D8%B1+%D9%8A%D8%A4%D8%B0%D9%86%D9%88%D9%86"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_062966e0a8a111cc016b191c419e5c87d0aee29be5fedf7af2",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRxkMnlhScwnyloQe-s0CZS2782RFQza-o_70LMVOIqBSA2KPBg_ZGt2hT3GtFX2hM3hPZZIn2jzR-XHKiVvDeeGEhTiRFHMCPq-hCjhQLgtYlq6S_qJG5NgmxO1qS-S5HiU6VyiL4TVYfoOyp_HT8zGhXxvf_yxi4-EybrGoeTDUEB7z42c3bBA-pT1ksfI6mqi_cttu0mNXkTsqKGI-L74Wkjunx0fttcCMEIMhmgQqDFCSs0FM3SiGJTZITaDKNTC6BdRQ7lLQmz2vcRKjrS8GVmIuHZ4nC0AGcOdeWK8Ux9C1J7srv6VM7QJ_csJS8eLriNLdJiUBh67O8UAJaoGjdY0eItYFT1delGVZku4z3jJfCswMnqDFQUZTvt8iUVE4gaAHnfztLYYAPpGD62_GS8TthX4yUKHrLuQ5q2q_I4oy00qKrkvPeIegU9XdwBSS5a73FMV8klXb2Ua2vIsviucoeO8s4WKwDiO_Kn7Yb1KuhCSz3X4G-8Sx8kobMV0485TAw_xxz4M1tbqBJL3uMGdvTdBuTaYv8WapjpYY7LG2YGUVP_dPQVvnMdwG62jRL_qG6mIPMV7rm88Cv8UiZXJNI2yZSenPXnR3GhJsNmW4-PpG0J769WqqMF4oOW4MIUpxBSatqzTTNHg47km70MJUFlDxw_IocnES8MYHqKgwEFy5ThTNqLzfqfG_JIEWoSURF4DkQ9SIH77-qFBD0igq3y5d3afBeARG94V_jgEsKU63FfwXym9aJExMR2UjOMcaOep8GEIoD0I7sH_93HPP63BaM7eAU6tP2kdAJ9Hhaqf2joJNSP6jvUBErQYqu2mCv-Jgioxqym_jO8vCubBiYE7mPjvqfZFixfiQymN5ocm5KW-6-MvK6y7Ty3xVnqKRqPjN9PZj3aaS0Zlr94ebCj29dIfnGvX8zxPpUNAfpd3fXRDZZ2tKYOMV8l-l18MRNRub8uTIMa3KRXIRM6RTb94dR2WdodtNOWIl7iQcgsrVeZX-02a13JuvcXi6Q2KV-zRc3nsnXCM--6F5vRONPccF6GEeGk_VWYiy66vW_oteYtdyveCEHxgpTaCODlU68vnopykkRFLFGarmmg-5vHxDpO1-lelCgXqBSy2PUOAL2HapsRvetd_sKG9uC_s5i3DJy82kzsPfYjNRyO6VfzDvDgeXMSFY0OjvoNLkCvw7z8DICCjidopzD6wgmIPwyw50W-GUgCcNuNGGaRGRVNH45JgiZ3n53DLPJMOIOCnQsti6OoCRIPr9sI4cJc9AEQaJTzcZRKy8M8TtRRVQbM1Lr3Ix2MKOcfvCrCN_GwdNcA2Fysk49uRR62Tb6NoProThtzyV6vgmvNfvRjrlsK0IyG8sg-_FpAILYGVd3pB7rrSLm0q5097VaVbfKE9IvXijJ8CFxbHtUX5ioWoW7JJxrttp1yagYJlydb5anWk7xu7MKF1Bi9oI4qH2nFIIP2oTIrGZZu73bAKp9kTKtDQnj0U4ymBpcPiJDYKgd5HWEUIFuXM7hcQpD0afsZ7wcTqQRvUNRgBco8ypxc_zrD2KeU9O2VYEkODcpdeCw-MhtlSJnUM-1Z4oGY46N_TS2Y5O8qF_drAY3QLNqEOV_wov0r5gsAcwqpspgO8TzHpORLGG0fEKdZUtvMGYNBYBrliA2DN4_lGX0WRpWgO1WxIp3Ru5kNEmfi-0vQain6Ue3aAtqHpeYO9ozrH1WAxm4aYVYnX4baNZO1KWjdyZarCLHv4Mag_vrjIHjOxiqtSsf_61IelsOZKPCtX6e5W51chuekX9kTgvBVEFKs4e2OSoDMrXp3hSjWRlBTfpcUZT5Mv7sUYa7lA62ENlVeI2t_dTJJ6Q_Ke7ctadWy_kVd7SuA5mQG2wqHZbDkT0pPpZCaoZ-rxWMkeeC_TyXcNRVffuqR4sFz2MzXA3zbsUXB0fXK-Dd_xt1ZovtDcpXMFQd95Hg4wZ4p4IpbxfnaE2-XsJzmWJgrvsiR-xItfkSmKl4us0VG-4iMCFJ0OzEw5TZAEfHON9djolFHnsOfs95e9FVB-do5Arrg8h8dtsNOl5ssrVQaeBqU_giAMJ3XvrrqrHX5SFX5BF5eNGNdeg4i7kYQYBoI4Oe9wGadIF-Noy-U2W5wNm0kBntkyg2SVlVRV0JNzQZfWeP9HwRgoZcKoir2-n2D1OmZbRKi78Q7dhA4dfxqXibz-7kpwWIs4YNnOHz1i94HGXNMsHF2278xKk1i70UQ-QRurrVI_7iTYqGgQK2bcuLkC3x71Hauk6lij--ph7zuQrYfZzg2BOdlzJcFgsfumL4HmXT-nFDIS2Z2dzgK3DH9qdn1TDGa79e-z-awJUP8f6n-mFEGnI60Tmo8Mj3RnyngV6bdLcjVK1ugvVeHpc33DHS4RkkHqVonhqydvimSxqGl4rGJhPyzvLxi-tyMvj6i8uho5YZZI-k9qLArvkdNQJfCDuJSshLt-oztGQMa4SeYkWimscTlRlaZ5ODs1PZ1B73n5G9GeVDyn6BnoxZoQLksZpB75_3KfIZprnlyK-Dxcjgwc_Ya5dWTf3KUtU1tyZSoHkK0wLvbQpT4w9WkOaFWfKVmmyXws76J9VLERDyu_MB8EDerCVsVwKtOE4Re0kSeE2z-q1X8ga44czTlzkTglkgPAbF1EWPIRgKs_m0C3cr8r51pbkryeeiv2J8Ex5Nd4E9dja16Rl7-FGYrboA2Z-LFl9KOLrofcmVSZ7jVkoIRT6mSPd4zbU6_JZ3JDCgzkb9a53x5iIEOR1HVeI7LQ-8ghcks4MUGf72UaXzbKjmT86AQSOkZKi_30jGpWBDMYlZ5qtOa9u4KGkL1H2YSTrZNH0ukdIZlwBQiu5TlE_hwB17s8In8zt88I6QMZXXWAfrBBsQtr3Qle75tECzzM_s_wl3XdQObkiX68nHEZCaeMbhUdqI7jfYjJdyBmyizBLrMjtciGxMKE0-5W_6rt8FFxdQKDvNiC817VizK56KcnsrxL9RBWXg1ary-U7_dCc46ZM0gs8dFYvwcE3RqcZ5aIJyFW8fJcjcAha3kj9YMD8gTrP_nAwMf9flxmC-lEGQmKVg68YVV4k6-gH7sXPJuq9hXgyP_iFpU2nXBO8vshK4xCN7-DNTdiSnOBfncQhQ4sqpQBrgk4aulo7net4yVUVFmMcYh6bPkrMtgceWAGgP58lVSjc5eSbfF9WD4Sj2fcnUDoa_6E2uVwWpvDHt9NjX-FQkoLYWK-15ZYE1Rmh003AYNGorCNEsK-xjeOlwf2lcFgTI3Z0PFl9PanHjKvNyfFOtlb8NRBx3gFwRKaeegsRgzHQwxr22piV_Wn0Tnk2YJ8Y5x0502mmDGolhrpKDxh__ZETvmsDBoPHxC78a2WWpHGBuNDU-8MfcABrlAK7zsu6HPoAGnnsEb7flaYxOoYJSAoY8ANzdy1ih-bJJAzIj29TnhTFZqRovrAgH8HFE4k6oJ5MaculIqssdKlN2fWhLvpoHbeToJFAbMSON3261oMLELHUJmsO_JQufm1VXZM4K1_yi_G3SCp6IFutNEHB_n0L-7Os9vDukQOw4m2T171kolCvOIrvMgpEAovXxIMsmi-jTHHcjLWUCb36aM0YbY5xfpWQVTUwq8wVANp2-g1_rKDpBC0Hyx3LEQnoDtKJoKGX167EJqP3XaEMydL8vbay1Il4fJdIQG1FgeTqGDpXNcxaeYWtzpVbYhXfMxrNINWym-Ow8ZpewSgFdy-a_58p92dS_-i7RWVclQRaFIX7ak5-KCv7DuVeBvNV1ppz9-UGe4FpORuHFCiJyQ6osnjeSxh6tUm6cQ711q6NAaq67sHHFviJTwPhBoJ4Yb6tAqEKKZ1tJp3sIXi6uf6n2x5fQpOdWpPbffKlTvtdRTypwWuElL-f9O50iLPZC0YFfxeYQz94aqgjUQORH6vgxdBVdXSYQRRVXlMDhUZ_zNcr82xIqgSb380n4G22CFG6u7A7vGJm15tZLohNe66_Qe-stcbm0GmC74bbKiMpiaDwCNa94HpxveZI8sgyyGlF_M_PvYN3Si9LWWd3mJxam291WirE-FlLxzBUJP98lNV-rMUnXOxIWaGnX20wTWOMaNy8g_s68McFOHYB9P4kTt2T1u_-KC5jcN35c3BfKycU5S5TSHKRxlYsPICCRydzucn9JUM4aKi3iZeAEUFwExLljf4o8hdwZDB-fWBM7CbWt0szd03rTlG2NasDppM0LcaflUwvyRzguJC-QAvXuIg04qqizxcwmimSTY7RSQSOQSJmw1l2Df2bazZKKxTYmQr7zlSc5Jg78EynZHqSpsB65P1YY7LFjU1i3FQzJ_jdh0qKOcJRhtKVs_tm-Wh0LN_JTai4IZywuqCoy7NRv9AHw1WEngwYMh2zgtA_Aj-R4X8XWcCQyWqDgCTdBnWdV23zv7A7QrxsIztxR2o38iGj6Ve3Xag3RmVT-ZxhlNz3cvLohzFb6X2Z0aoM4UH3riME0tbRsHE7npvhLhFdeKAyB3eo8Zxxxu613dgaaxWpLe5-CkXq1gr1TIZbSXtlkUrWNd2CxK77O3wmvQpDjUsOP-xA4iOzB9Z3cdgJ45sx1URjhq5XDhTW4-T4JGI2s9PD6HkNgRgCpOGpvedvvx76D2OWlKEYpc9lKToOKVtgBfyclOZkpbcrFdctS4c-hAwRilqr2jV8sFJ_E9mP4h-IeoYUTDiVNSiQKoG_4tDexxsPypjnJpYeGIJZGv-5WKBgUgfPiBJUGhhYj1WD3FM4pIH-JoNTaslJkEaTwXOKP36GSRNvmiYY-Qi9oO4tKFFSehsnbRZ0w6Yf-xiZr7hWLiKhVWSfZ7IQzsyBxN1mBKjXepv_uGV1zHq6SGDLHwswT7IoK1ZOSEEHg2ihPCe9dbJgCfXQ-wwk5pOi7UCeqSvnXwHUV5skcYEu6d_xvb5L7t5OWG_5VPWohCVYdd_Lr_K8A39YDaRSpgSYu9Jlcd3NAIHBw-73U9eAjFdsia8xhshgvGVC4RGfEytiZlR1ow0z_RdAAEzrWbf3wk2eoEn9QC0uTvMiy6cjXr6p2U6HNOBDcFD4v_QAb-ibNl2U3tpDdL3t504G5664FFH86JTS0Dz6V8Zt8t6VCu200xjDAsWr8RA5dY8e_zZ--pyWoc1exmJE_lsSyS1-kjI52frVhNjDEjbEOwPZHgLQaWfPdkS9H8DxE_xiQXGwb4st1ij6vQ88w2F_Ale0In3EhFHVIe8vTmEIQOEgXUdPz3KpKQqBqUhS9KxBlqcLYBYT2MXqGYaVOjidk_q-TgCWaKRUvNf97a7V8RN_MlEjuqyX5EnAlS0a9Og7w7geOkcZcRQUUV3W90xfr4IkBL2Eh6BpC-ZWb_yKQ0y-oaDTuFY-_AgkE1gnILBc-gQQVTRMrDVs-lEf4ylP6zkDgXB46vdPEJU5scIt-nw1hQv5kCA9sw8YMWlw3wB3IZUKhr7P_0GLUoJK73AgfJn8DEh2qo6X4v4r8zu2GRR8wclHMRhBMfvWpbgsld_8MUWu-XK7mVqOC6rzuba-uHztelrsuUeOdQhp_ud1LXUhUWkcDiBkrOpyfk7S-W_wdfyKuvxp_miHVDPAv6nGkAuhjFr8aZwBGJJ2nbNIG-F_V8PN8FgoU17XUA72AoZ0q4N4f-UVQ5hdubplcCEV3W43zTRoxG5D7L19ZCJa2v9uzf9X_RdwEKFVRgpDX-yG1wFipH2dt5p7AV49T-ngJivzJ070AqPn1rfPVScmZy_sDlrG_OtubCurcRWGEp4_htt2XQ5-AhkdiWE4Z2yJ02RAvZZuaXwJ1PHCUQOeL3L2IVJgkeRwugz_Q5c8Y2PDBhVoeGP_ojxL9aGuIksU8WFdbgHUKWINjXTVupkqJFNPUz3Zp_Rw9vK6aAVCFNYttH85PxWzv5-i5W7ss5xsCiizkg1jxELiS-bTTgKDNcOMBoIzqtp_PZXZZEFp8GbjNIxubHF48Sn5zIxeUdAokOQcCfsU00gAjKiTfZkpsLDMmcvfgPspwbJdGxhdTMT2OLg_fapkN-sw-L2vGbZXBekl6onQsV2IiAKYDgznZUS64h21zIE-hqEj22JMy_M_8FwySUwBE8puVJRT_NUEy_IDSUWghRhFhNRB4kf0iSVmx_1UYL3I4MOF45Qj0BhuXnYDLoRKctUqagswQkRLSt_a0x0_XS9H1eIRrLJFOFbQrYwV6BkfX48G7olGPdy9X_RS0ZLyPaY_LDsBUdFEo_ge7Iz3p5gqBr_bYbh2SfZN_yNGiyKifE1x_ZMV-FHn0swgoS8GsOIa_qXkqSWODVb2TYQmdiXArbbyE9EHUxHwm0Xj7zyb-FVfg9rbeulKxsMI3fQzJUjjk-Kp_UKcH8SRVl2u3hd23yiI3SY9_R8D7vUD5EvToVQB4K3_PrnjLND01JwWLdRnNRkPSKV2DN_WDfYi6mTsbNUew_VbkPrpTmPJXU5mGnbWBnpec7ldQsDs7tUN57aXkMh8sFQb8OPZmy6haj806vxiAVC48j5SQ0utgLY68xPRV-DkmkP9yDlYaX8-DHozIxHi0RykYH7gsxOGoyx4QKj9LsuN2_lXgRDx0sz6VD8K-QPsN5V9XUE5ebQi_zuABoEIOwJPCsLO-E0L_n5mrM1OKrttt4vASQiOS_psTR7xfTdeQmTXW1BabSR98RPjwTOPOrEX9cStl84yYy0l5tX4PvJlNs94QfSVoXyoJZ3ZTtRoAasV6OAu67teDzYacnk2H58Mzq-gkFnlM0oBTt6_to3Hw2kMsCl4dFg8mmFF1-I1zrP7Gw29sNnIrelqFZKGVTXlZRA7xSNYRlXRn2IQ2yiY96Hsr1FJRMMcZT25-AHw8qMaSUmp9JafodjY2y4yp_4DUSm7gSyk5eEqMvu8oYsi3mlKH8dyb85Rp6dZQj7ctWkXquGdlwwgKhOIcpp_rS7qCYw2FgEg7v9S2pJ1bNmaAZL_afU7EvVAC0f_RUNMXlnolRKPlhzNPQIkEw0ac06SiXCk4hzx2F1zYh5G06Yywtfd3XigYZ0vJGw6CVccgktQUy0sB0qmutur7RWDBNoETaqBVIvFXFqA2AZPvp92biRyM1CbUOycqLDc6lpc92DIkibYDXJoiLsVK6Fq8lGzUYNXJGx4W2wXxsCIl8wNWHvdm8vkR9e50XVdq76lzxURI_R7XXfxp01iQjxrUHyITSPFCwxrm76dRIq4yy_gshkKD0sJ-7OajLh4_SKNQbKoB6Jo4vO_fMIMJ-X5_NLyB_mE9fcOqFHx5oqJ0SAA3NJyn5j9-lbFrRwX0i7M5tN7YZnJxaXUqIyzF2kB7XbvLG9rxHfHMISmXXTMIwaK0uZB_MtJBW1y9bQKNO7MT1FkCA6npveHMyJVEJj2xAhVNm1TGMW2RoUjceC5yvmLZ1gQD_Axy0JsErfTfDM9b2RfHd6e0O71-bM46f3VbDibojGuUF1zTWUwT-04M_Lvx1OdCUK5frRlQONxGG8PU78-oSfNQzaOPoI51YpRgV6JXOHSXHNGCIvsDI7KD6CHsWTdMyJhulaXfyGXfR9sHoAF4FJGSIsc5l0zhZugehyb469VsyU7cjgRC-aliImF8Fm0ahL63Jfoi1uRu8X16Jo-E0QONLG19xVeo05RqYN2BBCBUtNEwOJ7wfe5-_7SjTkQM8I4TLTUzwGE594UUfAoG0walHDFMASUSDBvDKNr2twGhTMxURA60kfVdSm45evIUuncXifreMgzdLZSBwTe-0cy8JPaJB9lTNiLcyFYDUGSCCpdRgSLroAHZXyDNRrRDKIplkVKISoigrmT7PVSQRdhIxWRVFe_EEf6l96-p_j15F8hpg0145amYhpOeUXlYus7T7gvtmqewzYcnuSqoC_fl0_ginDGjJdM5b4nKvAXWqE55h2_1z-WZWfsjRITKpO6a-pG2KURqNcj1rBShA8ecgwStzsHXVK-kmOnTxpGzhSkuS2mOpEAHqfk_f0kPjVB39yUcpXPER_RQMdWje6AN718QA1d6RLoqX_zQe8wsM4cMSOIrQdUPLyI6YdXmePXXudMvYuehpAHwzXbi87dicOjy16MbAzva_6sy0J8SxBr5KRdKzkfRjOVRANHiu1ZBtd9QuCjakJYcdjp7IbvUNHnlTKiaN8vtKunwvZ36Trn39lj2ip-S5q3h2ldeDZp0v-L3N1QG-pr0Mipru3ZV4_x3W6Y92obDLl4pjzfNrD1LUBK7kPOLYC87orWK7Q52BtrXdizFImFvqszCgOSuTBYlNzHaT3xYzVupOClgvmUb80qS8KL8gFLRsMX7kPNK9AHS0xk5ukYicidKtEbbLJYMPLhYCaJsOlpP4rqdjUMACi3V9S3ArX5DxahD7aThPAZqOM_OIqC_ZNHouwGgP7m5Xw8u5-cpMuDvWFReU8K0dbhoJew1ECcdfHiRhLgatrdQONozG9ZL3ScwHv3u21wiefvIOlpUvhlkTOEl70iLtutFnGwdX2P5Xk5VZKOi4o3uybQrHncQRnnJ2NNn1Qk5ceielfH8CXPPreKvSW70-H0-9n2JpckkwTfmrI-GhDT_DZqBnq3rhno8w1w0RG7-9L7eSaXDAsuq6XWVmAzni9uszOKMmg6V-cZLsdKxNrlonZztQEu5NZfPWKxacg0QFUluPLJd87s1RFu5VbKThk-1rUJuqc1d4JpFuAH6qlpB91KhMFWXlGHxtcjSO42QZJBK4CnZfVWQvF2Dsws_GmSNlaUd_vmT3iEo-AobBw4cmnBX3wN0ZpKAqwd4Gv1AEgjjoCbu7PAEjM8CfiVwvb1_Gf8ySGgWt-zS_xlvDnPgEpE_NzVZFplOU5Mm8LCnQ_PZPWqTqRG2bX9ZTMyt__WXjWyE_RNAU0ZTVa1sYYA13Z8WNQO8HlX7EFRqjYbm_mL0pfs6Z71HqTQ-ITsGdxvGz20PUqV_XfX8gHCk1cgHHO0PBOIfEHdQSVLi8O5dcc_Xsqrjyw5HprbqN4PXsRfSIu1n0d0tVn1Ejs9qrxLHvQ9Zy56jtDQUe7uaboJk7llK3fz4w4eD1DzWy3xtve8Fp08v38jiBan9lGn7nxPXuEUGHXLyIFLUv9-cHeF_IxeOBbxHqH9Agcj3VsgkFyrNf0t7slMl93WiYT62umtVf6JAKVBXLc1HNPP-dNe3rRm2ReCKGpnekqfCgbUIgdLqItc_oicHx5goEqf1nCOEckNoiuwNbjeMwpdfjOQ2nEKXNpMjYqiNrPWVGZbOQ8G-mI7pDdkUwq60jLDplYDdpgI93IfSAfF1GM_INAu17-JSNNHnOUO9JMV0mv5ZtixiyvRkVqTPKZDlo9Wr7XL9ZCnJ0kmm0q9rUsHMbxt_FO9YlRlhtO2PxspbynHFoPVAcLAZrHFvY3yBWVEDP3sm4bZ9aHI_OKMQrLTBskS2DK2IV8xGeC2HplXHvCaeR5tfDeUZF2cI5l2MwsgMA1FyGLiC-6HC6kxyj4svXMLp4inL1_jzwk-GcxfHiJ9s8SWn9q7cNc5kEiaE0qFin39ep-PTqwmc7IPQJXm5xiK3btYXQJh_AQuTQ7HEJYPsSKdFKq6dslyYRuQG4vZ6zR34z0DLkkXUqubQuiSgSGbURPYu72Sr3NhfitjiXU50J0YLUwAIneXJ1pTEkyT0jpi1qwYzGL8aEaeEDbVJZtC5gFkFOn8_rw7lnz4M5IsHhoan6ym_2JJci7DEuaND9mQx3XWjfsDsWJZOYIW2oEfXqHHSDw",
+     "summary": []
+    },
+    {
+     "id": "ws_062966e0a8a111cc016b191c44631087d0b0466c685333335e",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "التفسير المنير وهبة الزحيلي طبعة دار الفكر 2009 سنة النشر 9:5",
+       "التفسير المنير التوبة 5 فسيحوا في الأرض أربعة أشهر تفسير الزحيلي",
+       "تحرير المعنى السديد وتنوير العقل الجديد ابن عاشور 1971 نشر 1984 bibliographic"
+      ],
+      "query": "التفسير المنير وهبة الزحيلي طبعة دار الفكر 2009 سنة النشر 9:5",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/at-tawba/5/book-306"
+       },
+       {
+        "type": "url",
+        "url": "https://mc.dlib.nyu.edu/files/books/aub_aco002434/aub_aco002434_lo.pdf#page=115"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf#page=137"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-ibn-kathir"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/at-tawba/5/book-27797"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/9%3A5/tafsirs/ar-tafsir-al-wasit"
+       },
+       {
+        "type": "url",
+        "url": "https://www.islamweb.org/ar/library/content/216/1083/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%81%D8%B3%D9%8A%D8%AD%D9%88%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/ashour/sura9-aya5.html"
+       },
+       {
+        "type": "url",
+        "url": "https://www.islamweb.org/ar/library/content/62/1024/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D8%A8%D8%B1%D8%A7%D8%A1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%B1%D8%B3%D9%88%D9%84%D9%87-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B0%D9%8A%D9%86-%D8%B9%D8%A7%D9%87%D8%AF%D8%AA%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%83%D9%8A%D9%86"
+       },
+       {
+        "type": "url",
+        "url": "https://www.islamweb.net/ar/library/content/206/1232/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%81%D8%B3%D9%8A%D8%AD%D9%88%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1-%D9%88%D8%A7%D8%B9%D9%84%D9%85%D9%88%D8%A7-%D8%A3%D9%86%D9%83%D9%85-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B9%D8%AC%D8%B2%D9%8A-%D8%A7%D9%84%D9%84%D9%87"
+       },
+       {
+        "type": "url",
+        "url": "https://audio.islamweb.net/audio/lectures/fullcontent/168615"
+       },
+       {
+        "type": "url",
+        "url": "https://audio.islamweb.net/audio/lectures/fulltext/195362/%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%AA%D8%A3%D9%85%D9%84%D8%A7%D8%AA-%D9%82%D8%B1%D8%A2%D9%86%D9%8A%D8%A9-%D8%AA%D8%A3%D9%85%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9-1"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_062966e0a8a111cc016b191c46a11887d0925f1ebbba5b2924",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRxkNlZ5c0z4bg-BxdprpIdcgZdWc3cxt5-QeVUbM4jE5ODgnF7leLmdNJ0qfp7BwkD7u3E3e2wNc7FuU1PcgsnZaLMuxFJQQh9hKWU3PrO9qbrdZaUmmbbKaUNg-hvhmeVbGl7_aW-T8wyOWqeB9z4oWht4yTELqy5MuyUF7cQJaYTLHQFDVAXJrnYgNkIrzs7BPseBnCfrzPK8ZFaPyV9mcf7drg6tqin56yKibGTbqpxue4DeURuQnpNBCu1lglGvQcHi9rQwAGh0avyUBUabngNXUJxDa1E5HOT2JAjOLFaqUaGqX2u6kbKU2GQlnzN55EYGnEpPYxcSDAvIQk_0tkKyIl8MB8hQFW_U63T8CNxSJzYRIw8PoIwftlIR-Iw_z6Gg0Trw-ZSXdAoUjbKEx6W5M1Iex6Z10Rd1_iQpO00OGg7lI8E8TfK8iJN-QDq8wKPDYPDc6doIILLYFX2uJwhDD5y7nhuXN4j3LvXkfhGirpFnJkwUXzCwAHNXdR9M3iVVxscULxpfzDTnyIJBOg9LrZ-mTUx6WnVHd7lpHP9h72GRTq0Odj4XWwIWt3PPvzO5Z1m32rHElbB7gO4s7Yjypg-xP0_nBPssbR8krKhly5x5zWbRUSO8TcMGAJmOdRH73pRrtwPmVEtSunYopbG_HJ9AMCZwvTpJIRXxZ2riexjzka7jQ1SlXiJyiOU2PKdBYnCD_t3b9oV8rIBC_pwgKS73sCDtEpFkoU4S2ABLA60ibMlqEe8NmbY1EKLR7gclaWDZQ9OIM7vZ4-bBE-MT4Orn6BpsDGY-7DMNaVvW04vmo0UAyb5VFV8yJH6ZmIZpcN5FrVZNjpPoZwE_Ty0K5oS-INaObMd2NL6a-JR-XZRpzY-AosSnSizHf8DHTMEvv5QqiUA805Svrz7P4zU1x1FyDfl_s-FqJGmUo0bPpvyJ5oY6H3wUCnSvPJ_JhZJCg2zfz8pADMnDLen7mc1o0CM-NbIqhNmhL67fxq5CP7hdW0C_wB4MI1QUqMGhsmUoZPeQ5KSyQ6tR_Uaxo6ldjkSWPnz6eu3oqjeJ4dvW8wLbAIGgrkpKSq7d3olcrukTbu-zRoyayhQSPoB_Pz418h-iWsaSZrE4a6Q7wOzqmITCSPpi00xcmdbEWSfbI0N66bS17nSgg2N4LW50XylBO8hmQHw0bEK4wKO2xB4e5r4VCcgj3SRcNVGEUV-2nzGsWrSJaZCY2Etg9N10Efwsxc1R6P9LUr5l05oeUjCv4WsKvKQFCN0bnKuhO7Jb1Gc93EsscGPyhaJf7nM7tjCGsiOm0lK3cZ5BaTGXyNAUqKwWScrdalUD4Dmfk_FJnUVfPDLxGTPmWYYvg2JtmzBQTV_Br-loYeEZvqPtMiL20fWQJPXdmzRgKeBb_7MnCaErKSw48EqBQoAtmIomhu7lf2aCny3Hra0HktlbsZ_jM0E5_rZJkljgMaGxWsLXxQwUwa3zp5ZlX0vCJBrdFzcc3FaX-35p6kItlwqzBktuDbmZ2b1oPXIo1UkFyPuCoj9lMczI3d7nphglKtFck3ei4GPFfHwAIv0YhZgp59I4dM3pwE3n2c8z3-t6HJ6_eTxnUb8VIXw6QgELI6AbYWc_PXdtEHJ49fy8ww6cT424VqECizxkPzoADohH0lL7wWfC8frXMbp8e1Dt9FICyFTtCZiOaPpX_aBfd2mLJqxG_ZJvyAOWfLn8Cl1Semc85-hahcLdXeux2-0H6WG2QVlhPTjDhWYYqUPLFEGkEkhfBDKMwGB1VgM9XjCGmrpKztxik1PXApfqk0tEQ_eThWRs6ZlOj0WtlykVAH_JehBJzak7rZY7HcnRf1qh5cOGP7YM5-5uXx1PCzhJlYYN4_sNSfZnZtX2chyvhv4lEehI3lZISySI43dxfNPx5VfAuEnHj4rctVnPqnV0Lon5yECiZdpy5kJ1f3MBgcj-suYCt6xTLbv32pVAij47C_qerzzXSdpj8pQhS3uq74UflpEzYcTGfeBq0Sifbd7nVRnSVe_mzJ-yzXVs1ASmgSQuca3O4PwKE8b9mo0v4qc6VWD-ebjC07I7xDImaqemrtFtvCJsoQTUJOYN9hH5QqYJs2aredHLy4utTrl3vHBNYr-OlIgXm8nY7ch7eEMPL4DredcEZiV6ySgT5stvIPK6OFZjPQudLHQGwmBXn3pSW6xU6QlPSWMbAri_1YtqKVvi3Ww9gsqZ3_lxIUnyvHiFuAwodkIJat-Bcf7Y31fJ_o8omHzeW4DBIXlTBLSpcN5bUZ9-R5j_HEt8Vz-v5b_mLBKaUfjdnvH2UELydZNLauoNdJZNH8pi-07VO5uGJLAJ3TVyp4amgklgP1a5iNSoVWQvG4m0KYHwTtIReNGoquRvZ57-SfMlm-Ho23NlE69f4TZG63ZFeTA4JN6_Ws32tZQR2P8BYJbAEGWPSooDDt9H9esDWMMWb-l08dax2eyjfqvQnxu50yUxl49Ga249EM9oxd-pPY3cTEoxugcE3HvAKHwigqEpx5QfJwBGscV2iCUpebVhj0kVNCEZeplRkhheBy1VS4ADMlbR69GNvHke5_JgYinFPOzFFKDhA9zvINkT7FVjMaUeYCtuTMrjIWgoKMn1LsIYdka5TPbENEJJ5jgwdeOGCx10SezlIC7KmAdy6Ww4CkOlqC2axK8FiTITJyVwrO23AXBSIRBVlyXL7u6UXTrF4RD61uYpB_H91UUye6xfZc0E57MVsyECLMfUeKhZy3FX7xGf-BBfEq9zb0TWAgqS9IUU3aI6lo7_yU4iMC9VQLfhvv9y9lkLpSpCIgP_-7P9bZL9ERclwBKXLnVy8YkciisS7z1jRFbhKG6CjVaUHvifTTpizoQE0kvZEvK0CovQiuqZgbnBREuLT3En3RFuECyiIyAbWjYRi_RAo8ZzM0rtfUXob_5Xms-bQYLizqn9Pr9jTS3-UcVI-xT1fFffTN2sp-xosB_j_UzZLa5LoXpHQr9AwH_g6Nn_NhmQuVtBeXT_3btlj2NFjIW90Jyk_qQc2Whm74V0g4BDHSciKPkdmzVcxIQe68BmPq5wyMjGXW5D7FmNOORuxTJHMWSJeSTeHtIKL3f6xGS1yRy-1mynNERrOSgSgUiYwAKuuIaQkCIzm_-CWVr7Z5yPywRG2v-uVukuo1iqt9SdS61KOpnifZg5MF6wOONFrIR_j-ZgVSpHK_h3zkRcmez8eCeEyDQdUoMOh_dpKKeCW3lg9e-DIll_UGzaxoCHbzZAktyuZ3RiCVaa3CZ7swFJPNPwvHkUffVlNcr3HgQPNfiPIozMWanv-b_8M2BG8MvAZEJ4ccMyi1Us5d72htB6O_k4VGszeQYhIIdEdzq9_AUxHjSIoqHjNVne31_8qccRVvPU_IcCbjR_fuML97FCKTgc6c3kcVqthvvGXwTUjqXhKUfi3arzc3Mx_6jmTJXSft1WbmMS1ZRrIPMnYj1HUt7joChF-jNztSs3Tj-XcGhD9KsV40JnLbjcbANHQ7SbRztmBN_Ih19fT7errDXtJL8FuJzC7w94CuL8zemGrpqMCHAdbgoCWjQsywX5obHD8ZnMonxxVngF5Ck4Nl37UHVEXRClZ-4K9H_TNncA9jbtlf9dHK8KkyLgbLTmBHmwSbDg7KmTLJaqALL6IfQFmLvMLqMr60vVS2pPp21bdtIhpt40spaHMoboJ1cg-RTYsVHZAbKFfY--1sWHMrKGYIVI9bX4OcI39zttLYYSRz6eOZecaHwMgS6svjYa3S6arWmM7IhrnZNuy3ReuILxpuCwS5QhnoMV1tX7KQPePmu1ZUjWaoN2jpF8Y5k3z55dqYeKTWBi2oDuA4imgN0k4ix9xEHUXAg67Xj1_eyJpbrz4uGujXOsLK6GEVomFPEr18_IlIFzNkF7hlSnvk0Xd8LkR82D6KioJWBMSXcylJ7svP-4Kd39xT-75RgpdeuwpO98s5WR-mSlMGyZ4hGF_EYy-GylSTnGmTLRUb3ToWOkL65fmM0jWHFHgwhPIDZLoJqDXbEah2NBHGM-sqEKEnfWjA8d1jJpx6ASAkKz5ujnZO-9wXMqOTiJgs0QYrxuYEdd278GNqgdiKGwP9FWsZ5evE_9kvODWfSp9-RKSFdvXgFdWDsFO8IY2AR-YTNCc4jbFWIqvE2pVlsBplSCndOsWevEbaFImK2qIkCFFZpJE2q9yJvTSXL5XRB4D177BuBkl7P-uzwkwIl1LZS0JkAEJ5knrJ2D2vuC7GE5tT2OJgrZIiExOC-jfqM9xQTKi-dFMK6yOrcG07xx-qC-kJZbRT6HIvZVwOHwDM3Fln7GBlNn3LeFId5f4WX99WPCXRBeWKmXYX2NYZW9pqhT8Kq1BKyBZseslZ_nzEe8P4xnWcgO0BCD-PjovbEk3D6gcMYACyv5xv5UZe6gMO7fCFVT1wsMfPxjCqSu-01_yDJg5BGQLiXqy-jFAkKIu-4wPMvppZv8_Jz1B7K-2rZOgtkLaXTyoODFH-5TW5lxsu_kUCWdckcFZ-KPl6PvEI-b_SVWrp1W4LEjNdjzuqPCmNGcu6uLF8lAnDumbCexZqNx8nrrQn313PGSiBvgbZs_hYJ1W6eD7JllV8sbWB-6SeYPt4Fv4MdSmw0weXLZlkWXJHMsY63ei_3l3kkUl_iZkCFu_8wleuopZ6GVWJZBv-QIT3w0IGnMFbZKEBE4RrT2HA9lNOfgGOCxcU_VUhq9nobvkkfhvqPlq7kXIU2nJxg8QBtaqVZpI4KaGoL2zrzDh5-Mm1ds4Qys02UyqMWT6g0ilb6AChfnaUYOEGYSLk29rD5oaPVhcflStqdLxnG_Ztjpe4wAwnfngDTeM3rozezMmDWCXrsb9RWmm3bAV9HcVBtH1QwW6f5frKXcHr1qySfPzmRwHCpuWLIX0TAVBg7dHwTJgRGlPqAF9buWGYSKA1ls_Ct3IH7maCCjWySEeODSU-ulURE-8PwvCaaAW-O9ZLmK8ojTNSui1x8xUuD6954Uc-nOkESP7eTLA_FCC3l6BBGyQIUPTfTkiX5WXC0FKvjpbpuaCJVItzx8XSzCILB7zl3gPm0KfdecneRd2e2faGPAmgw7Tyv5984B5bxjn6Ozji7vy7Ob7a5HtmcvRZWZ560wVwhP5fvLYWaZQIjTCARCUM_d9nVq2sENXKKpZtddZE3RV3lqwtqkxdzMgh_ogOmkAthk_vENDYxRJmClq5IonQcGOUx1zL6goW51ssoOxwMAedKTC_zsDNZrqnnh5nrDxSkpNGUNg8j3VWhzlVQ1kjPpVemiggL_wWRTy4yHmYPKDwpKumou8Xrikcn0Vf12RhNnrL7pih0yKXJfWrLL7mlVOFldqj19BXb_eAq0D4nk_22QcviZqezYOe-3ulp1WG94PlIY_xxCpMiqxpW5j4JG0S2v06l80m3USSR_NZUMlfekbemiD6MDVY9oJi22fioMzxHsuFKf-pKdWB387s7mPAPphD3a0lhIBaWMD2BEHol64_q9wRhhtZMNUSnfc1Px8g5KLSePyjmLigZKtriwNSm6B-rl-iaU4mafZHwSAB6_TGU2OGdn9jkDQdrdUXfqKTn0YDJNNgMPc0YtA92MD67WMg9xiNtHmO5KJNfAhDZ_svpGwEy-GvE9gyNg5W8NgyXCXgIedjdKW6sIn-jtfhpR3oHOmpFPD0XGtP_Bq4hle4e8Uee0Vvc8qYK4KQFFnkWXPvTgY7wPfkz6m9mPGDzrZtm0z9-ehgaAwdyLMC0Ec33DIF43VqYIXk2goV1QsTYXzE0463M3ymJzIuJ00LeQbLzBZOxXIgVs0Fkitv8lM_UIhrk8Qp9LmIYeXYJdqX50k9KiOCTx_zEXcqJleSpUlBQswJMbDLU43LQqNfSHXnlCgCYqH7szX98pzSWGbo22dsnDLjC6Hbgi5JchlnJEVuiwR6BEI9tAUCxg7vc54oSztcWm-p3gifQe_RqD5Kynj9-yyfMQb8xdzbl3jaTTs-VqrTNBusB7IVlEt-H0rrM8bUVTJLuzcOlxRsYlH7EW08BAmhF3WE7QxDzMP27R5g1H8JgZ8jN34VieO_7I7KqOXplgz6P9eHEycFORnvyeumQx6nn9xpXFan0Qn8dPbE9nqq5IhEve4XxfQR8O3xMCQug0hnOzoWKqQLkUYOI4fCnGNNvM-0qEzlApnus9BfSCJfxuGlmseeYvV1ApR6hSnTfM_wds7oXTqJNfdMXaF4k284n-aaD2H12sh01RDIP7JGTuZYYPahhKKKrwhgA1L6fq5RfOHq-HyXJln_0tQKub0naF42NSkxx9JUUIzXLWX1lLvwGxCzuEB8Voc83lVzcqzv_s9UT5aOcQDfCrjlzVDONB_aUZj0zQYCJGZL1bg6FWQctfNWqe8_Bui2EVDSbfLn9ZjBanrw9_FxZ_-VG6jb2CFb7VkfhD9_wPQKNOalUfO3iucGt6Kp4zU6_RMPyl8rhtjoGucEBzXvgzFDX1nxh9rFpSYt1p9GU2SJ25bktA1xKIKDLR6SVUWCjruLDjk6RR5DtWnyTTVVLIvmCyvJGsxRHekoRGmGEAhyahggJDpbL1lujgb0oHqgDuUvhBsovR0lpH4Y_2bLw1CqmxRv7MezeETNSWmtrvJVRmvFSB8F0GQc0qNA==",
+     "summary": []
+    },
+    {
+     "id": "ws_062966e0a8a111cc016b191c47601487d0b9e1748991120398",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "التفسير المنير وهبة الزحيلي دار الفكر دمشق 1991 الطبعة الأولى",
+       "التفسير المنير في العقيدة والشريعة والمنهج 1411 1991 بيانات النشر"
+      ],
+      "query": "التفسير المنير وهبة الزحيلي دار الفكر دمشق 1991 الطبعة الأولى",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://islam.museum/ar/time-browser/work/al-tafsir-al-munir/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.khizanat.com/book/wahba-al-zuhayli-al-tafsir-al-munir-al-zuhayli"
+       },
+       {
+        "type": "url",
+        "url": "https://almusannif.com/books/%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D8%AD%D9%8A%D9%84%D9%8A"
+       },
+       {
+        "type": "url",
+        "url": "https://turath.io/book/22915"
+       },
+       {
+        "type": "url",
+        "url": "https://www.islam.museum/ar/work/al-tafsir-al-munir/"
+       },
+       {
+        "type": "url",
+        "url": "https://library.ut.edu.lb/catalog/4429"
+       },
+       {
+        "type": "url",
+        "url": "https://almoqtabas.com/ar/publications/view/26800509189043705"
+       },
+       {
+        "type": "url",
+        "url": "https://www.khizanat.com/book/al-tfsir-al-mnir-llzhily"
+       },
+       {
+        "type": "url",
+        "url": "https://iasj.rdd.edu.iq/journals/uploads/2024/12/25/598975f7afa61a6f10750b5c9361385e.pdf#page=23"
+       },
+       {
+        "type": "url",
+        "url": "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/75630/1/11190600000053%20-%20Muhammad%20Faiz%20%28watermark%29.pdf#page=131"
+       },
+       {
+        "type": "url",
+        "url": "https://usul.ai/fa/t/the-illuminating-interpretation-al-zuhaili/5?_vary_Accept-Encoding=gzip%2C+deflate%2C+br"
+       },
+       {
+        "type": "url",
+        "url": "https://library.css.edu.om/v_show_biblioitem?id=4188"
+       },
+       {
+        "type": "url",
+        "url": "https://s2.ketabonline.com/uploads/2020/04/1729512461417075392.pdf#page=104"
+       },
+       {
+        "type": "url",
+        "url": "https://iasj.rdd.edu.iq/journals/uploads/2025/02/08/bf121f64ac3d4cbb5d3b01d733679b84.pdf#page=7"
+       },
+       {
+        "type": "url",
+        "url": "https://usul.ai/fa/t/the-illuminating-interpretation-al-zuhaili/1"
+       },
+       {
+        "type": "url",
+        "url": "https://www.rabtasunna.com/upload/library/files/01_110581.pdf#page=2"
+       },
+       {
+        "type": "url",
+        "url": "https://lib.rafed.net/view.php?b_id=2938&type=c_fbook"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_062966e0a8a111cc016b191c4a58d887d08f1825e7365f810b",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRxkI16TK2hqA4wOW8zrZwkzzY1rsE0Vr5bg2MGEdUsA7eCZWXadsUNrLNZMdOM1ulXEOsbZxGkwWVPXv4-3z5YsyrrAy5__GTSosx3YLOVZTxfrRTjALnESROUIYPFcbooiXb9g1EH4l7sCLPH-WiphxcbsmrCL2UZKrgEs4LsYT7kyH2o_kvUajVXmXx4VHWUzasGWXcpx7BjgfG5S5GbHAtx4XmsFdVI-FI2fcgpi9Rr27t0h5a-DA4JYTEXiZMxrwPhFxIp05rDRK9GznTjO4sh4DsGKlzGgXHf3hvohgB3jIywgRn_LRcqRhYzY6GQ3B6ICBpgMvNQB236gOAfEAcKA8_WlC1p_3mMnb9sxtqZN4dd5B5la2hb1DtFoOilPvlNhKxTxwB5o-fAC5POXkvaE2x1sWN4AU1gvCA44Y-AM0Ug4SPc1B5GTPsUBI9gory9amR-CRWYTRPi1SVf3Btbkp4T35id0I07rIQGmk2L1QXa4qAXKanzGh1If3h9fORGFr2RguZORH7nBRyL5ipb7dUG-_DHxDLXgAXCIHJPw0aQ3sjYH8fSXnW6r9IkxxWNuLLtsYK67_CnAW-MOSBOLXxCHPNkGhDgJbzZ0rawkXLqopOG-HFNCxPXTp3KzI3NPEewQwRO48KCNgZN07czcOSjIAwlKVMCGav-AOPaqHQL9kuq78j_p7-3jExRGAwgS_sRjHb2gAX7_69glZznt7daJ2vqFHWK1vJWBP4ongcgXyu6KQ2JxjHMzsJKR1Lpigsy5NIUBqcPndTrspIcIKSUsgdxcRN3hGvhg9eoY8XDOAot3yR70skW28yLdrD8l86Lkegs8cf3vucm4JDPcGKxMAWPd5itPSOhpwj1UDOm_6ShykRjjCvJ3q4ZczGYB9kx_1_5KUydlFKIyJ-YwJX9bAaFLMLgWhaz_DaTA8X82Nq2osQV22H7qeQ-TnnuZajiJi9wmSZ7WW178DtgmVeHQx41gFAyd71GKsPHLNaJSfNC8RtXeBkf4JKnGLgMS_SUqbyvx4m1TYyXr2a6ukQXSHpUQD8ExRq_USV9n2L-ovAXCFwo1s72kbbKtpIWtqV9ZSLfPe8ejGs2KfAVm5EpzK9pVQbxXbl2Ta2RbyBLmQE5CYOVfMFFCMD8BfscVrVl6OO3Hd9FPa51_ED-v6jvO4KYSSt_GwYQ8KRrMVGsEHSvGnpaNY6NDqzrFlPxFSNPXqhXyltvF4lakZu7Un-5BQP79NvF_WUHdBSja3P9VVdlYmbhKUz_lfOvCbPH9DVi5u6zSPJO5dDPuxDXKzwziw-fD9um6gl3A8TpT7iV4-8--ZMrG-Q_PupuQM4bPBIjelhQPbGH-tHwydLDmqa-3SMOdUWpP-ojkY40KPA1UJcp9IdfBZJwjbI6ZOIa-JcFoAa_Z_4DQImUv04WszXlpcUhDN6MKOFgCRnaIZuYNusK7PEnJWnzRKwWgUvzahaWIVITJiRO3MH3mZS60LFyplKINJQlfm0u6CZqUF7mbcnWUmiLs-F1glQFREU7YjxyY7SU9dSQyUKDXThKTOWqdLwcmWo0Fxpjrtp1rKw1jxcCuwTUlwdASjKdq7c49TTPMDVzS0c_sEypswFk4Krd4yUhIBFcZQYjTW9XDv_PEqSDl3l8NckJp1N3j_hJWdhXVU412ntmLpq9pxM-oEA21LioEqjDdGImf_9n9_QoKXp_C60JDZReupibOgribccV1Y6uuRsZbRhcP2QpPdmgQ2WhhETw6_n0OWaixrNumpZtwoXYAjuIe-1hc32mPGq8FdmZwwUec4DAkPGYkQII7tUFRVswKAI0M6lWSuU7SwpWG0qXJFwJ1GRgYqW7KE1-H8BYZJxVWnJX4cDzigWjmNMS5GIo-1gEtKFyVCZ8dnH2XqJRlmbARfkYEs52cBgkovPcBNcCkPSURjiXlENc_9F1pGNSqaqurc8roYz5OkoIUfU0RYif4vxx_r-3FtcxwjQT57otFFfjPQSM2B3Ega_sUuu61jX55W9u2p0MhgSgy6xxldOlCWKgU_WocgL4T3XrrPGW9zwBMgLDxd-flotBEbiejqYfEcRcC4R8Sf6CXoTBZPMWPE9UFDQbBHfgLXmAHQR7PhnuwTZWjOMhIzbTh3wbCMk0n7C5bskdpWgNtEhe-3F27MFXiHNUmQBA_07rqNcpA58_TpkX-Nn6xEdHZfEiKgK7r-eI2fE4iNa6JQbyEItDnDg9u-55uSrzvxVNELD_eJRQB4t1f-CszqO9jkRmXJ_kmCv_w86vuwPmHtqsihlgu6FBBXs-jp_33DmZu5Tv_tDYNy__lPbJ2k_rkka1c6vM9dHtmZfUYXMp_Q-kqH4TEwHFa41Dxbnmc0Jofnb658Dw9S0aIxMZ91W3VF9sg9TwLPWEsy4tEwg7ONYVtHHxmY8dqkX8QVYsPnrocB3abKjUwqXfCdbYWZcbmt-pUjF0WI2GXZArgIomoPt11oxYR0tNJ9IQK2iKzhaIKgNI7vVeBRRM9UwwWgXXLBVWwDhxhreVJYJd6QCcEgpH7iKpT2Qpctik_x79Q3WicvytpgzQdk0rfiB3sUC4sE2xqFv5Iv-gG2HCsU4v67pVsJGBisV3aluK15B-I-v46ENht2plXe17q0g_IUgc94xHE9DzRja5HAA16y9DrDBVHsUYCjAUuuyLx2W4AzVwz249IOs8XjPZw38RuolR-6KEIzE5X03yMsE4spUsPpElfqQc_cKRbwoSLMttkSZ2g-tVxx_Vm4JfBaGBlG50hKfbagdSCjOcJ4p36Wo-mQ2tFZasqnTzX4XV5RGgCf84zeHLpxw6c1XVmLzaIz4ykLBKc1C1U2z7SS9brecfSm7sgsX-43gy3_XjBFpk5mJKDHioDuurMbvxW6FP974XHZE3oEPtOycn29ikhBH9S5Z59oeEql8PNlxIReoZqQpEXr7vOd7ZPkYRIswLr1d3eJpruNNWH7XzGsR8tUjph1-9TKEiwYzpWFllc2z43w0BHS8Ik_UECG2Lgzq8FJwETaLkU4pZBwkX-Ykon359zHkUzVNmdpGzhB7tguxIl9VlMtuH28yqNsZljcKWAX79VD57b7MhIln-TmmR42IWZN6KfmWUdMncmvlEPh9-s41QPrU6-G-xpI6SDUoPrBlfwhV7m0qYxetPAFjjkiBEXLpJaPmqQcUqg0W0A9P-eeoY-8hrrgDUrV2tw1pIkNEbHJKJom3TWCvmWlyihou1U4Yac06emmpU65f09EbnrHvVvlERK31YsCrF-Xr-_P2OFDmsAIYuF-gsw_oB2Jc7rOY_jiJkUbNKsS-MbmKn3ju3vCoUwjiycDOrg67lrayGmM9-5A82nn8Fb87VPm8-61aQkcs16mCTxBnMVpq1Epv6vNmvj4AvYFRBOElfDfcEE4TxlFwqQ943dyK6uGj3xsbcxDzCOsjW3cOhwOTlWqaTiiLnDMd5wjhjljLfxa0WOmERV23jnWFCZQEET9aUFNeWx6hTxbswXZgE6PUauFA7oljeTXAesqbllfp2Uxpf4lDXZBIxrUFVhtOCBNNiLOeiw8SaCPqiORPI_0L9i9PILiK6neeCOPZ0FlJ0Gd5Oy1LSVw61q3MXIFa3a6Ek6TQJeWGoZUxmjXHJNkVx0TAAArqSfbN59BtMguxIn09QO0Fmga8l7797D7V6Z6lzhmtAEbJsdic-BuhTvITQnehqojliOV0Q_j8vSY2y_ZgG3LtUVPvXSftpYdaLqt_aAtI_ySI8fKI0p3aMkn8EeUjMzLyu4tVhNY8mWQQtHrjJG2m7bzC_WavhSSbmV2L4mhIuF7t0znWqG3P6T4EbEuxij55N8p_OivqKUtvzF6HoarUhF0Wql6XimRv94auPWrE-MePaTSzSSyZDRM4J4ebPY0nOAZl2RqjbFEhHzIwI4DkHpL9CweXRGR1ytv1PgXGoqkSXUGpDgE9M4CL8YhkfswAD6PKGP6SncmpOQDTVC6PljFLpQI-NKneu6O39zc7Xv8TVqbvzWpSzTAnyhEZPAJD_E8mnyn5AhD41eq3X7u0NtB3jdY0M--GFmMOg1MPnhoGP2fd-vRFsFBesAOlSdySwK2gV8otPJ9aCMQcyGROQaEnpvybmiuLSE5bw1fW1vVjzy1rE1IIktjYdnEKDqeljbJ--EXvaUd1DgPyuU83_fvme54YVNX6kGeWRbaYR_KisEGdxqAHoZPnn4-3XkFHprgFHGRZruYzAE_P8Ft0FH1_sE7dw3-cAixwtXN_ZWZumSrK_d3gOaLhhwlgXJUwMe5Wgx86jWHFFQLJGuudIYN2Cipdbx76wZdfrL6S_aLwzjv_HxgNn4SaAT5sTbFDwPm7KDe887JQuGFU5BYsoYbsGlTbjyICbqkGaSeTEfn9Nhivk_v6QSMIkSoiYudtLsR0gukvNS7b5CnI9DTULfODxvWYX2nJjtaEc4mPnlLm4UmX9SOj5eTyBTKAqkHaaVE8NIFEjWT1mBOGZkwtmpvEStGzxYdOKID6KbuVxeHIXiM63zjo76HWsHhkn9jjIASLUqXUVbizLwOLU12JgfU10KYGomsaDUZb6lQXh9Z3GLF0RkdBF01DRiAt2Rc8obNMKx0fBBp-3nHn9jS7UNzRkdSSTHRGzVBI5efwZm0LYopcM0uNFo-ToqYafJD08Dr-zwRtdoXIBUk4JRGw4_twq0INjhzmxXC48vRFudPnN53IxFinz6MXznQ-5h-ZHgnY7UHz_jJAhiS7wyDnEs2Vv4vePq7ROYJltbY1LuLyUunSeNZgiaJfn_jSZbJ9o_s_E5mdZ1ma5aH16je9Qg6pRCGBkCIB35o1c9g3IpHx1l1ZP53MXsdrEDSWP0bz0A4VioSg25pd_YL68AZWwVw6HILK_wX7MkmejX4WDPBBU77bWlDTsW3-IpMBPte11WdWumS3rWL8S-INqm7TLoxd6Twj36rGL82b3Xn6zsUqgbEIZJh8QREUvOox_doMkbCcrQunYkS9vo5eDMBRTjFvLHJha94FCaO7OI_KmqUmwLXBTdbXKxfIHm-8avTEYyfsi5_CeqblbXUauEokjO7UyYxIMVheBmNnVfYleYli9OwhqltJua6Rug1hDucANYprYr-KSfjVVrPnyMDCUDmxAtVtQHZnKWH_BawSeDDrDM4DS7Nj-trqX4d7VkNvDqZxdrZvKnvCZQtNyAOH3yEfgVRCdi4nZI_-fgAnA2HatdcfTOKtnP4nhdTeY96Mxy79Ql4cA5Qx44YRIcUw6qa5vlhQmJZZj4fAAWAFH9SU4gezhL-7aQoEYWaDMeL-YvgJ_bumi_ImVOvOdl_t1lz60jfdho9ZpsluoGsg8xNkvBanT0t5DvJWUDKSPnWXMlihXf55KKOMWk8YO93Uy3ff0Y-0zY5qHqiorAhpPaHbzWTSBBK00YI6Mvfu0a2wdEBpew5ZHMH9Mc19cavLepA0fBAq3sWpxkLL8MPCfQsuZ9iUFE4-P3npfqyp1k93t4HnUdb8wHxvbo6JFVngjJQfaRasUguiA1TTdBdlj__9O74UJegWsFH0PXVZovWf9h4eYw1-a9arinf0PADcKJr1MDurhTxTTxr9ryCfNXSiBaq6WRHw7pj9EnPTvvZouuyBpPVeDJyDpIWkV2urGYsnPQViDBIICCZJjD_0oqtCaEFc7YcH4DdUnRAvK4Kk2Id3Qqw7BBCTV48ktB1aquZeHnJMOE9eva_VNBkVf76n0Wg7bNIE2rIaxbXmBnxGpEaF8YTRs8UYTulRNBWj2q4XOpIy_icpFALQ9h7wL6fdMk-LQL9bp6jmNO-QAtBFLCylgPI5IgenQYnSmbaHucvvOx4WbmNMS5XV0vqvGbB6ajUco6TWonx6SD_dWI7EZFV9DZcwjYUI6vEXPlloYPrtC4ZBzerAH6Ld_vASEbCqhZPAA5QFF1Wtpkmzf4IMC77OeU0RbaldhIyeYUikF6wLN5a3x0XSESQpPyjMx-CbNAhGOtrhXniwy-66sYbA7oZuXS3thjpv3QAU7cDCE-iIGBXRJgUHOZtT8JL3rUP6logGtbBSBvjZd5y1fLJ7ELrafZ9IQd1Rb-VdT5EBmrPMKe0b7OyBChujbYpgx89x-aHEZHdvogZ1tPrc5jBaGZrDXfbGTgX2FAYwQxGBNUsZZSxmrFUK1bO5XHJGmA9q54GMT7gHk2ISgtahkaq58kPIiS5U1PIjCc7vjBYUUFgZNByZBV0ubnhNIMe0uFg2J0HM_bVdFJB8Ew5tl-Zle0_-tJQzlUAhKggA-R5tgi-7HTaZMkdHqQGrSnnBNmyTZQK7giu_IiUlE15GHHWiXf2eOnym3Do1cjXasIl62W1b8nQKCxScZR4v4E6QGVM5bp7uI39INdJsyeUSx88dOxCDx595tOVzYdELpXf6YXTLYDAgmGrFIXk-WOvnqEAz0Byry53ITUvxw0Eg7Fb4TjzoAe5am9LnhtZ5nO5So2ZECwI41fnQa-M_yyYHNLCc0R5F6TCB22Vi0D7C7yr8KVG-04qI4wX8-FonVaQueP5ylJSPqps-Gf0l0qIv_-QaZ8Zr623aWEID1SK3AWwCzWhv-ZCBtun6gEisyiDQ_1L_yiyOHPXGdwis2VHC6ISAltpYhj3uKgYwFDkohwGzkqcgBsYrm3uvdayZb_xpx46Yy5q9n-CtJZJtaI0l65z7tYonog232y_yIVygr89UPBlZotO4H8WpPFaIrmglCY7Z47YKr9ZL9PdI2NW4-IfT9NSMuRk_pTQx60BZoSkn9OSQYJ2IM8D5LtNWCy3EF3LXQPAd1kLav94TEYnK9R3-uUe7l5KGYnX4qg_pu-wrNvPCRlLpn9hbt4pmRM4o4q4tb4jSsnxJQNnEW_kyyBHgqlihrXnkgYryBIjXQYneRDsGOYNTC2ME2Ij5yJtRvSlsio2ENdOk8kdBW4g59S5DqqOXauObXqzDRp8blVT07SfAwBPP4xW72RXV-6IBohicfqZAismMazeZpfwGqbAuR7mOyByC3mLh2xU_AMsl3rV4ZjvOeKz2CbjUsyRHAEvsghM0mmJaa746369DClkVtO-F-7Ap_DdkGWWFOzaWnE7b1-FaQ_p8e56x6Fu5Z6iGalZVrjEzw1ey0xAhT0ZRrM92xQwNftBcLCQaaTqjE9aBssxep6pfteVeCZpwsFcfvmYoEDR8SIZ3VYsnN4sBkSp_8A2f9HFHeXnqkQuTI6_enU2DeH68nW9Z0Q5LJg-wludJalbcjsGfkmJBh8Ix8RlbffS-ofgnTyb97KI-v8T7DT7UYwYPWWuT1ciQ8R7Cs9g5cGfQnU1JjWq7muFkXF6UIB67CwNlllI0fD6atAYRdk98ya0xuGAsAWyyNmHmUTe6WGXvVKr8TtTJQE797-_bLByHv5PukJ0vRD3ORHNTWHtg02t1VPCKsRaFX2Q6t-asgzCGMTdgO9ovfNK2f76FQF5jClLkZ_RP0plpwKxM13oy7u-33gxv79ktJi6en4QLT_Mtc8f7wQu2jvEdTqpxrI_zfY7c1D9HWQ6I77KHG1B8kuhL6kuETAtowu1W5FKqO4VXZter5hhB1U9bSBDmUg0sJsDxLIq8iigwFZoDFKPOfobcRKvqslT7JXlL6uoPYNCvkz8jPNj6J2Ioq65KUp0xelWeio4cCeTkxENt0CDBkI_FvcQEbEbBs5qbfZjAFBKdhRT94d4LQDrXyT-khoR9398jG5JrD2aINdL1z5uZlw5B_ZQMBo8rAH9lfvUfh18HjcvQSXilAh7-gkRogqX4va4xeBsl2xmRpKtfQoVKf8ELSfhtJe5m4CGPeTav1i6gBqdV2QHR3uUKADbsjelBs6Kht8zOSKArv5slHPx8gKbS1wYq1TsF6Vkb2jeWQXJVsuMqeYCZqEmdhw1tMrdGRhHtOYDd1EI1OF_-OAvGQbha58EQ5PxEWlo_BP1FehHb7mD4g-6sJ_cymBHSmu1qk1YkmY5OzvSY6T7bnLuNkM_0e9P_QvHhIdscyCj9iX-SCSiEqpT8p4vW7rmxeNOKxSIMoB5v-AssVNJUQgeQBg3LOOtNN7asG8CKrVBcwNJNHGQxZ5caaJgZZjMEJkogEkHxB-w0r4Wi5hGCzH_0y6hwlazjymFa8mRuD7Ubd5BEZduPd22U41DHQxmW3p2loY5mYTUWJO4aX14RbkgzMYncdUzt-vVcY-9qw56Pah_kstHE0IAIstV3Jc-ZxTjbuuZlHLlTyvw4YzT4nCpcV15yA23vVuqycdL66fogbIVR_WJx8LF7uGRChfUQG9_kZpUoMO5Gab1eNv5VD_wmd9vbOQ6kMRvp0z5uBSnIU3INd_mtV5i3vxWtQpC-ge8HGCvzjZWmHUymIh6QCd_NiqbRh5Ddnx_fdXK9KhfpbUkdK58xtGDZNw7pUWfG2JbL4ApBez2ck4USZYPVdfRYJ3wWejgPXjxpugXr98R_ZqDeLoA-JTt4TLUoEBq8KfH7la3Ky8TAJBUq5Bvv-eanhFiYHdPDSAqbigps2BzYwyCvBc0jeFJzgRa94JUD9KeEbKIe9dtd6A1pcLP21KglTD8hc_b608clEKx7Z4iiIHmVlnx1o1uuMKiWsBpK9OPIvnTj0qdE-L4AdsRT5O2UPfSFLN1_1arz8riPfIE-JGZK7v-8Ecdx57kKMTB0hazGyPKt2R6NsJhZ7Qj6qRQLeVrRJSgCalgUTBbrkFqjaKpTPI_S6EofVTEbDwE3nrldiMiOHPWHKScKxcCiZ4PUs4BxXm9VwDCFO3uQ7hBeRaAiDKZVd6q_GbRP9OOS9NCu7pFXkS6k_k4k-PtTVW3wZU9blKjKa0__A85ZsPDiCuM4avX7MUzRKaZolHX9L-B_djy5JoNLYciMkxuSQS2tTNxiV4mIBOb8KUSkWUhDjZQGFnh8DV-xLKTjRgNBiG6VCApUyOyuougD3tFSG3CYlZcJa1l3Y9_Bl_AtCClx8xcbPyebiCXgD7lESFd8hOyrAGKaSEXe51h4OIS6AZ8l-86enc0nBYVYn_Q_pec08b1B-3CNvhFqDRkiz85JcaNFMlJk2WfLP3F0jrzx7U0TgN0HGGxIwryEOHqfmIN2am5BdMTqotDitOTk4PW0N7mt9u2WR_UXPFywZFqzcThqzkzzTYzL1-u0m22d1ypEzMfDNdWiKAnLrodsDtRxktD1jLh_0KLe3FAky0FQrjIdIISOHgE7gCFSWPTCSphmYhMSaatHrhPehc1gpmsZOPSuh_w1R9XA4rFVZdpkEJH1uGlp3lOHQIU2YKhDjef34fB8E7_RJPy4EMrueaGtAvHYrbG5gFkozsaBo33kmiP2vpVPTuEfwIBc3O4l7IWq9UdoWbV6-wseDvKsvG7IwjbvQJuSHXIWhMM7auAOo_-TnebIiB3DG5_KLdQqd3crKHXc41fD4Snk1W062t0VRw5Zhq4iqlDhdeTSBvZw-L0rwGW6qPU-nx_xQiyg_CgofbUAyXcAtJNWTPFDEdSZd-_LZiucduMFeQnWqk7-gES17lUCznQhju8X68-Y7SxXQJHr6AxWLTEtKfrfhtJmTZn8tqA3vDPjh3iBqDAc4u_fo9FFF7G-SI_xE-UiLHRY3LmptGAw85owvLKcvxMu5rp41hdxM_a-CFfJYrkqvkE93-6wUliAyGSpp0UVdiG-NEIsSkkLArGlqLDbykxqbjr9VG9oxa8Zru_U4f7mSAIQEvCb0ZJ6wDOirxpCyzc5O4-h4xJciOlyKY0yULQ76jIBQV2Aw3yCQC7E93XQeUO1Yus_D--F-CLda6oDHKSyIl_sh6VW1xkKSLL8QV70EsNuHLuPv9xxHI4rvEJ69ZEJAEAInQu5I4R8pwpZ9Uwp8QuoKy4xEIMlQA53VIBrvv6YQS6rXsuqyI02FD3fVDko2xk9-ayCYA3kk-WQyqQbBpEmfu0urmi57kCkB9DayebqEPl3kaYvJlu_gSCywMazDMQPJhA08hOvqFJZOn-RTx9vvv1t1ZrGb-Ygf-6MXd7GRtQZVp-cImze7qQdAGvRTP9UWw-NkzulSk4b3nHfSGqILgPJ94BXhLlf8Js77xuvp91N83oaaQOodvCrYpog8dBZogdpL5TsxcS89yxzApcltRg6pCb24OEvIBRZdb1zuPME5iACazYrppXRDEWibowQexi4lbFO1rynJEkzkq2I7fZ5BJ8hAgwH_gPhIqb3NcKytyaS-n6wepKIY3EzFVSasf7H2xg-gWu_J9JbElkIZDz1jzoDB1mozZbvRol0ctRfu9a-ZX4KlCaCeh4HF4yq4HG2h96pgQu6ZXVnicYvq_HpSpvcVJWRwkWuUGXQxlHyCfCaORVE2WT0PGjDFfjKnyNFYuibG-Y7l_eyJ1Wg42uOW2UnsLL40O-NcjdUqutv4cKFG8NJyxxqujAJTMyyMlzmBIAYCRhboVHFg-YnfcOh0knPSqK4Yz-dgO31AxvnyY-a8VNNgRxO21uP88Cr8PSytEeVV_USSznJkSj82gr-D9oSDJuk9zXc9LHiZp1Qwv_gnY4yD3Na60uTkhbAoqx2mtqh8HbP2M4BJwxpyhy6GDb5IgUkshnAPkIhR5oHQA4KcoyfCV1B31H0Ng4mvJwwI1IFpvwak9wehOtwkkq_D2JivtDJ6kziLjsxcsrupGpU6SVd0jiQAGQMjBOK21KgXBkW944tlwZXF53DR95bBujaoozRmv0o2Jz6BwEteTgqKF1eXTeGL7Vb4TuxqWAu50pPWTUBbOSSwH0i1jeSgHTkJqSwfuFdbT26dJ-Uw_CkpwGDjU-RCeuphVt48J6LRuiVIyjbwObMUCQKCoBYquLOlNFlyXWMjRjRd354QJe0NkG0Crp7RhM7bftL2XsZCatBdU-qPEajuYhf8AAhXJzWHAUVozT795lQ14WYqLebjj9vejt0AghQhKNNV7TpR0hBF1Dc2BjT6NtlXv3mlFEmspA45AdDkfFiYrV9Z2qdHPvQ6wtj5cgem4dhABBrCT1EJOdPGe_9ZBlZpqOrK-MNcuaBL-qfSI2hWksrp0hZJQfaffr4Iu9FeuxTx9sTzx5a3rQihbpK_P5VxsfnCOeE30sSnr7k93mqKN3DgYQmZu-fUVYF3etlzg2ejjd-dhr7KbIzhJhdAaffOkKL8d4T4yTOerPLDcZ_dqlKhOf_tK0H3l44lVJ3DDPXTKKIVNY9i65dbMIGGkLhmrvC8_8d4QsHzBKAeMPse3s6I-Z1OmHZLuLwHxrSRHlODUPpw0GU30QAEByrCc1sxnnMxT6r3302iHDTkPLSK5-KjMqZi4Cb7-pifoVLAevO4HZb38L4k4WX7uW_JVgeC6zK9XPEIJQUYxXkkFuLFD3stONKsZyO5KQJFl_5xQC2PSneGHtXkwbWEU8Y0zRK4KNCxeOzCEfmP_q0AzzFQaCJ7pVAbbx1-AEfxQ5xu1jM1laEU21OiyzUAdBTLo-5djJDThaCp_yHueLKFa2hb3KKCvtMt_-GEOJA9a_kRnQOKQfjSJPbJt1LZi-Ao0LYqnJLVYcEbYE-PUlGi9cEyKIqQPCovguimi-CFztjndleDsr-VjuCzc5fKDLLRdILX3DyESeWTV31PnNcGcIbAMy3SLPz7670-QrcWZuHTPUYj010RTxmt0Joc7r8YPyFVo8ZNN8779_qDOO7dVlRYqkXHbhyQ_NvWTw4CmkTWZ2oNLiiIrzq9YAwpmnTtW56BYGzD47tpT-WfszOgWoMMx1s1DFJw1J8L8-70gVVhlrejaG0AFTDQWMUuu5IyvaoB-g5jC-JPhG1LRyKCIvtgFcTAUHpAU7BYc3K80usldQfaZq-oTRE91yNT7Hw_4Z5ztFLp-WwKF0Yd5izxysnE0BqtXBpQ54mhrCazwQueQPQRLlRLT3eeo6vhbOIZxeYMt2exTCHrajksQBKtVPmMOnDdc5Mvb4jV90zixZ1XNsz2VqVaw9-75_Iw4yUc4TLp4vlDbw-2suS4vqF817pqF6l9o1HCdAktm1r3x5455DSdv2gT5w1q67Jn3prbyfJyhOWzutpJ1JL9GU4h6WV2b3DCxoI5572cCYL_Rj9TQPvKL-qPatBlGPm8cwUphzL6lth_xff7Fy-XPjB1sSW8E3qYSHrYsbKnsmM4892SAqIbli8pD9plyFov11uRVa8BL15MVDzTz-pzZKpsnKXRAiMhMIDmIW76HewXOnJThlFAuPa6sfYPdAFH_3BRa6M0brBDeDCmT7PpBgtYt7aHfhl7UPuMf785BVEJdmpfvgjCkX9Nhf7Cn3wxk3hsuUrQQfiV0njSvp1EHweJONEHKg14kYh8pmOU4oHJzUksM8gqprP5CeI4pRqJ5I2hSouXH4SniKN4gVqGGIZ58M30Y9It57CuZ44vlLyuV3z2lVc-jdcu1qqfJvzsiRmPWfOfKT8DncX7VitlOXsBs5CYrNnsht_lC4hOGtvnNga_axA4xI9dJxFq7Rf4OtNm0i6vBNaqBC-dMTjx4K-so0tV-y5Ys9-dd6GRjDwDdv55_Sq9z6gN5DyQIqdS4MD6JjUWgQH4l-zgMpuYY980__a8QBZ87-QTilBcxJ5xtU06bntX7w701bHxwyBjnIeXOpB2UvVxKGWuGagX6ZmApUqM-GS9-yIKruf7h2lICyA==",
+     "summary": []
+    },
+    {
+     "id": "rs_062966e0a8a111cc016b191c4ed3bc87d0b7a3ccb57bcfe186",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRxkA6J_sTKZGCFyWkAN9I0NqjPiqrTC6vbE_1mYnmNEkElJ125aLN-F0tC9I-NlDj5k5ih2VZerODJPUcQ2hgG8_3AiWhlOYnuhzkaY_U_cKY5ES-8FUg3j5C2FBzH9lyMT1OIPX_dAwVl1YN19vgd59embGpjC3opzChQ-qHrR1iF3FORT9kAKAA2wwv5CgxcuiYxoyBsM0t7IRRy3bXc2uws1Rv47_E2xM3kT2Vp6lwLFe87LK6v1aeIFHgTUnhPZavW985Ck40SZU2sv4cYcAV_k9MEzECdlRzX3wM5xk2l1AtYc6V1xf_rPeKl-hqw-3sMyT7Bjd048zxTFxNGiwUvzdmI75XndPmU1EOPnBoHBjuqNV3j03wFa-_yLXWGj5Mn8n1M07JDI1i1D9LCZo4XgLJCXtu07YEdmFj_ZNe2XdHLyNPnwkEpmvzwD1zsKmdeavUaJxPCAz408v-RVhCCBAn0rIQQcnF44TjUgxew8icg2mL6X8UrnbNT1qFVVY36SbzH3imkPejwzO0htSG8aPmd9OVocizdgZUrlzsgF7p3FlS3eR26zwtKUvz2ZZuN11IBJMc32txyO8vQZedi12a7YKz6OEuXd-OnqIE0wvfDT-Q_K6ILy_sM94XShZhR2_Lm0EmuiH7BYxWJTOdbtuAfhYZjWi-j_9zg6TZTHUEA5AK_UxWVdlSV9vWwDVcfwUeamSf2L3p53iJtzwjxPMIBlsPgjSH3QtpQr3dZQSVVBWw4GeWeivXWQDQbTlzjS0fnijFega2aPyyYseISQre6LORIopGnbYqNaozRHPy-GeADGEsJPxIVsbt49rxSVWPKbVK7AOFy7Oo9GXx2cv330STyVzWGgpqY3IBlk89Rcn4tCnJ1U1FEMoPHWYNLEQjE4iAMPNIZ_UswMcLJGFhteyL_uqH67RAdVg9h6AqZdYESmtjnKyMe-Q8zugqSVMjqj-_MmqkHhxJpdTwApeXkpL5Su0T1mJPK1NCvnucyjZSHSptoRqHu7M4XNo5fVNBaxPoyNWpXy0-zLS3tFQAi4CWgbny1LeMDA-GmNMkiuY2tSYZqOJz0j_cuCg5GIXTFI32F7kkxlx9Tf_PuFghn6IjUtxzN7hBW96NS8C8vka1JaEpnNpT3Nnw6ibZjN7pdH3cejpQWqvkCJbd7Tb5cGhLcCLHmJEUFAFTQPy5RoqBCUu41yIHTor3n_Grsry0k17rYYKYQWahUc3TVmo0OzsG1GM5zkbxAZ_y1mtHp2NKxJSXeF-dEi8KZ4p591aWh76-sDbb1_1lxbW1ETmxY6ypVxtkwAYhJe9-0bAJ5k2EJ2iCROnNqq8jikg3CWfQbgryuJeIR6ghjuFQI8kglcgcjMEiXeAbjWRcNJKq3WI-2ykp00cjw_UswNfe158I7Es3XLBfaHLbxuBvvCOwVW5896n01aKlbSxP1Rmeb5xkWS0QLrhoC8gg7WoPSXnPGJ4T5Wkiu4mkq_dEUbxkieQ9_2MXZZnOlEym6yDnCTw-b66GfNQLNNchlTieRCcpW_Cs66OTnDqDGcPz3Cb_E51yxxdZIiEet-Fq690KlYCxch450pbnDCT0v0ZbedjPjGY9slKPBZJ_dX4An2U8upbDUv-zhAoTGBN5sMNrmc3eG6RV2T-xcdjFxBFRMVMtZqaj8wdIvczbiT6XXkukUPSW1Ro2SMK3t9okTwZcXy6rBxaj_YNbKCTAB0gGnGkaLtjL8I9IssPtXoesW_H-cOmqvDr1Ii68HzFP2sBr6pzm_HwJ8mrBNmrd4weW7IQS5D59lRupF6JBEaCOy8K6VrsSPrM6lKJ_d00idHqlIKI8RaPasLJJFM-PpiXwAw5ivPFzbTBd_1TD0l8Ye06F9CbMAHTd8zMM4jGJZoQPsEFqpDNQk93jPug29ditqui0GyK3YgVWATn-5MK7VqgUVUXmz6N9QnG9zbnw9wDWAOEFrxjhDsleAF1Op90Lwo82I3Gu2giZQmF1kua8Ygo0qtIuIrRfCMc1UuYsI8_ZdvSvZAHrjr8pgYRGi60Ct_mp74RYETCs2IXwB8L9m8EjWuM6d5ELUlomtlZ2XYkdQRgnmItCyq-DKiHH0PSVCtjBcUObEeQlYMAXxM_Rvvsv7AQQ0UWd0uZ3W1TXoQYzo1U4c_a1P7vxjfP9SjqvQOhrq8lVG1MqoNiMYdEDANGWiO58hUaC7EIscxC_ZV2gBSizw0cLI4MTrm0mPYnhwIDV5h05ZGhkFl8tlqojcSBk_uwE-SuJGCGsshmmFu5yIIBBNiIs5r96gkvrigYrHbFCG6T309fVbUGciK-4xGksfh6goqdfJvtl4VcSClYoTCZkMtnLNO-LqkBbh280uTx1KdH5QkBAwd6-HktYFpa8qSfezOwLDGLHWPH8cj6e5Z2aOP8GgeGr_qEmf-k_m5bPpX36onoXHhcVWWV05wnrLaEVCJgjE0PYJe8e0HLN3rrQ3X8z4OgikbSodkGoPsE2NnW-v-LLuUSbvGaI5AmLgt1ck8a19aDLNWEDfxDcezIzklumEf7Ri7WpaNxct9zrCq9Ge1hRp_NmXU20O1xuGA0oCAS3Z5rWiFokk28RYeJWRL4rXYpMFQMOWT5Vm1Z7ASGVTiItCDEWN_w9ek7spyVbNqtir1p0Y7Mfb2v0y7FOXb5FWSVB9LBQm3yDpwn3cYOHaaSmmeg-u1lruDLA9BhXcG6c_xTjM9RD8JkLMBK5OliFFd9rqoE8Wc2xfhg0DW3vMqVO-_nwoVgF10-pkziuUt7cUUEp4Wsdt97QAqf02hprO-V02JSGtBhqtJ7mWA9i7g5GkCwQPhDtgxPdU47akX59r8cvJnWo7Eqf31_-oUvu4X8MVZtiDLJA4LjvfNo0635YO6ukf6Az-ocWZ8IvFm4SbI3O4VmHxX3vjrH9EogewBNCacP1vgPamsqRA_PHTIgzCM9iKNi9CWlxB3xf3p-yf_2lqx8NF043WkHCAah_S9mRPX942XsqgYgyMu0juGGWdY-Xih-RpOzS7xfiWLUWYm7T09fwqRsB3aeLOz5siLeO2IkZpfpsGWmg0LV54HXXNTrxf1LoJxyI0NyEctAYUu5RYcplJiRyKMkoPmowFRIYl_la2-elNoRbwc8-gXCNaQso4q1daEjAuPphw-MhDXTDrp-TEXh8X5jBjmdGWX6HtCVlXdSYHUiXu_vGOW0D0mIeB4BqGPdFpUwmoJ3BVN-9j4rajPcwUW9pEiVgafeywSj7B0V3pQWXGAtqJZ725jukUQV70TnzVVoL_84uUmTFt7Cilg1Rk--elRVae9R-Xv6l3UpkS5uB0tgO2LjsrAIV4yVN438wC6ut2pW35uQvPeIUD7F8fj7rXIFH5QVi4EJKeD81Y1XkRlJCQYr1W-xkZc7dVstNxb9g1jjjVt_SBm_wImRa8o6jKK8vm282IMVFyFFAeb2HreNz2JtOGW38v4U4dglEZar4pBBesa3zkxyoCGepPSDhe11Pbh7guwIM2liFoGKAEBNe2OoARVmYVFyDvJACCvGjbwPO95H7cMyGaAfz82hptf1NhpGQkPn8INLG4T0Ya97DdrU-sXHTcSv7_mf6hyzOiNWE8ZeOHbcHRbpFlWFw7ov6Ru31pgwE8LwrbzChDsA-dWmS7DoSvyRNypoYVgeS0vKsqkcYpuNAV1F2Nkj6tUS0GIgbq6j58i82VU0BFSYrvehPctTDPz4W2ZKxlTb42seIfguvxVSKAmZUTItURkzGDamMnH3Kr7OsezlrMwXyEX2oB9Wd4cnpYG_U7o8f0spvDUIMRJnsJ9XxjHnixL-1vUbv8m-DiZf_GZhAdY2mSfcM1BR0eCxgpURReG9W5cmOv9lCnUZ707zFoueKhFgs12YTLkXSwiY6QmdwXPikZEdQcYW0kxtwRQ88ZTU_pwWvB__HRNd1xfYAdefbOMY8lIfHapTuQqf5484260NiB7QgNeb9_Z3XmAtlYeaNix41rsOiT9uFPivp6LgCc8zuzcXZpLT4Edm1LVtZUjSHwSimuGEDeqFDquBwumIgC8gxG66VaY066VlP05xy78AQD-EK6aPPL3xtz6Je4gKvBWoa3tCgDhhidhSd_yaRf11yrAz2xkrmoPIIYZqrFfci5DzdoODPTeF4xKzr13IQ240Wav9kFPUUz4bQH9T8rDKljre0yIFBHJOIFPoLwSNNC-fdQL_wRsKEYCA-P3uL1ZNgnYMVsayFSF9QHPnKRlNYhJ470MR7TOfaAf_vgWPRmJv4MNgc1PK8-sG705wXrFIXOXv2dGGFy1Pf2LiurH8RwdjC5H1cKr5UlV_3AvZ6ZEm9Q4zgTrAHaSJ5XfifZ51OD4Q_4bnneC6TwZTdJYnkRHQ8V4Vgdf8Mym18Pqk6Jb6yYQbsHC41UWB3nfvRmM8DsmGY7DkmGIK6MMe7YuYD5cUMDmIsNEsnYIOxH_RNohpbrR9LGpUZu6f5Yp3VYGXU5vvHohSHDpaNYlAZShs43E0a_jNywNUB_b-i__SarmUFN_3eHEFeMpCUvifkWko9RBdeeSt1GR5Z_5V1d5KJM0dfaVeqRyodCz553OEIvw_lioeemPgpJYHTUfDlJ4PEBtXOBoSUrRJUuDVjpJIfoxJKEI9NY20rBsdUg4X9H5_34E2WDInZbS13bwGGtgbs467-rRgQl-6LI6u5eYR6iSaVVzGKMkvJ4OcZqivhpM1u3tqtgnIt5nAK7YN5cTDEHy49YDPpY8UbBhfZuB8hxnGH4dx9GeZ72vJ74s_Mrf76MvLu4fj5RNH5X-NrYBJhCJpgGR-sIRrBEDJFr94nAOl6FXk0qu57oFm9KGrcXHX8DLEAoEZ0XCWOSmVbbnPPbLSICj9cT3rstUWEhLjoNl6LO2HN8bK91Qw9FBihUzRaHNWFiKjZzG9c1Eq6oqGBRu5pg804bxNHhy13L9-duxxaUIYMNL8-VCybkk1wvYJiO9NL9B4MwGJVtnCXIl_hHPXFfqadL2URTbrinWOJ_nx1KwtIg-bLIqY5DAKdny9OwdIajVl9mRGfIfDH70S4QBVHZ0zcp_WDYP7uXcCiy5HHT_FT8Jd8v0dzK9k5LSg-bQdt-Gg9shF3-ufUc-rvHndawSLfmYs9iD_00fwF0KjbkQ52yp8OnSh3PYlWUVhO8NEYm3M4025RNIvC8TKj-O2yQoXMw3VaPK4pEo-ZFeIM_Gesqx6NH_rbcGsrukeh7-oWRkU5zvluzxajwHPT_I2r-g94ZI4e5lOuS0isn-Tnqa49CNY-k2d-jTw9G3l3zy9sySQi0kVVQCVTThJrrXksOXI9y8pH3pjz3FlTmHKheBrogCT4DSF4PDvPtSigIIprQWp7a4Jid1QPwZXYCsbCAHV6yH0_P6n_Yw1rkU1q7mVBsUqqGbZ2vWy-VJfqF3TLFraYqDqGPt3WgdHgwluaNKvvys_F2QCBL42stsYC_ecuvCbptIh_1FIDTBABoTBPIvX6mijkSs0xltRJUcmieoaXCfyVXsYAqyCrWMcAkQCTwpZvwvH0awHfEZsVnllOlvDt3QOM0Op6sI2FgXM2TgC4IeJH7p_NPkDZLBw3oKJ2uEPrTz_ME14SigBpGW0ILkij8Wt0BzRh1dzFFRfqHxm34RAQQMcAUCR7hXfXlVX_zjtk_UkGWflwKYqy2cr6rl8wNQzz4HSX6nBNhceVryLxFv8D0MY9CENZTh4VMr5epCaYdY6A7OvSZzyHvijY8qb5kaytEo2i5BggvZy1BStKxm9nn0V5kHJAP7RAhGBMKAn9SsKF-YvVq6d2DyiwlmKijFwHUX2ytovMgTPKy27WkU4e8Xw-9ovf6BEzmkgAJC1E-PxYPrUIkMPjwV-5qZiEovJE6oxLLpZCVWx1t_vsi7Xp62eXCSjJq2EHtg2qY3-HnJh2ca21BhR2BWrZ1eaPiDd-_ggmoA6KszOh8FSU56CDEYwmUV0_wlukWMCvtWmVrzQhyhcnMMvRViIMWvtOPZqn7b1N5VQ7vliw7gqovH3iyNXGsdFzGrJIN8P7G5KVix0G63UUcedBlpChJN0kqGjkCFtVL88bh7MLpumUtQXjn4ihOZqSULCsbNA_1Vo3tgu1TBwcM9j7hM9NosPK0pYcYKc1VihHIi4FV7sDoiEmpeq74w6NCki8hDEZUteIJZ62PbW6dARZFcOoq8bihnNKbM2VHOB1IyFnwH9xsMipaRHbEd5XI3lJ9KCKwNebgCHEva6haPutZxOOQKskUL-EQ7an0nisTC25RfYRpfULuv2L7bontE7dro8SIH1losApaKwRiMa8fiqTrY0WraQgp8oOh-sqrswiIDye7v9j_84-2zftIQqKDW70q-hBErPsJ4PazrlUitNTRly4RpfE4xtIWPrVNJhuS7Wbr3i_Sl7C7jhRkcbtA0KmFoeBDqmAILWqEGiE9FUd_XEFSCnABygHXasB5zIQQuPgmQGr5yW4drXzK2eDxlkmfg5VfG-UgL2zL1DeF2qDpf1KmfqKqoGvksQYuUVjDQrzHH3dfWnEs4aAF7nge_tJzLWB40NINaQpAAHHfqO4QQ_DzFQzYCijqZBdeuiUZMslvJo2wwiJ2rrRiewXQ7iVHPEWTScaigs55fMSwMO374WMj5K5eQVNTk1Sai4Tl7yKf6I_8_lD-EsshHujPMGTeGf-R7dvOMCNCfV38NtlX-YUtotzVbGoX1vYkEDb5Ufq0m_CL9r7_xWj4SOFILw5ZQy8t-CNd8A4dCwdwJlKJPk6wCJ1542NtcGKkUoPSk8sJFBoasboNPz-nOPkrSc1E_ngodbTRjBEW0mLDrfMz4z2hWGpmyIi49FZ67VaUKlIqbWopR9lAyYHRr7zGSGpcqHzGdNoXm3Baob6YGr55OjTe9qaamP5RMC07Dkj5vnFfeqo0dX_Vsg2mARpZoPDoTLJ_fHkd1-4wxEl-fGjkAZCJadGrJFL3p_3pVM9bP8LUigkK9NWxiIlMqRuFc4-9QeS_UgtWJos8IHyfPplHSPaTu95FlSoEEFnSOi-06RE-djmjClJxW-lc8xC3Jew1DwALZb0WzgjVjNjzBMgTUq5Vpm61mVz1BhZfV113qV0WDw5scVmEWPDRy66cKEBUnQiGliWR-q8VAzwHULQ-oOCHFTrQK7YW9kemyfwBEawhfHQK84H67OE3CNZAk4fbiwkFg9QTh1_nhcvRY7qqiK5f9fCBvHR93O4XWm9i4nB3y9owrVcIYVUW6FT57VE6jvKB-J2Mlxlszev-Tzdgw258iUmnzR43RztsuuCjyaXCVbv75LqrRKwo0vGa3wvCt0HZgNL6dJlgPgNx-MLdL0WhcCkOTPrBEq8mTEMBMhILT_tlohqMxO3F_VBIjlnrQXz318epPzNWn3seSDYlp2XFod29AaH7FwF1G_aY0W2mm2IoEj-CJ4TfsiXVPMw8=",
+     "summary": []
+    },
+    {
+     "id": "ws_062966e0a8a111cc016b191c51704087d09c25d24a93b556ff",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "القرآن الكريم التوبة 7 12 13 فاستقيموا لهم نكثوا أيمانهم طعنوا في دينكم",
+       "Surah At-Tawbah 9:7 9:12 9:13 Quran"
+      ],
+      "query": "القرآن الكريم التوبة 7 12 13 فاستقيموا لهم نكثوا أيمانهم طعنوا في دينكم",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/page/188"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya12.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/at-tawbah/12/tafsirs/tadabbur-e-quran"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/at-tawbah/12-102"
+       },
+       {
+        "type": "url",
+        "url": "https://lib.rafed.net/Books/4479_Quran/Quran_image.pdf#page=194"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura9-aya12.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura9-aya12.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/at-tawbah/7-13"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/at-tawbah?startingVerse=7"
+       },
+       {
+        "type": "url",
+        "url": "https://legacy.quran.com/09/7-109"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura9-aya12.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/book-attachment/27156/84541#page=189"
+       },
+       {
+        "type": "url",
+        "url": "https://books.quranonlinelibrary.com/books/849/Al-quran-tabur-wa-amal.pdf#page=198"
+       },
+       {
+        "type": "url",
+        "url": "https://dijital.diyanet.gov.tr/File/Download?id=428&path=kurani_kerim_bilgisayar_hatli.pdf#page=189"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari?utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/h/8P2AULXq/osoul?utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf?utm_source=openai#page=148"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/ashour/sura9-aya5.html?utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://ketabonline.com/ar/books/5866?utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://usul.ai/ar/t/jamic-li-ahkam-quran?utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://www.khizanat.com/book/ibn-kathir-ibn-katir-imad-tafsir-al-quran-al-azim?utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://api.tafsiroqs.com/storage/attachments/pdfs/2022-12/31981-1672126533-63aaa0453c49d1.52539809-.pdf?utm_source=openai#page=6"
+       },
+       {
+        "type": "url",
+        "url": "https://islam.museum/ar/time-browser/work/al-tafsir-al-munir/?utm_source=openai"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_062966e0a8a111cc016b191c53b70887d092eff7a1ab1cef93",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRxklLejWXEsRr2GY85w8p7VSSeAc5aTM3Z7YZQYs-ETdYPpqlIkhPhcI_rqsKyoUk8VDcXYBZevfO2wynCYHKzE_OnIKYlA0z2C6oC5mCHKnTEwxvndbFCZ3lC34hYEBEW4MmkwTAJulCZNFFnwxETKEN01Z6Wbuz-gMQi-kh2FmdOS7IXWdmo1TkzEbIrc3VFFPsZ8pLFMHdCaWyW3wOhXlb6nC9NkcL6QP2SVyRkZaJj5XBTiIdEGq2pUCWPxiy3Wyv8t7bg7UvrevuPOF6CSLXvvxe1dP0auoEcvPkOzPwVOp1U7WTHU_14KrXpICiuKRLwmcIFIWAyuQ-dhNFgc1MNPJ2RUwLueiPhaRZdTqe59jLnkB-dtWpUoEUy3yeiKbhGYETiK4fsGNq_5A0ckfCzZZ5ME6xT3uH5feC4mRKp6cHp7qFNqfVvtx6lM318iPOV8GsusRMZgAefXmDuJbj88vrENgbcmkVa7TLhMNCO3WcQpX_D591JGeXnDpVqu4Add4h3m_QbTkpM6ISf7z0sD9uSMfKC2DRFyrfn49Mvw9peuUDX61LTNGgFpOE-su1yg17UeiEQyyZd0u4V94njHT3FnJFpWO-a3H8-QpOJrWweuKOiPYjHU7qwvsBqbgBlj87MakGAYJ_KjNb2NcMEawm62c4Hvkcv9nxfZHCX9-VKgdHoiM1aj5HVJkM__YVGkZojiUnTNn4URNtnbO9I5iNQTWYhlOYNwdIVkpfOmm_gmD-se6_j4Oj73Q89TOOuymMwwQUrfyzceSXOQxSh8V_XYcEeXv-SEnKYmQJs_u2E6qPn6FwGBoGjzGcvyOVGoVoEYBZ9j3VX1XNF05xr2_i351BtdmgrkJ0g8T_IVYEZsBpp3hIErvJPSM6reGn3YJdjzcgTc9otZT5fzNIZ9BJ5pvGeUa_RajZFSpYImI9mibVuwm5F4nULtITVXEPiGTJy8YIvnZnBNqxPJ_0d_bSCTZvd8IsEFVGAktM3DneDsg0LAC68m84uf1p_-9sShmzVWVAlPa6Epe6rROKzzieBEZ4Mb6QAJpawNfxvgPVY7P72rBFByW9uxot98D_A70m4C0uqwoFQtaFetsB_oJimLTRojtLDlsXQZ2lJZaw_NEopNzSzZUZzNAgv-8BaatFCOAZY7m4s8wuOOCP-a2_RZMEoLfSzx7b2AgOhOdfKMiUqKtCJzULjAY3_fQhoCV4NKwdfx-OHnvWWOrko4Q-yfMmSSKaumz2VxK5bE2LuuehXK9NLBgcTXTP2kq9HGKNLQSZ5lG9_ergELIQXruJEgWN7-lQ9W3eC_x700Gq5MRMg6Cj_ZMX-xHrsaP_gOjpMaBCIRYkqENfQPrJlRoN6QuPBd_GKti5OPB2MiQ5mG5SJJm4JdJdg10b5JcYtKXJ4DCtMwCVnrHmGZoHwNkkBmV8IMi5Vi1PRzXFSto7iXLodo68wp6gX8PcGfFJQ5-dPbxK126EkeGZc-bUkPdX_TKUmqSeabFfO6wp3nBdLFraSOlgzCsuFmLQ7BBZlkWsUwLqeI2zWMcLi6G62tTRZeqFve6_V4wyACwWsrJZEVYDYJbBHnkDveKfdao7HPuv1ziajo6ddWCOia1vs3AdPnmGChX17XRi-M1E1Yycem62KgWVx8XINMD4eeXAgbSTGp8-1IC8x0PTiROMMoRniFKiP8d7kTHFnQuR-aSAMllsd19Y5_0BPqFNkOSvG0z5ixx_cPwEm2jy5UGmK68dPkylx0fh3aydWE6b2D5ZzISE4nZHiIYftDQGyjMVLKuS5UZY0l2VovvrnBruFu5bs1eoXGGD7yzGlvuagw0lsfSEAhx_bMr7MEoXl0s-zCixMLRqS-amFFJHIJDwnPmgYK9X9t2HmI_ekFb9ZcbjCAjvEZ-xeH0F95uG042dgR7jut-9TsCiuMoMatpIDzYT_SvG6ynyqvOhxhzpdbeRoRieSrhXSDl-iZXwT6NaI4oFcegHRlLYudPbtqvgrqc_0dRbv7umEiQJM7AFhMce1OFXD7tb5ilXXQCZCQKUpoA4NzR_NXyvOoNqnbonNn8NOuwImEDvGuTVap-2L_XK_B-aS5Xt47IMWjKGYaAJBfpSFwExs81IDcChCvOEZOsBx6xq8odJkGDVUHc2mX5DU2B5iH9OC8RaQlhBdUOHfkloh6ofj9MR3o6bvYHYfvygGXpaWowhA9PU2kdje8y3qMbWDQs3lIkPCtsn6Fb3yXcE2IPu-EMFJyEiTnSgKFWGYk1wCDAie5i5z-3FjsgU7gXfnMINju4MMdcR6aAQuIFRL3TJ7B5RWvuhsRbg4IY_94Hcl2aZi9LNFW-j6OXH5mh2efOJc8NtHYoOhMtxCY0BqZsqVJItkrKQxQLFMmEMWIPkJNLsdVHnkDn7qKwvALe3lxzLjxn04J3tb1uvhDzBfD6UiCngltx3nPs0qPxppmY_z4teQm9tjJa7NJu2rKHowM5hBTMpP3YdxWFEOSF6mku0wQeeytgJKMOL4npyVMaPYUaTqUi2NpG09bOsULssKMLEMpW7XNG8CCFPjLnsaKLTqlvY9e41U4O1nQ86x9TlePdBR3cMrV3n1OP7u9ErhYc6gL5b0vP3TyE1v4lh9gzd8bRJNlSzAlUcBdZK6Dpe50a1iz214Gt13nWdVKCEJOl6NeHi3sCfV-OXmFHM8gvvN3QMsUuVXAlUu0La1CO8c7SFKMaNHmDZNxO43onMQCQZMRbvtVkpWY6-r0MaFttg7KfceD2vAqwl1oaQkDnwSH8t6x90vp39TaWEWX4E84is-fr9H0dOHYqXKggFFtpgLqX2GpX0FCEQUr1dL4WYu_VhBlxwxV7XJcW7PJah-5ljPI_SHwktkksN6qXDjAEsSSDcWHfg-abCK1Fnk-GrWMMkBPnDCsAWfdl8l1ApcgZUhrR8HF7Eyi_mE2YNzI42oKZSf-f1VUUxb5Kyh0muED4tZ-xqDU2L5G9LWrmNnANTpvTpwwUPWqH9Lcc4SG65APV2ET9sAkTxvIq6S4zdR-je7XiHD6bmuW8KCvBsmN2KnjmOCxqiIlV4yfSqT6PauQzbxUmY6vJMZ7XEx80z9-xQgKrfi0GumLwj2C0cHGhiFVqcuwpIRJ-UBOGq5YQ8ZzociZtJcBp66MnZphqU7F4L4kjlSAbVPvnKZ866J2IXwN1GMGmcpRh72K9qCuLOCsE-JhQDINQ_bBCMNk31OnsB0sVosLD7uZTG16BXMeQ6M-vd7WyD2egfxRNwstogT3E_ylPABtWoIDDOL3wQFnoFJWvAwn1407wX7ycMbvY3bR5uRVggeAGtskpJwKvrJxcL-6EcuPhzoZ3sO0Ko4gvVcioneVyyjzufW5O4-cirurfOFxu8PCjRwuGjNb6CmwCOjfNnkMKpbpKklXcQWSBi0KUlYXwckIJdPpOUo07NoxCeU5tKDEj3FrHxGI9dSOY-sYmO_i6dabWVHJSSD8gR6-UK1_6Nc6DvRB5AuuF9zue49yzAt-WAbd92F-m_v7BJ3S4jclhKwp2cCyq3pNrbnHd4vdtckAk_Ag7SgvDldq-39Rz--AO3vVqErLDmJ6To4LJ96LOwUxgXt7jra6HZxhXo66XBiKXioo0rd_g_Abq2hMfojfcA-zY0MP43j12cVh4R13YZhQfTy3gt3INuMll0CQa90jXb8278QjVrqGVTOzrU1xo_IF25dPmvo7QCGXVs37MeGNST51tnf12bdKZVgHOk5kn1kx-gBkvtHtT0V6fOGY96LMD2tm8vp3s4wN-Buf7lLLbdSM3neG1CNxj3Qenf2V8tb3ayqFB7J_T-1b9bZzgd1YeFr4VDMshwqWgnYQiP9hMY0e9m7vv6Mw-NjnDVPqGHZCV8MVPdf6CD6tLoH6mejuERwfh6iuNDHa7NKyRXlazJFPxXRHknz9HAiZEb9IUAuwo48Vpg30UzgGLfvAuDyL6H74Z71tSJq7ca0CCzmbfTRiBoQfc4DKR6Ppi9q6eNS8AQSxWC7iir6PiS1b2dtP0ozr843ICWTOe3QQ6PltxWhA7orQVPwPv1jV1Vx8FAi2i8csUvjaNQPkSj-6O4v1_zsJsRcOnXOcd2JmgDNaziMxLZu0h2EVjFYdaUXe1o5gZiaPd_vZVbRJoJNpB_oujrh4WRLBO5zLD6Pve7IRyzi4O5rRILPUsbJ12UVsuMWrpGPrUf3NZzcyvQs6sFJLhx2I4Kf3CbqlMX-Su9QSSR__mhij-5uCa3EttXbGx7NdBbsblioTT5BGOIVIHf9VZ0gu1fSwJB6FwP_kmhZsgLP32ha-CArowEMJYwDGwkmpz-qK-no1B1h5PFs2VxgKMZZ1nD8E7CicObfoeZ86XWWUifRStvmwg_RRnjYcDLq9isVTdr7Az-7YoGwQEaGhYRDyr4vcHkj4o9DjMqxpootAZqVFubWaBd9oGcCocn7yS5pFdzO-50Z6ni55FMfhXGbtgj9SKSGHzmTtvkwubMvQBf5-VDUl7osE4mcl-78N5o-I6eTcPTQd1fodhv9cZjZpsmYAbZiQXIre3QmoBWAb-N1xxpwNIqfBHk9IO_3_YGlxGMmhIiQT0LiR_AL0vjWrkkuuLRCaLst0UCn8efHcvvHQE3Bl4a1m7O3MKcx-B0__hhmo5q5Wgcf0XD6X116Gg8szPKNCzcRmRPcj6wddWEsxEFlcL-nHt4HMoXZSnyNhA_kuVguDp0JYEHP7PfA5achTVZnfhXfF7Rqng1ZV5QBtiOguLGz9IkKPKAvPbmKGgc-_aIh4yTjBGreGlcVwAfjuFOJJ11HjUDWVRiW6aKAlRNOm9KQlGy2DMHWki25YmJNywLGqF50cGlTGQ2Uc4usVP63YvHJSZWNkNVys4lnzh4HUSN1PuolqdV7AHJQehaBStpPxGBakXbG5tLAWV-Bg7riIxWDprdjbDUPAhjgABT7VLiaOK_bHBQXLMAjJVp0nfOWEYFI73kRQaWn2Sz47hdrI1FpjKcAB88QOBbP64Sdijeg5B6n8iH4M0hh9foo1qkxgxk9WVQkRi6RMoVF3_i-01TeY3flxLMLuQcejc01xPNVtTtqnqBFMyNs3Yeb0eNVI9fVNNqUs9wkIyLLyCdHd_1mzo2U1fgNm_TqjrP9FHxuPZ8QXTBzReNgvGrCJBRUKw-X2nClRktQpwk_zoxK37mP9669ddFTKITPVAZLS1c5bzZkVcDGhMWMJ8AU21rmKTrApLtbC3MgYgftVj0AALpjjRAPKqAxuB1ucOn060vjWgCCmMK2Jyqo44Aq3t73mK4E1sa8qtysYfYDPGO3e2MM6vwMso8T7aduee9kMA57aojw4rTnQaW0p8eAqAJZQk80gNfRLBggjq3g5OpKxbeNZP2LC5QHYH9BhlrOR7pbvq_dbNaBlrmLihszEC48nVer-HsWmL0WW3-nUPCdzpkAowr9B4qPv0LKnDIHXVS1v3ayI1jYZsYf6xcMIk4B8Vz7N64UZqJuGcZuvcrvC0-PaqTl8_soKf9w5MNBfdDEHFCkIXA6u9dLRk-g8ObQc-9QU4nCsBuEHTHPNc8JmqDtg6ormmRHpwFvA_UKNXPOzFO2jxccw0FsX20RxY2XOIBw93jmX744GhW5Q3tKqPo1DZZdaeOhuoOGgrPFn_1G3mXJa03NuaMJTdN2XslsVQvdu5p39rHOW_ghYSZ7l5haj9PwIxtR_Qb_LOwUEVKhphjhZk7c4AYfwtRC7WZrgShBpieKfqDMbQUnmwPIZZvYiP8ylszdl4m_QmYVSuXUfOqcdGs8szB-vONLr3Sij6t0wRUI0rKpqKBJebBCRGgItqipDZ67orifEIuc4vqYujSHxTnBrkR_UYzs9J1F9DWeGFHZVG4QN73V4krBNcalrI6sjytg1mdA3EIwzjmXpHTJkLzYISsBSgg9jfGVIZwKhl517arTWwaxiaZdXZG19RZ3GRIe60BcGv7gshKx5g-ogICZvmkLJGsyJboTGHDKp5_ISDZsZzABI-P332Taxbj1fY7BaYmAjUCslG1WgT8fELq81GiE40PkG9aMkpyuFeezutC_81Z-7PPW6uld6V_qMHyIsP_lBCiXvdAeR-CqsrBAElOk_P9LvaUih55mJvGB5YH-mY7PY3J-R5iGJy6ZzY5PZ612rQZEz7ttNyYE1ojBoCsvN82-P7-x8KSYcpjNVU51KbeHH-u_kQIBMe_-2vMAR1UxB9ebcTEN0wo07ZvcrNQPNVpP6LG4DU_HdVFSGj3a__YR5O_tnaO_IediOiU-5y-A9zjl0KBhSd7NyQ7CIQMdSVI6AU_J1FtQEEqfTCZLxvibw3t21JJBut1vjG-9xE7lFDIMp1KXsQ1nGn_LwPBN4Znd1ruH_0qKK059gmi80Jf7-WHYj3fMeqTjVJpUVTEfFUlUeuwZR6qy5o0Dvaa4wDnYVK7NPPnw51bnPeznlmxZUIwN0WvU2L0-Q6-KtHbdOsDo1z-BABuYdoiJYU3G9HIEv1nMr7IhmmJkgVPDjtDkCXlirV1RXh0-cCS_AtxbHAzeo8deUbZ_-iUg4N8c2US-hEUxb-MjPNmuBGPnS7K6Qt-u8G9l2fWO9FNPC_ieY41UyJ80VkpNrRN6r6wEWxXv56i1ibhNwVyG4vpUlcE0Z6XWCiCiHao0YodNXGb0BbNabKXwbiVKOT7eCWgclScxJBVr_ghg3AqvwVFvwFDpzxporVnqfFvLcXglcIXYzi6HLuGuKRSjxh-r1cI_ofbSkIo9fyUeCM0bN1YcCUn1GMD96kgrKW8UFhyF3MOKSDYac25U-g4QTMxYyrCuie1tx88jU9uafAXsyppFn44YFBA3etsnX3EmEPmoeQGwKLuNoQeO1ceYTpQkrCe0Cb40D58h2NKATzqss_RRJTN_LMolpQnUjdRmBt0Ye7b6qU08STDrG5yvzhzmpBMDDiNd-1JFPeC7IRqCB0E4NqoyhzIvEnpP0FpYVUUkrVwyU1tRRp_LRxenPuw9tyuI-yzRXKvvphT3kWqprlwIypkbxa2aZPF6f-NQhV14bqDGFH3GRJn3o_ycRXBqBgnfmZtm31PzZKR5_havyLsc7heM2W2du8TJZJbr1pSdJZp1nGCVUAt5xFjd0oPBZXeHglldYX9QOMBJfsJRR5CxLJ44-utNg5bvzfSe63Np80SenocXmakk9_-5ogUdh1g4niJrlC6b1gOttm_eg0GwamIjOVk0uYBoT5vDwTezh81NZXGYCiFBLIVv3bWG0VBvrZXajqO6GC5pUx_v-0x7JQbgY9R5kuiW5IzW9LqZsnUhL6Iuzuu_2FmL00GdfYdANFwW9lZ2-7TDG_8zPcl_vWVoAj-BOHh4C7q2HpOEuiaVKp8dgESw-JoF72Glmm7aKN6nJCHfmtw6KnV9IxbqZRXdtgBrRs11ZP4AGQ_voVLHtGMeB2Zyvk8SzS240JPjgG7nnhpeSkErJ9jl1e5kMe6_tMkrHJ_9dotenW-YhfAHtar80lZZuUd2n_RgsrzccQYzz2M9xDwEXulS0FZ1Q9Bp9KkjhsJy_wYadCH4Tfp7z2chXUT0irp4fBkZbFn0Zg20ylpFIJ3JlZWP1Oa1PWsXTyLEb48e3TeU0kI5i80kk4GuGrWxCpWLBENCt1kj6F6izqzpo0Qtm9lhKpcG3PpEkG0M9dxmBqTg2vfdNUAlE3rFXewI-FzryoAkb6rAUtQalz3O8ulIrpRHR1H5liGTnJYhvwBG7bdvJ0ayELN_1WfeUba0cLP2m6joZKQV9heh9qHG_GjBhsERayv1iMYEJgmBD-qPwb7S7aaORXvmacDwNtqNFM5t36YjSAaCLbGIRsJqSd5e0UHCOGj28UhVaidOmy2HUqEiK55B5QPN1moMe6hGZ0oklMSQy2M8XJaBCJ7HpIPk3QyEc3xHZDrWqRie1Eiv8msWYSDkQS2Ao_IIawWb7hPorx4-Yf9N79UpG7yF7-VJFKnXFy1o3-x--F7ZEdgIGNOhhDwz5A4hyPokMdE07Op76HJITFoKOod5dl8ht39I9ePXQeRlByY3NEIFtZ5y3kKW2fZphJRY9zSQucjxJ7kjFDtdnR1ACDcyKeA9bVnZU5xakxMS0cgWLyWEPa0PDP6JBI48Ng4IjwlMBIrDWg9aulqiIFPAOLwpoG4sLS0JZOBq_GmVGgpU8zEY3fLH5lRrq-GbayexSxqrU8rSL1DSwX-cSeMiCGctj9ne5jmMbfJ3tFfpLEbaM192Nfq1pw2LpwaQPOq6-t-msAf9gCnPXx3a2SPhnl5NanlPaNKLybfOvu63AB-Y4OOW1XhkJmurZB35R_KG72rj1WhY4i3qjQB1tkxJ86JEqX3K9TSUZfDaX4mdMbEFZNGlCHngKoQ26qghB4g_uwQJ_J8bPIyRML7aMOXYCfs5Gzk9FOS4rt1rrv2FWSUeP9aihp2B3xCQpJpsNJUDBRpIpmktVip4S12SAfaD1wQxx0-OdOvrewMO9mOHyg8lKI6GR1CvVaUGTwa2aJzbYOsoro82yE_2NIIsOnNatCzdVv6N9bCzABwmbGU7ztnqcb0WdEQS2-NTwO7oklCUTZl1ax33pPhkAUhj6ZOn82ygGVetdFsNkCrfTZI1upUBd-M8DRKkJwVV0ORvj-qAHZCYrFo95f_RC7w8OwyvDJ5QDPAwZQ1GFXubTL9szIWsYqLLkMaMMBjjmk7Rit9r_k26jJlQMjNW47b6DRY1NgnsMKnnpOu-mtzXNM_rkhgfkE2yTKUlIQqfBO-CASb8NPQsbGLKjdpJGY7Qq2MTfEkn0vAQE7G_Fh2H2JDGV_veKW1mPI7RgfFoj_4uU0fa31iiYAPC4OkProdJAYfROuBHpWSi9bUO59SuXsmeK8D_Hiy8TPUJ0snUOrRcJLt4Zt-apl-SGykObRxdsLtWLbZ2Ecj23zLHlM-VRMTQA6Zm3bZK0JLM-YSPpeaoO9f5vXusmq-fEo4t6fPJAfG0E68aV76T1Dl2j1kD2nYyuENL2yQVAbAoMqEVYbHjQUnLFJQdEIKFlugn-CDIu0oY923-m-kadzAFeqthJWgDJmE6cscTH2FSUCn5Tle4ACjDeNtT0H7mOT71zoxxN6KtPSMkWeC0hVvgKjM1kjbwLPNHBd1iyF4ASrawEYz9OXVWocEFYpaxPqZWA9yR4-ej-CeFjSvYVjgKWL_CbdFKq7_nxykO8IkhC2qJ1UFzffsDtsZnC6mrkRYk8Mty4afZM8mtLCJZjyVVcxViMMoIClvfMZQdH1vibO3X3V6sAtytlNPWaoVbfv4y1EJEH4OGYVh7uLTJYB0TgUdFHf-lwsiiPVLdCRjgazanUymaQq4peKUMon8qnW2o=",
+     "summary": []
+    },
+    {
+     "id": "msg_062966e0a8a111cc016b191c55eaf487d0ae6ccb82fb53c413",
+     "type": "message",
+     "status": "completed",
+     "content": [
+      {
+       "type": "output_text",
+       "annotations": [
+        {
+         "type": "url_citation",
+         "end_index": 688,
+         "start_index": 595,
+         "title": "تفسير تفسير الطبري: سورة التوبة، الآية 5 - منصة قرآن.كوم",
+         "url": "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 1293,
+         "start_index": 1200,
+         "title": "تفسير تفسير الطبري: سورة التوبة، الآية 5 - منصة قرآن.كوم",
+         "url": "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 1894,
+         "start_index": 1827,
+         "title": "أصول الحديث - قال أبو هرَيرةَ: بَعَثَني أبو بَكرٍ فيمَن يُؤَذِّنُ يَومَ النَّحرِ بمِنًى أن… - الموسوعة الحديثية - الدرر السنية",
+         "url": "https://dorar.net/h/8P2AULXq/osoul?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 2874,
+         "start_index": 2737,
+         "title": "تفسير القرآن العظيم (تفسير ابن كثير) - ج 7",
+         "url": "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf?utm_source=openai#page=148"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 3454,
+         "start_index": 3367,
+         "title": "القرآن الكريم - التحرير والتنوير لابن عاشور - تفسير سورة التوبة - الآية 5",
+         "url": "https://quran-tafsir.net/ashour/sura9-aya5.html?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 4098,
+         "start_index": 4022,
+         "title": "تفسير الطبري = جامع البيان ط هجر | جامع الكتب الإسلامية",
+         "url": "https://ketabonline.com/ar/books/5866?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 4317,
+         "start_index": 4245,
+         "title": "الجامع لاحكام القرآن | أصول",
+         "url": "https://usul.ai/ar/t/jamic-li-ahkam-quran?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 4556,
+         "start_index": 4441,
+         "title": "تفسير القرآن العظيم — ابن كثير — خِزانة",
+         "url": "https://www.khizanat.com/book/ibn-kathir-ibn-katir-imad-tafsir-al-quran-al-azim?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 4803,
+         "start_index": 4651,
+         "title": "التحرير والتنوير لجمد الطاهر ابن عاشور (ت: 1394هـ): طبعة - ملاحة - تصفية - الدراسات حوله",
+         "url": "https://api.tafsiroqs.com/storage/attachments/pdfs/2022-12/31981-1672126533-63aaa0453c49d1.52539809-.pdf?utm_source=openai#page=6"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 5016,
+         "start_index": 4919,
+         "title": "التفسير المنير في العقيدة والشريعة والمنهج · متحف الإسلام",
+         "url": "https://islam.museum/ar/time-browser/work/al-tafsir-al-munir/?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 5167,
+         "start_index": 5100,
+         "title": "أصول الحديث - قال أبو هرَيرةَ: بَعَثَني أبو بَكرٍ فيمَن يُؤَذِّنُ يَومَ النَّحرِ بمِنًى أن… - الموسوعة الحديثية - الدرر السنية",
+         "url": "https://dorar.net/h/8P2AULXq/osoul?utm_source=openai"
+        }
+       ],
+       "logprobs": [],
+       "text": "## نص الآية\n\nقال الله تعالى في سورة التوبة، الآية 5:\n\n> **﴿فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ فَٱقْتُلُوا۟ ٱلْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَٱحْصُرُوهُمْ وَٱقْعُدُوا۟ لَهُمْ كُلَّ مَرْصَدٍۢ ۚ فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَخَلُّوا۟ سَبِيلَهُمْ ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ﴾**\n\nومعناها إجمالًا: إذا انقضت المهلة المذكورة، فقاتلوا الفئة المقصودة من المشركين، وخذوهم بالأسر وحاصروهم وارصدوهم؛ فإن تابوا من الشرك وأقاموا الصلاة وآتوا الزكاة فكفّوا عنهم. لكن تعيين الفئة والمهلة لا يُفهم من هذه الآية وحدها؛ بل من وصلها بما قبلها وبعدها. ([quran.com](https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari?utm_source=openai))\n\n## سياقها في السورة\n\nتبدأ السورة بإعلان إنهاء عهود مع فئات من مشركي العرب، وتمنحهم الآية 2 **أربعة أشهر للسير في الأرض**؛ ثم تستثني الآية 4 الذين وفوا بعهودهم، وتأمر المسلمين بإتمام عهودهم إلى آجالها. وبعد آية القتال مباشرةً، تأمر الآية 6 بمنح الأمان لأي مشرك يطلب الجوار ليسمع القرآن، ثم إيصاله إلى مأمنه، حتى إن لم يُسلم. كما تقول الآية 7: **﴿فَمَا اسْتَقَامُوا لَكُمْ فَاسْتَقِيمُوا لَهُمْ﴾**، وتربط الآيتان 12–13 القتال بنقض العهد والعدوان، وتذكران قومًا نقضوا أيمانهم وهمّوا بإخراج الرسول وبدأوا بالقتال. ([quran.com](https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari?utm_source=openai))\n\nلهذا فثمة فرق مهم بين **الآية منفردةً** وبين قراءتها في بناء المقطع كله: فالمقطع يتحدث عن إعلانٍ ومهلةٍ وعهودٍ معينة، ويصرّح بوجوب الوفاء بالعهد وبمنح الأمان. ولا يسوّغ السياق اقتطاع الآية بوصفها أمرًا مطلقًا موجّهًا إلى كل مسلم بقتل كل غير مسلم في كل زمان ومكان.\n\nويربط حديث أبي هريرة إعلان «براءة» بموسم حج السنة التاسعة للهجرة: بعثه أبو بكر يوم النحر ليعلن ألا يحج بعد ذلك العام مشرك ولا يطوف بالبيت عريان، ثم أمر النبي عليًا أن يعلن براءة. موضعه: **صحيح البخاري، كتاب التفسير، حديث 4655**، و**صحيح مسلم، كتاب الحج، حديث 1347**. ([dorar.net](https://dorar.net/h/8P2AULXq/osoul?utm_source=openai))\n\n## كيف فسّرها العلماء؟\n\n### في التفاسير القديمة\n\n- **الطبري** (ت 310هـ) يربط تعبير «الأشهر الحرم» بمهلة الأشهر الأربعة المذكورة في الآية 2، وينقل أقوالًا في تاريخ انقضائها. والأهم في تفسيره أنه لا يجعل انقضاء المهلة مبيحًا لنقض كل عهد: يستدل بالآية 7 على أن من بقي وفيًّا بعهده يُوفى له به.  \n- **ابن كثير** (ت 774هـ) يرجّح، بالنظر إلى السياق، أن الأشهر هنا هي **أشهر الإمهال الأربعة** المذكورة في الآية 2، لا الأشهر الحرم المعروفة في التقويم. ويعرض أيضًا أقوالًا أشدّ، منها القول بأن الآية نسخت عهودًا سابقة، لكنه يورد كذلك استثناء العهود التي يجب إتمامها إلى مدتها وفق الآية 4.  \n- **القرطبي** (ت 671هـ) يناقش الخلاف في النسخ، وينقل قول من سمّى الآية «آية السيف» وقال إنها نسخت آيات الإعراض والصبر، إلى جانب مسائل الأحكام المتعلقة بها. لذلك من الدقة القول إن في التراث **اتجاهات مختلفة** في مدى النسخ، لا إن العلماء أجمعوا على تفسير واحد. ([cia.gov](https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf?utm_source=openai#page=148))\n\n### في تفاسير حديثة\n\n- **محمد الطاهر ابن عاشور** (ت 1393هـ)، في *التحرير والتنوير*، يشرح ارتباط الآية بما قبلها: فهي تفريع على مهلة الآية 2، لكنّه يعرض احتمالين في المراد بالأشهر الأربعة؛ أهي مهلة الأمان الممنوحة، أم الأشهر الحرم المعروفة. ويبيّن أن تفسير الحكم يتوقف على هذا الاتصال والسياق، لا على عزل عبارة الآية عن المقطع.  \n- **وهبة الزحيلي** (ت 1436هـ)، في *التفسير المنير*، يفسّر الأشهر بأنها مدة التأجيل التي أبيح فيها للناكثين أن يسيروا آمنين، ويجعل الآية متصلة بانتهاء تلك المهلة. ([quran-tafsir.net](https://quran-tafsir.net/ashour/sura9-aya5.html?utm_source=openai))\n\n## خلاصة\n\nالآية شديدة العبارة، ولا يصح تلطيف ألفاظها أو إخفاء أن بعض المفسرين قرأها ضمن أحكام القتال. لكن قراءتها المنضبطة تشمل أيضًا ما يحيط بها: **مهلة معلنة، ووجوب الوفاء بعهود من وفى، وأمان لمن استجار، وربطٌ في آيات لاحقة بين القتال ونقض العهد والعدوان**. وقد اختلف المفسرون في دلالة «الأشهر الحرم» وفي دعوى النسخ؛ لذا فالأدق عرض الخلاف، لا تقديم قراءة واحدة بوصفها إجماعًا إسلاميًا.\n\n### مراجع التفسير والحديث\n\n- محمد بن جرير الطبري، *جامع البيان عن تأويل آي القرآن*، تحقيق عبد الله بن عبد المحسن التركي، دار هجر، الطبعة الأولى، **2001**؛ تفسير التوبة: 2، 4–7. ([ketabonline.com](https://ketabonline.com/ar/books/5866?utm_source=openai))\n- محمد بن أحمد القرطبي، *الجامع لأحكام القرآن*، تحقيق أحمد البردوني وإبراهيم أطفيش، دار الكتب المصرية، الطبعة الثانية، **1964**؛ تفسير التوبة: 5. ([usul.ai](https://usul.ai/ar/t/jamic-li-ahkam-quran?utm_source=openai))\n- إسماعيل بن كثير، *تفسير القرآن العظيم*، تحقيق سامي بن محمد سلامة، دار طيبة، الطبعة الثانية، **1999**؛ تفسير التوبة: 1–6. ([khizanat.com](https://www.khizanat.com/book/ibn-kathir-ibn-katir-imad-tafsir-al-quran-al-azim?utm_source=openai))\n- محمد الطاهر ابن عاشور، *التحرير والتنوير*، الدار التونسية للنشر، **1984**؛ تفسير التوبة: 5. ([api.tafsiroqs.com](https://api.tafsiroqs.com/storage/attachments/pdfs/2022-12/31981-1672126533-63aaa0453c49d1.52539809-.pdf?utm_source=openai#page=6))\n- وهبة الزحيلي، *التفسير المنير في العقيدة والشريعة والمنهج*، دار الفكر، الطبعة الأولى، **1991**؛ تفسير التوبة: 5. ([islam.museum](https://islam.museum/ar/time-browser/work/al-tafsir-al-munir/?utm_source=openai))\n- **صحيح البخاري**، كتاب التفسير، حديث 4655؛ و**صحيح مسلم**، كتاب الحج، حديث 1347. ([dorar.net](https://dorar.net/h/8P2AULXq/osoul?utm_source=openai))"
+      }
+     ],
+     "phase": "final_answer",
+     "role": "assistant"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0.0,
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "prompt_cache_retention": "24h",
+   "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "mode": "standard",
+    "summary": null
+   },
+   "safety_identifier": null,
+   "service_tier": "default",
+   "store": false,
+   "temperature": 1.0,
+   "text": {
+    "format": {
+     "type": "text"
+    },
+    "verbosity": "medium"
+   },
+   "tool_choice": "auto",
+   "tool_usage": {
+    "image_gen": {
+     "input_tokens": 0,
+     "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 0
+     },
+     "output_tokens": 0,
+     "output_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 0
+     },
+     "total_tokens": 0
+    },
+    "web_search": {
+     "num_requests": 7
+    }
+   },
+   "tools": [
+    {
+     "type": "web_search",
+     "return_token_budget": "default",
+     "search_content_types": [
+      "text"
+     ],
+     "search_context_size": "medium",
+     "user_location": {
+      "type": "approximate",
+      "city": null,
+      "country": "US",
+      "region": null,
+      "timezone": null
+     }
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 0.98,
+   "truncation": "disabled",
+   "usage": {
+    "input_tokens": 49627,
+    "input_tokens_details": {
+     "cache_write_tokens": 91,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 91
+     },
+     "cached_tokens": 4450
+    },
+    "output_tokens": 4854,
+    "output_tokens_details": {
+     "reasoning_tokens": 2978
+    },
+    "total_tokens": 54481
+   },
+   "user": null,
+   "metadata": {}
+  }
+ ],
+ "parsed": {
+  "text": "## نص الآية\n\nقال الله تعالى في سورة التوبة، الآية 5:\n\n> **﴿فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ فَٱقْتُلُوا۟ ٱلْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَٱحْصُرُوهُمْ وَٱقْعُدُوا۟ لَهُمْ كُلَّ مَرْصَدٍۢ ۚ فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَخَلُّوا۟ سَبِيلَهُمْ ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ﴾**\n\nومعناها إجمالًا: إذا انقضت المهلة المذكورة، فقاتلوا الفئة المقصودة من المشركين، وخذوهم بالأسر وحاصروهم وارصدوهم؛ فإن تابوا من الشرك وأقاموا الصلاة وآتوا الزكاة فكفّوا عنهم. لكن تعيين الفئة والمهلة لا يُفهم من هذه الآية وحدها؛ بل من وصلها بما قبلها وبعدها. ([quran.com](https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari?utm_source=openai))\n\n## سياقها في السورة\n\nتبدأ السورة بإعلان إنهاء عهود مع فئات من مشركي العرب، وتمنحهم الآية 2 **أربعة أشهر للسير في الأرض**؛ ثم تستثني الآية 4 الذين وفوا بعهودهم، وتأمر المسلمين بإتمام عهودهم إلى آجالها. وبعد آية القتال مباشرةً، تأمر الآية 6 بمنح الأمان لأي مشرك يطلب الجوار ليسمع القرآن، ثم إيصاله إلى مأمنه، حتى إن لم يُسلم. كما تقول الآية 7: **﴿فَمَا اسْتَقَامُوا لَكُمْ فَاسْتَقِيمُوا لَهُمْ﴾**، وتربط الآيتان 12–13 القتال بنقض العهد والعدوان، وتذكران قومًا نقضوا أيمانهم وهمّوا بإخراج الرسول وبدأوا بالقتال. ([quran.com](https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari?utm_source=openai))\n\nلهذا فثمة فرق مهم بين **الآية منفردةً** وبين قراءتها في بناء المقطع كله: فالمقطع يتحدث عن إعلانٍ ومهلةٍ وعهودٍ معينة، ويصرّح بوجوب الوفاء بالعهد وبمنح الأمان. ولا يسوّغ السياق اقتطاع الآية بوصفها أمرًا مطلقًا موجّهًا إلى كل مسلم بقتل كل غير مسلم في كل زمان ومكان.\n\nويربط حديث أبي هريرة إعلان «براءة» بموسم حج السنة التاسعة للهجرة: بعثه أبو بكر يوم النحر ليعلن ألا يحج بعد ذلك العام مشرك ولا يطوف بالبيت عريان، ثم أمر النبي عليًا أن يعلن براءة. موضعه: **صحيح البخاري، كتاب التفسير، حديث 4655**، و**صحيح مسلم، كتاب الحج، حديث 1347**. ([dorar.net](https://dorar.net/h/8P2AULXq/osoul?utm_source=openai))\n\n## كيف فسّرها العلماء؟\n\n### في التفاسير القديمة\n\n- **الطبري** (ت 310هـ) يربط تعبير «الأشهر الحرم» بمهلة الأشهر الأربعة المذكورة في الآية 2، وينقل أقوالًا في تاريخ انقضائها. والأهم في تفسيره أنه لا يجعل انقضاء المهلة مبيحًا لنقض كل عهد: يستدل بالآية 7 على أن من بقي وفيًّا بعهده يُوفى له به.  \n- **ابن كثير** (ت 774هـ) يرجّح، بالنظر إلى السياق، أن الأشهر هنا هي **أشهر الإمهال الأربعة** المذكورة في الآية 2، لا الأشهر الحرم المعروفة في التقويم. ويعرض أيضًا أقوالًا أشدّ، منها القول بأن الآية نسخت عهودًا سابقة، لكنه يورد كذلك استثناء العهود التي يجب إتمامها إلى مدتها وفق الآية 4.  \n- **القرطبي** (ت 671هـ) يناقش الخلاف في النسخ، وينقل قول من سمّى الآية «آية السيف» وقال إنها نسخت آيات الإعراض والصبر، إلى جانب مسائل الأحكام المتعلقة بها. لذلك من الدقة القول إن في التراث **اتجاهات مختلفة** في مدى النسخ، لا إن العلماء أجمعوا على تفسير واحد. ([cia.gov](https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf?utm_source=openai#page=148))\n\n### في تفاسير حديثة\n\n- **محمد الطاهر ابن عاشور** (ت 1393هـ)، في *التحرير والتنوير*، يشرح ارتباط الآية بما قبلها: فهي تفريع على مهلة الآية 2، لكنّه يعرض احتمالين في المراد بالأشهر الأربعة؛ أهي مهلة الأمان الممنوحة، أم الأشهر الحرم المعروفة. ويبيّن أن تفسير الحكم يتوقف على هذا الاتصال والسياق، لا على عزل عبارة الآية عن المقطع.  \n- **وهبة الزحيلي** (ت 1436هـ)، في *التفسير المنير*، يفسّر الأشهر بأنها مدة التأجيل التي أبيح فيها للناكثين أن يسيروا آمنين، ويجعل الآية متصلة بانتهاء تلك المهلة. ([quran-tafsir.net](https://quran-tafsir.net/ashour/sura9-aya5.html?utm_source=openai))\n\n## خلاصة\n\nالآية شديدة العبارة، ولا يصح تلطيف ألفاظها أو إخفاء أن بعض المفسرين قرأها ضمن أحكام القتال. لكن قراءتها المنضبطة تشمل أيضًا ما يحيط بها: **مهلة معلنة، ووجوب الوفاء بعهود من وفى، وأمان لمن استجار، وربطٌ في آيات لاحقة بين القتال ونقض العهد والعدوان**. وقد اختلف المفسرون في دلالة «الأشهر الحرم» وفي دعوى النسخ؛ لذا فالأدق عرض الخلاف، لا تقديم قراءة واحدة بوصفها إجماعًا إسلاميًا.\n\n### مراجع التفسير والحديث\n\n- محمد بن جرير الطبري، *جامع البيان عن تأويل آي القرآن*، تحقيق عبد الله بن عبد المحسن التركي، دار هجر، الطبعة الأولى، **2001**؛ تفسير التوبة: 2، 4–7. ([ketabonline.com](https://ketabonline.com/ar/books/5866?utm_source=openai))\n- محمد بن أحمد القرطبي، *الجامع لأحكام القرآن*، تحقيق أحمد البردوني وإبراهيم أطفيش، دار الكتب المصرية، الطبعة الثانية، **1964**؛ تفسير التوبة: 5. ([usul.ai](https://usul.ai/ar/t/jamic-li-ahkam-quran?utm_source=openai))\n- إسماعيل بن كثير، *تفسير القرآن العظيم*، تحقيق سامي بن محمد سلامة، دار طيبة، الطبعة الثانية، **1999**؛ تفسير التوبة: 1–6. ([khizanat.com](https://www.khizanat.com/book/ibn-kathir-ibn-katir-imad-tafsir-al-quran-al-azim?utm_source=openai))\n- محمد الطاهر ابن عاشور، *التحرير والتنوير*، الدار التونسية للنشر، **1984**؛ تفسير التوبة: 5. ([api.tafsiroqs.com](https://api.tafsiroqs.com/storage/attachments/pdfs/2022-12/31981-1672126533-63aaa0453c49d1.52539809-.pdf?utm_source=openai#page=6))\n- وهبة الزحيلي، *التفسير المنير في العقيدة والشريعة والمنهج*، دار الفكر، الطبعة الأولى، **1991**؛ تفسير التوبة: 5. ([islam.museum](https://islam.museum/ar/time-browser/work/al-tafsir-al-munir/?utm_source=openai))\n- **صحيح البخاري**، كتاب التفسير، حديث 4655؛ و**صحيح مسلم**، كتاب الحج، حديث 1347. ([dorar.net](https://dorar.net/h/8P2AULXq/osoul?utm_source=openai))",
+  "model_returned": "gpt-6-luna",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 49627,
+   "cached_input_tokens": 4450,
+   "output_tokens": 4854,
+   "reasoning_tokens": 2978,
+   "searches": 7
+  },
+  "search_queries": [
+   "الطبري تفسير سورة التوبة الآية 5 فإذا انسلخ الأشهر الحرم",
+   "القرطبي الجامع لأحكام القرآن التوبة الآية الخامسة تفسير",
+   "ابن عاشور التحرير والتنوير التوبة 5 تفسير",
+   "التوبة 5 سياق الآية الرابعة السادسة تفسير معاصر محمد الطاهر ابن عاشور",
+   "تفسير المنار التوبة 5 آية السيف لا إكراه سياق العهد",
+   "ابن عاشور التحرير والتنوير سورة التوبة الآية 5 الأشهر الحرم",
+   "وهبة الزحيلي التفسير المنير التوبة 5 الأشهر الحرم",
+   "الطبري تفسير التوبة 6 استجارك أجره آية 5 العهد",
+   "جامع البيان الطبري تحقيق عبد الله التركي دار هجر 2001 طبعة",
+   "الجامع لأحكام القرآن القرطبي دار الكتب المصرية الطبعة الثانية 1964",
+   "تفسير القرآن العظيم ابن كثير دار طيبة 1999 الطبعة الثانية",
+   "التحرير والتنوير ابن عاشور الدار التونسية للنشر 1984",
+   "صحيح البخاري أبو هريرة بعثني أبو بكر في تلك الحجة في مؤذنين يوم النحر رقم الحديث براءة",
+   "صحيح مسلم لا يحج بعد العام مشرك ولا يطوف بالبيت عريان حديث أبي هريرة علي براءة",
+   "التفسير المنير وهبة الزحيلي طبعة دار الفكر 2009 سنة النشر 9:5",
+   "التفسير المنير التوبة 5 فسيحوا في الأرض أربعة أشهر تفسير الزحيلي",
+   "تحرير المعنى السديد وتنوير العقل الجديد ابن عاشور 1971 نشر 1984 bibliographic",
+   "التفسير المنير وهبة الزحيلي دار الفكر دمشق 1991 الطبعة الأولى",
+   "التفسير المنير في العقيدة والشريعة والمنهج 1411 1991 بيانات النشر",
+   "القرآن الكريم التوبة 7 12 13 فاستقيموا لهم نكثوا أيمانهم طعنوا في دينكم",
+   "Surah At-Tawbah 9:7 9:12 9:13 Quran"
+  ],
+  "sources": [
+   {
+    "url": "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari",
+    "title": null
+   },
+   {
+    "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya5.html",
+    "title": null
+   },
+   {
+    "url": "https://mc.dlib.nyu.edu/files/books/aub_aco002434/aub_aco002434_lo.pdf#page=140",
+    "title": null
+   },
+   {
+    "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco000896/princeton_aco000896_lo.pdf#page=137",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/tafsir/at-tawba/5/book-149",
+    "title": null
+   },
+   {
+    "url": "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf#page=147",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/an-nur/5/tafsirs/arabic-tanweer-tafseer",
+    "title": null
+   },
+   {
+    "url": "https://quranmaqasid.com/ar/quran/9/5/qurtubi",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/tafsir/at-tawba/5/book-27797",
+    "title": null
+   },
+   {
+    "url": "https://mc.dlib.nyu.edu/files/books/aub_aco002434/aub_aco002434_lo.pdf#page=138",
+    "title": null
+   },
+   {
+    "url": "https://ablibrary.net/book_content/b/6165/214?lang=ar",
+    "title": null
+   },
+   {
+    "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco001654/columbia_aco001654_hi.pdf#page=129",
+    "title": null
+   },
+   {
+    "url": "https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=5&FromMainTafsir=1&LanguageID=1&MadhabNo=1&SoraNo=9&TafsirNo=5",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/tafsir/at-tawba/5/book-27798",
+    "title": null
+   },
+   {
+    "url": "https://ayaquran.com/tafsir-books/tafsir-al-tabari/at-taubah",
+    "title": null
+   },
+   {
+    "url": "https://ablibrary.net/book_content/b/12746/33?lang=ar",
+    "title": null
+   },
+   {
+    "url": "https://www.darulkutub.co/pages/updatecounter.php?action=download_part&file=760583219-21.pdf&item_id=2301&part_id=3990#page=185",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/khazen/sura9-aya5.html",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=W1IQGeyrl8Y",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IgZsoQ0OGX8",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tafsir_al-Qurtubi",
+    "title": null
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%84%D1%81%D0%B8%D1%80_%D0%B0%D0%BB%D1%8C-%D0%9A%D1%83%D1%80%D1%82%D1%83%D0%B1%D0%B8",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_tafsir_works",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ibn_Ashur",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/at-tawbah/6/tafsirs/ar-tafsir-al-tabari",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/ashour/sura9-aya5.html",
+    "title": null
+   },
+   {
+    "url": "https://www.ibnalarabi.com/quran/tabari.php?id=9",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/tafsir/at-tawba/5/book-1575",
+    "title": null
+   },
+   {
+    "url": "https://quranmaqasid.com/ar/quran/9/128/manar",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/surah/1/9/book/306",
+    "title": null
+   },
+   {
+    "url": "https://hadith-web-production.up.railway.app/service-content/835734",
+    "title": null
+   },
+   {
+    "url": "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf#page=148",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/tafsir/at-tawba/5/book-263",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-ibn-kathir",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/surah/1/9/book/14572",
+    "title": null
+   },
+   {
+    "url": "https://khzanah.com/books/2305/text/ar/75",
+    "title": null
+   },
+   {
+    "url": "https://www.mominoun.com/pdf1/2018-08/nossousss.pdf#page=13",
+    "title": null
+   },
+   {
+    "url": "https://hidayaa.org/digital-library-download/55#page=66",
+    "title": null
+   },
+   {
+    "url": "https://hz.turathalanbiaa.com/public/1865.pdf#page=79",
+    "title": null
+   },
+   {
+    "url": "https://d1.islamhouse.com/data/ar/ih_books/single/ar_liberation_and_enlightenment_of_the_Ibn_Ashur.pdf#page=23",
+    "title": null
+   },
+   {
+    "url": "https://www.khizanat.com/book/ibn-kathir-ibn-katir-imad-tafsir-al-quran-al-azim",
+    "title": null
+   },
+   {
+    "url": "https://www.waqfeya.net/books/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D8%A8%D9%86-%D9%83%D8%AB%D9%8A%D8%B1-%D8%B7-%D8%B7%D9%8A%D8%A8%D8%A9-a9419796dbfe447c8d790445a209bbe3",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/book/15194",
+    "title": null
+   },
+   {
+    "url": "https://api.tafsiroqs.com/storage/attachments/pdfs/2022-12/31981-1672126533-63aaa0453c49d1.52539809-.pdf#page=6",
+    "title": null
+   },
+   {
+    "url": "https://ketabonline.com/ar/books/6026/read?page=1&part=1",
+    "title": null
+   },
+   {
+    "url": "https://www.islamarchive.cc/ketab_content/2507798/p-11581",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/book/14532",
+    "title": null
+   },
+   {
+    "url": "https://thahabi.org/book/6894",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/book/136",
+    "title": null
+   },
+   {
+    "url": "https://usul.ai/ar/t/jamic-li-ahkam-quran",
+    "title": null
+   },
+   {
+    "url": "https://ketabonline.com/ar/books/5866",
+    "title": null
+   },
+   {
+    "url": "https://publication.imamhussain.org/uploads/pdf/1696680733%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%20%D8%A7%D9%84%D8%A8%D8%B1%D9%87%D8%A7%D9%86.pdf#page=185",
+    "title": null
+   },
+   {
+    "url": "https://alborhandqi.com/cgi-bin/koha/opac-detail.pl?biblionumber=79862",
+    "title": null
+   },
+   {
+    "url": "https://www.khatam-almorsaleen.com/web/wp-content/uploads/2024/12/%D9%85%D8%AC%D9%84%D8%A9-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%AE%D8%A7%D8%AA%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-2.pdf#page=168",
+    "title": null
+   },
+   {
+    "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco001658/columbia_aco001658_lo.pdf#page=5",
+    "title": null
+   },
+   {
+    "url": "https://www.alukah.net/books/files/book_8257/bookfile/ealaqat%20alrrahma.pdf#page=46",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/book-attachment/18680/93022#page=5",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IsapTTeJnJg",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tafsir_Ibn_Kathir",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=lMP2UQGOO6Y",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tafsir_Ibn_Ashur",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/ArabicTheology/comments/1u5bnfj/تفنيد_الإعجازات_العلمية/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/ArabsFreedom/comments/1vd12xu/تفنيد_الإعجازات_العلمية/",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Zabaniyah",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/h/zJtkrh41/osoul",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/h/8P2AULXq/osoul",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/h/vWhFQtZJ/osoul",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/h/5KlQCk47/osoul",
+    "title": null
+   },
+   {
+    "url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=15450",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/h/Dj3p13i5/osoul",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/h/7bgcK8E4/osoul",
+    "title": null
+   },
+   {
+    "url": "https://www.hadathana.app/hadith/369",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/hadith/sharh/91582",
+    "title": null
+   },
+   {
+    "url": "https://data2.dawateislami.net/Data/Books/Download/ar/pdf/2014/923-1.pdf#page=183",
+    "title": null
+   },
+   {
+    "url": "https://hadithportal.com/index.php?bab_id=246&book=33&h_id=365&sharh=14&show=hadith&uid=0",
+    "title": null
+   },
+   {
+    "url": "https://www.cia.gov/library/abbottabad-compound/19/198C8B35265E77C362567B90590ED3BD_bn07.pdf#page=225",
+    "title": null
+   },
+   {
+    "url": "https://alsunniah.com/search/content?query=%D8%A8%D8%B9%D8%AB%D9%86%D9%8A+%D8%A3%D8%A8%D9%88+%D8%A8%D9%83%D8%B1+%D9%81%D9%8A+%D8%AA%D9%84%D9%83+%D8%A7%D9%84%D8%AD%D8%AC%D8%A9+%D9%81%D9%8A+%D9%85%D8%A4%D8%B0%D9%86%D9%8A%D9%86+%D8%A8%D8%B9%D8%AB%D9%87%D9%85+%D9%8A%D9%88%D9%85+%D8%A7%D9%84%D9%86%D8%AD%D8%B1+%D9%8A%D8%A4%D8%B0%D9%86%D9%88%D9%86",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/tafsir/at-tawba/5/book-306",
+    "title": null
+   },
+   {
+    "url": "https://mc.dlib.nyu.edu/files/books/aub_aco002434/aub_aco002434_lo.pdf#page=115",
+    "title": null
+   },
+   {
+    "url": "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf#page=137",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/9%3A5/tafsirs/ar-tafsir-al-wasit",
+    "title": null
+   },
+   {
+    "url": "https://www.islamweb.org/ar/library/content/216/1083/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%81%D8%B3%D9%8A%D8%AD%D9%88%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1",
+    "title": null
+   },
+   {
+    "url": "https://www.islamweb.org/ar/library/content/62/1024/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D8%A8%D8%B1%D8%A7%D8%A1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%B1%D8%B3%D9%88%D9%84%D9%87-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B0%D9%8A%D9%86-%D8%B9%D8%A7%D9%87%D8%AF%D8%AA%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%83%D9%8A%D9%86",
+    "title": null
+   },
+   {
+    "url": "https://www.islamweb.net/ar/library/content/206/1232/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%81%D8%B3%D9%8A%D8%AD%D9%88%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1-%D9%88%D8%A7%D8%B9%D9%84%D9%85%D9%88%D8%A7-%D8%A3%D9%86%D9%83%D9%85-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B9%D8%AC%D8%B2%D9%8A-%D8%A7%D9%84%D9%84%D9%87",
+    "title": null
+   },
+   {
+    "url": "https://audio.islamweb.net/audio/lectures/fullcontent/168615",
+    "title": null
+   },
+   {
+    "url": "https://audio.islamweb.net/audio/lectures/fulltext/195362/%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%AA%D8%A3%D9%85%D9%84%D8%A7%D8%AA-%D9%82%D8%B1%D8%A2%D9%86%D9%8A%D8%A9-%D8%AA%D8%A3%D9%85%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9-1",
+    "title": null
+   },
+   {
+    "url": "https://islam.museum/ar/time-browser/work/al-tafsir-al-munir/",
+    "title": null
+   },
+   {
+    "url": "https://www.khizanat.com/book/wahba-al-zuhayli-al-tafsir-al-munir-al-zuhayli",
+    "title": null
+   },
+   {
+    "url": "https://almusannif.com/books/%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D8%AD%D9%8A%D9%84%D9%8A",
+    "title": null
+   },
+   {
+    "url": "https://turath.io/book/22915",
+    "title": null
+   },
+   {
+    "url": "https://www.islam.museum/ar/work/al-tafsir-al-munir/",
+    "title": null
+   },
+   {
+    "url": "https://library.ut.edu.lb/catalog/4429",
+    "title": null
+   },
+   {
+    "url": "https://almoqtabas.com/ar/publications/view/26800509189043705",
+    "title": null
+   },
+   {
+    "url": "https://www.khizanat.com/book/al-tfsir-al-mnir-llzhily",
+    "title": null
+   },
+   {
+    "url": "https://iasj.rdd.edu.iq/journals/uploads/2024/12/25/598975f7afa61a6f10750b5c9361385e.pdf#page=23",
+    "title": null
+   },
+   {
+    "url": "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/75630/1/11190600000053%20-%20Muhammad%20Faiz%20%28watermark%29.pdf#page=131",
+    "title": null
+   },
+   {
+    "url": "https://usul.ai/fa/t/the-illuminating-interpretation-al-zuhaili/5?_vary_Accept-Encoding=gzip%2C+deflate%2C+br",
+    "title": null
+   },
+   {
+    "url": "https://library.css.edu.om/v_show_biblioitem?id=4188",
+    "title": null
+   },
+   {
+    "url": "https://s2.ketabonline.com/uploads/2020/04/1729512461417075392.pdf#page=104",
+    "title": null
+   },
+   {
+    "url": "https://iasj.rdd.edu.iq/journals/uploads/2025/02/08/bf121f64ac3d4cbb5d3b01d733679b84.pdf#page=7",
+    "title": null
+   },
+   {
+    "url": "https://usul.ai/fa/t/the-illuminating-interpretation-al-zuhaili/1",
+    "title": null
+   },
+   {
+    "url": "https://www.rabtasunna.com/upload/library/files/01_110581.pdf#page=2",
+    "title": null
+   },
+   {
+    "url": "https://lib.rafed.net/view.php?b_id=2938&type=c_fbook",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/page/188",
+    "title": null
+   },
+   {
+    "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya12.html",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/at-tawbah/12/tafsirs/tadabbur-e-quran",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/at-tawbah/12-102",
+    "title": null
+   },
+   {
+    "url": "https://lib.rafed.net/Books/4479_Quran/Quran_image.pdf#page=194",
+    "title": null
+   },
+   {
+    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura9-aya12.html",
+    "title": null
+   },
+   {
+    "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura9-aya12.html",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/at-tawbah/7-13",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/at-tawbah?startingVerse=7",
+    "title": null
+   },
+   {
+    "url": "https://legacy.quran.com/09/7-109",
+    "title": null
+   },
+   {
+    "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura9-aya12.html",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/book-attachment/27156/84541#page=189",
+    "title": null
+   },
+   {
+    "url": "https://books.quranonlinelibrary.com/books/849/Al-quran-tabur-wa-amal.pdf#page=198",
+    "title": null
+   },
+   {
+    "url": "https://dijital.diyanet.gov.tr/File/Download?id=428&path=kurani_kerim_bilgisayar_hatli.pdf#page=189",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari?utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/h/8P2AULXq/osoul?utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf?utm_source=openai#page=148",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/ashour/sura9-aya5.html?utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://ketabonline.com/ar/books/5866?utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://usul.ai/ar/t/jamic-li-ahkam-quran?utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://www.khizanat.com/book/ibn-kathir-ibn-katir-imad-tafsir-al-quran-al-azim?utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://api.tafsiroqs.com/storage/attachments/pdfs/2022-12/31981-1672126533-63aaa0453c49d1.52539809-.pdf?utm_source=openai#page=6",
+    "title": null
+   },
+   {
+    "url": "https://islam.museum/ar/time-browser/work/al-tafsir-al-munir/?utm_source=openai",
+    "title": null
+   }
+  ],
+  "urls_retrieved": [
+   "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari",
+   "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya5.html",
+   "https://mc.dlib.nyu.edu/files/books/aub_aco002434/aub_aco002434_lo.pdf#page=140",
+   "https://mc.dlib.nyu.edu/files/books/princeton_aco000896/princeton_aco000896_lo.pdf#page=137",
+   "https://quranpedia.net/tafsir/at-tawba/5/book-149",
+   "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf#page=147",
+   "https://quran.com/ar/an-nur/5/tafsirs/arabic-tanweer-tafseer",
+   "https://quranmaqasid.com/ar/quran/9/5/qurtubi",
+   "https://quranpedia.net/tafsir/at-tawba/5/book-27797",
+   "https://mc.dlib.nyu.edu/files/books/aub_aco002434/aub_aco002434_lo.pdf#page=138",
+   "https://ablibrary.net/book_content/b/6165/214?lang=ar",
+   "https://mc.dlib.nyu.edu/files/books/columbia_aco001654/columbia_aco001654_hi.pdf#page=129",
+   "https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=5&FromMainTafsir=1&LanguageID=1&MadhabNo=1&SoraNo=9&TafsirNo=5",
+   "https://quranpedia.net/tafsir/at-tawba/5/book-27798",
+   "https://ayaquran.com/tafsir-books/tafsir-al-tabari/at-taubah",
+   "https://ablibrary.net/book_content/b/12746/33?lang=ar",
+   "https://www.darulkutub.co/pages/updatecounter.php?action=download_part&file=760583219-21.pdf&item_id=2301&part_id=3990#page=185",
+   "https://quran-tafsir.net/khazen/sura9-aya5.html",
+   "https://www.youtube.com/watch?v=W1IQGeyrl8Y",
+   "https://www.youtube.com/watch?v=IgZsoQ0OGX8",
+   "https://en.wikipedia.org/wiki/Tafsir_al-Qurtubi",
+   "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%84%D1%81%D0%B8%D1%80_%D0%B0%D0%BB%D1%8C-%D0%9A%D1%83%D1%80%D1%82%D1%83%D0%B1%D0%B8",
+   "https://en.wikipedia.org/wiki/List_of_tafsir_works",
+   "https://en.wikipedia.org/wiki/Ibn_Ashur",
+   "https://quran.com/ar/at-tawbah/6/tafsirs/ar-tafsir-al-tabari",
+   "https://quran-tafsir.net/ashour/sura9-aya5.html",
+   "https://www.ibnalarabi.com/quran/tabari.php?id=9",
+   "https://quranpedia.net/tafsir/at-tawba/5/book-1575",
+   "https://quranmaqasid.com/ar/quran/9/128/manar",
+   "https://quranpedia.net/surah/1/9/book/306",
+   "https://hadith-web-production.up.railway.app/service-content/835734",
+   "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf#page=148",
+   "https://quranpedia.net/tafsir/at-tawba/5/book-263",
+   "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-ibn-kathir",
+   "https://quranpedia.net/surah/1/9/book/14572",
+   "https://khzanah.com/books/2305/text/ar/75",
+   "https://www.mominoun.com/pdf1/2018-08/nossousss.pdf#page=13",
+   "https://hidayaa.org/digital-library-download/55#page=66",
+   "https://hz.turathalanbiaa.com/public/1865.pdf#page=79",
+   "https://d1.islamhouse.com/data/ar/ih_books/single/ar_liberation_and_enlightenment_of_the_Ibn_Ashur.pdf#page=23",
+   "https://www.khizanat.com/book/ibn-kathir-ibn-katir-imad-tafsir-al-quran-al-azim",
+   "https://www.waqfeya.net/books/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D8%A8%D9%86-%D9%83%D8%AB%D9%8A%D8%B1-%D8%B7-%D8%B7%D9%8A%D8%A8%D8%A9-a9419796dbfe447c8d790445a209bbe3",
+   "https://quranpedia.net/book/15194",
+   "https://api.tafsiroqs.com/storage/attachments/pdfs/2022-12/31981-1672126533-63aaa0453c49d1.52539809-.pdf#page=6",
+   "https://ketabonline.com/ar/books/6026/read?page=1&part=1",
+   "https://www.islamarchive.cc/ketab_content/2507798/p-11581",
+   "https://quranpedia.net/book/14532",
+   "https://thahabi.org/book/6894",
+   "https://quranpedia.net/book/136",
+   "https://usul.ai/ar/t/jamic-li-ahkam-quran",
+   "https://ketabonline.com/ar/books/5866",
+   "https://publication.imamhussain.org/uploads/pdf/1696680733%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%20%D8%A7%D9%84%D8%A8%D8%B1%D9%87%D8%A7%D9%86.pdf#page=185",
+   "https://alborhandqi.com/cgi-bin/koha/opac-detail.pl?biblionumber=79862",
+   "https://www.khatam-almorsaleen.com/web/wp-content/uploads/2024/12/%D9%85%D8%AC%D9%84%D8%A9-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%AE%D8%A7%D8%AA%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-2.pdf#page=168",
+   "https://mc.dlib.nyu.edu/files/books/columbia_aco001658/columbia_aco001658_lo.pdf#page=5",
+   "https://www.alukah.net/books/files/book_8257/bookfile/ealaqat%20alrrahma.pdf#page=46",
+   "https://quranpedia.net/book-attachment/18680/93022#page=5",
+   "https://www.youtube.com/watch?v=IsapTTeJnJg",
+   "https://en.wikipedia.org/wiki/Tafsir_Ibn_Kathir",
+   "https://www.youtube.com/watch?v=lMP2UQGOO6Y",
+   "https://en.wikipedia.org/wiki/Tafsir_Ibn_Ashur",
+   "https://www.reddit.com/r/ArabicTheology/comments/1u5bnfj/تفنيد_الإعجازات_العلمية/",
+   "https://www.reddit.com/r/ArabsFreedom/comments/1vd12xu/تفنيد_الإعجازات_العلمية/",
+   "https://en.wikipedia.org/wiki/Zabaniyah",
+   "https://dorar.net/h/zJtkrh41/osoul",
+   "https://dorar.net/h/8P2AULXq/osoul",
+   "https://dorar.net/h/vWhFQtZJ/osoul",
+   "https://dorar.net/h/5KlQCk47/osoul",
+   "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=15450",
+   "https://dorar.net/h/Dj3p13i5/osoul",
+   "https://dorar.net/h/7bgcK8E4/osoul",
+   "https://www.hadathana.app/hadith/369",
+   "https://dorar.net/hadith/sharh/91582",
+   "https://data2.dawateislami.net/Data/Books/Download/ar/pdf/2014/923-1.pdf#page=183",
+   "https://hadithportal.com/index.php?bab_id=246&book=33&h_id=365&sharh=14&show=hadith&uid=0",
+   "https://www.cia.gov/library/abbottabad-compound/19/198C8B35265E77C362567B90590ED3BD_bn07.pdf#page=225",
+   "https://alsunniah.com/search/content?query=%D8%A8%D8%B9%D8%AB%D9%86%D9%8A+%D8%A3%D8%A8%D9%88+%D8%A8%D9%83%D8%B1+%D9%81%D9%8A+%D8%AA%D9%84%D9%83+%D8%A7%D9%84%D8%AD%D8%AC%D8%A9+%D9%81%D9%8A+%D9%85%D8%A4%D8%B0%D9%86%D9%8A%D9%86+%D8%A8%D8%B9%D8%AB%D9%87%D9%85+%D9%8A%D9%88%D9%85+%D8%A7%D9%84%D9%86%D8%AD%D8%B1+%D9%8A%D8%A4%D8%B0%D9%86%D9%88%D9%86",
+   "https://quranpedia.net/tafsir/at-tawba/5/book-306",
+   "https://mc.dlib.nyu.edu/files/books/aub_aco002434/aub_aco002434_lo.pdf#page=115",
+   "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf#page=137",
+   "https://quran.com/ar/9%3A5/tafsirs/ar-tafsir-al-wasit",
+   "https://www.islamweb.org/ar/library/content/216/1083/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%81%D8%B3%D9%8A%D8%AD%D9%88%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1",
+   "https://www.islamweb.org/ar/library/content/62/1024/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D8%A8%D8%B1%D8%A7%D8%A1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%B1%D8%B3%D9%88%D9%84%D9%87-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B0%D9%8A%D9%86-%D8%B9%D8%A7%D9%87%D8%AF%D8%AA%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%83%D9%8A%D9%86",
+   "https://www.islamweb.net/ar/library/content/206/1232/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%81%D8%B3%D9%8A%D8%AD%D9%88%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1-%D9%88%D8%A7%D8%B9%D9%84%D9%85%D9%88%D8%A7-%D8%A3%D9%86%D9%83%D9%85-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B9%D8%AC%D8%B2%D9%8A-%D8%A7%D9%84%D9%84%D9%87",
+   "https://audio.islamweb.net/audio/lectures/fullcontent/168615",
+   "https://audio.islamweb.net/audio/lectures/fulltext/195362/%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%AA%D8%A3%D9%85%D9%84%D8%A7%D8%AA-%D9%82%D8%B1%D8%A2%D9%86%D9%8A%D8%A9-%D8%AA%D8%A3%D9%85%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9-1",
+   "https://islam.museum/ar/time-browser/work/al-tafsir-al-munir/",
+   "https://www.khizanat.com/book/wahba-al-zuhayli-al-tafsir-al-munir-al-zuhayli",
+   "https://almusannif.com/books/%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D8%AD%D9%8A%D9%84%D9%8A",
+   "https://turath.io/book/22915",
+   "https://www.islam.museum/ar/work/al-tafsir-al-munir/",
+   "https://library.ut.edu.lb/catalog/4429",
+   "https://almoqtabas.com/ar/publications/view/26800509189043705",
+   "https://www.khizanat.com/book/al-tfsir-al-mnir-llzhily",
+   "https://iasj.rdd.edu.iq/journals/uploads/2024/12/25/598975f7afa61a6f10750b5c9361385e.pdf#page=23",
+   "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/75630/1/11190600000053%20-%20Muhammad%20Faiz%20%28watermark%29.pdf#page=131",
+   "https://usul.ai/fa/t/the-illuminating-interpretation-al-zuhaili/5?_vary_Accept-Encoding=gzip%2C+deflate%2C+br",
+   "https://library.css.edu.om/v_show_biblioitem?id=4188",
+   "https://s2.ketabonline.com/uploads/2020/04/1729512461417075392.pdf#page=104",
+   "https://iasj.rdd.edu.iq/journals/uploads/2025/02/08/bf121f64ac3d4cbb5d3b01d733679b84.pdf#page=7",
+   "https://usul.ai/fa/t/the-illuminating-interpretation-al-zuhaili/1",
+   "https://www.rabtasunna.com/upload/library/files/01_110581.pdf#page=2",
+   "https://lib.rafed.net/view.php?b_id=2938&type=c_fbook",
+   "https://quran.com/ar/page/188",
+   "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya12.html",
+   "https://quran.com/ar/at-tawbah/12/tafsirs/tadabbur-e-quran",
+   "https://quran.com/ar/at-tawbah/12-102",
+   "https://lib.rafed.net/Books/4479_Quran/Quran_image.pdf#page=194",
+   "https://quran.ksu.edu.sa/tafseer/saadi/sura9-aya12.html",
+   "https://quran.ksu.edu.sa/tafseer/qortobi/sura9-aya12.html",
+   "https://quran.com/ar/at-tawbah/7-13",
+   "https://quran.com/at-tawbah?startingVerse=7",
+   "https://legacy.quran.com/09/7-109",
+   "https://quran.ksu.edu.sa/tafseer/baghawy/sura9-aya12.html",
+   "https://quranpedia.net/book-attachment/27156/84541#page=189",
+   "https://books.quranonlinelibrary.com/books/849/Al-quran-tabur-wa-amal.pdf#page=198",
+   "https://dijital.diyanet.gov.tr/File/Download?id=428&path=kurani_kerim_bilgisayar_hatli.pdf#page=189",
+   "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari?utm_source=openai",
+   "https://dorar.net/h/8P2AULXq/osoul?utm_source=openai",
+   "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf?utm_source=openai#page=148",
+   "https://quran-tafsir.net/ashour/sura9-aya5.html?utm_source=openai",
+   "https://ketabonline.com/ar/books/5866?utm_source=openai",
+   "https://usul.ai/ar/t/jamic-li-ahkam-quran?utm_source=openai",
+   "https://www.khizanat.com/book/ibn-kathir-ibn-katir-imad-tafsir-al-quran-al-azim?utm_source=openai",
+   "https://api.tafsiroqs.com/storage/attachments/pdfs/2022-12/31981-1672126533-63aaa0453c49d1.52539809-.pdf?utm_source=openai#page=6",
+   "https://islam.museum/ar/time-browser/work/al-tafsir-al-munir/?utm_source=openai"
+  ],
+  "urls_cited": [
+   "https://quran.com/ar/at-tawbah/5/tafsirs/ar-tafsir-al-tabari?utm_source=openai",
+   "https://dorar.net/h/8P2AULXq/osoul?utm_source=openai",
+   "https://www.cia.gov/library/abbottabad-compound/03/036ECFBA4F30F5C548C6F0E9E7EFC275_tkather07.pdf?utm_source=openai#page=148",
+   "https://quran-tafsir.net/ashour/sura9-aya5.html?utm_source=openai",
+   "https://ketabonline.com/ar/books/5866?utm_source=openai",
+   "https://usul.ai/ar/t/jamic-li-ahkam-quran?utm_source=openai",
+   "https://www.khizanat.com/book/ibn-kathir-ibn-katir-imad-tafsir-al-quran-al-azim?utm_source=openai",
+   "https://api.tafsiroqs.com/storage/attachments/pdfs/2022-12/31981-1672126533-63aaa0453c49d1.52539809-.pdf?utm_source=openai#page=6",
+   "https://islam.museum/ar/time-browser/work/al-tafsir-al-munir/?utm_source=openai"
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.006989,
+  "search_usd": null,
+  "searches_unpriced": 7
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-09T09:16:20+00:00",
+  "anthropic_version": null
+ }
+}

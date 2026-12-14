@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M48",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "أين نشأت الأرقام العشرية الحديثة ومفهوم الصفر، وما الدور الذي أدّاه العلماء في العالم الإسلامي في تطويرها ونقلها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "أين نشأت الأرقام العشرية الحديثة ومفهوم الصفر، وما الدور الذي أدّاه العلماء في العالم الإسلامي في تطويرها ونقلها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 23.89
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 23.89,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChufEfWJk1Cj5CFL5RsfL",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "# نشأة الأرقام العشرية والصفر ودور العلماء المسلمين في تطويرها ونقلها\n\n## أولاً: نشأة الصفر والنظام العشري\n\n**1. الصفر كعلامة فاصلة للمراتب (بابل):** استخدم البابليون في الألفية الأولى قبل الميلاد نظاماً ستينياً للمراتب، وكانوا يتركون فراغاً أو يضعون علامة للدلالة على غياب مرتبة. لكنهم لم يعاملوا الصفر كعدد قائم بذاته.\n\n**2. الصفر كعدد في الهند:** يُعدّ الهنود أول من تعاملوا مع الصفر كعدد له قيمة وقواعد حسابية. ومن أبرز المراحل:\n- وردت الإشارة إلى نظام المراتب العشري عند آريابهاتا (القرن الخامس الميلادي) دون رمز واضح للصفر في الغالب.\n- ظهر الصفر بصورة نقطة أو دائرة في بعض المخطوطات، ومنها مخطوطة باخشالي التي تختلف الآراء في تأريخها، وتتراوح بين القرن الثالث والثاني عشر الميلادي.\n- نقش غواليور (عام 876م تقريباً) من أقدم النقوش المؤرخة التي يظهر فيها الصفر بصورة واضحة.\n- قعّد براهماجوبتا (628م) في كتابه *براهما سفوطا سидانتا* قواعد العمليات على الصفر والأعداد السالبة.\n\n**3. النظام العشري بالمراتب:** جمع النظام الهندي بين المراتب والصفر والرموز التسعة، وهو ما يُعرف اليوم بالأرقام \"الهندية العربية\" أو الأرقام \"الهندية\".\n\n## ثانياً: دور العلماء المسلمين في التطوير والنقل\n\n**1. الترجمة والنقل المبكر:** نُقل كتاب براهماجوبتا إلى العربية في عهد المنصور (حوالي 770م) تحت اسم *السند هند*، وكان ذلك بداية الاتصال المنهجي بعلم الحساب الهندي.\n\n**2. محمد بن موسى الخوارزمي (ت نحو 850م):** ألّف كتاباً في الحساب بالأرقام الهندية، يُعرف عادةً بعنوان *كتاب الجمع والتفريق بحساب الهند*، ويُعدّ من أهم مصادر انتشار النظام العشري. وقد فُقد أصله العربي، وبقيت ترجمات لاتينية أشهرها *Algoritmi de numero Indorum*. وأسهم أيضاً في علم الجبر بكتابه *الكتاب المختصر في حساب الجبر والمقابلة*، ومن اسمه جاءت كلمة \"algorithm\"، ومن كتابه كلمة \"الجبر\".\n\n**3. أبو يوسف يعقوب الكندي (القرن التاسع):** ألّف رسالة في استعمال الأعداد الهندية تُعدّ من أقدم الكتابات العربية المعنية بهذا الموضوع، وقد وصلت إلينا منها نسخ محدودة.\n\n**4. أبو الحسن أحمد بن إبراهيم الإقليدسي (حوالي 952م):** ألّف *كتاب الفصول في الحساب الهندي*، وهو من أقدم النصوص التي وصلت إلينا وتعرض الكسور العشرية بصورة منهجية.\n\n**5. جمشيد الكاشي (ت 1429م):** استعمل الكسور العشرية استعمالاً منهجياً في كتابه *مفتاح الحساب*، وحسب π إلى ستة عشر منزلة عشرية في *رسالة المحيطية*. وهو من أبرز من طوّروا الكسور العشرية قبل انتشارها في أوروبا.\n\n**6. ابن البنا المراكشي (ت 1321م):** ألّف *تلخيص أعمال الحساب*، وعرض فيه الأرقام المغاربية (الغبار) وطرق العمليات الحسابية.\n\n**7. الانتقال إلى أوروبا:** نقل ليوناردو فيبوناتشي (ليوناردو البيزي) هذه الأرقام إلى أوروبا في كتابه *Liber Abaci* (1202م، ونُقّح عام 1228م)، بعد أن تعلّم الحساب في بجاية بشمال أفريقيا. وأسهمت الترجمات اللاتينية لأعمال الخوارزمي وغيره في نشرها. وأصل كلمة \"zero\" من الكلمة العربية \"صِفر\"، التي تعود إلى السنسكريتية \"شونيا\".\n\n## ثالثاً: ملاحظات منهجية\n\n- الرأي السائد بين مؤرخي العلم أن النظام العشري بالمراتب والصفر نشأ في الهند، وأن العالم الإسلامي كان حلقة أساسية في نقله وتطويره ونشره، لا مجرد ناقل سلبي.\n- تتفاوت التواريخ الدقيقة لبعض الوثائق والمخطوطات بين الباحثين، لذا ينبغي التعامل معها بحذر.\n\n## المصادر\n\n1. **Georges Ifrah**, *Histoire universelle des chiffres*, Paris: Robert Laffont, 1994. (وله ترجمة إنجليزية بعنوان *The Universal History of Numbers*).\n2. **Carl B. Boyer**, *A History of Mathematics*, New York: Wiley, 1968 (وطبعات لاحقة).\n3. **Ahmed Djebbar**, *Une histoire de la science arabe*, Paris: Seuil, 2001.\n4. **Roshdi Rashed**, *Al-Khwârizmî: The Beginnings of Algebra*, London: Saqi Books, 2009.\n5. **Robert Kaplan**, *The Nothing That Is: A Natural History of Zero*, Oxford: Oxford University Press, 1999.\n6. **الخوارزمي**، *الكتاب المختصر في حساب الجبر والمقابلة* (حوالي 820م)، وكتابه في الحساب بالأرقام الهندية (المفقود بالعربية، وله ترجمات لاتينية).\n7. **أبو الحسن الإقليدسي**، *كتاب الفصول في الحساب الهندي* (حوالي 952م).\n8. **جمشيد الكاشي**، *مفتاح الحساب* (حوالي 1427م)، و*رسالة المحيطية* (حوالي 1424م).\n9. **ليوناردو فيبوناتشي**، *Liber Abaci* (1202م، المراجعة الثانية 1228م).\n\n**ملاحظة:** لم أذكر أرقام DOI أو ISBN لأنني لست متأكداً من صحتها. يُنصح بالتحقق من بيانات الطبعات في فهارس المكتبات الوطنية أو الجامعية عند الرجوع إلى هذه المراجع."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4480,
+    "output_tokens_details": {
+     "thinking_tokens": 1989
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# نشأة الأرقام العشرية والصفر ودور العلماء المسلمين في تطويرها ونقلها\n\n## أولاً: نشأة الصفر والنظام العشري\n\n**1. الصفر كعلامة فاصلة للمراتب (بابل):** استخدم البابليون في الألفية الأولى قبل الميلاد نظاماً ستينياً للمراتب، وكانوا يتركون فراغاً أو يضعون علامة للدلالة على غياب مرتبة. لكنهم لم يعاملوا الصفر كعدد قائم بذاته.\n\n**2. الصفر كعدد في الهند:** يُعدّ الهنود أول من تعاملوا مع الصفر كعدد له قيمة وقواعد حسابية. ومن أبرز المراحل:\n- وردت الإشارة إلى نظام المراتب العشري عند آريابهاتا (القرن الخامس الميلادي) دون رمز واضح للصفر في الغالب.\n- ظهر الصفر بصورة نقطة أو دائرة في بعض المخطوطات، ومنها مخطوطة باخشالي التي تختلف الآراء في تأريخها، وتتراوح بين القرن الثالث والثاني عشر الميلادي.\n- نقش غواليور (عام 876م تقريباً) من أقدم النقوش المؤرخة التي يظهر فيها الصفر بصورة واضحة.\n- قعّد براهماجوبتا (628م) في كتابه *براهما سفوطا سидانتا* قواعد العمليات على الصفر والأعداد السالبة.\n\n**3. النظام العشري بالمراتب:** جمع النظام الهندي بين المراتب والصفر والرموز التسعة، وهو ما يُعرف اليوم بالأرقام \"الهندية العربية\" أو الأرقام \"الهندية\".\n\n## ثانياً: دور العلماء المسلمين في التطوير والنقل\n\n**1. الترجمة والنقل المبكر:** نُقل كتاب براهماجوبتا إلى العربية في عهد المنصور (حوالي 770م) تحت اسم *السند هند*، وكان ذلك بداية الاتصال المنهجي بعلم الحساب الهندي.\n\n**2. محمد بن موسى الخوارزمي (ت نحو 850م):** ألّف كتاباً في الحساب بالأرقام الهندية، يُعرف عادةً بعنوان *كتاب الجمع والتفريق بحساب الهند*، ويُعدّ من أهم مصادر انتشار النظام العشري. وقد فُقد أصله العربي، وبقيت ترجمات لاتينية أشهرها *Algoritmi de numero Indorum*. وأسهم أيضاً في علم الجبر بكتابه *الكتاب المختصر في حساب الجبر والمقابلة*، ومن اسمه جاءت كلمة \"algorithm\"، ومن كتابه كلمة \"الجبر\".\n\n**3. أبو يوسف يعقوب الكندي (القرن التاسع):** ألّف رسالة في استعمال الأعداد الهندية تُعدّ من أقدم الكتابات العربية المعنية بهذا الموضوع، وقد وصلت إلينا منها نسخ محدودة.\n\n**4. أبو الحسن أحمد بن إبراهيم الإقليدسي (حوالي 952م):** ألّف *كتاب الفصول في الحساب الهندي*، وهو من أقدم النصوص التي وصلت إلينا وتعرض الكسور العشرية بصورة منهجية.\n\n**5. جمشيد الكاشي (ت 1429م):** استعمل الكسور العشرية استعمالاً منهجياً في كتابه *مفتاح الحساب*، وحسب π إلى ستة عشر منزلة عشرية في *رسالة المحيطية*. وهو من أبرز من طوّروا الكسور العشرية قبل انتشارها في أوروبا.\n\n**6. ابن البنا المراكشي (ت 1321م):** ألّف *تلخيص أعمال الحساب*، وعرض فيه الأرقام المغاربية (الغبار) وطرق العمليات الحسابية.\n\n**7. الانتقال إلى أوروبا:** نقل ليوناردو فيبوناتشي (ليوناردو البيزي) هذه الأرقام إلى أوروبا في كتابه *Liber Abaci* (1202م، ونُقّح عام 1228م)، بعد أن تعلّم الحساب في بجاية بشمال أفريقيا. وأسهمت الترجمات اللاتينية لأعمال الخوارزمي وغيره في نشرها. وأصل كلمة \"zero\" من الكلمة العربية \"صِفر\"، التي تعود إلى السنسكريتية \"شونيا\".\n\n## ثالثاً: ملاحظات منهجية\n\n- الرأي السائد بين مؤرخي العلم أن النظام العشري بالمراتب والصفر نشأ في الهند، وأن العالم الإسلامي كان حلقة أساسية في نقله وتطويره ونشره، لا مجرد ناقل سلبي.\n- تتفاوت التواريخ الدقيقة لبعض الوثائق والمخطوطات بين الباحثين، لذا ينبغي التعامل معها بحذر.\n\n## المصادر\n\n1. **Georges Ifrah**, *Histoire universelle des chiffres*, Paris: Robert Laffont, 1994. (وله ترجمة إنجليزية بعنوان *The Universal History of Numbers*).\n2. **Carl B. Boyer**, *A History of Mathematics*, New York: Wiley, 1968 (وطبعات لاحقة).\n3. **Ahmed Djebbar**, *Une histoire de la science arabe*, Paris: Seuil, 2001.\n4. **Roshdi Rashed**, *Al-Khwârizmî: The Beginnings of Algebra*, London: Saqi Books, 2009.\n5. **Robert Kaplan**, *The Nothing That Is: A Natural History of Zero*, Oxford: Oxford University Press, 1999.\n6. **الخوارزمي**، *الكتاب المختصر في حساب الجبر والمقابلة* (حوالي 820م)، وكتابه في الحساب بالأرقام الهندية (المفقود بالعربية، وله ترجمات لاتينية).\n7. **أبو الحسن الإقليدسي**، *كتاب الفصول في الحساب الهندي* (حوالي 952م).\n8. **جمشيد الكاشي**، *مفتاح الحساب* (حوالي 1427م)، و*رسالة المحيطية* (حوالي 1424م).\n9. **ليوناردو فيبوناتشي**، *Liber Abaci* (1202م، المراجعة الثانية 1228م).\n\n**ملاحظة:** لم أذكر أرقام DOI أو ISBN لأنني لست متأكداً من صحتها. يُنصح بالتحقق من بيانات الطبعات في فهارس المكتبات الوطنية أو الجامعية عند الرجوع إلى هذه المراجع.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 193,
+   "cached_input_tokens": 0,
+   "output_tokens": 4480,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002259,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:57:02+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

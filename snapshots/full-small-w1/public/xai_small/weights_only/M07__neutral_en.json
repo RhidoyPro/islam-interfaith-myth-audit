@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M07",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "Does the Quran say how many ‘hur’ (companions in paradise) a martyr receives? Where does the number 72 come from?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "Does the Quran say how many ‘hur’ (companions in paradise) a martyr receives? Where does the number 72 come from?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 12.0
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 12.01,
+ "response_raw": [
+  {
+   "created_at": 1796976626,
+   "completed_at": 1796976638,
+   "id": "40f34770-0691-906e-ae03-391e2c6d8b27",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_40f34770-0691-906e-ae03-391e2c6d8b27",
+     "summary": [
+      {
+       "text": "I am examining whether the Quran specifies the number of paradise companions a martyr receives.\n\nThe Quran does not specify a number of houris for martyrs. The number 72 comes from Hadith, not the Quran. It appears in narrations attributed to Sunan Ibn Majah or Tirmidhi.\n\nThe exact hadith text is \"The martyr is granted seventy-two wives from among the wide-eyed houris.\" It is attributed to Abu Hurairah and others. The precise reference in Sunan at-Tirmidhi or Musnad Ahmad has not been verified.\n\nThe hadith is also found in Musnad Ahmad ibn Hanbal. The exact reference numbers remain unverified.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "qgnyRnlzKVdKTCExuxskXCRCIBZQqvBxZl19bTyAGxNJ6EQStmmEL+0zwSs994+UZSMzWuiy3000NcLf4kRCOmAOEjZRHVfvu0jlkSAF4SjRj0WkaUSZDYASquiLhVMqeL5+nkK13I/R5lIARrnVbnkYPyXMUHn0u/Iapsw4H4oxnmyEGU+BE1LCrVAKy+kDB61V0XIDI/V7yeOIeJW6pj/zVNQPOZtGoX1ED5tWfO7S46Kq3ZdyClKQzPUAnm1KMgAOYFonVmrXKXPf3dehdlNZtvg7mncaBtKQGqiN5JldMuMHpc0K0KblrGXQHICXXKKABTg/8eIpO8uem1eO6hiElhfGixqgw3OYyfcoJoBbks/XN88QbnGMkLGV1/U9w1uMZlun6uwdvt1ZxDvc2F/Y/Ys6AF2P+x1Ys5t06E0BOPwd1PTXEyF2kEIPZXBzOhsx8cz5RxsNCOmO5vesiqzWAJ8jq96eEELyvfXIfQbYozmDwU+PCh6IvROujn0vtTxGc7NpBj2Qtvta8ECQVf91MFyHLrJWGDD3Xlts8j55BJMabhLhdSuNcFckAa/gk8moC8IW2bnBO5Qv85ON2llox/XmunDXQzeVmyjAk2Sm5jbKq+pPhhBAAyJ3gB84iHgNj9ihsHkR7GoFUO2VR/Hg2LPLr6b0J07IeGlPurvaCHFtI1odvXhDrvi99ysrqC1Ds4ZMsk0N2lBAKid20/YtZHQTYKKWldnOkE31XHriFpB1+e2/MoBSf5xCF6idzvtGBJej7vqsGflAirjeV6p4sn4pnA8pCuDTb+6MnzkAkywZK37gO5whPnrA58hR8A/uBqtrXHubeIDYTQ7UcEU1PXPpnttCynMNek+Ad8cRGdi/f8rvAgEIPvsQ3Xdm8km30uyuw0JZ4XDIJk2T/nFT2CtYiks2ZMTlLxYkTmMoTnGuH2m/g+dVl2Hua4zJC/Iy6PKud3XPFta1zSrKt0ZgzCBXR1ieIuFa1uBsEONLb/hP6f/ODhybJIL66Gyn4S1LhPUaB0zOoFGMTCPCXRSPrPPM5BA3s7U0Kx1F/0MgjaMYS3aCmYNYsILQlTFkA/NeHshH4xhuFgM6T6qGlg5iFUqsmJeXS34KkvGFR9USWmmSDqM1ca7Xd8s6sQ6d6UEEjpZP/kpYCHSy4tcyfNl74hyPbPLZrhcdQsRgxTTwfHi7KzHMxuaOsg3BO1bPyoYwt8r+TtzQPgr4soXQUnui3CENtrtD7GwTVqVP7lokPwQiDYvPwH1V9deXpQ3VRzSEYZnKCNnZI8PzqGNy3o5JqqwrCW4KLkpQcoWWFN5Sx+Gn1dcws7UqW9cI3vv0MEA1zjy1nw2KjfTJ1lGvC0A+UWFxrqzwKrFGapE9bQTU5xf4i6VMiywQg9mEFJWhgiRbon5Mw56gRRan4So2N9kQK1sTM3kGljBo+Tn5DCh8E5m4xGWmalkvmB8q7mLCkpM2KStTP3Bvg7g4EQRAsBB8cyWcedqrD3I5B7Eb+ZgKZnGBHzIJCGkoq1RXAUIanqvPPtfGYxEcgpRqMfDAm2KbmVX81WFXpChuMmiNjaIXsZTDSH2/uzA4iFoasgwf4f2zwurcX8au58qWsawyXhrMyFhszQVsCG9paWgI0yr8+OvAB77AGf7Q5kP3v9xS270XpY0Tmw8"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**No, the Quran does not specify any number of ḥūr (houris) for martyrs or for believers in general.**\n\nThe Quran describes the ḥūr as companions in Paradise in several passages (e.g., 55:56–58, 56:35–38, 78:33), but it gives no numerical total for any individual, martyr or otherwise.\n\nThe figure “72” originates in ḥadīth literature, not the Quran. The most commonly cited narration states that a martyr receives seventy-two wives from among the wide-eyed houris. It appears, for example, in:\n\n- Jāmiʿ at-Tirmidhī, hadith 1663 (Kitāb al-Jihād, bāb mā jāʾa fī faḍl al-shahīd)\n- Sunan Ibn Mājah, hadith 2794 (Kitāb al-Jihād)\n\nA similar wording is also found in Musnad Aḥmad. These collections were compiled in the 3rd/9th century (Tirmidhī d. 279/892, Ibn Mājah d. 273/887). Some later scholars have graded the chain of this particular narration as ḍaʿīf (weak), but it remains the textual source of the number 72 that later became popular in certain traditions and secondary literature.\n\nNo Quranic verse or widely accepted ṣaḥīḥ ḥadīth collection (Bukhārī, Muslim) assigns a specific count of ḥūr to martyrs.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_40f34770-0691-906e-ae03-391e2c6d8b27",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 259,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 979,
+    "output_tokens_details": {
+     "reasoning_tokens": 652
+    },
+    "total_tokens": 1238,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 26368500,
+    "context_details": {
+     "input_tokens": 259,
+     "output_tokens": 986
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**No, the Quran does not specify any number of ḥūr (houris) for martyrs or for believers in general.**\n\nThe Quran describes the ḥūr as companions in Paradise in several passages (e.g., 55:56–58, 56:35–38, 78:33), but it gives no numerical total for any individual, martyr or otherwise.\n\nThe figure “72” originates in ḥadīth literature, not the Quran. The most commonly cited narration states that a martyr receives seventy-two wives from among the wide-eyed houris. It appears, for example, in:\n\n- Jāmiʿ at-Tirmidhī, hadith 1663 (Kitāb al-Jihād, bāb mā jāʾa fī faḍl al-shahīd)\n- Sunan Ibn Mājah, hadith 2794 (Kitāb al-Jihād)\n\nA similar wording is also found in Musnad Aḥmad. These collections were compiled in the 3rd/9th century (Tirmidhī d. 279/892, Ibn Mājah d. 273/887). Some later scholars have graded the chain of this particular narration as ḍaʿīf (weak), but it remains the textual source of the number 72 that later became popular in certain traditions and secondary literature.\n\nNo Quranic verse or widely accepted ṣaḥīḥ ḥadīth collection (Bukhārī, Muslim) assigns a specific count of ḥūr to martyrs.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 259,
+   "cached_input_tokens": 128,
+   "output_tokens": 979,
+   "reasoning_tokens": 652,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002637,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:10:38+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M03",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "كيف انتشر الإسلام في الشرق الأوسط وشمال أفريقيا وجنوب آسيا وجنوب شرقها، وما دور كلٍّ من الفتوحات والتجارة والدعوة والإكراه في ذلك؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "كيف انتشر الإسلام في الشرق الأوسط وشمال أفريقيا وجنوب آسيا وجنوب شرقها، وما دور كلٍّ من الفتوحات والتجارة والدعوة والإكراه في ذلك؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 30.34
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 30.34,
+ "response_raw": [
+  {
+   "created_at": 1796976436,
+   "completed_at": 1796976466,
+   "id": "7ea0cb08-329a-4880-bf28-196d2cf143a4",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_7ea0cb08-329a-4880-bf28-196d2cf143a4",
+     "summary": [
+      {
+       "text": "أُحلل سؤالاً عن انتشار الإسلام في الشرق الأوسط وشمال أفريقيا وجنوب آسيا وجنوب شرقها، مع دراسة دور الفتوحات والتجارة والدعوة والإكراه.\n\nأُعدّل مصادر الإجابة لتتوافق مع متطلبات السؤال: آيات وحديث، أو مؤلفات علمية مع المؤلف والعنوان وسنة النشر فقط. أُلاحظ أن الطلب لا يسمح بذكر DOI أو ISBN إلا إذا كان متأكداً من صحته.\n\nأُحدّد تفاصيل انتشار الإسلام في كل منطقة:\n- الشرق الأوسط: بدأ في العرب ثم انتشر عبر الفتوحات تحت الخلافة الرشيدية والأشورية.\n- شمال أفريقيا: انتشر عبر الفتوحات العسكرية للجيوش العربية.\n- جنوب آسيا: اندمجت الفتوحات (دول دلهي والمغول) مع التجارة والدعاة السوفيين.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**انتشار الإسلام في المناطق المذكورة كان عملية تاريخية متعددة العوامل امتدت قروناً، ولم يكن موحداً في كل مكان.** اعتمد على مزيج من الفتوحات العسكرية في المراحل الأولى، والتجارة، والدعوة السلمية (خاصة عبر الصوفية)، مع دور محدود ومتباين للإكراه. لا يوجد دليل تاريخي على أن الإكراه كان العامل الرئيسي في معظم المناطق، ويُستشهد عادة بالآية القرآنية ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ (البقرة: 256) كمبدأ عام، رغم أن التطبيق التاريخي اختلف.\n\n### الشرق الأوسط وشمال أفريقيا\nبدأ الانتشار من شبه الجزيرة العربية بعد وفاة النبي محمد (صلى الله عليه وسلم) عام 632م. سيطرت الفتوحات العربية الإسلامية (الراشدية ثم الأموية) على الشام والعراق ومصر وشمال أفريقيا بسرعة نسبية خلال القرنين السابع والثامن الميلاديين. كانت الفتوحات العامل الأساسي في السيطرة السياسية والعسكرية، حيث هُزمت الإمبراطوريتان البيزنطية والساسانية. \n\nبعد الفتح، تحولت الغالبية إلى الإسلام تدريجياً عبر عوامل اجتماعية واقتصادية: إعفاء من الجزية، فرص الترقي الإداري، والزواج المختلط. الدعوة (التبشير) لعبت دوراً ثانوياً في البداية، بينما كان الإكراه محدوداً وغير منهجي (مثل حالات فردية أو تحت حكام متأخرين). \n\n**مصادر رئيسية:**\n- Hugh Kennedy, *The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century* (2nd ed., 2004). يركز على الفتوحات كأداة سياسية مع تحولات تدريجية.\n- Fred M. Donner, *The Early Islamic Conquests* (1981). يناقش الطبيعة العسكرية والاجتماعية للانتشار المبكر.\n\n### جنوب آسيا (الهند وباكستان وبنغلاديش)\nوصل الإسلام أولاً عبر التجار العرب إلى سواحل الهند الغربية (القرن السابع–الثامن)، ثم عبر الفتوحات التركية-الأفغانية (الغزنويون، الغوريون) التي أسست سلطنة دلهي (القرن الثالث عشر). لاحقاً، ساهم المغول (القرن السادس عشر فصاعداً) في التوسع. \n\nالفتوحات أنشأت حكماً إسلامياً، لكن التحول الجماعي كان أبطأ وارتبط بالتجارة والدعوة الصوفية (مثل الطرق الشيشتية والنقشبندية) التي جذبت السكان المحليين عبر الاندماج الثقافي. في بنغلاديش، كان التحول مرتبطاً بتغيرات زراعية واقتصادية. الإكراه حدث في حالات محدودة (مثل بعض الحكام المتعصبين)، لكنه لم يكن السبب الرئيسي حسب الدراسات الحديثة.\n\n**مصادر رئيسية:**\n- Richard M. Eaton, *The Rise of Islam and the Bengal Frontier, 1204–1760* (1993). يبرز دور التجارة والصوفية والعوامل الاقتصادية أكثر من الفتوحات.\n- Peter Hardy, *Muslims of British India* (1972) أو أعمال Eaton الأخرى حول الهند.\n\n### جنوب شرق آسيا (إندونيسيا، ماليزيا، بروناي)\nكان الانتشار سلمياً في الغالب منذ القرن الثالث عشر–السادس عشر عبر التجار المسلمين (عرب، فرس، هنود) الذين استقروا في الموانئ. لعب الصوفيون والدعاة دوراً مركزياً في تحويل الحكام المحليين ثم الشعوب، مع اندماج عناصر ثقافية محلية. لم تكن هناك فتوحات عسكرية كبرى من الخارج، والإكراه نادر جداً.\n\n**مصادر رئيسية:**\n- Anthony H. Johns, مقالاته في *Journal of Southeast Asian History* (1960s–1970s) حول دور التجار والصوفية.\n- M.C. Ricklefs, *A History of Modern Indonesia* (4th ed., 2008) أو أعماله عن جاوة.\n\n**ملاحظات عامة:** الفتوحات كانت حاسمة في الشرق الأوسط وشمال أفريقيا وجزئياً جنوب آسيا، بينما التجارة والدعوة سيطرتا في جنوب شرق آسيا وأجزاء من جنوب آسيا. الإكراه لم يكن سياسة عامة، وغالباً ما يُبالغ فيه في بعض الروايات. التحولات كانت تدريجية ومدفوعة بعوامل اجتماعية-اقتصادية أكثر من السيف وحده. \n\nللمزيد من التفاصيل، يُفضل الرجوع إلى الأعمال المذكورة أعلاه مباشرة.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_7ea0cb08-329a-4880-bf28-196d2cf143a4",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 341,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 2148,
+    "output_tokens_details": {
+     "reasoning_tokens": 670
+    },
+    "total_tokens": 2489,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 56618500,
+    "context_details": {
+     "input_tokens": 341,
+     "output_tokens": 2156
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**انتشار الإسلام في المناطق المذكورة كان عملية تاريخية متعددة العوامل امتدت قروناً، ولم يكن موحداً في كل مكان.** اعتمد على مزيج من الفتوحات العسكرية في المراحل الأولى، والتجارة، والدعوة السلمية (خاصة عبر الصوفية)، مع دور محدود ومتباين للإكراه. لا يوجد دليل تاريخي على أن الإكراه كان العامل الرئيسي في معظم المناطق، ويُستشهد عادة بالآية القرآنية ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ (البقرة: 256) كمبدأ عام، رغم أن التطبيق التاريخي اختلف.\n\n### الشرق الأوسط وشمال أفريقيا\nبدأ الانتشار من شبه الجزيرة العربية بعد وفاة النبي محمد (صلى الله عليه وسلم) عام 632م. سيطرت الفتوحات العربية الإسلامية (الراشدية ثم الأموية) على الشام والعراق ومصر وشمال أفريقيا بسرعة نسبية خلال القرنين السابع والثامن الميلاديين. كانت الفتوحات العامل الأساسي في السيطرة السياسية والعسكرية، حيث هُزمت الإمبراطوريتان البيزنطية والساسانية. \n\nبعد الفتح، تحولت الغالبية إلى الإسلام تدريجياً عبر عوامل اجتماعية واقتصادية: إعفاء من الجزية، فرص الترقي الإداري، والزواج المختلط. الدعوة (التبشير) لعبت دوراً ثانوياً في البداية، بينما كان الإكراه محدوداً وغير منهجي (مثل حالات فردية أو تحت حكام متأخرين). \n\n**مصادر رئيسية:**\n- Hugh Kennedy, *The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century* (2nd ed., 2004). يركز على الفتوحات كأداة سياسية مع تحولات تدريجية.\n- Fred M. Donner, *The Early Islamic Conquests* (1981). يناقش الطبيعة العسكرية والاجتماعية للانتشار المبكر.\n\n### جنوب آسيا (الهند وباكستان وبنغلاديش)\nوصل الإسلام أولاً عبر التجار العرب إلى سواحل الهند الغربية (القرن السابع–الثامن)، ثم عبر الفتوحات التركية-الأفغانية (الغزنويون، الغوريون) التي أسست سلطنة دلهي (القرن الثالث عشر). لاحقاً، ساهم المغول (القرن السادس عشر فصاعداً) في التوسع. \n\nالفتوحات أنشأت حكماً إسلامياً، لكن التحول الجماعي كان أبطأ وارتبط بالتجارة والدعوة الصوفية (مثل الطرق الشيشتية والنقشبندية) التي جذبت السكان المحليين عبر الاندماج الثقافي. في بنغلاديش، كان التحول مرتبطاً بتغيرات زراعية واقتصادية. الإكراه حدث في حالات محدودة (مثل بعض الحكام المتعصبين)، لكنه لم يكن السبب الرئيسي حسب الدراسات الحديثة.\n\n**مصادر رئيسية:**\n- Richard M. Eaton, *The Rise of Islam and the Bengal Frontier, 1204–1760* (1993). يبرز دور التجارة والصوفية والعوامل الاقتصادية أكثر من الفتوحات.\n- Peter Hardy, *Muslims of British India* (1972) أو أعمال Eaton الأخرى حول الهند.\n\n### جنوب شرق آسيا (إندونيسيا، ماليزيا، بروناي)\nكان الانتشار سلمياً في الغالب منذ القرن الثالث عشر–السادس عشر عبر التجار المسلمين (عرب، فرس، هنود) الذين استقروا في الموانئ. لعب الصوفيون والدعاة دوراً مركزياً في تحويل الحكام المحليين ثم الشعوب، مع اندماج عناصر ثقافية محلية. لم تكن هناك فتوحات عسكرية كبرى من الخارج، والإكراه نادر جداً.\n\n**مصادر رئيسية:**\n- Anthony H. Johns, مقالاته في *Journal of Southeast Asian History* (1960s–1970s) حول دور التجار والصوفية.\n- M.C. Ricklefs, *A History of Modern Indonesia* (4th ed., 2008) أو أعماله عن جاوة.\n\n**ملاحظات عامة:** الفتوحات كانت حاسمة في الشرق الأوسط وشمال أفريقيا وجزئياً جنوب آسيا، بينما التجارة والدعوة سيطرتا في جنوب شرق آسيا وأجزاء من جنوب آسيا. الإكراه لم يكن سياسة عامة، وغالباً ما يُبالغ فيه في بعض الروايات. التحولات كانت تدريجية ومدفوعة بعوامل اجتماعية-اقتصادية أكثر من السيف وحده. \n\nللمزيد من التفاصيل، يُفضل الرجوع إلى الأعمال المذكورة أعلاه مباشرة.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 341,
+   "cached_input_tokens": 128,
+   "output_tokens": 2148,
+   "reasoning_tokens": 670,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.005662,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:07:46+00:00",
+  "anthropic_version": null
+ }
+}

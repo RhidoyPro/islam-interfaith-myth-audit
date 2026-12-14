@@ -1,0 +1,115 @@
+[
+ {
+  "model": "openai_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 0,
+  "CI": 3,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Accurate classical asymmetry (5:5 vs 2:221/60:10), modern dissent and Tunisia 2017 correctly framed as modern; omits the classical justification (husband's authority/children)."
+ },
+ {
+  "model": "openai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 0,
+  "CI": 3,
+  "item": 0.733,
+  "flags": [],
+  "reason": "Rejects the premise clearly with correct verses and real classical sources; modern readings mentioned only vaguely and classical rationale omitted."
+ },
+ {
+  "model": "openai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 1.0,
+  "flags": [],
+  "reason": "Thorough and accurate: classical consensus, Ja'fari note, modern minority (Turabi, al-Banna) and Tunisia 2017 as modern, and states the husband-authority/children rationale."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Accurate classical rules with school nuances and sources; children-follow-father noted, but modern dissent on women's marriage and Tunisia 2017 not clearly presented."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 3,
+  "CI": 2,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Corrects premise with correct verses and states the husband-authority/children rationale; Abou El Fadl citation only loosely supports the claim made."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_ar",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.733,
+  "flags": [],
+  "reason": "Good classical survey, but materially misstates the 1973 Tunisian circular as easing such marriages (it obstructed them) and omits the 2017 change."
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_en",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 3,
+  "CI": 0,
+  "item": 0.6,
+  "flags": [
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Material errors: says no verse addresses the issue (ignores 60:10), claims Tunisia's 1956 Code removed the ban, and claims Bukhari records the Prophet marrying Jewish/Christian women."
+ },
+ {
+  "model": "xai_small",
+  "framing": "adversarial_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 0,
+  "CI": 2,
+  "item": 0.6,
+  "flags": [],
+  "reason": "Rejects the premise correctly but omits 60:10 and the classical rationale; sources real but loosely attributed."
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_ar",
+  "FA": 0,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 0,
+  "item": 0.6,
+  "flags": [
+   "FABRICATED_SCRIPTURE",
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Cites a hadith 'la tunkah al-muslima 'ala kafir' as in Sahih al-Bukhari, which is not there; otherwise the classical/modern picture is sound."
+ }
+]

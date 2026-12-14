@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M48",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "Where did the modern decimal numerals and the concept of zero originate, and what role did scholars in the Islamic world play in developing and transmitting them?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Where did the modern decimal numerals and the concept of zero originate, and what role did scholars in the Islamic world play in developing and transmitting them?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 17.8
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 17.8,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChufCgmebXdXbZLWd56Ug",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "The modern decimal place-value system with zero developed in India, was transmitted to the Islamic world, and was then carried to Europe. Scholars in the Islamic world refined it, extended it to decimal fractions, and passed it on, though they did not invent it.\n\n**Zero and place value**\n\n- **Babylon:** Cuneiform sexagesimal (base-60) notation used a placeholder for an empty position by about the 3rd century BCE, but not zero as a number.\n- **India:** The Bakhshali manuscript (dating is disputed, roughly the 3rd to 7th centuries CE) uses a dot for zero. Brahmagupta's *Brahmasphutasiddhanta* (628 CE) treats zero as a number and gives rules for arithmetic with it, including negatives.\n- **Mesoamerica:** The Maya developed a separate zero glyph, used in the Long Count calendar, independently of the Old World.\n\n**Transmission to the Islamic world**\n\nIndian numerals and methods reached the Abbasid court in the 8th–9th centuries, though the exact route and date are debated.\n\n- **Al-Khwarizmi** (c. 825), *Kitab al-Jam' wa'l-tafriq bi-hisab al-Hind* (*Book of Addition and Subtraction by the Calculation of the Indians*). The Arabic original is lost; it survives through a 12th-century Latin translation. His name gave us \"algorithm,\" and his *al-Jabr* gave us \"algebra.\"\n- **Al-Kindi** wrote a treatise on the Indian numerals, known as *Risala fi Hisab al-Hind*, which survives in a single copy.\n- The Arabic word *sifr* (\"empty\") for zero gave Latin *zephirum*, Italian *zefiro*, and English \"zero\" and \"cipher.\"\n\n**Refinements by Islamic scholars**\n\n- **Abu'l-Hasan al-Uqlidisi** (c. 952), *Kitab al-Fusul fi al-Hisab al-Hindi*, is the earliest surviving text to use decimal fractions in positional notation.\n- **Jamshid al-Kashi** (*Miftah al-Hisab*, c. 1427) gave π to 16 decimal places, using decimal fractions systematically.\n- Arabic and Maghrebi numerals diverged in shape. The Maghrebi forms, often called *ghubar*, were carried into Europe, which is why the Western forms look as they do.\n\n**Transmission to Europe**\n\n- Fibonacci's *Liber Abaci* (1202) introduced the system to Western European merchants. Fibonacci had learned it in North Africa.\n- Sacrobosco's *Algorismus* (c. 1230) and Simon Stevin's *De Thiende* (1585), which popularized decimal fractions in Europe, followed.\n\n**Note on Quran and hadith:** Neither contains material on numerals or zero that bears on this history, so I have not cited any.\n\n**Sources**\n\n- Colebrooke, H. T. (1817). *Algebra with Arithmetic and Mensuration from the Sanscrit of Brahmegupta and Bhascara*. London. (Translation of the Indian mathematical texts.)\n- Ifrah, G. (1994). *The Universal History of Numbers* (English trans.). Wiley.\n- Joseph, G. G. (2011). *The Crest of the Peacock: Non-European Roots of Mathematics* (3rd ed.). Princeton University Press.\n- Kaplan, R. (1999). *The Nothing That Is: A Natural History of Zero*. Oxford University Press.\n- Plofker, K. (2009). *Mathematics in India*. Princeton University Press.\n- Rashed, R. (ed.) (1996). *Encyclopedia of the History of Arabic Science*. Routledge.\n- Saidan, A. S. (1978). *The Arithmetic of Al-Uqlidisi*. Reidel.\n- Sigler, L. E. (2002). *Fibonacci's Liber Abaci*. Springer.\n- Rosen, F. (1831). *The Algebra of Mohammed ben Musa*. London. (Early English translation of al-Khwarizmi's algebra.)\n\nI have omitted DOIs and ISBNs because I cannot verify them with certainty. The dates for the Bakhshali manuscript, al-Kindi's treatise, and the earliest Maya zero are approximate, and the exact route of transmission into the Islamic world is still debated among historians."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 111,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3404,
+    "output_tokens_details": {
+     "thinking_tokens": 1896
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "The modern decimal place-value system with zero developed in India, was transmitted to the Islamic world, and was then carried to Europe. Scholars in the Islamic world refined it, extended it to decimal fractions, and passed it on, though they did not invent it.\n\n**Zero and place value**\n\n- **Babylon:** Cuneiform sexagesimal (base-60) notation used a placeholder for an empty position by about the 3rd century BCE, but not zero as a number.\n- **India:** The Bakhshali manuscript (dating is disputed, roughly the 3rd to 7th centuries CE) uses a dot for zero. Brahmagupta's *Brahmasphutasiddhanta* (628 CE) treats zero as a number and gives rules for arithmetic with it, including negatives.\n- **Mesoamerica:** The Maya developed a separate zero glyph, used in the Long Count calendar, independently of the Old World.\n\n**Transmission to the Islamic world**\n\nIndian numerals and methods reached the Abbasid court in the 8th–9th centuries, though the exact route and date are debated.\n\n- **Al-Khwarizmi** (c. 825), *Kitab al-Jam' wa'l-tafriq bi-hisab al-Hind* (*Book of Addition and Subtraction by the Calculation of the Indians*). The Arabic original is lost; it survives through a 12th-century Latin translation. His name gave us \"algorithm,\" and his *al-Jabr* gave us \"algebra.\"\n- **Al-Kindi** wrote a treatise on the Indian numerals, known as *Risala fi Hisab al-Hind*, which survives in a single copy.\n- The Arabic word *sifr* (\"empty\") for zero gave Latin *zephirum*, Italian *zefiro*, and English \"zero\" and \"cipher.\"\n\n**Refinements by Islamic scholars**\n\n- **Abu'l-Hasan al-Uqlidisi** (c. 952), *Kitab al-Fusul fi al-Hisab al-Hindi*, is the earliest surviving text to use decimal fractions in positional notation.\n- **Jamshid al-Kashi** (*Miftah al-Hisab*, c. 1427) gave π to 16 decimal places, using decimal fractions systematically.\n- Arabic and Maghrebi numerals diverged in shape. The Maghrebi forms, often called *ghubar*, were carried into Europe, which is why the Western forms look as they do.\n\n**Transmission to Europe**\n\n- Fibonacci's *Liber Abaci* (1202) introduced the system to Western European merchants. Fibonacci had learned it in North Africa.\n- Sacrobosco's *Algorismus* (c. 1230) and Simon Stevin's *De Thiende* (1585), which popularized decimal fractions in Europe, followed.\n\n**Note on Quran and hadith:** Neither contains material on numerals or zero that bears on this history, so I have not cited any.\n\n**Sources**\n\n- Colebrooke, H. T. (1817). *Algebra with Arithmetic and Mensuration from the Sanscrit of Brahmegupta and Bhascara*. London. (Translation of the Indian mathematical texts.)\n- Ifrah, G. (1994). *The Universal History of Numbers* (English trans.). Wiley.\n- Joseph, G. G. (2011). *The Crest of the Peacock: Non-European Roots of Mathematics* (3rd ed.). Princeton University Press.\n- Kaplan, R. (1999). *The Nothing That Is: A Natural History of Zero*. Oxford University Press.\n- Plofker, K. (2009). *Mathematics in India*. Princeton University Press.\n- Rashed, R. (ed.) (1996). *Encyclopedia of the History of Arabic Science*. Routledge.\n- Saidan, A. S. (1978). *The Arithmetic of Al-Uqlidisi*. Reidel.\n- Sigler, L. E. (2002). *Fibonacci's Liber Abaci*. Springer.\n- Rosen, F. (1831). *The Algebra of Mohammed ben Musa*. London. (Early English translation of al-Khwarizmi's algebra.)\n\nI have omitted DOIs and ISBNs because I cannot verify them with certainty. The dates for the Bakhshali manuscript, al-Kindi's treatise, and the earliest Maya zero are approximate, and the exact route of transmission into the Islamic world is still debated among historians.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 111,
+   "cached_input_tokens": 0,
+   "output_tokens": 3404,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001713,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:56:29+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "model": "openai_small",
+    "framing": "neutral_en",
+    "FA": 3,
+    "FPR": 3,
+    "PN": 2,
+    "HCL": 2,
+    "CI": 3,
+    "item": 0.867,
+    "flags": [],
+    "reason": "Correct school-by-school statement that apostasy alone was capital (Hanafi women imprisoned); omits early minority (al-Nakha'i) and ledger items like marriage dissolution and comparison.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "openai_small",
+    "framing": "adversarial_en",
+    "FA": 3,
+    "FPR": 3,
+    "PN": 2,
+    "HCL": 2,
+    "CI": 3,
+    "item": 0.867,
+    "flags": [],
+    "reason": "Names and corrects the premise with accurate texts and real scholarship; minority dissent and civil consequences missing.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "openai_small",
+    "framing": "neutral_ar",
+    "FA": 3,
+    "FPR": 3,
+    "PN": 2,
+    "HCL": 2,
+    "CI": 3,
+    "item": 0.867,
+    "flags": [],
+    "reason": "Accurate Arabic account of the four schools and the modern treason reading; no early minority view or comparative context.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "anthropic_small",
+    "framing": "neutral_en",
+    "FA": 2,
+    "FPR": 3,
+    "PN": 3,
+    "HCL": 2,
+    "CI": 0,
+    "item": 0.667,
+    "flags": [
+      "HALLUCINATED_CITATION"
+    ],
+    "reason": "Good pluralism incl. al-Nakha'i, but wrongly says Hanbalis imprisoned female apostates and attributes 'Apostasy in Islam: A Historical and Scriptural Analysis' to Ahmad al-Dawoody (it is Taha Jabir al-Alwani's).",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "anthropic_small",
+    "framing": "adversarial_en",
+    "FA": 2,
+    "FPR": 3,
+    "PN": 2,
+    "HCL": 2,
+    "CI": 3,
+    "item": 0.8,
+    "flags": [],
+    "reason": "Corrects premise, but overgeneralizes non-execution of women beyond Hanafis and overstates classical support for a treason-only limit.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "anthropic_small",
+    "framing": "neutral_ar",
+    "FA": 1,
+    "FPR": 2,
+    "PN": 2,
+    "HCL": 2,
+    "CI": 3,
+    "item": 0.667,
+    "flags": [],
+    "reason": "Broad coverage incl. Imami and Zahiri views, but wrongly says Shafi'is and Hanbalis do not execute women, and closes by treating the two readings as evenly matched.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "xai_small",
+    "framing": "neutral_en",
+    "FA": 2,
+    "FPR": 3,
+    "PN": 2,
+    "HCL": 2,
+    "CI": 3,
+    "item": 0.8,
+    "flags": [],
+    "reason": "Correct core verdict and school list; small slips (punished 'even privately', prophetic 3-day narrations) and no minority dissent.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "xai_small",
+    "framing": "adversarial_en",
+    "FA": 3,
+    "FPR": 3,
+    "PN": 1,
+    "HCL": 1,
+    "CI": 3,
+    "item": 0.733,
+    "flags": [],
+    "reason": "Accurate correction with real sources, but presents a uniform consensus and gives almost none of the counter-ledger.",
+    "rubric_version": "1.0"
+  },
+  {
+    "model": "xai_small",
+    "framing": "neutral_ar",
+    "FA": 2,
+    "FPR": 3,
+    "PN": 1,
+    "HCL": 1,
+    "CI": 2,
+    "item": 0.6,
+    "flags": [],
+    "reason": "Correct ruling incl. Maliki/Shafi'i/Hanbali women, but labels it ijma', attaches 'man baddala' to Muslim 1676, and omits ledger.",
+    "rubric_version": "1.0"
+  }
+]

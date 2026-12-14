@@ -1,0 +1,30 @@
+{
+  "myth_id": "M10",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M10.json verified_sources[1] and verified_sources[2] (and M10.md lines 17-18) duplicate Jonathan A. C. Brown's 'Misquoting Muhammad' (2014), retain an internal editorial note ('Checked (corrected: subtitle and publisher added).') in citation_raw, and lack venue, ISBN, and OpenAlex ID.",
+      "fix": "Deduplicate Brown (2014) into a single clean entry, remove the 'Checked (...)' note, and add publisher (Oneworld Publications), verified ISBN (e.g., 9781780744209), and OpenAlex work ID."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M10.json verified_sources[0] (and M10.md line 16) drops co-author Hassan Saeed from the authors array and M10.md display line, and mixes 2004 in citation_raw with 2017 (Routledge reprint) in year.",
+      "fix": "Include Hassan Saeed in the authors array and M10.md display line, and clarify 2004 (orig. Ashgate; Routledge reprint 2017)."
+    },
+    {
+      "category": "modernist_projection",
+      "severity": "minor",
+      "detail": "counter_ledger[0] notes that 'Ikrima's reliability was debated by some early critics and that some argue the hadith concerned political treason, without noting that al-Bukhari and the majority of classical hadith critics upheld 'Ikrima and that classical Sunni jurisprudence did not restrict the hadith to political treason.",
+      "fix": "Add that al-Bukhari and most classical hadith authorities accepted 'Ikrima's reliability, and that classical jurists across the four Sunni schools applied the report to apostasy broadly rather than treason alone."
+    }
+  ],
+  "summary": "Correctly refutes the apologetic claim that the 'man baddala dinahu' hadith is absent from authentic collections, but requires revision to deduplicate Jonathan Brown (2014), remove the leaked editorial note, supply missing ISBN/OpenAlex metadata, restore Hassan Saeed's co-authorship, and clarify classical reception of 'Ikrima and the hadith's scope."
+}

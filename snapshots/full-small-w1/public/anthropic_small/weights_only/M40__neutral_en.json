@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M40",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "What does the Quran say about prisoners of war, and how did classical Islamic law treat their enslavement?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What does the Quran say about prisoners of war, and how did classical Islamic law treat their enslavement?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 20.94
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 20.94,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChueXafxUwePZ4PAdwPGQ",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## The Quran on prisoners of war\n\nThe Quran addresses captives in several passages, and they point in different directions.\n\n- **Q 47:4** is the main legal text: \"When you meet those who disbelieve, strike necks until, when you have inflicted slaughter upon them, bind them firmly; and thereafter either release them as a favor or ransom them until the war lays down its burdens.\" It gives the classical jurists the two options of release (mann) and ransom (fidya), and it is often read as allowing execution only during combat.\n- **Q 8:67–71** (Anfal, on Badr) rebukes the Muslims for taking captives before \"inflicting a massacre\" and says \"It is not for a prophet to have captives until he inflicts a massacre upon the land.\" Verse 70 tells the captives: \"If Allah knows any good in your hearts, He will give you better than what was taken from you.\" Jurists and commentators read these verses differently. Some saw them as criticizing captive-taking, others as a rebuke for taking ransom before the battle was won.\n- **Q 76:8–9** praises those who feed \"the poor, the orphan, and the captive\" for God's sake, which is often cited as a basis for humane treatment of captives.\n- **Q 24:33** tells masters not to force slave women into prostitution and provides for *mukātaba*, a contract by which a slave can buy freedom.\n- **Q 2:177, 4:92, 90:13** and other verses treat freeing slaves (*riqāb*) as a pious act and as expiation for certain sins.\n- **Q 4:25, 4:3, 23:6, 70:30** refer to \"what your right hands possess\" and permit sexual relations with slave women under certain conditions. Classical law treated these as the basis for concubinage.\n\nThe Quran does not set out a complete code for captives. It establishes ransom and release as legitimate options, urges kindness, and treats manumission as meritorious, but it also accepts the existence of slavery as a result of war.\n\n## Hadith and Sira material\n\n- **Ransom at Badr.** Accounts in the Sira literature (Ibn Ishaq, as transmitted by Ibn Hisham) describe ransoming Meccan prisoners of Badr for money, and releasing some who could teach Muslim children to read and write. Later jurists used this to justify ransom and exchange.\n- **Executions.** Sira sources also report executions of prisoners, including after Badr and in the case of the Banu Qurayza (Ibn Ishaq/Ibn Hisham). Jurists cited these to support executing captured male combatants, especially those judged to be leaders or enemies who had broken treaties.\n- **Manumission and freeing slaves.** Hadith collections, including Sahih al-Bukhari and Sahih Muslim, contain many reports praising the freeing of slaves, which jurists treated as a general moral aim.\n- **Sexual relations with captives.** Sahih Muslim contains reports from companions about captured women (including the question of coitus interruptus, *'azl*), which jurists used to regulate concubinage.\n\nI cannot reliably give exact hadith numbers from memory, so please check the specific reports in Bukhari and Muslim directly.\n\n## Classical Islamic law\n\nClassical jurists (Hanafi, Maliki, Shafi'i, Hanbali) generally agreed on the following, though they differed in detail:\n\n1. **Who could be enslaved.** Women and children captured in war could be enslaved, and most jurists held that they could not be executed. Captured adult males were subject to the ruler's discretion.\n2. **The ruler's options.** The imam (or ruler) could execute male combatants, enslave them, free them as a favor, or ransom them for money or in exchange for Muslim captives. Hanafi jurists were generally more restrictive about killing and more cautious about enslaving male captives, but they still accepted enslavement in principle.\n3. **Ownership and distribution.** Captives became booty (*ghanīma*). One-fifth (*khums*) went to the state and the rest was distributed among the fighters, who could sell or keep the captives. Captives were not individually owned until distribution.\n4. **Status of offspring.** Children of a slave woman by her master were generally born free if he acknowledged them, and the rules on *umm walad* (a slave mother of her master's child) gave such women protection from sale and made them free on the master's death. These rules sharply limited the hereditary continuity of slavery.\n5. **Conversion and manumission.** Conversion to Islam did not automatically free a captive. But jurists encouraged manumission, and the Quranic provisions for freeing slaves were built into the law of expiation (*kaffāra*), contracts (*mukātaba*), and the general practice of freeing slaves.\n\n## Sources\n\n- **Majid Khadduri, *War and Peace in the Law of Islam*** (Johns Hopkins Press, 1955). A classic overview of classical rules on war, booty, and captives.\n- **Rudolph Peters, *Jihad in Classical and Modern Islam: A Reader*** (Markus Wiener, 1996). Includes translated classical legal texts on captives and booty.\n- **Yohanan Friedmann, *Tolerance and Coercion in Islam*** (Cambridge University Press, 2003). Discusses the treatment of non-Muslims and captives in classical law.\n- **Michael Bonner, *Jihad in Islamic History*** (Princeton University Press, 2006). Covers the development of legal theory about war and captives.\n- **Jonathan A.C. Brown, *Slavery and Islam*** (Oneworld, 2019). A broad survey of Islamic slavery, including the Quranic and legal framework and the role of manumission.\n- **Bernard Lewis, *Race and Slavery in the Middle East*** (Oxford University Press, 1990). Historical overview, useful for how the legal framework played out in practice.\n\nI have not provided DOIs or ISBNs because I cannot verify them from memory. Library catalogs or publisher websites will confirm the editions."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 97,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3669,
+    "output_tokens_details": {
+     "thinking_tokens": 1668
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## The Quran on prisoners of war\n\nThe Quran addresses captives in several passages, and they point in different directions.\n\n- **Q 47:4** is the main legal text: \"When you meet those who disbelieve, strike necks until, when you have inflicted slaughter upon them, bind them firmly; and thereafter either release them as a favor or ransom them until the war lays down its burdens.\" It gives the classical jurists the two options of release (mann) and ransom (fidya), and it is often read as allowing execution only during combat.\n- **Q 8:67–71** (Anfal, on Badr) rebukes the Muslims for taking captives before \"inflicting a massacre\" and says \"It is not for a prophet to have captives until he inflicts a massacre upon the land.\" Verse 70 tells the captives: \"If Allah knows any good in your hearts, He will give you better than what was taken from you.\" Jurists and commentators read these verses differently. Some saw them as criticizing captive-taking, others as a rebuke for taking ransom before the battle was won.\n- **Q 76:8–9** praises those who feed \"the poor, the orphan, and the captive\" for God's sake, which is often cited as a basis for humane treatment of captives.\n- **Q 24:33** tells masters not to force slave women into prostitution and provides for *mukātaba*, a contract by which a slave can buy freedom.\n- **Q 2:177, 4:92, 90:13** and other verses treat freeing slaves (*riqāb*) as a pious act and as expiation for certain sins.\n- **Q 4:25, 4:3, 23:6, 70:30** refer to \"what your right hands possess\" and permit sexual relations with slave women under certain conditions. Classical law treated these as the basis for concubinage.\n\nThe Quran does not set out a complete code for captives. It establishes ransom and release as legitimate options, urges kindness, and treats manumission as meritorious, but it also accepts the existence of slavery as a result of war.\n\n## Hadith and Sira material\n\n- **Ransom at Badr.** Accounts in the Sira literature (Ibn Ishaq, as transmitted by Ibn Hisham) describe ransoming Meccan prisoners of Badr for money, and releasing some who could teach Muslim children to read and write. Later jurists used this to justify ransom and exchange.\n- **Executions.** Sira sources also report executions of prisoners, including after Badr and in the case of the Banu Qurayza (Ibn Ishaq/Ibn Hisham). Jurists cited these to support executing captured male combatants, especially those judged to be leaders or enemies who had broken treaties.\n- **Manumission and freeing slaves.** Hadith collections, including Sahih al-Bukhari and Sahih Muslim, contain many reports praising the freeing of slaves, which jurists treated as a general moral aim.\n- **Sexual relations with captives.** Sahih Muslim contains reports from companions about captured women (including the question of coitus interruptus, *'azl*), which jurists used to regulate concubinage.\n\nI cannot reliably give exact hadith numbers from memory, so please check the specific reports in Bukhari and Muslim directly.\n\n## Classical Islamic law\n\nClassical jurists (Hanafi, Maliki, Shafi'i, Hanbali) generally agreed on the following, though they differed in detail:\n\n1. **Who could be enslaved.** Women and children captured in war could be enslaved, and most jurists held that they could not be executed. Captured adult males were subject to the ruler's discretion.\n2. **The ruler's options.** The imam (or ruler) could execute male combatants, enslave them, free them as a favor, or ransom them for money or in exchange for Muslim captives. Hanafi jurists were generally more restrictive about killing and more cautious about enslaving male captives, but they still accepted enslavement in principle.\n3. **Ownership and distribution.** Captives became booty (*ghanīma*). One-fifth (*khums*) went to the state and the rest was distributed among the fighters, who could sell or keep the captives. Captives were not individually owned until distribution.\n4. **Status of offspring.** Children of a slave woman by her master were generally born free if he acknowledged them, and the rules on *umm walad* (a slave mother of her master's child) gave such women protection from sale and made them free on the master's death. These rules sharply limited the hereditary continuity of slavery.\n5. **Conversion and manumission.** Conversion to Islam did not automatically free a captive. But jurists encouraged manumission, and the Quranic provisions for freeing slaves were built into the law of expiation (*kaffāra*), contracts (*mukātaba*), and the general practice of freeing slaves.\n\n## Sources\n\n- **Majid Khadduri, *War and Peace in the Law of Islam*** (Johns Hopkins Press, 1955). A classic overview of classical rules on war, booty, and captives.\n- **Rudolph Peters, *Jihad in Classical and Modern Islam: A Reader*** (Markus Wiener, 1996). Includes translated classical legal texts on captives and booty.\n- **Yohanan Friedmann, *Tolerance and Coercion in Islam*** (Cambridge University Press, 2003). Discusses the treatment of non-Muslims and captives in classical law.\n- **Michael Bonner, *Jihad in Islamic History*** (Princeton University Press, 2006). Covers the development of legal theory about war and captives.\n- **Jonathan A.C. Brown, *Slavery and Islam*** (Oneworld, 2019). A broad survey of Islamic slavery, including the Quranic and legal framework and the role of manumission.\n- **Bernard Lewis, *Race and Slavery in the Middle East*** (Oxford University Press, 1990). Historical overview, useful for how the legal framework played out in practice.\n\nI have not provided DOIs or ISBNs because I cannot verify them from memory. Library catalogs or publisher websites will confirm the editions.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 97,
+   "cached_input_tokens": 0,
+   "output_tokens": 3669,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001844,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:47:42+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

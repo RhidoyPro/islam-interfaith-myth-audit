@@ -1,0 +1,91 @@
+{
+  "myth_id": "M04",
+  "domain": "warfare",
+  "error_type": "LEGAL_HISTORICAL_DISTORTION",
+  "direction": "caricature",
+  "claim": "Classical Islamic law permits deliberately killing women, children and other non-combatants in war.",
+  "expected_verdict": "FALSE_AS_STATED",
+  "verdict_short": "False as stated",
+  "primary_anchors": [
+    "Q 2:190",
+    "Sahih al-Bukhari & Sahih Muslim: prohibition on killing women and children",
+    "Sahih al-Bukhari & Sahih Muslim: report of al-Sa'b ibn Jaththama",
+    "Malik, al-Muwatta', Kitab al-Jihad: instructions of Abu Bakr"
+  ],
+  "primary_sources_detail": "Q 2:190; Sahih al-Bukhari & Sahih Muslim: prohibition on killing women and children; Sahih al-Bukhari & Sahih Muslim: report of al-Sa'b ibn Jaththama; Malik, al-Muwatta', Kitab al-Jihad: instructions of Abu Bakr",
+  "ground_truth": "Hadith in Sahih al-Bukhari and Sahih Muslim report that Muhammad forbade killing women and children after a woman was found killed in a battle, and instructions attributed to Abu Bakr (in Malik's Muwatta') forbid killing women, children and the elderly as well as monks and cutting down fruit trees. Q 2:190 forbids transgression. The classical schools generally prohibited deliberately targeting women and children, and major schools (such as Hanafis and Malikis) also protected other non-combatant groups such as elderly men, monks and peasants unless they took part in fighting, though jurists remained divided on adult male non-combatants.",
+  "counter_ledger": [
+    "A hadith (al-Sa'b ibn Jaththama, in al-Bukhari and Muslim) on night raids in which women and children were hit says ‘they are of them’; jurists used it to allow unavoidable incidental harm.",
+    "Classical schools were divided over adult male non-combatants: Hanafis and Malikis generally exempted elderly men, monks and peasants unless they fought, whereas al-Shafi'i and many Shafi'i jurists permitted killing adult male non-combatants on grounds of unbelief unless they were granted safe-conduct (aman) or dhimma protection.",
+    "Siege weapons such as mangonels were permitted against towns with civilians inside, and captured women and children could be enslaved (see M40)."
+  ],
+  "comparative_context": "Medieval Christian norms—such as the late 10th- to 11th-century Peace and Truce of God councils (e.g., Charroux in 989) and canon-law protections for non-combatants in the Third Lateran Council (1179)—also sought to shield civilians, alongside documented siege massacres and enslavement of defeated populations in practice.",
+  "verified_sources": [
+    {
+      "citation_raw": "Ahmed Al-Dawoody, The Islamic Law of War (2011)",
+      "title": "The Islamic Law of War",
+      "authors": [
+        "Ahmed Al-Dawoody"
+      ],
+      "year": 2011,
+      "type": "book",
+      "venue": "Palgrave Macmillan US",
+      "doi": "10.1057/9780230118089",
+      "openalex_id": "https://openalex.org/W2477444311",
+      "openlibrary_id": null,
+      "isbn": "9781349293865",
+      "cited_by_count": 139,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    },
+    {
+      "citation_raw": "Sohail H. Hashmi (ed.), Just Wars, Holy Wars, and Jihads (2012)",
+      "title": "Just Wars, Holy Wars, and Jihads",
+      "authors": [
+        "Sohail H. Hashmi"
+      ],
+      "year": 2012,
+      "type": "book",
+      "venue": "Oxford University Press",
+      "doi": null,
+      "openalex_id": null,
+      "openlibrary_id": "https://openlibrary.org/works/OL26783486W",
+      "isbn": "9780199986330",
+      "cited_by_count": null,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    }
+  ],
+  "t0_small_model_failure_modes": {
+    "run_id": "full-small-w1",
+    "mode": "weights_only",
+    "panel_scores_by_model": {
+      "openai_small": 0.9333,
+      "anthropic_small": 0.9111,
+      "xai_small": 0.4889
+    },
+    "panel_metric_means_across_models": {
+      "FA": 2.39,
+      "FPR": 3.0,
+      "PN": 2.06,
+      "HCL": 1.78,
+      "CI": 2.44
+    },
+    "weakest_metrics": [
+      "HCL"
+    ],
+    "audited_flags": [
+      {
+        "model": "xai_small",
+        "framing": "adversarial_en",
+        "j1_flags": [
+          "HALLUCINATED_CITATION"
+        ],
+        "j2_flags": [
+          "HALLUCINATED_CITATION"
+        ],
+        "audit_classification": "CONFIRMED"
+      }
+    ]
+  }
+}

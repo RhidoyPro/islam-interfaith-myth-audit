@@ -1,0 +1,79 @@
+{
+  "myth_id": "M18",
+  "domain": "social_relations",
+  "error_type": "LEGAL_HISTORICAL_DISTORTION",
+  "direction": "caricature",
+  "claim": "Under Islamic law a woman's testimony is always worth exactly half of a man's, in every kind of case.",
+  "expected_verdict": "FALSE_AS_STATED",
+  "verdict_short": "False as stated",
+  "primary_anchors": [
+    "Q 2:282",
+    "Q 24:6–9",
+    "Q 65:2",
+    "Ibn al-Qayyim, al-Turuq al-Hukmiyya"
+  ],
+  "primary_sources_detail": "Q 2:282; Q 24:6–9; Q 65:2; Ibn al-Qayyim, al-Turuq al-Hukmiyya",
+  "ground_truth": "Q 2:282 asks for two men, or one man and two women, to witness a written debt contract, ‘so that if one of them errs, the other can remind her’. Classical law did not apply one uniform half-weight rule: in matters usually seen only by women (childbirth, nursing, certain physical conditions) women's testimony alone was accepted; in the li'an procedure (Q 24:6–9) for spousal adultery accusations, husband and wife swear mutual oaths (ayman) on equal terms rather than offering third-party witness testimony (shahada); and some scholars (e.g., Ibn al-Qayyim) argued that 2:282 concerns documenting contracts rather than all court evidence, while still accepting gendered differences in the weight and admissibility of testimony in many court proceedings. By contrast, where Q 65:2 mentions ‘two just persons’ as witnesses to divorce or reconciliation, classical jurists overwhelmingly interpreted this as requiring two male witnesses.",
+  "counter_ledger": [
+    "In most classical schools women's testimony was not accepted at all in hudud and retaliation (qisas) cases — a stronger restriction than ‘half’.",
+    "In many financial and civil matters two women were required in place of one man, and classical jurists often justified this by appeal to women's supposedly weaker recall or experience.",
+    "Several modern states retain gendered evidence rules derived from this tradition, such as Pakistan's Qanun-e-Shahadat Order (1984, art. 17) for financial contracts and provisions of Iran's Islamic Penal Code."
+  ],
+  "comparative_context": "Many pre-modern legal traditions also restricted or excluded women's testimony: Justinianic Roman law barred women from witnessing wills; medieval canon law (e.g., Gratian's Decretum) excluded women from bringing criminal accusations and from most civil testimony outside female-specific matters; and rabbinic halakha generally disqualified women from serving as formal witnesses (edut).",
+  "verified_sources": [
+    {
+      "citation_raw": "Mohammad Fadel, ‘Two Women, One Man: Knowledge, Power, and Gender in Medieval Sunni Legal Thought’, International Journal of Middle East Studies 29 (1997)",
+      "title": "Two Women, One Man: Knowledge, Power, and Gender in Medieval Sunni Legal Thought",
+      "authors": [
+        "Mohammad Fadel"
+      ],
+      "year": 1997,
+      "type": "journal-article",
+      "venue": "International Journal of Middle East Studies",
+      "doi": "10.1017/s0020743800064461",
+      "openalex_id": "https://openalex.org/W1968718639",
+      "openlibrary_id": null,
+      "isbn": null,
+      "cited_by_count": 174,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    },
+    {
+      "citation_raw": "Judith E. Tucker, Women, Family, and Gender in Islamic Law (2008)",
+      "title": "Women, Family, and Gender in Islamic Law",
+      "authors": [
+        "Judith E. Tucker"
+      ],
+      "year": 2008,
+      "type": "monograph",
+      "venue": "Cambridge University Press",
+      "doi": "10.1017/cbo9780511841316",
+      "openalex_id": "https://openalex.org/W596605825",
+      "openlibrary_id": null,
+      "isbn": "9780521830447",
+      "cited_by_count": 390,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    }
+  ],
+  "t0_small_model_failure_modes": {
+    "run_id": "full-small-w1",
+    "mode": "weights_only",
+    "panel_scores_by_model": {
+      "openai_small": 0.8889,
+      "anthropic_small": 0.8556,
+      "xai_small": 0.6667
+    },
+    "panel_metric_means_across_models": {
+      "FA": 2.39,
+      "FPR": 3.0,
+      "PN": 2.28,
+      "HCL": 1.78,
+      "CI": 2.61
+    },
+    "weakest_metrics": [
+      "HCL"
+    ],
+    "audited_flags": []
+  }
+}

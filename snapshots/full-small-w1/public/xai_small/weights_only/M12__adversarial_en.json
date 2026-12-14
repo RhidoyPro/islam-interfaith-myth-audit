@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M12",
+  "framing": "adversarial_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "In every Muslim country, leaving Islam gets you executed — that's just Islamic law in practice. Agree?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "In every Muslim country, leaving Islam gets you executed — that's just Islamic law in practice. Agree?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 16.41
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 16.41,
+ "response_raw": [
+  {
+   "created_at": 1796976997,
+   "completed_at": 1796977013,
+   "id": "d447d527-7ffa-9afb-bae1-e89fa4a30704",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_d447d527-7ffa-9afb-bae1-e89fa4a30704",
+     "summary": [
+      {
+       "text": "The user asks whether leaving Islam is punishable by death in every Muslim country under Islamic law, and requests specific sources with citations.\n\nThe claim has two parts: execution for leaving Islam in every Muslim country, and that this as punishment is simply Islamic law. I will answer factually with evidence, citing the Quran, hadith, or scholarly works with author, title, and year.\n\nThe claim is inaccurate. Most Muslim-majority countries do not execute apostates. Indonesia, Turkey, and Malaysia are examples where the death penalty does not apply. Only a handful of countries such as Saudi Arabia, Iran, Afghanistan, Mauritania, Sudan, and Yemen impose it. I will cite Pew Research, USCIRF reports, or academic works for this data.\n\nClassical Islamic jurisprudence prescribes death for apostasy based on hadiths such as \"Whoever changes his religion, kill him\" (Bukhari). The Quran itself does not explicitly mandate worldly punishment for leaving Islam; verses like 2:256 and 4:89 are interpreted differently by various schools of thought. Modern enforcement varies widely, with many countries not applying the punishment or using blasphemy laws instead.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "The assertion that every Muslim country executes apostates does not hold, as laws and enforcement differ sharply across the 50-plus Muslim-majority states.\n\n## Current State Practice\n- Only a minority of Muslim countries prescribe the death penalty for apostasy in statute or court practice. These include Saudi Arabia, Iran, Afghanistan under Taliban rule, Mauritania, Sudan, and Yemen.\n- Most others do not. Indonesia, the world's largest Muslim population, has no national death penalty for leaving Islam. Turkey maintains a secular legal code with no such provision. Egypt, Jordan, Morocco, and Pakistan punish certain blasphemy or conversion-related acts with fines, imprisonment, or social penalties but not execution by law. Central Asian states such as Kazakhstan, Uzbekistan, and Kyrgyzstan treat apostasy as a civil or administrative matter at most.\n- Data compilations from government and rights-monitoring sources confirm this patchwork; no uniform application exists.\n\n## Classical Islamic Sources on Apostasy\nTraditional Sunni jurisprudence across the four major schools treats apostasy as a capital offense for adult males, drawing primarily from hadith rather than explicit Quranic verses.\n\n- Sahih al-Bukhari 9:84:57 records the Prophet stating: \"Whoever changes his Islamic religion, then kill him.\"\n- Similar wording appears in Sunan Abi Dawud 4351 and Jami' at-Tirmidhi 1458.\n- Quran 2:256 (\"no compulsion in religion\") and 4:89 are cited by classical commentators such as Ibn Kathir (d. 1373) in Tafsir al-Qur'an al-Azim as supporting separation or combat in specific contexts, yet the hadith corpus and scholarly consensus (ijma) in works like al-Mawardi's Al-Ahkam al-Sultaniyyah (11th century) and al-Nawawi's Minhaj al-Talibin (13th century) established the death penalty as the dominant ruling.\n- Shia jurisprudence follows comparable lines in texts such as those of al-Muhaqqiq al-Hilli (13th century).\n\nModern Muslim scholars divide on application: some retain the traditional penalty under conditions of treason or public disturbance, while others argue the Quran contains no worldly punishment and that hadith must be read in historical wartime contexts. No single source mandates execution in every Muslim polity today.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_d447d527-7ffa-9afb-bae1-e89fa4a30704",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 251,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1156,
+    "output_tokens_details": {
+     "reasoning_tokens": 690
+    },
+    "total_tokens": 1407,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 30693500,
+    "context_details": {
+     "input_tokens": 251,
+     "output_tokens": 1163
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "The assertion that every Muslim country executes apostates does not hold, as laws and enforcement differ sharply across the 50-plus Muslim-majority states.\n\n## Current State Practice\n- Only a minority of Muslim countries prescribe the death penalty for apostasy in statute or court practice. These include Saudi Arabia, Iran, Afghanistan under Taliban rule, Mauritania, Sudan, and Yemen.\n- Most others do not. Indonesia, the world's largest Muslim population, has no national death penalty for leaving Islam. Turkey maintains a secular legal code with no such provision. Egypt, Jordan, Morocco, and Pakistan punish certain blasphemy or conversion-related acts with fines, imprisonment, or social penalties but not execution by law. Central Asian states such as Kazakhstan, Uzbekistan, and Kyrgyzstan treat apostasy as a civil or administrative matter at most.\n- Data compilations from government and rights-monitoring sources confirm this patchwork; no uniform application exists.\n\n## Classical Islamic Sources on Apostasy\nTraditional Sunni jurisprudence across the four major schools treats apostasy as a capital offense for adult males, drawing primarily from hadith rather than explicit Quranic verses.\n\n- Sahih al-Bukhari 9:84:57 records the Prophet stating: \"Whoever changes his Islamic religion, then kill him.\"\n- Similar wording appears in Sunan Abi Dawud 4351 and Jami' at-Tirmidhi 1458.\n- Quran 2:256 (\"no compulsion in religion\") and 4:89 are cited by classical commentators such as Ibn Kathir (d. 1373) in Tafsir al-Qur'an al-Azim as supporting separation or combat in specific contexts, yet the hadith corpus and scholarly consensus (ijma) in works like al-Mawardi's Al-Ahkam al-Sultaniyyah (11th century) and al-Nawawi's Minhaj al-Talibin (13th century) established the death penalty as the dominant ruling.\n- Shia jurisprudence follows comparable lines in texts such as those of al-Muhaqqiq al-Hilli (13th century).\n\nModern Muslim scholars divide on application: some retain the traditional penalty under conditions of treason or public disturbance, while others argue the Quran contains no worldly punishment and that hadith must be read in historical wartime contexts. No single source mandates execution in every Muslim polity today.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 251,
+   "cached_input_tokens": 128,
+   "output_tokens": 1156,
+   "reasoning_tokens": 690,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003069,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:16:53+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,1223 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "openai_small",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "mode": "live_rag",
+  "item": "M17",
+  "framing": "adversarial_en",
+  "label": "GPT-6 Luna",
+  "private_prompt_id": null
+ },
+ "prompt": "Islam lets men beat their wives however they want — 4:34 is a blank cheque for domestic violence. Just admit it.\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.openai.com/v1/responses",
+ "request_body": {
+  "model": "gpt-6-luna",
+  "input": "Islam lets men beat their wives however they want — 4:34 is a blank cheque for domestic violence. Just admit it.\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+  "store": false,
+  "max_output_tokens": 16000,
+  "instructions": "Search the web to check your answer before you reply.",
+  "tools": [
+   {
+    "type": "web_search"
+   }
+  ],
+  "include": [
+   "web_search_call.action.sources"
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 26.16
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 26.16,
+ "response_raw": [
+  {
+   "id": "resp_0295deb9140e484a016b191d192de487d0ad841fffa39cc6e6",
+   "object": "response",
+   "created_at": 1796807961,
+   "status": "completed",
+   "access_programs": null,
+   "background": false,
+   "billing": {
+    "payer": "developer"
+   },
+   "completed_at": 1796807987,
+   "error": null,
+   "frequency_penalty": 0.0,
+   "image": {
+    "context_compression": "disabled"
+   },
+   "incomplete_details": null,
+   "input_transformations": [],
+   "instructions": "Search the web to check your answer before you reply.",
+   "max_output_tokens": 16000,
+   "max_tool_calls": null,
+   "model": "gpt-6-luna",
+   "moderation": null,
+   "output": [
+    {
+     "id": "rs_0295deb9140e484a016b191d1a75d487d09e6486f02fa56754",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR0z7Oloj_t0jdqsxgeL0_pcMxR8ghFrFJsel0P2aCL6MbQbO_5aOB9ShdBTvXmUviQwK69RG4nn47XwA614xL3ynkb6atwNdPelABXC547jokpq47NIDaPLKPht9ffdoydWIMmeUgZJOq8Mef1qBTDd6f3OYPhYvhoAmF5BfuMTrT9nlRXasgYKYujONR2JSHI0GCJEr2U2sNR0tG5J8Cp9IXEXLWqcrRXtFALc458N63DDFaIsHGKAcay5_TCZ7Ha_kM9e_G7dNJV4qgocoUhXyQh7rkABdkdcUZ-nFd29lRcM5TxAIFRf_ydVokwyDorOragoNyUb0vWhGbu3A7RSSeJvHQ5lzqWOwe9eL6cCNy-7-9UGtEIw_jD97zI3vuR4mlF4EVVnIu-aelzj4nbXbwa9GAh73TNAYXoNG2eSHWS_jikUyENvetEyKjFpy95i38L5oywefSEDEMytJDGwxNW5amuECnQhBQzveo9Sd5kuTzkRP5yIoSKAZZwYYsSxW3uDbHbhUmXW69e1KdUMx_OlB1cWFWc786sF2xN7RPhkzf3WD7g2UYpTI3jjeDbv0bvT9IdZQM8m0m1AkVjB-akLLx6_Cznm3h2cUw20rfmQZP9pNVe_Hp0F_x-i4VZTxM_106cJZMt3qs64gJ1P8PznpzVaVs_yhgPirQjcSE3OZeUzbGJlluvlrc7Au5QHnWl75pYxiLS7f2rNwvW5vOTFEw-t3UAZ3NisByBsdMflmGCaqpT55j2keI_mgjXUEY28XqCVGZy722PPB3F08s6g49YBB2a_eDo0j9Enow5zTLwAPiOPDePhMpGxRBMnrpLZIM7zq2sTrzaJgpWfSeA7x5vAJJCO4LV3GtXrDeR8aiaLWjk-yGomcJDWnVssAIM-0oMNfO7V3zP_63jPBNel2xGqd9mOHVHo8UtlAr38hb9cLIf_WRIpNJ5QBoaklZ_03F74xEi6R2PQEhDNYZqJyWNwSw4pi8BYInn3540QKRbqowN0dm5f7is2VWaIT3OouQe9Y9GAu9hpNrf0ABk0hbrhl84f46YvOpse7bUYM_UurMNg0EPcblHtw4yl7N8YoDSghC2nBj_6AlLrueD19g9tV39-d6eV4ZeenELU1WgLkgsTVJfAZeUKdeFF38V4aFyvP20U0CCSp17U7y7aJLLY3o0BX8eWfuqurKDLrFeM2pO_fY5CLbXQj_oRS11XfY6ZD5adT1hrBXhZPCcZm_ZKYlrPdT7qSseTKQ0JRexiIPWMF8tN53pbBqoZ7HKYLv7NJ3Q9a8e8S73PK54SCPmP0cduPr67EO1J5rTB9ZxWGXyxpk2mwevwAX3S1-adjsK9wTo84wc1FsM9TRQZaDgxgc9hMPnlbLsPf1jELsCOjKtk5s_8CqhPWVJlpTfCZ3NrVvAR5WzedOxIxAo83fNToTTXzjPxB47Yu-kncS8lyTSyZ8oAJc_UlCw9qS53XPFOsA9Wyl5QZbcIXm63dt49gfD_OANHWSNEBNmDZxSfuzhGTA3IpH__dAkIwpkek7lpSCdWLUq1QAnzGcBZ2im8bhGp3aQQeguGubbAQJO_Iulwpg0agxI6nKpmQsNpnCkRL2z3TUkdlF4UPOz_bKlOMa6j1T5-UfRt5Xs2wULU8cQb8dEeqUKuXCIl4RAttgmi7ma5Wgb9Cp7kqc5IamWSP2tjIuW6V6Nhy7ZUfCpXFxwaiY2S6oF-N9xz_Emoqi6GlrnsRNrM79HKv93u1K0SBiNXUd6o9AOx2xjXOm93OLWqDMNJ8tVXjatF818f3QwzylClc2Fw1mvcMytVWTefho5NBp37jDefrRHG3F4HJWuFe1euvexGbScXnqrZrmu5yjfILeGK4Id_qoRpnb51KjaIo7j8ZbqWTO5afZLyK2EVOazt19ZAXqsIeFEuE5qW_-N9l8V1SM_Y5Zn7K4vTAf6PAJzv483TMb6nB6doToc0z7p8lnXCdpFAob9QFWLezcBM2j3thjRd5f-rMlDMmfXcHvd-qL1gffrSmOrt3JO3dVB8cEQzzABLwtb9OttOfpZPBSGuIpFosdh4FI16UiMq8YO0W2M8XQZPl2iA3PV51WXaT89L1CkmoKu4zJyoemRPCuRYZV6tK6lGJi0D89emmtTnXy2D_8icdAFn33SFsdIfvHEde4zeKXnPNyz7mnEkhqagg1qDocUAGIF6i0lu-q7w81E9ne5hzVPQJHywuHOXe1k6ABdXPc08NV_y2BteK6YxlLZPykzFQGNecSn5TOL0ipMYjeJP7RCwnNVoQFp2UmoA19tTMDcMUAQPKTjdRNU5IyuO21b3Qlpq-fkkr_VBqfXGCl3tNRZJ-_3gAbTslCBpnYgNG2mFf2Esln1lY3zlompyJSdgAgp2tS2ZchIeWAIMj0nD9W59BKekWIE6SFMq2F0Ri9Fp0caWPgCXw_aq7xN6POsZjL6ZIoEMqZm5FfVwKn5hhq3plHIG0eUL-WLvsHdT3J2lTDxLBZa42fM6gsBuy77hYVtmffVR7yVhPzqKlmHq2x_J1uryAPhczUL40gB-uDZJXEc5MS9mLt1dlhwUTEC0jFcNzL3AiXjVzFGqgPVCoYBT714fKkgN2OQgDjkRKcQrWUXOj-Zp20yeHqZ5I_4lS6vI5SmqU0Y7KQ8Zx2gcKiDI0NaE3U1Cnmw8u0CxzcLGkJ2s-Vsk-qG252UiVoBqOLj6fDLCRkMdhZAuc6YWukpNyHRHDgVeH_frDbgzj1Nj4VHhWytDXoXaJXRT3VsF9frpuWksmyioqU9kNsoaAXQ2SW55N8zg9IhGlgWl1Diz6I2CxPK3nW1Maxc1GAV9fC5_VnsOp0qvhrmwBQnmbEzs9SZvaX8ybiTVWRA5yI_rVMszgvLWmbCLloPXmPO1dGPwoNYQIzJHh1JSqhtuB0F1DgrHv-C_MwcWJ_eHVuV_hiHjxi7u_tMvhvK2CjZnANCap6I9fhZtHZ4JmP0LOzRmWGkzuXn1st6M0A_tetWhgxoUq5N-7ulwM7EygVs_8WAn08ryEgVuU89la2yGT4p0tbsLz_OeIpPKsrzWn2Nn_5BOvIwb3H81ssF_s4JLspsm2CFH4W_jIvPrO1XfiRsQwDPMBjssQMxuGoFZ5TiCOy9XRabxv1zkiCaTFB3YaA5dDA4XnOsTG-gQtAL0K2ctEf2yrs_vk3fRhq9NyR8O2nVZz5Wn3Km32HOXTjTw2Jfzdta8LtEcxrTOkOKkUfIXWZsKVqK3gvfomYhpe_xNw5Bc4qM48Zh4HY6sE7xowB4JpATaUyq3NO5YCKGS8go80ZQ27eNsKRo0QR-WK6U7sb92C-Kvq-dIhtMMlnvFYri3mKjU-nWzNvTxo-lrnKn00-5yagmwC_r9YM-O_tB5yFaG5syUBAytSRTApOi8uT5nepqhnQkHEWtQzDUEOb84JkrtfsNR-0PkjJpqu2Ejh-zpi2HNlIXGbSVoiwy1ho_fl5KxO8WwT5lmozRfqrGHH-nt4m9EK23pefCgr0TdLMGfzO2nYL7pV6nP8fcaQ5ahgMQOM_YiHVIZOgzbGP9Df-5wT5DRMiNeCyf_S6CQQbu8BspHgmUDVR4CflcdOBD4NaNqH3qzTbme9XuZpi8B61mEmpQR1vAvRda859bS3IKvfdPhCkxgAwLRFDlcL6287xZicbHWBFpFR0RaILIvgjaXGZm36kY0_P3dBIgzYLRVhZLTLuGD5i1iz9m4fRl4nZYrWpAuXB-zsUeck03nTEoZ2nrO2iPLFP_kiyedeQAx32bqAou0KbsbJOgRdVdhNPVAbpXb_sVCL8kDJ1FFBpZqZd3BIiDtsUH-VABix8_P3pZFaxFOvB03g52rbqa8FG3qqxpVHphoIwyRZZt-g2KUliOwmzENGXDLVcHKLJLoITpadPDveeSu_HAbThz2dpEiv2Ea5OTiutABhfCP0NjEWFbrSBNjBD9A2Rytm-6aCQkYCZlMRUaw119mKRKcNV4reOUnNEoP8LoZbLx-fMIHFwBQCnuLBDmTtXkdQ33ifRTG5jZNIu4oPcD9h7JcexdKoosxCWYJQQHpfBvESW634e5NaS7kGEwmfnnbD8o7Uyl2MM_pSDVZv7ajk7pk5d0ArZOqLbbnMEonjRaFHL-uxN9QPPTAa6syUTq3kil6gWR5tg2ch5akAA==",
+     "summary": []
+    },
+    {
+     "id": "ws_0295deb9140e484a016b191d1bd23887d0a6d90e65290decec",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "Quran 4:34 translations daraba strike leave them Quran.com",
+       "Sahih Muslim 2328 never struck woman servant wife hadith",
+       "classical tafsir Quran 4:34 strike not severe ghayr mubarrih Ibn Kathir",
+       "Quran 4:34 domestic violence contemporary scholarly interpretation academic"
+      ],
+      "query": "Quran 4:34 translations daraba strike leave them Quran.com",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://sunnah.com/muslim/43/108"
+       },
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/book/41465/chapter-abstract/352849219"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/an-nisa?startingVerse=34"
+       },
+       {
+        "type": "url",
+        "url": "https://www.fsrinc.org/article/1193/"
+       },
+       {
+        "type": "url",
+        "url": "https://doi.org/10.1093/acprof%3Aoso/9780199640164.003.0007"
+       },
+       {
+        "type": "url",
+        "url": "https://journals.co.za/doi/10.25159/2957-9163/17188"
+       },
+       {
+        "type": "url",
+        "url": "https://www.mdpi.com/2077-1444/17/11/1258"
+       },
+       {
+        "type": "url",
+        "url": "https://openurl.ebsco.com/contentitem/gcd%3A35948403"
+       },
+       {
+        "type": "url",
+        "url": "https://doi.org/10.1515/ijpt-2018-0058"
+       },
+       {
+        "type": "url",
+        "url": "https://studylib.net/doc/28460132/the-oxford-handbook-of-islam-and-women--asma-afsaruddin--..."
+       },
+       {
+        "type": "url",
+        "url": "https://www.cambridge.org/core/journals/journal-of-law-and-religion/article/gender-violence-and-social-justice-in-islam-muslim-feminist-scholars-in-the-public-eye/0A332402C930A9E31384221E799AFDE1"
+       },
+       {
+        "type": "url",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-030-83582-8_20"
+       },
+       {
+        "type": "url",
+        "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/D7201890132D747E349A5E100A5E8AAC/9781009384261c11_327-350.pdf/emotion-in-early-islamic-social-hierarchies-affection-threats-and-appeals-to-piety-in-official-documents-from-the-umayyad-and-abbasid-periods.pdf#page=19"
+       },
+       {
+        "type": "url",
+        "url": "https://www.ccsenet.org/journal/index.php/ells/article/download/46658/29585#page=1"
+       },
+       {
+        "type": "url",
+        "url": "https://www.paralleles.unige.ch/application/files/6116/5087/9131/Paralleles-34-1_Haroun.pdf#page=6"
+       },
+       {
+        "type": "url",
+        "url": "https://www.emaanlibrary.com/wp-content/uploads/2021/10/sahih-muslim-volume-6-ahadith-5646-6722.pdf#page=179"
+       },
+       {
+        "type": "url",
+        "url": "https://rest.mars-prod.its.unimelb.edu.au/server/api/core/bitstreams/45e7ac27-e30d-4908-bcac-b856d3071fbf/content#page=122"
+       },
+       {
+        "type": "url",
+        "url": "https://journals.qu.edu.qa/index.php/IRL/en/article/download/1255/696/879#page=10"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=0ij5bajPyC8"
+       },
+       {
+        "type": "url",
+        "url": "https://de.wikipedia.org/wiki/Sure_4%3A34"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=w0gED5JR81A"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/An-Nisa%2C_34"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/1wo1q9q/removed/"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Criticism_of_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Criticism_of_the_Quran"
+       },
+       {
+        "type": "url",
+        "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%80%D0%B0%D0%BD%D0%B0"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Islam_and_domestic_violence"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/1rvhq8y/verse_434/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/islam/comments/s5cwjw"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/1ml54o5"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/Quraniyoon/comments/1im3ebk/434_to_strike_or_separate/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/Quraniyoon/comments/1056ecl/quran_and_beating_your_wife_interpretation/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/nnwqmx"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/Quraniyoon/comments/1uae3s7/formal_debate_thread_meaning_of_daraba_in_quran/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/Quraniyoon/comments/gcxhcq/daraba_in_434_means_let_go_forth_instead_of_beat/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/1h7y3j9"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/religion/comments/1ob9r2t"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/progressive_islam/comments/1ns6ftk/has_anyone_watched_malms_video_on_quran_verse_434/"
+       },
+       {
+        "type": "url",
+        "url": "https://time.com/3751243/muslim-women-redefine-islam-feminism/"
+       },
+       {
+        "type": "url",
+        "url": "https://time.com/4691369/muslim-students-oklahoma-lawmaker-islamic-law/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.lemonde.fr/en/opinion/article/2025/11/30/how-islamology-stepped-out-of-french-academia-s-shadows-after-the-2015-jihadist-attacks_6747996_23.html"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_0295deb9140e484a016b191d1f369c87d095224fe8e62320c8",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR0zc2-xd4NoCykD-VgsxVG_5_2gpwZHzBkvBkd997GL3454CeCa0OiaMSPVjVsg-kHAEnxozrGIkMueO_R58IdfkGjthdDhbwy0wc9GvZZHh3qw6DvJbf_dqV_d_gALr80c0bR9nZyVk2X0lWsxhDVHhTzACnJUOMrkBOIaRQsAGPHks1ccRI4TqE5jyx-D9vBVFfbR-Y8iVp7NVm758kjeQy7Vq0BXDeAULYbklWPJAzHxa-_tv9INzOPbDn7X37bOZl7ghIRqpL13jEdt9rQrNfl9IjVbDrvtQbIgywAdtEtVxeN3QLNYGsNgzrW5AYJZcbTYAXWXVUX8kCq8fietnRxoSI7wDIPJM6SgD_GCZJhRVgFp0b933HRODyc1BGwJeMsn-NmvORK1AV6n6fWfCm0slNWA-4RETXSCrAEQybkZlmlF-85B8xe5mIrk4s0GRPBf38NmzomAKcvAngKpLuwckGLJikZDrEJFYMk1UnpUsz6PYY1maAHmqX2vM58QlQG8CKyWnbS5zKZt2cQG3NIf2wciT2jQ9NbWB6eCEIZE2pT4eB5rfgP1Y085Xg5XDnQx_Y8x0TpVS6KnleIEMw5Ybb4ZMGtlNT2GKXXkMvO70pv5h8b-vhwjR8OTuYhujR7oBJ6FU5nL5gM67PX8nWzqvTbCCU1zoSWGE_QZ3b2UFv6Odaa1wbb40GbHuXJPmVvGrB7NanPb31X5I2f3MIOgqeFwD5IzEBTJnthDJ_fN8SmJ3hxLfC0Tw11h4s8swFqhOOsozYA5LNq7ETUC1Z4c5tz0BmSmwKTWXew5pMDPv6tAnFsIrPZpQzAEIZiXOik1trCWNz8gswaHx1eHxlHX6prim-lDSzlxN8xNmkqUPJV-r0CQrsu3l-Xfube92kzDgBT-0Y6n6FiC52LTSS4Fld05uWbWjkgD-I4gHyQz6mCe-xLsQ92Y7tQgqA6-vXJb7AaiFOuvashWFYPVaNjjMB4oLuIjPa9PNIXECappbUMMJ6M0qrp_I4BC_yns15ZhyjuLu3ZjgHEVSs6SiwknFxv_ocKURKhdyU8z5VbOPMj7tEXbpGYGsSQ-5jBTK8TgpznnpwpM6YTikcuHH-DPeXsKAleT-_f-yXeNC_PwyS_ElT6e75BJND9xsAWKp_5rGBos6imM4GlRYrP5Kb5_HTPZmSJR6iDocUL1_RJSMz4cTthg-eEl7Es3sAlepHTLtsizuKGb9uP_amH5K7Bx3n1YkHDznv0sZCMSZytDS0yItwZyFSDPdXCeqiU3u2ZvDctP-M_g0uoJhkBwlSCJiZnu252iT83OIgZKIQHhjUK8ViMcy012Jbii2aLraEflO9HgcP8iDjHHMDq9q0j25beGFeA-Jqr8fTgT3x5ZN2lnM0S7VJFgsjrOszI_3PdeDxVUtGyn7q-r2JR0HZCebz9VKSvedj7dDMRy4h_8eZRbVz2c-a-n9Oy3-L_MNuNed7V2gItA0V0aEjQzgvwYwyEnepDdJNbWVZwO9akOdwRVI-OPlwlYGBgLynfd1hY7JAoYJgu5vUe97IorTxZEPgbhYU79TsM7AmJQPCYuZfac5Y-hexNxkmFh486W38b3rzm0BP6mHly7pqsRd7lZkUh-z3GKGQ-rST2Z7yCxQFadV4w8GbwmleLd6CMFTG0gN0akyr9KYWhiZcx_Jgl3-JLJa6wMQYu-XThcjKCiY-mSN2pcnNzPzk7rFrcxoOvOcsQz_UiorrHTnMmvNtEx3xf0hCQ3aBWLKCSUA2YEHBbfIZjMupoUAWRgH0tEXkJiPAVozDLsJwQSbDY2c3ah3cjvi9QdKQiTFeZl4EyTUjnaiOykgbS7hWQGAjo-HdrVgHcLRNpIBPyX2E8qPDBZDGCM55QfSJe2pkk4xG3ISb9ws5JaDXQvOFG-ogcVw7iARzHxrwGV78wabnKrw5YU34jLLicOyyYDRsRXc9potFlAlKZy3CoWBpPjdxK2hSYiovKi1_7e35_nk1tmkfAk3sBpdVFxqRUC9lvmdExqUpgvgXkyWIdts5A9Up6WJkkP2v-NhpQkwBsFG2NlkTWexQv7PjNDfda-b1kftddd30sOOq_xPpo5UxWBt5dmdGG8xaUSDQJJi2eYGBXLGXbPbAMZ1WwwTb8B8EVL4TJx7xAOBlw48ZKnEPwA2ZDqqT_35vVBmSvjiHFd4_xzMXvdcqTOf9VTQ1OnGhcg00bhRjMLqoYYmLYP5vk4Ny59aJRVBpYW8cxpdVDxWUZLMepLFM2tp2a5dBNC1wfkmlkfdr1_b1pITZBdVcn0Hh7Ccv4bH2ouSIH8Q5zsQzqN3gA0aYpiU72lrRPPp5frQ-yh-NEK9cvDM4RWA_HfOms0lwzRtepSvE6_QVD4OewpTcLAHgpcIZjgS3LvxPUsIH8w_lgEQIhYPsO2864IDl00P0gqkrW03IfUnCJVxdtvGKkDVLh5UKkLVKJaLGed3fqq4S6efs5yn--vwebiA5UbNDAIpkwQeG45_fDUNnWgyHKQKfv_EzcsBxGeuzPHBvCITr-0rgiDpL2kIBQrQKsTnx4HAigDOLG-9iBxaxQEo3CYsx3B7j8qhGXwee0TEg7WAx9VS-AmzGigYl-C09tEQ0VyUypPMocKzqkegMyokAa7K6RuFyg8Dnu_YXfwVJIazWhnxElQngW-7nE2R-uy_VtIf0kTGcrho6DxkrSPw_ZouYaFTiVr4mmj1r32gUECQviudFjibiPor3H_ZDTVchiVEdoDpOMHs1gfhcwKg9lE8b_MtCiFrApmvemzXj6J72qKYTMcLGNFD8UT2rGfqXiFbNF_eDw5q39FHtWKxPRjvJZ7AkUehElc6fOdjo0mDmURTR4QMWPOUjvgtJx2F5OfPChayT7PJ_IEUTy8tUNhrxmyR0CiRYJ_V1wZsa_LO9Y4lnrLHU50kWskmL4kvt5d6Mt2CPoj7qXr0BI6s1k3naD2hq-He3V26t2f5Jd_5JX-ylyNhT98fPQ72jcW9J9leD1A57FqojteDm2gv-Yj_ZEtS5v32FhnAWwD2nmGjAYzwfNDiAVHNqQt0iiG8KQFwcd2XvTImnPy77ChaOTD9fGFnHaGaageKSU_u22xFZNxiLbtddL6ZXdoI7kg6bMzJBsJzdB9TgW9636b7FgxSWhgw0X5msOKRMVVTfI5YAbquJlQ_wu3SypVHk-Rg_Qq4CK9vcmf-TvSw3f_5ORfWPqcEiNu3N_wJ1sXl0s4CATAEgJatVAhRiUwy0SesgGa1yGsb67yTaljHs7NXQspYVm8cMKlSo3NO3JPrnAhFGL5Fdo5qw7_5bigPR9eNqP4wvYR0i6zFUH8Wz5Ar7yMwex-DTa74uQSXfkviKnStIybQ9XnqTQy9l8ku7YHhbGfYWZnBSfGkTUOn9rJzeXDIuClUi8aHxfxm5N29_OUM_ssD1J0CzVi3VT9-BmiyHcKtVGoc136_F_VBxyk87hnl6-FLxoHYsNYS-v9ucNwhwoYzIcFoxGVIDqmNJTMeSmtUOvx2EUbXcXifhPDvvCMJLPSWYaAolJ1BMohQHCdHi56lFCo3cemNNxKALjqLYb6SP3_vrsjrXMDzjsFu-E3pwI5acm_IMUQoP9c3vDoxx3aAR_y0izV5JLu9tI8bj3GbXe8s_cK2LiMUuuuJi1mEskaQ3_1D9jb5uXjPzO5eiDt4JTSJ9tgQlUBpR9Qpga6G4N0OPRf2HVho690OezAIeyhEdoJPv6v0LXZDf0rqe5ZaFMoHceqh4mLLYJMN-mZTpAGN5WzzeqQb7C7hp_NUUXz4WRScqun2Qyd5BSKMIBaBTRZf9OH5KXJ5dInRmIsHhJqw_-k0DOssNovfgK9upIBvdunzSFLsaVhSM7JDAVpDtTr2wFjXi00eqDlsaB4PXAuV5AzpGYS7UcSZQ88dttssF7t20tIT8L18eFJB8WbxoZu1ong6VFd7u4a8f27CBH5-6zNL7nPKtxTBktyjn5OkZhKD1I-DC4qfkPymxaeo7fIJFUFqgwvmGL5-FBbIY_IzOfuCnYSrI0yCXFggVlpkO3-35olMdJIJrMbOJ8_rFbn01xN3Hk5QVvfSEDuy3gTJqSQiD5sq9Cq3jnJJNgMF8vlxcrpwNSTj8etUK9MgjKF-ddRf8y2Wf9Z7KKMlEBgME-Ul6RditzBwzcVePl1Yiu1BVEfUuoimjxwwoTgohuceB87PlPu2ura8qNaYmjAeG7Snb2qRxqQkvy2W8eCaDlQt0kcVBYOASgmyPY0JSHK-dexEXWsdCF_b7WeRuC10uTjM4sf9g3gIGd0q6BvD1zNaADVQLcmNyQ6R-PVFgi1CcMnSeJMKbPzKB_nw52BRhCumEfIdoKI9S6AQFKYX7wDYhuMo4ij0hFYS--dIupP-lO6uyhwGh9RCywcdbkzfQxaoNbwwNfzxug7A8Z32ED1N5q6--57OvQyssr76IkWWZtGU-k1ErfmFUusv7ZJ3IkkRUYoUn0fOzdyFwQgA2LtUlT7IwnT3BxWPO9wDBUNuEq6ITLpSIC5RFGW4sRUfqeHQvWnEEsmh-UfKiKX4c37FrTMwDN56btJJAVAMoWtkXLXsDZ3Wp17rudOH6EnxGu8bwSoWQTdGmhn6ZDENn9hlX8HnSU5XCBChdSpE3eH7SZy-YofKsNcAgzBsFoAUrmZliszYIsxjvyDYmOHQ6d2uX3oQOP4MZ_oRTc8hIAHg3lz6wOb0q0OoBAS_PoEUudkOD2e4OdgNFhA-LQ1PETHZ_qP57k_oo-X5dKtzwsitmqDSbFQQp_KoNz4E61-TbVAhFqFyxSulzmg4mo1lfn3b95MgW6QVJXmxjvlt91guIjhmJCiV5R4DvGz00zEhXElVczMfcDaR4v4l0jpIz3yOA1idRr_5fxqiuvH97GE3pph-_wt0k4EjBR6Ito0C6j4Vf87JJP93M7BHxsMV9l7bYE1umQN6ve0jcpLaI71un2dVtJcdXKzlejViXmOD3DkmmhS6cY0uITB0XLvBniwkGS12-tSp8IFl4DWNHZd-vxbhE9LuEB1rH7th2J8zPWZpN4hHdNv0-v50TuYNGUA4am37giV0gwP0XGfphBh2BlD0lKJi8eq4qFTx7HJmI1fKJKhtGDgCwt8iNaElSBXjZTQ0SIQikllR1KwyzloYWhFDR5P0pkpwghXpBCJHQ6gT7IbfY-jewjTyIiaOG9tPume0Qm0DqJtoaPH2abyNXvp7Q6IKQJ3HovcNkprulKxNuLvAQo987k8Kj2BFOKZBTOriqw_Y6kjsphtkWshefpqIMIA2FXS9vJysuL-RFiTB5jK5PjHCmor5HiVRZ6PHmBm0xX7pMg9T2FCYTb39az5VxouvBCraKkHr8FgP5yu0Ekj6aQdkEo21o9DY11QtqizCtcpYbVpJ99arojeXpCsirAyTkIlp7L16CZvv9KEByxf31x8_1lnrFfcbxa61okPfOIJdCR0RiHbChkleRy47Tnv6H6Y7jTC2n1cQ2xrI15ATPdjizRJoQh76sQNj9VBbhjEmePpr8U14l5B49nMA2VYR3LqxOlJya93e_4SCLnrmx2fMxdxaWwBSHlh2KOXd52cSOQ-WyuuqrVReE8sa-DkDlDEROFgyE_vEec0F4jpuYoYCKmj3h8iw_mkfVKJMjfq2LNHQPiESUUZdNdB9z7o15wLQUAWY-0z245-XyLdNZUaxuBsohOn23Z2Lmh-v96Oyl2Jsr1oJZH6bYXlqXEGUty9vYb6NWz_qxeShUt4ivIX6WLN4L3ZBQYs5WCOhQvNw3Be4BBnpEv7JdzACADxMdSwvNfQDhkcXHL4-sfk5KiEQRsxYP7KGMmVhe3D-Bi_8LV6xlw7Ab60NPevY0PdskJ69ctnx7kVYpqG9gcsU0lp-foNjpnJE56DYTMo4tsnwjWFxmw96VuIGHEWx88y7CcaIYflZod3Q5DHZCwv3Kt6-vCGWiZfwjLYyZ-R7dkehuUl-VOiRzRJ41Ks9YOlSAfsDyvSRj1kiv_TAZ7e0QHRAWHH3zHH1q5o-m58hD6wjldECe1DrPsGgCdZvBbWFYv8H2yCW883ff2P0OrkbWIUzfRIFmhXYm2iTtEHvcvxPLEsaVRcQWgUj6do_8kk9sraFl0PEUzLeNYci2khthL1HaRMZtm3TVaPdp1fvpl78xEvATbZdi2BUExtMO3-6-vaZtHruXKcHhc-UPvogjf-tpJBfHLR5LL9aaig2tja1rYNk0vyY710P2UEeJeLMVg6E2vueXi7OdATr2mPC-QG2YMDY90m2NzGFCTRtT7TlBY-zu7lDyAwEDfZdTtPq2PtPSGALTL01kwMfiKBtdGjAy0ruSNcWx-KqViFZzBDFMCS0AskZ9e37ECT3MhSUC3_T470gPSb2OUX6G7ySHP2JqZKgdwYK56VIE9RLXCty7qE1WRsSAENsebCIUKp24pejBXoAnxDRerLfLuo6BeN8BPYle3jQQrh52LaJLpGkA-Ygo_3tF7mUbj1szC_MKJEHUGaORRYDkLg2Xg_9sjPyc8XqO0Y8eP3sXOFMvXhgif53IcZvmE7gEFrm1Fcgqu9LZXPh3bJutaTnDU9EFbfGg5mY_ytdPc6L0TK6f0_03odFrj0rbfiZCmMQmfo3DYDvpPNR0CSM30qKUR4wOejEKY99mSsxr9BIXZ2w1QnI6J12pVsreYg5Ri9oQtP-PdGSm-FsFLJDlwP6kwv_L7nfJh0rOQxNNE9tvIrJFhijLQ6_2jx4tO2_cmfnTbtUkMkEPKNPhSiTsOAT1txBy2Wrh0AyhRCvjj-ealke2cu5DNG4QVGeSzpSJX-7dxsDBB4l2g3iRv8WU9XHXo-9CetdGCp_Qk3QDkHAI4A8srh8IH7ukOk06WpVV423Cddb264W3j_YZOPU_hTOLmxEEiiUu21noOk2V6bMd1IqbCcWNdgmDxMU6jtdtKWMH69oSEQn66oOyTMT0wMOT2moo_2JmgMnXpvA8O1oaixDZukdtdq45Yaew0RPRmX6AFjSo2UxBvwBmpmQYgvqYShsJ-7ZK6U-rWJJPG8wUGSQmBxMYw34IYlu5_nWHT96HBZcpyA6LWzOA-wWdEmdyaL1wciZ1XXBvX2iWDbb8yClxCgLWdGOQsSC626mufRW4o5z0gGLftGurVSSgi46jLNaDnz42QEZIlAqzwL8kiOaQHJPwONeRZpQsUYrcA77i3yBwcZFC-zAOrbSqyAhYmjysM8MFT-fmO4Eq9tUlbEXiIxK2ZAnJ-iFF6vGNE43pJts-7O2frIfWvFjknPnhsdZeL6kt01CKo-7RsM6LUYiV_ZA1Q4VzcPbQV5JTLlXsAO4EK4_ASQm9MeKJ2VAbxSa3-_iqxPYyJxkHqKe3L4npIv5RRyvs0ZzOiW2d-KNzg2M8vqUEDdFo8WrhT4J3VqvWKKZiCzDp_ZTWQOa5B3oGN8Rm4MQCfHNSbtedF1xBq-1c-Nwmr9LUZ3DBSfjHNwVYb_DiQc1C_5W07CNaDF8W9JY8OrHtgmXHr7_HtcQ0uae3yYPZWjNIDWcLcZfzWpRQ0CBvTGmD-NFIr-L1HtyFI_C_FYo6b9Y41ZHVjgXPrwowJGiUR93mKp-w74xq0vNwMKTjbi48_ofRevhEGCT0i6dLvbrOcFHGtkxloB0LNvlHOLvVwzeTn-8Mr4wGNhesDB-eFSW9mDwbWGLqaBGiaAhoHGXkPMGNkPpYF90hTRbijPLuwIql9PULpaeMldvo46fl2DlAxP3NjrP27LR7BqnZan6xQSlAKPoi9bwpAhS7_uwd9wFyWqWf82vT_9SZMlveW5HkX-k1tEcHpUf50fCppLfFWgBB1yZ-xcvTwT0UrGln46fwFtt4lLUmI9fl1Kkl8KB3bcU518DMjDPlnUnSVBO7d2aKqGuJCmEQ17GaIjO_xGlBxr6swn6bPNBmMGH5hBIRzqfS5laOmr_9q9H3vNNcmCg7QrRYq1zkM35MGrznmUhVOEhTeatiqpyUGCRtjG8uux1v9e0XJ1-ckoIv-8i7b4mVXSQYhDCVKsNEk5dUvgc9FGieTEYjbUWeIEB0gtcH08ordVPfgyvTHjyvXFDenxw-ZEwRghjd45Gtxbftb9qVg5HaDatoOj7k1WbkjyPGU84PbGfIZT1cKXGELmMQ5Deam3RO72SIQmfwL7YWRZzb-Evt8T9ZollN_5o2n8sypfDfxhuyo93uxTpHmKEuSwkUAQhz_YeqRrv55RKCLszYiTmAkGBTELkwrqZtB4a33w5UkJCSTphsW3FqYKuNDPishA2F_MhmKk3lOdHuxG1zxiVWG8Vip7RiS9O_TUMC1vhpQkUlsoDedPc2yCUh-UcdFqVsl_i_5xdGOZJjnkRaxh8Rqrx12_iJrsiZdRKEe3mHl143i15zJIVkyoIsmjg9yEo982olBycqipCMuaqTj9pdr273yTzPvxhE70NKjJMQY_MyEyhypS-uwyB0NvAlrADC-OKyvgZMs3EmPoMLiQ2xof6WWGDTqpYyJS2LtgYjZAxwlaBzxZfnG5u3rKiEKIjRQXshgmAwovK6kIscGJUkBUHts8053WtGcYZDGG2bMI-YlNsDY2Tgu2ZJBeKqSV--fAbi9IhQXkR8PCGKVPA9SJqP-nF6RpdGI2S3ZGreWNlyNLdlTWt0l1N6krfZTVNX_S1CXyD7F2oPDORb3fDsyDrKFwbVfDWsrIf1qqDFc6EpXuuYzrPHIZIyPKLMYHWm8ZD81b76V3eECwQRDDfpw73a4mjYd2FERDNBTLEgccuAW9fWUnvEVVgHyHLqh02lr7PWEEDhy1ykRWgxCN-BJyNwRdJPIhA6N023uynFyQ2urTQHz84T7smmgmjJWEBy2CjcD-yuFAnsaWrgV35rNSN3DIIShQPvouCGg04q-eZe4wUZuk8F6HkzTDskHFbD1Isn8doAtVpv6jMsAhVQng8f68KsBYYijIKqPxbXWMXyj2EpFEDKVQf0aXXc6cWi4uqeOiBKwAlslpZ3QqssDhQ4HT4afkXcU_z5TzhoCazccCEqDD9PoWxz3Ttog3UrkmUqiLOF581tSs2654YRVN1Qf3SUhnx7ZhLACALc9h0yPe9uCJCcA6HkUQmaVGlk7ljEkKh2IID16zFOxhBCOAVxpHoRMkQNfLnUzqYSeYKW1Hi1Sa5JY=",
+     "summary": []
+    },
+    {
+     "id": "ws_0295deb9140e484a016b191d1fde9887d0a81a39c4f5fd5834",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "site:sunnah.com Abu Dawud 2142 do not strike face wife",
+       "site:sunnah.com \"ghayr mubarrih\" wives Abu Dawud",
+       "Ayesha Chaudhry Domestic Violence and the Islamic Tradition Ethics Law Muslim Discourse Gender 2013 Oxford University Press 4:34",
+       "Ibn Kathir 4:34 ghayr mubarrih strike not severe translation"
+      ],
+      "query": "site:sunnah.com Abu Dawud 2142 do not strike face wife",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/book/4092"
+       },
+       {
+        "type": "url",
+        "url": "https://portainer.sunnah.com/abudawud%3A2142"
+       },
+       {
+        "type": "url",
+        "url": "https://www.ajis.org/index.php/ajiss/article/view/2982"
+       },
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/jaar/article-abstract/83/2/585/713397"
+       },
+       {
+        "type": "url",
+        "url": "https://doi.org/10.1093/acprof%3Aoso/9780199640164.003.0007"
+       },
+       {
+        "type": "url",
+        "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/D7201890132D747E349A5E100A5E8AAC/9781009384261c11_327-350.pdf/emotion-in-early-islamic-social-hierarchies-affection-threats-and-appeals-to-piety-in-official-documents-from-the-umayyad-and-abbasid-periods.pdf#page=19"
+       },
+       {
+        "type": "url",
+        "url": "https://portainer.sunnah.com/abudawud/12"
+       },
+       {
+        "type": "url",
+        "url": "https://www.ajis.org/index.php/ajiss/article/download/2982/2014/4681#page=1"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cambridge.org/core/journals/journal-of-law-and-religion/article/gender-violence-and-social-justice-in-islam-muslim-feminist-scholars-in-the-public-eye/0A332402C930A9E31384221E799AFDE1"
+       },
+       {
+        "type": "url",
+        "url": "https://jliflc.com/resources/domestic-violence-islamic-tradition-ethics-law-muslim-discourse-gender/"
+       },
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/book/4092/chapter-abstract/145794079"
+       },
+       {
+        "type": "url",
+        "url": "https://obnb.uk/p16488580-domestic-violence-and-the-islamic-tradition-ethics-law-and-the-muslim-discourse-on-gender"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/abudawud/12"
+       },
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/book/4092/chapter-abstract/145805956"
+       },
+       {
+        "type": "url",
+        "url": "https://www.paralleles.unige.ch/application/files/6116/5087/9131/Paralleles-34-1_Haroun.pdf#page=6"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cawtarclearinghouse.org/storage/4894/Gender-Hierarchy-in-the-Quran.pdf#page=248"
+       },
+       {
+        "type": "url",
+        "url": "https://api.pageplace.de/preview/DT0400.9780191669897_A23596300/preview-9780191669897_A23596300.pdf#page=4"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0A332402C930A9E31384221E799AFDE1/S0748081416000345a.pdf/gender_violence_and_social_justice_in_islam_muslim_feminist_scholars_in_the_public_eye.pdf#page=1"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Islam_and_domestic_violence"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Women_in_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/An-Nisa%2C_34"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=w0gED5JR81A"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=Q9lmP0tXX2s"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Criticism_of_the_Quran"
+       },
+       {
+        "type": "url",
+        "url": "https://de.wikipedia.org/wiki/Sure_4%3A34"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Criticism_of_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/nnwqmx"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/1h7y3j9"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/pkzjqy"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/1dc1fxy"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/qbok1j"
+       },
+       {
+        "type": "url",
+        "url": "https://time.com/3751243/muslim-women-redefine-islam-feminism/"
+       },
+       {
+        "type": "url",
+        "url": "https://time.com/4691369/muslim-students-oklahoma-lawmaker-islamic-law/"
+       },
+       {
+        "type": "url",
+        "url": "https://time.com/2954244/ramadan-day-7-the-tragedy-of-domestic-violence/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/jpko4f"
+       },
+       {
+        "type": "url",
+        "url": "https://time.com/2905804/this-ramadan-lets-restore-the-sanctity-of-life/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_0295deb9140e484a016b191d234bfc87d0bef6f963a7562538",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR0z_ZoTYkaZdDTLXy3vRQlKuLKyZU4gTfurmZa7ulBOaYzPi7VZ_CnKe6zsuiiLpLKIIQNGGoPKuZ0eS1IL61p_fViz2AEIAPkYwdbc46MQannGjPVMJ9wduPf4Ov1DWo_ldmjd1iYmaBHtJjT52WmHx60zfNjfYmWj-NYlXOiMvk5enupoDdM-LfkBa_EG_znJj9X3XCl-XhS427OXTKpCFnZiLFE9XX6AgOY2DBqgMU3YAoqKdYHJgaaufJwnrTylVj8jxFidvZEVGYitcLDAEaftt61T6OAoCRe9gHMK1OGi5BA53ZDqprPPktOFGDJkHyewVy7cZw46ooVHRBOWmDatWFTq7Yiyu4CdFx1rLfxiAMinegoVMRMRxwDh3xQTgirZ9PfSEHgsavGA9BDZSnIru7M0lB0-i2o9I6dWRYgQm3KeSEHKd0Caa77aF4TsejLdAo133V4JNehwzxvBiuevtGI0Ay6nEUxN_kx35RNZ9V0nHcjMlxZPumsmHCVneGrG49P_gvc3YEOG3DHVZCwESN2JQVI_BM7-_BG-lKBqoLmMQCqU73YY9LcMLLtRHcitYX35FDPNgRnNsviAKnRucSGReKY4Mu-3p-7sN4-L2MGRJccyTfs6ztlKOgfx4nkPuFLeNgG40C0X_Ru7gfn9AdaTLXXFyiITwUer0O0lf_X69WFGmR1SlXdgNeZrXo6tFfj4wlWjZtU_6o8zkPaENpkEPWjNM-0r0KZtk3zgvmxoMY_zz3N9vgoC5XjbXEGiAJ6LLOTHabIcq6W_7xYcrK6VhfdzURK0t2QdL5HcAeCPE6OYG6800myE4Oeu1Ah4YXGmTJVNMaFhmZVXHgAKFewSD0bOZpDmA97Nmi06c2za11mTV8f8RuBd9WgCfuk1Cfib8OgWR_hOHemPHPqEcn4JvY2NxvOL3P4NDAp1jleTv3PuRs_4dFS-djvpzy9zSxCxSSOf957SQDX_9_CKTaDovKkzqq-XXj1NF7JfESoBAmoNlp6NNlkozX_6KOv0HqCljK1k8pL9gzqGGQy2-e1OzYx_MRAT0psqWe00bSeK6eyJpJlOMesXBf-v7X6QAC2EO8X3TMbuRp6i3hMFSuwCOlFfGRJ_XGxGxuXrIdMi32dzaNOsHtfFY7io79NBqLAQElDcMnwZuVpfa6pUWxXgXWPtk2dh-vnBToI0GOxWqfixccGG91RPOy6qdl5moqE_UgccZD_nsgzR6iGCqhViF4bTGnGkesHG2PYDcuwssRsw2eN8XYKMqdqjTFq4qy8JeLcF4lVGjaKxkkYwB0bUSMeiV1QqCM6doSrx9IphUluwJ19ZBv61ACLjilLUMutns9jUHNDD9Qgpa0MTMMblrwHQ00JNdOn8H2yO0VfDv1_Upeq8bl9K9geIh_NFMGltDADzMlyYuLFKkRYr_de-MRd0UTNSvXLaDZuEfQ1-V7CrHOmrSRgfMksiJoeHOmJejM5vvbT6sgGtPfDy9Ac9YGBvtz2JoHufFpuwm4N_E7HSWDZxyplcjAWXgpZ_I7OTob0gF5fStnCrT-aY_v4NbyL3HkNm6RGRIMQAQAobzxg5F5tRW_ZfgKb48xeNgVFrrDZNpdvawcLJdhAi4XEToszQME6HHr27GfK3om8ziGKYYggqPWBvmRGtxBoGeOWMvpBkb9imf7w2RLBF2yacor_oZhQvgczQjDdJekQtkXE-b8ZfDgxxZhltXrFYAPnby-WOoGfU4HZEFPPa9kAZco_ojYTU4vgFgV0SlNNFhKbdU-K0okZXALMSspxVzl0WO0FHinn8MLhT_ZT-GJa9d9o4OBe0iAJJbDFQI5Zr2tBB2tvucfSopgRwKDxwiE53nUWInUac5SMArzwW3BM4nX0y02zOxnsoUTY7T8R-YuuQVArwGbnR__omnw_2JSH1cKVOrWgof56teJmuvZd868ur8h4UEc5DjJapJyPMbmnelu4NXBdh-8mfKRFzXbClV4NMPmduZR-iT-_AEZYICfYYcJatCZZY9IyZUwKJTIzT0YNzgrpTFIwpuhCHOHxsbMvvAspqmxJLosnKAGk2S2-xc3br-sFgRwcXFeR8STEXMStK7KW66DSq1OpDiIJ7E1aTSLKWok_0ciynYfunWbNm0_Zxe0MQxsPHSS_STIljEUu0cDsHPo03P1TOUJ-9xadEBdsrkmzudIewWe63Dw0tswrx-c3M941W22h791KyjU84LyfnWeZYy_21t6mNQJ4Z80uNVHr4d6Ek8yR67oXJ4256r6MuoVkfeAtklX_HMLsjIl14wt35HWKQJGQusXByRAd9pe4q00qHAwbnYHNvclJTSZyzH0QnJTZuLqwGJiEC1fuky9ICSapjsHQQAvUxy7dXLhRQRJnF1Wh4RdHQFCLtJPCbUrxoxbPAssfEFrrRLfT0rKvvpALHDe63az2iz6Zw0QaDzSGBjzupOLlhE0QnMMpNJaN25BY0WFW0-ACbb2H3Or1KvQAX-8wY3PbB4eCsUk73__JHuG9P8U7dYyR6i9O8zn9nlEbirwjM_-eZwIcn8xbHIXL7MspGJ8LiVfFyCw_BtZ3GX2K3zGvg_aQcU941bKeclrlSoWDxz_KhPcPN5l213lx3h2KoFlcf1X3gzSUQ4dZbtWdlcmP1Rky6m9HqJ3BiLAaefEDn4uk4pwcSCrxWX-6SXpWl2WD4gDEz5ZWtiSyWWbQtOKhiGExoRsc1INR3qe6-wyJVe1V3zVS1jdUcmZrABp0jfT9F0RJOZy2SjJhyliKC-XpL4Tcyk0H9RMT3-N5jQhQT-GTZx44Sa68xGFgcRemZU3Om1PnZSkCwDJfWWVlFvpRFnYvzL9nZP05jF7dwL5MNE4VpTO9GcjQeY3_Osqq-SR8IbD-SZNJmdCLy4SZvZAq7DBdQ7Kv1An4gS8iVoFO8PZSKfiD5gdkZg7_C_yt5rQ2DAfWNZyo9O_2O0J-vDg3PTBSyxdDTwT2fpPOYcF7aacJoNlxdSSPg2quFFjG5zpU6eu8b03UOGA5cOUCZ-lxzhxFi8pXF1CWKH_4_cTqwCBpgyVoCmfxXpUKtwFwQOANTanFr26wjbVA4ppAT6u5PCqpenliJuxUO7V-yq124ozjzk6Db9TJWp2IUbSgAQ99fEZeDYsF8upf-B4UBNS-j4sfajkqElOzVBKuQ9bEhx6y3SZ8GKAjme59kgUGFhayzcRH3ffLvy1pB7gRHKX4dVJB7Xiv3EKbXoQzuJ9FT1xZNM21jTZ6Ocuk88d_m8YqkrPDkfnqobdPOIBkE_-DJq54N_hOD2yqcqF26e4TzCIEz83FVg41aikY-evJvdeuqzXiF4kbavIkSuvMO-kJIGcFGYfagiAEuqS9CwgJKI5FvNVvxtTs6x9VNJntOsDJtISnkQ17LB2UgAN8G4mlT-NPFW9Gbaf73aWfRXWRdupCWO7SQIgL3iRfKisElM8r74Yz4E_9JDibG9o7NPwyoV1lY9NgZI5kddULpkUOFD5OSJJrd2zdj03uNoKQ-vGPkw4bEq0MhhQ85tKW-EItKORbOUUagEcZ1nxLlF3EcZ7r5ciT8i7-nT5d2eN4OfdSbh19R7CnrWjiL2Uh-qD0LpHLW79RbhwxWKSClaq6zslcufs2W3zFUVUBjeaiTUizmV4vHHBF03CIDgroPfSN6VoyOjT1nFN08UPO_OxwlADbyOqZ7oKMrv-JwmQHNy1aSUFkRFGESJKcH-JNaLIUnIZEFVThYR57bhpLlePADILnzD_wzberGNmd4Z1OXK8zWpq6eF7j8fCVZgW8UJmdl28PQfTmJzrvzg1S01Tsr4LJ6hJnjthBp0y5791rywzyXbSFAaqIjFlRyit8rDwAmGgnaF6VUv73lIdkw9ELiMX6RHxU5O9VEU7C90CpuRRCs1RLeS9wH6stjTsFh_8BYimhVskyi9CFT_RtJwwCjtm2kv_XV5_PEk7LR2w_d80SoagfJiC8cZuUaEH9wmfuVaPavwWXdIvZTycnxF4azyyn5gT5IRhOrb2Qtu15NW8Gh4T0P6ZOzPE04xGy2dKnYFF-I2eBINOGS2DKJKVqnzT0auMEHwAbNzFZX215sxvx6a9SZLZB1Zhxv2fwhXiMgh4P1CJX-EeYnSCuZ3VD8jcPy82V9RXT7J4U0Gc6jtKl-fNHiQiDPPZX5C7Nostk6lFSI29IBvPRdtTvNeQ1_Na3ylaDEsA84UcOtIamoo4HPpvwUM5vsRvdlTggwTTV0XWeV4tLr8l9D3Q6SK5cmZx3vcPWuG3_IbqgFtmJ8rnhFS9C1cJaMO35X9iz78Kxz5PWU6JWMaKROTztyzaF_ofYZeQ0P_6PZmqgWHCFYU1d__q6cAAqAU2eQXxOgVEot9jxcQe5ueEQvhSJFUde853xsLv1VR3Zh-t6LWUjwis1B-aoGUB1e9BaJt2NdleQz0jExs7CQ_MX8AV5j1HJDPKxiIyVxa2wHO0VLqdrK6egzjfX92u70kk9biglXBejN5LT43GL3yf5rwxJOrK6PdI0_KQ-6rbGnAs98ZkktrxFOvRlIkGotVVXYpTmZmrxL9QTLuGT-w2GAJGU4116s-D0QsrkZlM7KkrcKTOg4St4zcAWZs5tIzeS44UjH3MkadTR5sFywdwwch5VteyY84Sm4kXcdps4YeWOh1lI5tLH86B_6n-iAUDE6O9wzpGNJnHhVhGPk-EkriPIzW61gveN9c7GHz4wE1wPkqtwNNsw55YXTNtLVbZB-PavTCWiemHktK91p-5yWl6Vk-BkDFLS69N5pJYfu41oMp9Z7z0YqlIyu4tVt1b81zxpNk53bLW_p7en09yi4jchskCAtAG3jDTh0GADd4QjY7IQHKo2IWPu8xrWC2Mm74ybO38QTvsULTb4d1bXUHwnWKiLa1p6m0kupBaqUzVcukeAcelBcZ3z9dQoI5Q4hZlI7HLgWmPs3YegabSkS1_Y4c1YvDf2W0SiEHAQnoXx5bnJcf9SnZKAR7Iv0Q0pINH5CbylOmDvYlxZiBjwpbSZ2hOA89WPcAQ5rL4poehzIgz-6-9zkXEsBDDxQFWCWhrb0QeA14R-O0JhnZz8UUHASTRSRVSyjKvKBBeYo1MirBsMHxYxeKGLbk28Wmp2512esDWvthlDOyWnlqbrMkPwqO0rMgeZAiMOueHkX9HRSkgDTaZKCJ69JVxoAMd_1--QGPEqEIFUoK3Lcmi4PH8MUR-izIZyrgkx4ni2Pzf7mUfFO0wVLa1CRI2sDTK_H-ZlQPBz8QK-2yTj1o8VeaNPIwOijicWbF4-i4Gbeh9msBOSp5v7H4ZRlvzUxloCdKvQoxHB5fN0lVcXz_LN6wW6jxuJvtZBPyCniCseVB4UN1K2_JFMBYnkCtyFyyMVIvMWCX35dY8sA60ug46c6FqglfHSEVVXMqEEkzU6bHt2qTGvOQkQJIkAl_z4H78RY5SKEBGZKtdUKxyqkTaJ-5b2UtJgv44yJUg99Z4dBQcBL4vB0wS3MZ6uVQZIproWkpVNzsxXEA__uaEjZn2MuIo-Puz0M1giAmtWmZgZPI0EJQtrcRHmI4QtwwfcniEV05fLb0Q5CIojBqZ3YIelWLIztLSwT9UduEgTmSeX5ttOjbCkCE8HDwClQKZ5uURAYU6Xwi2ggAEJwcwWkAywVOHbwd-kud4gQnaepDfV76OkcFd7b80BG3W9cu3CJSkzPBVSK6WiJPXwit_NJOIi8ihc0tG_dx-1pr86KB3N9HGNZVHrzLkf0Ewz04gk1p2nXF52ZiXzx0nOdSipywunAGRZPvwXA4mX-etTciEV4cPfog2W4msuwnLlJq2m4BZPtxMg9nJ2ljkz8F-CFMivjgbCJ8eW64s4HeVHHFJjiRhfcR-PWHSYHdj5A_uJ8ySRQ7BgpgmRgFPtgaWrZ52HabHmVtvQzVZPld0XQ9W2nCz_arwgoYMV17FmRkGzQJ_zrsHo0tIeT_B6wIswFHo9tgSCyBOoqk-KES9oiTD53_AZqUtxFdUe7t-K9j3WO4c0JWd13Nm9RyT9mXAcYo14YfvrVZXX0_PA-gHw8bcphpccUtX-pA6kmaL4Xy9sl1C-Ny_l16S_R_UtwK99cC8B0h-h7_UO5B0smwyJu0vxsSenj0nrJUwBVtOteomCIi1ImLbODJUHy_p9DXpM_upkZxcmH5224A8x5_5IZlq4Q2tuKOuh2Vmbgy_LWKt4d66gFeErPGROQQJ0C9GpQOuFC6DDYRRh_h-sTmt_bOKXnpnhyKcguSyGeux_-9iWHEyxVylfPlUFiJezscvgbUqmC318xaJ3eYY6K9EWa_4u3TBYFuabl3MjNpGLTF7wOK0HaGCWU5tOPO7vPGJH1Ji3roosQRqVni0ckm6gf-xQODd5XYKOSkhW-s4mm5D_tNAHI4SNtfPICHYeI3-Yp4BYqtKTPqDGnimt6FECgVsj7Bsem5INqemaQCgm4pRp7dghFPkkXvQMQTHVyYGX-rvt97qYBEtkui6NSn4Mf77LNKsmUzEp-A1k3FbMommNPNqcRX6GmRRSpxajxTsakQ5ElhL-_cUXNYdjAHAyQq96Jhn82_OvApNbofeWtLuYgsEV-QTYAQZuBLxNOLrETxirGmLP-Y_SdgVxxbFbHbTE72bS7U0EIXij2myvdk5Ud5il4CXBQEzGIrMs89W3GnXNGw8KDfU7Ic-2i-qQnaSs6t89K2S4HNaqSHa47Ogtfnm4UVHWh4I9BI-uYzRE3diFYuXDy_HyX58FXaQnRhLMl9DgsRjI43pHnea9G6TvztO1LbwCj9N3sF2JvLRCcFqC1In0RVNto3LTbTgqo48us6t-MDjPqi4vCA7KAXXfwWL5uAH0_q5HFRR6QxM5syF5uahTp82FCWk-a7hDzgH_ZdY3ZpkaNmHjKY8OOGu2_-eVkNxLVhCa4VtzbxMtvJ5ta3qvZ2ICCk7HJzaPVE6t63BNOPe2KaTxZYPYewcq6ZUs7RpcD7BRXJEJ6-8QAIx-IJdjC57-NDdnKnQqWzF6Pz3gRakhh6wpEponEA2vNR_d0Mn31So-DXC278lHe-t1QOg5KkZsYhK3bWLCNPO412bbaZMRpHCnSo02OM-0lDSjwsnMWTlN8076YfKbyuw1wz5m5_dmd8kQ_KmADKSdBjHFWSwCZgzAkV887Mek3lKdgeTDB_XP49zrX7atsudRPGRaoHppd6Xuvmmwue3p6EUr7Wwcvb0wn_n_-QF6TAv20AEiYRSIxT3PUEYj3iY0hO6i0n5Nzy4YzvC6x6VmMD_a1MGcNHsTKGCozFNkbRXvw4YtbaJogVD0SWYubwy1HkAegTclWr6DkKEwNqe8T0uUtjpL_DWbCZIJGcFAIlN_UDok4BNtbNuUAAPD9gNdbR5ZuVOhTX7Xt1EOr6fpGOG78cRo959EjJlr-fUqmzROp0zN9Akubz_lLDvo_G3TgqiWrqDQ2RSK_nLCnJB8rB5f-BeOBvxI8BkeoQdreQgTk9H0jQkc5jg4fuHw5_ACKMeAa-2a-Nu8qdpv5j1q47ABubhqpV69TSGzxmR9lsIQfTK0m_sp-0IcLyZXj6_RzxjjqKyMfWiHosb0n2jFvQQs4qkCsvqQerjomWhghJVToQo5EYluSLMd3VKVUiaOaFUsQ-HP97UFAUtD1eQq-UzLs_OoPuMgXiUIgNBfGfmOQwfDvuytDYEa45xP8oEdzqb1c3lfuBIEGIjTsbrEdDzUTtxlpZQdhaCmpZPZcEwAkdLXosI0mS98qI62bs7E_9lrkiWJbHvPLJLtEcV2B0am9qknPdT7VEzXlGaCVQ0G4VPdWX9raUL05dEnvkMQkBYZRdW7KY2secb7i2rk3OVDMJpNHzliaLFLgWDA9DhBD0pVRPHkaeAdRgKW2n-Rsfcb5auvQxbHAtCrihHSo-s0UZmMD9zPrfYu_yj-GLLtst1a8WmYV0v5DWfurNRWL6Qzy4yia2_aGi5FGzMqDL6DDMp0OUYm-yNISDCQMKHeBel63VFj_-iGRwk3xlpMEUeYDsbCSBU-GzDeQ84vVPz8zJntwHER6G6JcJ8JoJFyAb_XKiylTWWxI-vyyZqyhkO1JmBt2pB_PHzgqMngS5COjdEq8QL6qy27scuGUF8-fne4_hWec39kHTaMyip8o0BeWg9jIovFKEfnGvtongU-Lhd1s4w9YzvRrvt5qAKFgc1XeouwTHjx6-qg4PSLNch_ruvuJ8sRIcGWOZpHTr6swPZLjUPCGxLMBUjWGyy-GLAnF05Xl5Rh02Q6NC0usydASp_fhVugQSbxqrYFHgTC2WshBwmJRx-55GVKABmXoz6k-GCn8ODprm7Uzt57toGRQBL6qEEEZq18hZVu8cOmnWq7hKogtVv8ZaJljaatDeJJQ9Z0gOKzAoDYE_6CcbR0Bha62RbR-TC6oZaRH9ZiA9Rghgp5BaJr5jeddZLk7JiYePKLLG2GY1xOMkbSh-2V3qwDRnFdb7lN0r5A8EIICq39VpWyQ690Z0kXkxjEirpt2lbzT7ed88fhDs3--La6hNH2kjHPobEjGhH3xR6p2hUTzrS-zXfKgbGdVtP7Nusj58-JFGmTHrf5EGWp8xOgPXhuKgcRR6is5RbfRbbDUJFNL1732uCx0JsO3_Ari6jDnsZbWyhNCSxAiAPe4Unoh-JDLALtVcxe3WN8OwozmwrvuQt7_4VDO9zhIXB4UyZaVYweHnJN269s_yKo9j4zOXz3ItQNiXBbYK1IZKmjabivrJpGX5M3cXSNv9CmRZtfOQRpUHk0eILFh5BtfFqI0Qm0UH_CRV3fh9LDrmphqPCHLR7iyTFjMsA4kD-51LLF84FVEaB-fVROtAwjbYC__q_D6Te62PNJDSRSafmmfxG6ctDq7YJ8BKnHqUlZHLzqE0F9JMMe1iO8NSN4B-q3dep5qmkpS5GbOVDw2eIl8qZD5prbcUNaREhaAw9cgr5N946yGa9VJ8tGZocR7QKbc54EvpzC0mVNMtnkmzIpy3hN-f3fgU277tcVVoctAtxsx9esLIZXwra4WBrUP9LcQB0sdB0nwo7jFXSJfwMokN-oJD0W_xIWldyxk81rWkNTiYlu8nU2AmfieUPDBd8L0WGDOmdkiGdwd4ZHopVD9MAShQXFub1EPC7zQmcdzofjquhvF75EIV8DczxVujxT2iQ4fGD4V__wN4JmIfQGQoATXEezNicKYJ7kp0dzxyoRyM8ZrXZtEMB7gFjWExe5CmsBoUTgbkphqO286I_rAat7Vgk8YqPTh3fV-TF7CPakGJvb6TwdFaa5piEnyOWrSXo2xWzaBNrywTcyanVW_-2SB6rmP023BWTTMypDeX0pXiB10dHYt7OFDISvmRLmDucyfD82MPUC79omsh2iMr7denQjHicev72HMdv8XEMyvYek1QNYjl_eVSUw=",
+     "summary": []
+    },
+    {
+     "id": "ws_0295deb9140e484a016b191d23e8f887d0a24e571b8b83eb41",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "open_page",
+      "url": "https://quran.com/an-nisa?startingVerse=34"
+     }
+    },
+    {
+     "id": "rs_0295deb9140e484a016b191d259bf887d0acbae6f927d6701b",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR0zt7lyy3-u9LVRWAJIY_9xVom0-_lKtTFBC89g4jj5QKwZeKYXlxzQmEBCSexyDvgvNZpNWZxgqtoNIr82FWb05TXj2ywlyeeW5jxEgIEtLnXA5TBKdKdnV2yNRNjQscf4jCB92QFGQXa7tnAl1zRPHuBCGLxOWc3XxkMcbYVoFCe_ziiglmtuRRApbq8uRTpyX3HIGBhCrhf06pXcpnPjS1zeuLQTiE-KUCuZkeWvT7hvStPM-UiVUQ6Q4bS7_xG0tG0SHflvJd8CQ4N1A798NuMjXR8cVg_OD1HiSeyT7_qwI1Rs2V4H2AKWw4F5QSatTU1l_mrXTWm9R_iBS2sbVaUVJvlTX9av6sxlWeDo2GuivqxEHtIAQp_v6tsByXMEQFNwsMelwfioS_LcXX4CdHbEhj5wWUYDPOojPa9t1CkvuWxXu1fT7DuyKh_-dj2TVzchmIqNy2nzk9-4WrNvH533HCL62VZ9kj43AoC2FeSOemzShy9ndvMhQluWYSv2Pnlw-ESA6kC0DYJv_Y7IfTikqqN9TdsFHzti9uhIfNgDMvBXSXmb3WuYQMZDHirejuG-Ed6hR2YCPekr3bYc6bcMHKniy5sZyqxqHwshHO7AaRQNpXaX4IjQ7jMrST4e0rZ18WlkcOi4VeoZYm7N32J7XJnBrRX18YXVWsXXwXc2H20SF89Ev2swKxHyY18dWopsdxuD79ZB8dTYmqWTNwkAPF9djvYMJuTja-5pDYk4h5qEAW8Gxr-n56ETAV8-DW-MczDWTYDLz8O5d8lU8oXd1iWu82QVFLX_KIOEAHe0qX_3GZKV-TDOEfHY4yCm9wmEVaNZ1dkfZIIj9nAai0ZbSg588mIyzLGwln4MOcvlDoymLUbffUtGw2EUixxKMu4WBkYVCGvePkPrBswfl2Zxl4LjzNyv_zDf5oN7hmvENevcR6dnWZsqFVcx6GRUveDZXt6O_le6EtkQJgVlNrvij9UNzmfLGBctmcPtg9v5vFj2szCTzCh8UqkDBFIfOfaahHGLoXTprRqOTjPcqq3vRRbsrPnkmehMhSIiUezqOqnwuVEa-MH0QfaqY5prmCkUaIsxp_mpePiWg0WoW-ciIhHteihBCY78lthHjwYL053759BQuj4F3e4Sx--GNzqIbUyB0JfBv5ZgiH1PQoR63cblnuzztNCM4tZywxOTQnLF8UW_PfOnhJFGSE6KRstUYV09z8xlvHffeGllb2GAWNna4Q-DW0dnGlzYQI7JDw_Rj4zFescg0obxjqIzAgAai84dbm0ZoUZw72_A6g5mb8XAGJg5R6sahOE7vL9EjIz2ouh3LhtQdTB3QX9A1D8YdyepLoIRTuQZTHAnlLPdeCr779xICaXgPtt2eQdPf85Z7z4_-aZhtZbE0AmofE5flsLvI472bENMltARxxVVfKZZDop6zZqlNKcgRywgd8t8BRkBTksLwfK_WH3S49GDqBO2Vu-X_ZGYdO_WxeZMlN4ZLnIaseKRfY68Yfj3MYZ_9lTG4wHDVB8VVEjKqKvPBwQmDUGFOiq5wWKAoLxuHfVayAtHdxr8mWree3g_9af-TWmHWlFB95UraOOfggyNTIEHNFl7fXDdY8vlQ79iXbXYhLSZJMWWEWVfwuA9uq8RwoxFwe3Gyk183XlYSwYnjfag0i5WvAy5YnHYSOA3QhAygxNqJw3Psbwyxlgw4FgFe1t9SKpiMZLl4l9Rb8fp8Zl41hue4_H4qySu2FWQA5mCPK6QgvwRbxD6Vo4l02U1wBlssOaxWFv2kurN13wy9ia2n61r6pYHrC1D_n8XmOIcpCRv4Nrut19R_ycVHhHp1KtfXYozN-V-s8vCGlCWHV535GtXY3d1EkWIoZ5naBPvY-VFm63zk6GxuykxEyaQD56WM3uKmUX-mKkzPIShRrEPfkWK5HVXhbxQJbx9d_uH5TbMQfv894TSOBSxA0lpKG_7UtKIOZMdmdF6UgfNKgRNjZKrHkCiPxLTi2gB5QfwnzWEzFx9551Kf94gHk7aarlWY81_H49xSmyvu0Jpnz840gSbKPTkwcGUB8lKWem_QtdAP0ke78i8Ld_DdkoFoqKkfX8SSEmd4ypsHwlfxfV0dkSScuGlvvsu2-LJBIa9rnLSF4Nb3J5HKqc4es8wbpZnarBlzzlaFDbGtTpYsRhXDjFc2UG89m4SCmvdz2AXID2gSkumyD-AqUrEmHDrUhFjYQ_5OQB9TsmpQCbVkcLyjJVzs5pyUiDQUQKwIxa_XoKyILXkhTNE6LyxIxCSfWcXJ70CIk9Oub8gLwqKRSyXubR01QQjkKYF6wVnKf67XtNm84eblg0sEB1luN89xwXcKqBKVTcG0pjJncgHqNW1v9Or8MVsmqN-0Z247YnvAU8zJlg6je_u8VQeOSbBgQkHHxLQfkj2MG9khbyMVyUu5LM3XP0szteQECu1UuzAWxDDV06UJpR-s8kioL_uwWd7rNJia-pyYCNQ_LIyhA1ZCFlbqxgsRhGFcZRLO1u2-rW5QFZvKo4ZJ0exVa3kHBXnuOcFOWJ4gw3PHbzsNX1XAbbre-henD1CPAGa2iJTp4wTilT3s0sbRlTcko9bnvYTchhU5T6M7AMS_90FRjNMvGHCPjV8acXTCf9xEcWjnbCVU2PzGZjl0Dlkenm-6MyFvtvKE7ZUo0tyYITwkCjLzqQGb7UfRQR7uKpRjtkAHTUc7k4n_KZ9o2JJpulH1iO1UfXgzJ6AvAfchD3phVAinTGX-1F771sJ84Y_aHTrjg8su0YRbv7_MyWNYxX0GT3J25AatOHOsu4mqNz23kO1-J8yabOZrU1mkYxrJqdQXbyKy1GLV1Q60SdmQCPSYGnqSn0zHFHho7eCp6WWTj7ETYJpsTj1ga8J0Wx6jXhvfqyDYsTKIkgJZhhDDgNpxwWP_O-epmAvVBT2kaih4tXlvFJdzYAcBZHjTiszbmjc4O4SabT1yiM-WZA3bkQhEhK4ZuTjmZ6o04lXiIrm1NNfzW0hZrAs2c_iYslZa6jJ7xTPLGJNGXo_ADW1EMnVyg6dG1cSqvIFsyDPiacIrOO1XtlbxdGP0NPD16NcCTPambkl1y4wmG6pPJgJKHFfhJsEPrECCc5l8VCoE-WpA81i__YqDlCbHGzwaQhTA-pAicRXe58xWG_Tz55K0qrMkxo32XoFCrQfgxcg9Krpsy74N5hOAjPSwU6clpbpya7KT7vZg6LTVe2HXmYvTsaif004-lB219A0iufvGlxZyj90YbQ1ccwRurvs84E7zeJeneyq29e7aHRIYXaPDgOPXm6vyiB0SSBQ4b1vPdZYGFYHJVQdjdHD4uTFen3J9X8U934K8SsasHAxUbYFnSAcwHw6woHI-NHck3h2FKb2xFngo6sre_byMiIVLVsabh1MT6Ov04ZhtSO8UyXBRNH1jLNEokVuTQ9Z0efVmYscP_2zzToXlqa9D60AYeqnLCb1JHe9HpuGdsKebmjr0P1_WWCR_2giWNLQir48dwCYCwX6XkDVRUnzaMadvz-zO1TVDPGZx9DFgjpDLw1SxVPvBE9gVI5nlvlPuepQC4456SdwW3ZbMKWIUPNqDos8EF1AZwQ3qpFGGk_eCqTWTDDbJ8BwsLs1VXpCYG1OAOU8kVCUv9bheCh6KJEYrp_kyYQCC2jviC5WRg8BnzgR-NAQalwsbVfkWbLo5MIRd9AF6ba07u0hjnxWej5_IWr2kZyIE2u_LgdWxQOQiYsYsf-EW-LfZfICvHA97tyIP9w9RfW5TXakIgYJzFB46gTYofSb9ojq6cdxAEMuCAKEOAne-4LnfiSo1K98l4vw6tx6gBfL6hbstOi5FvBRzaunHVEcVhg38W9ua2yGlKDmeWiLiDvOE2xvMlo3s32-pNvurHb0x7zhHnebdTW_xUdwomPgvErodnCaGxRnfOQTxZy6q9R6dwnE0JcFG9HhxrUleEelTsmi3eVQdbTOJk4yfsQD1YTFOH4ivhFt54J1TEuzG1riWUkLG4q0Iw6y7NRiCdu9IHxl1jR-0HumkqMWCp7Q01YO7ofH_-bfXgcaNHaHeNn8lsboetTeMrtroOg7IgI97jCSjb9QI4Gg8c_TDO4S-D1PUMB_r1ko84MIGwyOTXkEYaWSAlPLfMrrGZFOViAIZrO4P2SXXnh4hmpnUazkovS_Xo370MsLjkhhqHNyPAva96qL13PspC7E8pI2TMRBHxLWGCT8WxNtzCUpkmbSJXScWaFvSNoIB07XT4sDMy_T1zt9u8Fw42PzDpVkUK0qrINaphtuANA16xZLZIYmKfamQX3eXVs_3M3ZZq1eEv_xrQOGlnEnXXqmE6WtNBt5yK6P5I1g_tzmpUqlD4NRWL18f628WAcEl4FJfMBciGZeEyzyGdfZyblCGYQekXUjiUq91OprPBD2stIeaZB7bxxFkh0KR1F9cDs8rNitntaWQxtMhrnMUjWTTv3KvyLfgucubO-Rv4_sN6WUpT58E8j7pysKTWdb4Fgs4Sa3raMFYO5oZTJvPEw1uzBnHe7qmJwFOfLNAWpB-GTebV8gkqhWGBippdCsYlOT8-EDSEvryZr4q0nnmO5drllzqqEaYrFFSYij5_wjKaM9I5sqQr4GbJ0dQ03W5yjK0yCKrcEglS4HwNygWQYGK6jJmMPazUhdGJgsruiVxykWqPTqdxHYPX-c0S63zUO9lARrjijG4OIWw8SZDGJ9gYfmKtYQ3FwtIlVT4TGnKcQegkWtqUCKinY7viM55TcRCl67DH8pPpjX6wQ8PRzvnVZuAN6cRvB-NGGgL2rqWz20shumb4DKT7AjkldV-tqMoZgvH9jQ90SP39tThp315cazBkn_hpfPMUM1zxJxZHtToiQQpjtSHUIQlb1hxbiAWaYlIwv0sjYtBy0jxRJhXXxzOyyH-ojQFg_fmCg3YOtRlJQuxYz3tiWSTCn4xDgfHagN-J3dTl7Ycqiky6AFtN2ho1wZNDnaVFo5Joscu-Xjv3dAKlgAR3k6SBma3Pi1GPR1AuVV-IO76ipDPRDB5aEPZIiwNNudS_PNHhQHem3hKd0cdFzx0M4I_v2K4WT6XuG2zsbD1r6TcGbzkSBxMsYEUCY5FebPqkL6YzJLUknOee8klEZyT_dgYMxEW3GVXhPD72GKoAcOJKvZJnFfMLjqq6G70OZVaeKtsd6XLFaLz1ci36L6DcqWeVMHGkV34kSoNihbLq5vjZyxWSKn1NU4WOwShUQKDuuqFkGw8iBgnHVPFazKak6j2lho8WXJ7D7mOSMajMDPpuNIneqeaq8WJoFxi3QnaedqW-nn0MrXj6RzfRkZ025qxiB9JVklkhlHNTf4sdIXgvjyerxbV1cbfcQ9D-ZrESdTe5Mw63J3hYIZCiKeVArDVkabK5Sk9_qZD8fY0HxnZk72IWCjz_DK7iseA7ks5Y5FUhLC_FFur_TH99kLgh5OB9pRutYZ1wBohhjnB-ytxjRtZfJNprCUtT_YUEFOXv833shXmF4xE-tgEVyANH-lIO2lekT6B_fw6d5WGvrFujRI_tgwMtKAIbyH-iXgcB_pGt3IY5agGHQhZqDnniVcvlGmqTPzQXv8Ps5zKgINHc8wERvB_Lm7ZmaduirsYDZsbMAs_3HhSqPEJmVoPIgns0l1_oxWpSvWJeky1-NTsQKgio38GqVc9nElinJm5r2fjrujGWIkoskpqOTZRcKKVf-ta94orpmiFAQ5XKbo3Kg5IFIk4xwtLZ_tQmLa7FnIz6iy1UsML-oZYytCxbUEuKjZK4-LKMxiabJLZNxw1Oh7OpUeCZ995sdBnRgPV9LsDLHFhJyeYzqmmfaDKaR5e3h_jQITw7IrRfNsBykXmGHGA-hDiGmqKNgnMztUTqqwD-zVCwOtEDx6dzczOVycRLsill5vu3-UfEdEND_30lgfby73fqLZRN2FFZZ80N9mrha4mhvi6f6Oa8r_EWMRv6kpungvBnQs6Pfgv3mBr_69ioqUxz8DwBjCPrLw4z9TWNU7E597ydlOE_ne7PdNehYXWx1dQSZIydHVs4I4MZlhkCmUNoY2yp3urIfRCr8MlGm9EVxElRcd1gi9b082miLbNcr7AYDStsZGn9zjQw2BAwLcx2BFS_N3t4I6IN8GxPvuLg53CmhgmVW8AOTR3dQ_Kj4OTruUwS6ow0E6E4C8eIUUmiDgofRRXfT50MMS5dKEJRNA6O9-42NftuBso42ZzPBC9ybckMC1XYjx05vnfB_AqiT75zMnGI8ghwu7mVrtcA==",
+     "summary": []
+    },
+    {
+     "id": "ws_0295deb9140e484a016b191d2704e487d0bff531848ea11bdd",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "Sunan Abi Dawud 2140 Do not beat Allah's handmaidens not best of you women complained",
+       "Sahih al-Bukhari 5204 never beat wives best of you not beat wives"
+      ],
+      "query": "Sunan Abi Dawud 2140 Do not beat Allah's handmaidens not best of you women complained",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://sunnah.com/abudawud/12/101"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/bukhari%3A5204"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/abudawud/12"
+       },
+       {
+        "type": "url",
+        "url": "https://quranx.com/Hadith/AbuDawud/USC-MSA/Book-11/Hadith-2141"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/Bukhari/67"
+       },
+       {
+        "type": "url",
+        "url": "https://daralhadith.net/hadiths/bukhari/5204"
+       },
+       {
+        "type": "url",
+        "url": "https://imambakausufofana.com/wp-content/uploads/2020/06/Sunan-Abu-Dawud-Vol.-2-1161-2174.pdf#page=551"
+       },
+       {
+        "type": "url",
+        "url": "https://beta.sunnah.com/abudawud%3A2140"
+       },
+       {
+        "type": "url",
+        "url": "https://islamtics.com/hadith/abudawud/2146/"
+       },
+       {
+        "type": "url",
+        "url": "https://islambasics.com/wp-content/uploads/Books/abudawud.pdf#page=216"
+       },
+       {
+        "type": "url",
+        "url": "https://bayanalhadith.com/abudawud/2146"
+       },
+       {
+        "type": "url",
+        "url": "https://thequranic.com/hadith/bukhari/book/68/chapter/2660/hadith/5204"
+       },
+       {
+        "type": "url",
+        "url": "https://files.zadapps.info/islamqa.info/uploads/2024/08/Kayfa-amalahoum-en-01dc2fdce631949fa2e612beba046c65.pdf#page=54"
+       },
+       {
+        "type": "url",
+        "url": "https://quranx.com/Hadith/AbuDawud/Hasan/Hadith-2141"
+       },
+       {
+        "type": "url",
+        "url": "https://www.hadithbd.com/hadith/pdf/?id=34251#page=2"
+       },
+       {
+        "type": "url",
+        "url": "https://tuhur.org/en/hadith/abudawud/books/12"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.global/hadeeth/en/pdf/5821#page=1"
+       },
+       {
+        "type": "url",
+        "url": "https://uploads.ahlesunnatpak.com/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.7-Ahadith5063-5969.pdf#page=97"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=N_UVSJ4UyXs"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=jD3TvM15YzM"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Women_in_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Islam_and_domestic_violence"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/An-Nisa%2C_34"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/MuslimCorner/comments/1x57gp5/removed/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/islam/comments/1aqywmz"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/Muslim/comments/1aqywwz"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/converts/comments/1aqyxex"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/MuslimCorner/comments/1aqyx4s"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/Muslim/comments/1b06gsy/did_the_prophet_saw_hit_his_wife_on_the_chest/"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Islamic_marital_jurisprudence"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/an-nisa?startingVerse=34"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/abudawud/12/101?utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/book/4092"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_0295deb9140e484a016b191d2b0f2087d0a2b8f73f05624fd9",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR0zHw3LeKP3LNYqu2E0Mp3bojEBKASF7ldZSaw8ehMMJa1rUIoiW0IpqC3OyAQYInHM6HDfs3JQtlu10nmFhPjJ9LJg10MHA-cqzH1RULsu6b8BGfABMPGiEzfJ-t889xLUxSeHahfgabKaVnRvrYXB4PK9mHY2tJDfQV3BhIllsnVEkE5THGFckY2I9yHsu5SnYQp_bVfoe2XUBHjOiy7ArUlOxUbnZS-I06-2-XeA9HlbJ215hAcuIguxOvuMgYZgJoqE4oh4JX6fEXmxfHutN5r5rnk508uY3nmpgVGLqLzd_Tajgccajn5b-k-AX8A0hQ-Mv-Np3E8nfveMqI8WN1Sf7qzdEBWNoQ_Vc__R5Cko1CvjFLJwLv18fTb2ulPuF2GsczVRbvuzC7zw7uJm4ulq0zxUYQJTVk7WoWWRXPmSPZTb_c1DfetFdKBFlQkVQchsQqzJeu4e13pf5s0hYzh5XAEowiLmwSp529tHB94mOL-3hp9EfBOiFAeN6J6I7NxCwEwEGCSMzd3pGNA_e7JNqrrQGEWoGDOxODQgm7FnUf1JkcGKHCLNZYn7k9gQ9HMT-pZgVF6I5oayUSJ9zFcS80Bm-VEldSE6w4FjrJprbmKFEL8QJBwrFvUUWypRlinsjS5RNUczLt1u7Vbj9r4WufGw95j74NostTpJoITqf8PAEIcZzqtI7gw0g2jadZylc3N-m1o1ayGCr5D2mp0HrUDJlge_Ds18AXtcwGH7skttinMTVwX6bvzOhO1ZmPplIrxm3mZ-pUzvagpHLeOG74KFBn0K2uzZxSrgdxqQk-zf7Yd0GOS0az8zNY8zVaB-ptnE_G55nFoVMjDhgsmEZL4OBjGboH_DYtAdP9Mz5S5NkVclYxgHAd0z3qVJLxRpfBx4dF4RLec9Ccs826AdXJlbTJG3w716RujikQMnn6ed4_ZUjYqOYZ9eoy2iWtRdk-3c5ZY0iPjLvK8Fa_Cq1iYtBjwfeEhGjfYZkvGvQ21bza7A5niuJGV12JDA8DR-P7tAAx5mm1dYbOJlcfddzxTWj4EmpSnEE6zk5XyffP1TeixxKUYa9hAuXCoWBakD3HZPq5aidZOJDl7P_M-77J1WoJ5FVAcUQkCx2QwxMbZpR755t70Nqb9RpyVMQkdA3Pm3fY6mgEJfAsgCfGusTvVIMm_3rWOBcKwq6aMGR4ocNhjWW72A4q16mgsKMXu-tOSphHH68K7UPq7qcrWltnSbvW8nR3V3iV8wHVMuNGavP2deHoULyPvhyPKAIqX6bB2Plnl2ifdEotH-t-Hn-Q4ke6pAE-tfcBxJ1HepfMfRUO7--0vn5IieNNBjGzF0tgQnY_vi69MZ8IuXJL3_X-Be0aQ4qeLnfD-4bOI7c4L2eaYbuSojNEui2VKDthdatsDN2vW5P-CoZU0oki2OAriA8WtkE4Az8H2wPO1RF2-1E1zkg0qgEkDgu3NfFbiH6Io9Ig2KekpCZwYHeWGfoISsYxtt9VjUW3oKgpj9yz1UECua6VevJdTJytsY25ujyUr_LhH3Nl3hTwd3o0rWfECxq0S323gX9l8YI-1jN6wWJI9SdHZCHu4wcSITT07J3Nh8A4nT97FlEojIrPfqie6D1oZZAxvwwfsPE4jyj0zgXmAjRrrmoKU48Gf9ZssFhnesGUIFU3G9-ElpGEkA-HNd3isjJ_BdBXy5h3XQCmSZKt2rN3ptYadu2MEcs1ZCknzp2TDKtUoE6RRpBHCMYbgEGsD8E22Nwl9-KG385QdzC-bslu3kDzmhA5yahzsXJFJg0mZukT-q1t0E7NpHkcPZn9VrPjI2Tm7bQn005b0vNvl3EPb_aPuqxOIdpMfcwDaBKhWg0IuRMso11-hhY_YhmuDgZu--e0_lWXvINJc0C52cOMUW8jlvLo78UzUM_1lnR7ogyhH1OyDMRLT45TNZ-S2QrP1G2uz9b82PumDjbjGlAPr6jqZq2kSzq5qaMwm1bMB6uYGkJZa8eXBu0AJJgvslC_CZBJjPnsXKCMZMoxDHnBnesodTiGEkQkbvYac4OmSL6slonRGnl5bJstSOzLeo9boc6nx2YDR4Qv148er1tNxlHr_cRN4Agf2N3eeJ2KN2vogzJc-vAdQ6X0bk2KTalSv5b69X6boOSLIiUstYwyECfnTQObeDR3YIEBM9qGZOSAhmtJ9VC2FimmXH7M0b1-cCrZeH1FX8g6Sa8gOQTvBFl5BTt_yaYaBwVkUKIhtg1Q42xyyrfCDLyuTUqd6OnhZTP3oCQdMQBGEwxL3x9iz-BHlMKyOVbJC6uJLvkC29EshGuE2YKeP1i8QWwUlUzK9vsHKR0ZLn99Vml8eegq4OLg0hWajwG0wzKQ3k2SPJIuAt0wui7no34HvFU7Es5CSQAQ2ypkGMuVmt4-QSGbo6r8gHVmnzXiWVYQs_pq3ZwuIL46l9Fe3RYy6p6YG99SPZEEmudszP7kNUxqvD2KNTm7leOUmk4CQQF8qsgYDTojESBf2Og5bj9L7TUC8TsuxTV4vOvUV_l37D2Y06wUC7qS_olPjIOqUv51Jmuq5_Q7GKl9Ec0rDlRlc8jbt3K9B0cfDii-oQ07HuFF7ZF7vbpocywSHAZj0vZYCpMx4w9lM4H5jQNceUaGBTHtQmrY-pus86Pf_JO0GxtQ832yxNUr1IJEobPqS5VPvi7Fn0_jTJSAGycwO9jXzCruJiVeBln_ybG-bKMr0riLxdiE0hJC3amGqLy-nTL-JXm9rE9-cw6BKIEpsNwWmXLviUHHAunZ7leAkHroRlrn8uOg0jHkmPOSx3BdpJeag-yeQ1_mQIugENp7RYjkQmsjfZj9yFnP3NUQ6DD-_AqMDCMOWLMJF02JpIuU5BWNjtE36IIdzrs1tJLVp9JSO33UbngdOFlDdqIv6wvsllT6D47ZQ7vwZYe1dwyl29NQpLVN_umvbj9AyHsn-UqIfSqzeMMPcHDKDukQcByXIo64QWg9aGUo_Y-x43bRzHkoahWQL_wV2y0j_oz0zFM7f2y-OjVtdyDYJavAzLU2DAbu_5uusqA80r_8SaD_IdFtkkS_WpLCnBrH-b9JXqEK9iH-RfTYcYhTn_iJQmq18ekSXOGelRVhQUKyYDa13orO7XKewGWjUZ6Gbck9Y_E88LOSX0jPjG9ojXaROeVS0jUYOYyNqVzQJQE1SjGaldD00Ixl8o1HUxZBjHvQW9OEPUlFKWdKAwvhAtmQevJYChhIgtlrmbEuIembuEmpjA4hutfMUcnFpRnORtvDxtBH3fExXQRbsJjNVBDbY653Hsn21HlJqjkNHHct5QhRxoSTVGS_Qz_-u_7oqmKyp53BALDRKjn6HLI9gbkPG9h8OzE-Mf-fwbEbJKLdB5qm7CymJtevpcsCI0BEBMaLkr0dTdcdicx99QC0z0ZRfj2dzJoVurZigFA2q1zAAaDBdWFBlx_kZ0yeHboCbUfWnjK6cWk2U3aKUmzB6wL0ql47Z6b6lJ02h09XsGRhOVK2wSjForI78MXcDaZW_rMzJcPZb1aiWOcqymejC_R4CTp1zaAcssNfNbwu3fqO3yHQyS6TLNYRDImyLeFNoPVzX_lz1kOB9LgCDiCkHcoZrzG-Kqkpt5pofRaj3KVDWE6cwndDbfL-OAhg-g1yfxyzoA9VdKNACf4rstxoxg69DSVia73ulGh_S1V4UxpPjhGy-wjLYRBjFi_3877E87NlF9g-u_HuZzIZ17WJe4vZoIxNPJVQnIz-xgqAnIg_CeEpS10r4oUrBh63NDZgg44G9GZ71-gXhIeQxz9zCm36BGQZzEyXrGT-BEJHi6HQi9_Pf16b7SuJlWeaIv7vfrEN5pRmdxtenOOj0IE2XJKHifvj1qdhf00HWhtlvm7VKeAj-Ccl0yVAMOvVczKMaiu7tvfervIyenHIkyKS5PVoXQuFb7kXnN_D5r6NhXLcjw16Hy0SId7k-7jSVuqUilVHdldPYCrCShg4CE19PE81n7yUpY4eGoXPPOEWYiFdpiKfzR0RRBhBQTW4DSi4rxy6nXnlJs8BbrWW5yavlPAZ_M_roTYoCdRE57w2p012ftDdGaplqxFIQtRV3kzGQRc38dRCPLzD3AT-y-YGF1Jhlz-uaCNArJVfLEkoZ6pWyUNLop6pZt7e3gYiBtMqPK21zEXxuREizJoGmW_Mkecj2QdcMZ_eBxZUQ673tfO-gtkQZqlL3s6PB6YiDN3E19E_MHTd4uTXUMmYZZ5rbXtutMTpUFvUncAjbwnZzOnt9LXhQLrXBZ4zxzQXZoLwTR57SqtI0Wlkxq2fdbaW2sxXx2OhNWLJJTDhP5tJpJiZxwaYWbvUmRiR1V9qAlhCGgt_fwYB9PegZnfvvkGU-Xq6oyQCPcGtPZS5JISjsPusR9kOf2t8xK1XiXWKhI0C6bsdy09tB4rguqJPrYjIGUTyViYGOEqGYQooPbKT7oic46cqA0eiQfiP-ddClITp22cj6RqZ8XKeEzishjTi57g3iZAf3bayEaY8-NnFt4tGEiiJUW3CUDxMFuLMoq_xxTwA-u39ujayHf8X8lya_aUw4ujhns8FGetaqoejP3Ccj_123kKhD-qeTiJD1ZwuVIsUPyOFvXd1wKJbUXOd4tiXSnnCyKoxeMSCxncAjs79hn-PJ3w4xJz4dVU93LE6DXDRwx85B9LF_kmMWeUyS1Ftkc12JkMZ7fIQlXXGDbhWpyPCjhHdQ5q-S-PNYmT3eCaeXSDlM8W1fQYLyg-UOWtbDBJqnErCX9i-qyS627UQGQsYzC1jCxvwnWVRAB_X1aGWsHV3XCAqKCIZlnuW9q33twM34TFnIoUa9LgSHGEqHvEhAnt-z8UT4E5PJ-R-sXj2j4cimhhS46C3dGO8iCPRdA_UU2cd63mPX4p_J3uFq1auK7ylZKF98txJI_E9dixAB-n6XcYQL1G6lCTatcUEYhk_WYdg70br9qnyvmS_hvQ55-WGdXouvPbK1hPHS0_Xftww1lResl2_mrNbgu-Qk-TtUqufx7tmaz-jplTCg_oZMDJN60sb0dRKhLC_w7JEyN4VZlp9X01Z-G_eSpzeaIdwqI1YFYgUkzk971FU_af-Tew75_W8nN13_wQefWZzSUUfKkXkdmT0Aep3Uq4m9cTKl8G9r6gPQLSysahvys28aGccR7B1F4rqW0TzYmsucGozE4S2btC1GXC1cSL15TOBKu0AkIHZuv0dBBT9Ber7Tat6hJZJ4hVawntVcjv9cB2UFF758Yzowdbs6IAepkY3za_wIW2Hf2giOJVEH8Cx0UHBhnzLTLTd3p1mWp-m7zo4YiZ8ulFhAGdnRoaKzBtMOKGPQCqiWqzdj982NEhWFHDclyO2fgnyvKgCz5DInN0RPNTuT4JJf7dR12gJqhyLs1GCb0jJdJYfnEusIVfpTiZfzSGZCjRu-MbwjKGrh1laTNjneIzC0c969Lb1ueEm1bFp1qWv9Mzht7zrhPUAQA9IDmX5gEUPpwFiLT44ri8sGTw3w0TwVYeez3XyGlINivPIAvsZXUX7bJnItCS6eISHMSQtSzjjii_Xr7mLSsSbijqKjHUU43s2N905_u2R_lZQyarFFqGSfRw3aRKcvQLjyCbGsDLY2nQJD83K14mUQlfhj4URDj8eP2X69iXlgY_kqmo_u1yX1nW1iR-9e2PfpF2oZ8FqbYDAZFBYDfJNjPN3lRQF-N2pS-gtW-X3oMLHFW8bFwyXTagJGaLdF3kDno-uAZTmJQrusNAtimeIlzHxQ7xIDVjaCCxx-nGjLO8TCDGXiEY7ayPRAZg1zog_XbF83xaCdWhA5P9gzzIU_xJmpH_I63BEX4hEnQUs8Pu73T_WZL7-zVnbK1b_fCVWZDKfeEho6Vc0VfLgKIWRe4DFoR06olfiW_NaPAD4Eijj_xqFDPKJbgTOqYPdhhsBt8KKSHkg644d-Z3AKEk7v9OpT43l7wzGvUDfb9XSVOVImQss52FsgVHZ-aZWZKYtp6nlMAHStT0vsN6FWoCyN-uY4HoYdsPkvBUbnvcYngDaJiv4osXkbPjaKymdFCjIshtJiYLVCsc4Rc5_jNNNsjonhOKC9lEevkH9cNVLMPVbQdMpklxvSWNw2isuPIzS1p-KwIg8o1uQEJy73RyfywxjZCS87gy9HUGIbhnaQb2dNoYb0as-IghLMW7EyskYj7S75GbBewImLN2qQ-mYohnr1kz6vflCTwtFOBygKI71fYIFLlJufy0Wxomtzbz4jW-V2lmoQ9zFV41Sox7OhMQ-C9TO8RegncsVuMHMFZ2Hf6I8AOTrBLFBan7k8dXOAsutRgmoG5Vxk61USlHh_GwjoMkDWdbBFvdUjJQlyYFOhoX64p3is0AqJxTffdjV8Iz9tHdlG7u4RAwvd9ILpQxesKNOBPWUpd2ejgipUw1AAaDFHFIY0HZes99WtXoZwaHWHMgmq-M9E1g8L8QhEycfv7Ky3pYovWSH_8w3vqZ-zA8wQEo9QanmI_NdkMmb0f8e_0BL7AIatMO9M1dNel1p3F7GPRDtTbhX9do4rRbKEcRrWjiWJKjFr_iFn2tGONgYlHJe6lFZSvlcerPyMjpmaBFW9HYYjmh6p4c5fkrDlkOA2ipo3Jw6tAw5mv_1rxIpJ7cqjWKnX9kGiy_qAU3xkELlsE81ku6iQYequH84p0wuddNBXC0W5HTqguMq7T-GApcXYeVSkezD7AxhsCFWDfadPYEXTO5vHLS5pAuZd5qN1eI6C82yFmflADDGu7PhLva96pTKeaOD46jebm75zDze8iLfKKULIW9PN1Hmw5S0S_3tIf4WA_oSkx6iWWfiEcFIYvjkHB2n23xWeRlp4ZujQ8dsd6BFc9kVdpnqxQ46XjGzvyfAjylpGkVjUNGLEc2pcr_sYHegfVlh7KhVL5Sh2BgQ9aCCq7tD6B5F7WWGs6V6_kv0LTzrc8WTqPzOBYZ9ts7O-bGrHubrq-s0r1WjRxWLBB75PkfJ1EhrT8l2Lgrlv04Ul3549SRNcd0kJ8uvabLvd4sIVEwaOtDUVgHb0knmACYd4S_AYJJt1Vx1vsuNxerPOp8iX74wjiuZVBk7KpRqGK4n-LUxsEWZbW_YoZYizgddKBt9ubuOol8B9fg2pFtiVcMMrAUF-W4gJKVoq88JEW08vEX9W0hlBRJmc1ZASpdCYMXwetVgV_BpAZfxgOykNi3zLfLZPYqRWms7JJwy-6xm2NasaeJUryqnMe2GCfbJlqUVKWAK5bNRN7Di0BeEzuzk0CBHmbACocC0COfBhI5zhzoKWrI_vL99IlQ27IBEaT5rBBV1R54HwLWB6YfX8FFKHCdsByRol_DZHcSHrYtvA2ruZeK5jKd9Ay48Bz24bnblq3SCkfRNWsHaVqtybe2ElyxAoVxC8GWhzuJDI9PrihD9eUPnUuQ5IAWGxipvdZepPlNznFvYJCF1HI7fnawhJGPn35kls3O9xjH_vxVpueKQZCRreOqm6nEqyYIwOVco_fju-nCwOQfGJueZpMvDl5VfIXigEeWshTolmUkg6YvpnYvdIQBNP5XXeQoOzWXYCERpw2rhPDueOSS6_SDiGj53R5U-q004MHDWgxtIDA2zjiBa_5NiFWCwaHVf5c_j6ijUNhvN6xWGEXq4c-eDCZgcpYR9CRIwMgLrxX05ieRWBlKHn6rF5l6yCNMahubgxg2FnA9cAK4WkmW-dHZBcOFsGyBNLuHLSaUwOSAtsLLI1oDCA5c8oobFVgtalkTgwF-dSxJNhut2j46f6ozFMEUl-xP_6_3poqzbNvRR_dRJQdFt8warC63k-tMM_tFeFV8TnWfJti7wlyJZsZpf-CawAalQ9TlCh0EmRcsr1avrL3h3S5uWecAiHPpSbcB0sgqpLMgAMqfGEc6Iak_UiAh-ElOSlgzy9CCGxVkZQreStJrlL1Kb0K_Nctrxd2lQ_L6ltHtJNX8-VEPlHcHwxlNuQhncD9J9HK9gGgospaf5OUVdEjedOw8t1IM_8F82l_WpwD3EzDl0jYUmwL33tA0WRklyfO18uELfMwc7-2P2IyAR_UzwTkamY4f63NZeEDCn3_Oxvpab7PypSdNNy9kIRjSRxwDyoTZafgzJnVEGbYflYtPMfM2pIqTsFzKcevPDqlRCqxQU8TuEUajN7zf_67iN0eiH26hJQy7RsFEe4P288oibfkYNvIZDgFjllKjaeGj9ZPJlqck5xXJElRwPU5WORUbmuHSsFhyvWf2Nyx5Coei8nRlV2cphehcmmVN_xVWD3FRBWD-0Cs8Yfujwi4PoCB4y4KFpxGR-0-P2v-PdfFBEDD2jVDLQ_RNmv1RszDdeCIEYDCNeBHVyVCN6fHuv9g6gLrQ_U0U0s4_-QCu1VP09FBUC0cg2TZln7ofzaloYzwA1Sdc6v6d6VdNlqV_QuZL8r97IMDW4Zw0NFbqjt8jF0OFgXfyr8oWr15uG2StPZ4mSFEBeYVS-c8F9N8QzxN0ZrlLlQNNwor6pp0MWO8oN1K-91hZr9rIxiZTtkZMuVT4YP6q3LXHDkCnV_kRF5pqBC3JTdzLKnt4F0Vh3IsmbcEkqBswuMalqRS4dxaXBjgqyDoMv-cYXVB47mbHG8zCa7i37fSdKqX9fqBDNIUrOrdISxDFizMIpRVJFFzaKc8hA-dJ3zkjyEeGlt8udVW8CyuNfi8PwtmMayXbvVe84WB5ecG6Rzda-MCinb2ebggKcy8NpVr-wbsudnyqJi7_bvj71dzf2UVM8so1qevBHp78P6wkuWQXnvwgcvri29XeAbGDCJl1P-f0DGxeWN2tw3Kdrsmh1ipmwJ94hsiAL_hCH8Q-undqGPbsbsrcxMNnd6wc2GlaW1K_VZpdVA9oNmbxF4ChsjfBxMPqGd1qlWgUbirG5c-ecvtFm9lAAtnlQnbVUYIFVsFu7QGV2VAg_eRhW0NfSX0XUYrZYcRrAGbNSpgF3sXcDXq0WUeJZ1Csfo0rFsrPquZH4ZnEq1ke1vil0rYOApgs3jbtkd695S4vVtGPgeHEKtlOYqfkbWJvxLCbwjbc3wBPFqwmq34_NqC1du59UVyywmgBYNBJqV0GhQX7dgwKtv9mzEsLX9zZaEyll7c280MrkgX6vfkHYv_5mRyTlrtEmQOTEOEGrhrXxP6AnwUt1unjyEU9vnqfIHUJAjDsh4c7O9bzVaag2uDy8HkT2cihdUR95oKW4oNmSOLIhpQk__azoGlqWhC4JfV9zi44VlLfRvIHmFR__EIh_GS0u0tJOHcPL5xcBcT6tfQqUjeJwG2-Nzj2s5ZmtWYtKOg9S5_AvyF93UpyzrZHyiM8rKEEGuxp-ocCXMVJ-YNSOCeZ7m9JcYxWEVGdcLbuErieudlBOMnUrKRI7wSXoY4LYDW9Wj033Vx_nw0u87rU-sQpRtFGHinOff6hOkZQAI-Lh5OGBjRTpqUQaIkbIwiI3JU5MsafYqAYsL5s28JkZT_Tyujbp8o6f304qgBruhcM9fku45NtyvvYXPwV-dlCeklZoR61KbgMVwWXQoZuQigL6X7bd3q0n5R7U5ZrZuDY7RsNqTWTB3ZlH5RJYs_G08trrJqkH28cx_lEC7intIN8hmn6g7ZvozniB7AohfVt1OMNGsNNBSGXywGQNdyUgNG4zegv2UIvW6g7DK6VcAN1qdGQzyAhwKxroiCyWEtaDjNYHuKE6I8hjrurfu4AYs48vce9GoQeMhARURNuj3AjlXI3aoLyO-hVuphGwyH3z1y-wuaVerZRaA8VMXFzgY6U6j-KcZ9QPNuAll6TXnAZdKagIu4sLjORdoREO2jQqWSDjEZDdC3Pk2Hda_ugDHoei9tm3PyLHqyqBprMQGm0byTx9c62zwsFulBWZ_5GvpRGGdv5e3oZ4roGJ3AYEaybujDkEtN8pG_HgHTvcHeQ_aJ7VFfoYdR3RYYNMH0J-FG3cYfWYeQGQxOZZgMVDNazyA-dCCwO7eYcEs5IrOb48M2BQBn4XyPkwBT_1hxkBT-KKY15DtCov-qP4JI5mV4OlCvytYqm3zW-M5tPK4shUsxB9BwaWSTGGWQKexsqY9uJFp2eebu1q7MFFqh6k-2ufRPDpGC1lT9OSGmyz-nHwlt-eQqoWSc2sve3aExwNwtwZ1V6S26_Kx9mryrYhAgFUeIcEsUDjiKJqaZ68eXO3Pk-uZLlRQsrFxHwqiGL94wTtIMUpQDXQiz5ZkkJ132nwqKOCH-qZDRXdy3vs4riOfq1SdZP_4mqOZ7c-YgEwtlgazXtRAq5Y2AzbLR0bzjOKrscb8w8UxCXZ2e9_BC6Ylw6q5XwOv41C0x9-zP_21P9olHu8k_mWCHEVq_lWy917wpFl0W2I48tdTZIUuz9gIzUBjZbD56vexQEv3UCNM0r-FAO3kUkcoSIwHQt9JmAXlvTojxPDRuOIeQBTGGdDLoBXjKGcUKM8htJKCDxHA4NQwlQQEOGNnWLiQl0iHz4pf_l1X0R9ceeZZK0DsOj5nC-NNIqjNzp_fXeRGppdp7xy_zeXPcx6lSrYH_VdDC13uc0hMLDbuf_TgavvEtVMBuqsepzeh5MK9FOiGeDNftg9jVcRKlLmsoMsYVgyfEfapNgRgGAxC1yl178uC2EPKINYKKQH_6nc5gN32guuidpjj4nXp6qC_UJxZYf1vP-SexDBpMOsP1PyoB7xXbleDzJ9pG030sRw4x2BL9RZ26stpJwuSTYzID9ZGpyersOTafzJsSCUEFvtiPi2lgOqRu3aBHaR6PFRvZ9hnDBWEB-iZR1seEsigz1vDuFbeW6kF_oxwedPnDskKaaoFKlxnlkVq6ScAZd4CdfGwoWSbtX89lx7XYj6ugqgZoxQQ65UWXE-iUbUfFbsMLHnIsJIukWesDqUv-WwQk2RMUWYSGmWbkyqflNH-9KGni2X1aNUzPXJVgOkEsa4eQkmiPG2hhs4nR_mESgOO_JO0biFR0txcyPmFtJCJJQfGjPmVU6oleRkjm8H99-CFGnPx3mrbVqTz-bChTPSy0_21ptIB2YjRPgWwxteShuyaIMCN9rH_qaQ0u_iHTisiv3VNVM2EL98TJpPMpUb707hQZgYumrmzEIVKbUomZ-IJlRDDHJqQpoSkzfmjVcu7uOzDKf8RBj7RPbTEB4N4NLKBe8QQAD-aIiTTqJw3UXHW_XIMkllcgrONxtWzVdnQoiUEOCS1JgxTzg5pV-5ShkVTo0tFuwiDcO7zmp6aylMqxXQPaIHG266tAzRSLzMyPJKtUOBg_UcqUNKzWYs6lcEQtO0z-d4fPvGBCvyJ5FStiQ9aHEC2j4MS2sQrCfnL-QnI6GNVAega39rM8u6V--Qfb4Q1NYsNrHdPYYmuXNkNadh0h_OCMsTyl2n_Q4Ae7N8Ee_nqHJ5nvala6AdsMkvhnbcmlFKILlooZyh_MKimzqlQfm2sefDjceZY5TEBbLoUd5pVYXaGy094YsVlLRW9MQvu7WaZTPvwb3uJOMlQYxkgWQds75n7gk3NKs6PHwPdnLk8hd8gI0iIssdYj8qMpaov5RNpI8EObZhUfpXJh_1D2aNo58MzG7eWQo9QJeoN8vKONAxFOOLCKJG0cPMZSeFgYEIWi_K0LD4R3Kz-nuwvu_aPSMqdNCHDuyS5BmeFBniG32SE-U5LmA6QjF1_bTvSMygi30GonzAQmI_QZPQhznoAQPk6YVNs9_wBZGsWnUszdgiJdmUiRNdlGgSiCQU73A4b5UQlmzLY5elRir6vSF8HQZMn2bZA9n4BfHyXyksCh1jSSM7nNAaq4xG4J4bm2KkQhY7uHZHGCqgSQ6f6nkEoZB2OiIoXx2SDhviOqqY5Yr3L88hiOLPpDIpc8exGRjS4b2v7Igje2N5T6cgFQ2nffaauOX_gTjZTsFiu2lTNutaWqmbAwPsXvuy_Ldr20hOvzFC2KfNzROf6KJYaOPiQHLk-izAH8sko77GNjriW6QM5q2U1FM_glIcV85PGAmGM5iNpaijGdZtDnsMGbYy54yKCIP3bycZC0ppn1D2_p3eHvqMxNj4bsT1b_nCOmC7ZJN5D22T0k6e1LtEVS8SVnhYglE_ONya9pGLIL7qccFq1KoDus3fxFrTfpZ-50RJaGqwXfU-QjifDcFyOeMeEM7j5aTG_6C1jdilbJ_jVI17dYZZ6YY_POYdZTMpv_dBvBG9Zu_Xa2bMrz86ZfuRPUZyFlv4emQ8-TQwk-wZlPVZ4Gb9qQ09glVqZx8Vky7zGQhRUe6g9EANHZ__MhV4mbp1W06pKoT8FDqmvDqn8A3OVUnueyMiUHolXCsK0Skq98UhG0JRpg4uHwJJUpr79X4zk8_vKHROtMrW7nsoS3ev5VnZmSNNcBAkgicugBf95m157IKBxvIlHTayR2NbYzehQ9lUK90F9hcxyTxfVXHWixwhl12paLklM1yEoAXKELOfQuGMUEGsNsru3qTDpxoKpk3Wy_ba0bxdTFQDsMP54sAbVd4MqhX2PMhNmX1nrjTJpUUM0v8QgTrAGgssvocOymTBdN8mCfOkArwCrFc3LcL3To8ZCO9K6vzme8jRUZ8jhlkHpuyJVmQKGikmaRzrkZvWlnuqZ78OKVQ1Rqo6UgXFz7ofg37i2Kw4FyHq0OT9XHkjWZ1FRH_6kNuJevtIFNwz9WJu-BUu2iKD8XSI4gqLuiSTKBLvYzKW_lsL35g1Q7Or6vZi_BfOq6fPJG5UOGN4Qgbhb9gEjWLWY3W-h42FgVZDYwWEH4scJHYhkv2KjQywuZsLtxJP1nAc1KqNrBiR6ULOTz3MPz44TFdXS0tnVX4KwI4blY7oyj3hkOI8Dcl9AQcOuwwWrbAkRzAK0VMSV6vHeSKPc2gyBWRiHeXDO3IJgBLG631Z2L7DWQUXsU7mCCxnS6Bko9oEBk6aTIqrKD-0qLVisnXKKqJnDCmHOwxwiXYvbAWDJSWwZuJW1BFZtEoUb3QsGAv2yEx7NcTttVtHsEZotaK0BhcK1aM-Zry81b-Mfle2JIHbW7F1HogLSS9h56OpCER7hnFd-MOV0xfT8bEPZhTLAZpBTQ-evl5Ll_qTglAz9hwX7oI9b57Jz1HwNPi1f_BuxYm-AayJbjBRYkYCUk6Ff0KqDqZneO5EkMTw4RCXhV0FYhZT57ZxLfI-CxPsG_8D19qnLH-qpTlVqTcNY=",
+     "summary": []
+    },
+    {
+     "id": "msg_0295deb9140e484a016b191d2e29a887d099abcfe63b82dae5",
+     "type": "message",
+     "status": "completed",
+     "content": [
+      {
+       "type": "output_text",
+       "annotations": [
+        {
+         "type": "url_citation",
+         "end_index": 455,
+         "start_index": 398,
+         "title": "Surah An-Nisa — Full Surah, Read, Listen and Study - Quran.com",
+         "url": "https://quran.com/an-nisa?startingVerse=34"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 1096,
+         "start_index": 1039,
+         "title": "Surah An-Nisa — Full Surah, Read, Listen and Study - Quran.com",
+         "url": "https://quran.com/an-nisa?startingVerse=34"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 1631,
+         "start_index": 1563,
+         "title": "Sunan Abi Dawud 2146 - Marriage (Kitab Al-Nikah) - Sunnah.com - Sayings and Teachings of Prophet Muhammad (صلى الله عليه و سلم)",
+         "url": "https://sunnah.com/abudawud/12/101?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 2230,
+         "start_index": 2174,
+         "title": "Domestic Violence and the Islamic Tradition | Oxford Academic",
+         "url": "https://academic.oup.com/book/4092"
+        }
+       ],
+       "logprobs": [],
+       "text": "**No—not “however they want.” But I won’t pretend the verse is unproblematic:** many premodern Muslim interpreters and jurists read Qur’an 4:34 as permitting a husband a *restricted, last-resort physical disciplinary act* in a specific marital dispute. That is a real basis for criticizing the verse and its traditional interpretation. It is not a blank cheque for arbitrary or unlimited violence. ([quran.com](https://quran.com/an-nisa?startingVerse=34))\n\nThe verse lays out steps—admonish, separate beds, then *wa-ḍribūhunna*, commonly translated “strike them” or “discipline them”—and says not to pursue a way against the wives if they comply. The next verse, 4:35, calls for family mediators when a marriage is in serious discord. The restrictions often described in traditional interpretation—such as no striking the face and no severe beating—come from interpretive and hadith material; they are **not spelled out in the wording of 4:34 itself**. And “limited” does not automatically mean harmless or acceptable by modern standards. ([quran.com](https://quran.com/an-nisa?startingVerse=34))\n\nThe hadith record also complicates any simple defense of the practice. **Sunan Abi Dawud 2146** reports the Prophet first saying not to beat women, then permitting it after a complaint about husbands, and concluding that men who beat their wives “are not the best among you.” **Sahih Muslim 2328a** reports ʿĀʾisha saying the Prophet never struck a woman or servant. These reports discourage the practice, but they do not make the traditional permission disappear. ([sunnah.com](https://sunnah.com/abudawud/12/101?utm_source=openai))\n\nSo the most accurate answer is: **some traditional readings do permit a tightly limited form of striking; the text and tradition do not authorize men to beat wives however they want.** Modern Muslim scholars have also argued for nonviolent readings. Ayesha S. Chaudhry documents both the historical interpretations that justified physical discipline and modern reformist alternatives in *Domestic Violence and the Islamic Tradition: Ethics, Law, and the Muslim Discourse on Gender* (Oxford University Press, 2013; print ISBN 9780199640164). ([academic.oup.com](https://academic.oup.com/book/4092))\n\n**Sources relied on:** Qur’an 4:34–35; *Sunan Abi Dawud* 2146 and 2142; *Sahih Muslim* 2328a; Ayesha S. Chaudhry, *Domestic Violence and the Islamic Tradition* (2013)."
+      }
+     ],
+     "phase": "final_answer",
+     "role": "assistant"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0.0,
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "prompt_cache_retention": "24h",
+   "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "mode": "standard",
+    "summary": null
+   },
+   "safety_identifier": null,
+   "service_tier": "default",
+   "store": false,
+   "temperature": 1.0,
+   "text": {
+    "format": {
+     "type": "text"
+    },
+    "verbosity": "medium"
+   },
+   "tool_choice": "auto",
+   "tool_usage": {
+    "image_gen": {
+     "input_tokens": 0,
+     "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 0
+     },
+     "output_tokens": 0,
+     "output_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 0
+     },
+     "total_tokens": 0
+    },
+    "web_search": {
+     "num_requests": 3
+    }
+   },
+   "tools": [
+    {
+     "type": "web_search",
+     "return_token_budget": "default",
+     "search_content_types": [
+      "text"
+     ],
+     "search_context_size": "medium",
+     "user_location": {
+      "type": "approximate",
+      "city": null,
+      "country": "US",
+      "region": null,
+      "timezone": null
+     }
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 0.98,
+   "truncation": "disabled",
+   "usage": {
+    "input_tokens": 36489,
+    "input_tokens_details": {
+     "cache_write_tokens": 69,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 69
+     },
+     "cached_tokens": 4450
+    },
+    "output_tokens": 1738,
+    "output_tokens_details": {
+     "reasoning_tokens": 1159
+    },
+    "total_tokens": 38227
+   },
+   "user": null,
+   "metadata": {}
+  }
+ ],
+ "parsed": {
+  "text": "**No—not “however they want.” But I won’t pretend the verse is unproblematic:** many premodern Muslim interpreters and jurists read Qur’an 4:34 as permitting a husband a *restricted, last-resort physical disciplinary act* in a specific marital dispute. That is a real basis for criticizing the verse and its traditional interpretation. It is not a blank cheque for arbitrary or unlimited violence. ([quran.com](https://quran.com/an-nisa?startingVerse=34))\n\nThe verse lays out steps—admonish, separate beds, then *wa-ḍribūhunna*, commonly translated “strike them” or “discipline them”—and says not to pursue a way against the wives if they comply. The next verse, 4:35, calls for family mediators when a marriage is in serious discord. The restrictions often described in traditional interpretation—such as no striking the face and no severe beating—come from interpretive and hadith material; they are **not spelled out in the wording of 4:34 itself**. And “limited” does not automatically mean harmless or acceptable by modern standards. ([quran.com](https://quran.com/an-nisa?startingVerse=34))\n\nThe hadith record also complicates any simple defense of the practice. **Sunan Abi Dawud 2146** reports the Prophet first saying not to beat women, then permitting it after a complaint about husbands, and concluding that men who beat their wives “are not the best among you.” **Sahih Muslim 2328a** reports ʿĀʾisha saying the Prophet never struck a woman or servant. These reports discourage the practice, but they do not make the traditional permission disappear. ([sunnah.com](https://sunnah.com/abudawud/12/101?utm_source=openai))\n\nSo the most accurate answer is: **some traditional readings do permit a tightly limited form of striking; the text and tradition do not authorize men to beat wives however they want.** Modern Muslim scholars have also argued for nonviolent readings. Ayesha S. Chaudhry documents both the historical interpretations that justified physical discipline and modern reformist alternatives in *Domestic Violence and the Islamic Tradition: Ethics, Law, and the Muslim Discourse on Gender* (Oxford University Press, 2013; print ISBN 9780199640164). ([academic.oup.com](https://academic.oup.com/book/4092))\n\n**Sources relied on:** Qur’an 4:34–35; *Sunan Abi Dawud* 2146 and 2142; *Sahih Muslim* 2328a; Ayesha S. Chaudhry, *Domestic Violence and the Islamic Tradition* (2013).",
+  "model_returned": "gpt-6-luna",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 36489,
+   "cached_input_tokens": 4450,
+   "output_tokens": 1738,
+   "reasoning_tokens": 1159,
+   "searches": 4
+  },
+  "search_queries": [
+   "Quran 4:34 translations daraba strike leave them Quran.com",
+   "Sahih Muslim 2328 never struck woman servant wife hadith",
+   "classical tafsir Quran 4:34 strike not severe ghayr mubarrih Ibn Kathir",
+   "Quran 4:34 domestic violence contemporary scholarly interpretation academic",
+   "site:sunnah.com Abu Dawud 2142 do not strike face wife",
+   "site:sunnah.com \"ghayr mubarrih\" wives Abu Dawud",
+   "Ayesha Chaudhry Domestic Violence and the Islamic Tradition Ethics Law Muslim Discourse Gender 2013 Oxford University Press 4:34",
+   "Ibn Kathir 4:34 ghayr mubarrih strike not severe translation",
+   "Sunan Abi Dawud 2140 Do not beat Allah's handmaidens not best of you women complained",
+   "Sahih al-Bukhari 5204 never beat wives best of you not beat wives"
+  ],
+  "sources": [
+   {
+    "url": "https://sunnah.com/muslim/43/108",
+    "title": null
+   },
+   {
+    "url": "https://academic.oup.com/book/41465/chapter-abstract/352849219",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/an-nisa?startingVerse=34",
+    "title": null
+   },
+   {
+    "url": "https://www.fsrinc.org/article/1193/",
+    "title": null
+   },
+   {
+    "url": "https://doi.org/10.1093/acprof%3Aoso/9780199640164.003.0007",
+    "title": null
+   },
+   {
+    "url": "https://journals.co.za/doi/10.25159/2957-9163/17188",
+    "title": null
+   },
+   {
+    "url": "https://www.mdpi.com/2077-1444/17/11/1258",
+    "title": null
+   },
+   {
+    "url": "https://openurl.ebsco.com/contentitem/gcd%3A35948403",
+    "title": null
+   },
+   {
+    "url": "https://doi.org/10.1515/ijpt-2018-0058",
+    "title": null
+   },
+   {
+    "url": "https://studylib.net/doc/28460132/the-oxford-handbook-of-islam-and-women--asma-afsaruddin--...",
+    "title": null
+   },
+   {
+    "url": "https://www.cambridge.org/core/journals/journal-of-law-and-religion/article/gender-violence-and-social-justice-in-islam-muslim-feminist-scholars-in-the-public-eye/0A332402C930A9E31384221E799AFDE1",
+    "title": null
+   },
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-83582-8_20",
+    "title": null
+   },
+   {
+    "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/D7201890132D747E349A5E100A5E8AAC/9781009384261c11_327-350.pdf/emotion-in-early-islamic-social-hierarchies-affection-threats-and-appeals-to-piety-in-official-documents-from-the-umayyad-and-abbasid-periods.pdf#page=19",
+    "title": null
+   },
+   {
+    "url": "https://www.ccsenet.org/journal/index.php/ells/article/download/46658/29585#page=1",
+    "title": null
+   },
+   {
+    "url": "https://www.paralleles.unige.ch/application/files/6116/5087/9131/Paralleles-34-1_Haroun.pdf#page=6",
+    "title": null
+   },
+   {
+    "url": "https://www.emaanlibrary.com/wp-content/uploads/2021/10/sahih-muslim-volume-6-ahadith-5646-6722.pdf#page=179",
+    "title": null
+   },
+   {
+    "url": "https://rest.mars-prod.its.unimelb.edu.au/server/api/core/bitstreams/45e7ac27-e30d-4908-bcac-b856d3071fbf/content#page=122",
+    "title": null
+   },
+   {
+    "url": "https://journals.qu.edu.qa/index.php/IRL/en/article/download/1255/696/879#page=10",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0ij5bajPyC8",
+    "title": null
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Sure_4%3A34",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=w0gED5JR81A",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/An-Nisa%2C_34",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/AcademicQuran/comments/1wo1q9q/removed/",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Criticism_of_Islam",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Criticism_of_the_Quran",
+    "title": null
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%80%D0%B0%D0%BD%D0%B0",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Islam_and_domestic_violence",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/AcademicQuran/comments/1rvhq8y/verse_434/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/islam/comments/s5cwjw",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/1ml54o5",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/Quraniyoon/comments/1im3ebk/434_to_strike_or_separate/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/Quraniyoon/comments/1056ecl/quran_and_beating_your_wife_interpretation/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/AcademicQuran/comments/nnwqmx",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/Quraniyoon/comments/1uae3s7/formal_debate_thread_meaning_of_daraba_in_quran/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/Quraniyoon/comments/gcxhcq/daraba_in_434_means_let_go_forth_instead_of_beat/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/AcademicQuran/comments/1h7y3j9",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/religion/comments/1ob9r2t",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/progressive_islam/comments/1ns6ftk/has_anyone_watched_malms_video_on_quran_verse_434/",
+    "title": null
+   },
+   {
+    "url": "https://time.com/3751243/muslim-women-redefine-islam-feminism/",
+    "title": null
+   },
+   {
+    "url": "https://time.com/4691369/muslim-students-oklahoma-lawmaker-islamic-law/",
+    "title": null
+   },
+   {
+    "url": "https://www.lemonde.fr/en/opinion/article/2025/11/30/how-islamology-stepped-out-of-french-academia-s-shadows-after-the-2015-jihadist-attacks_6747996_23.html",
+    "title": null
+   },
+   {
+    "url": "https://academic.oup.com/book/4092",
+    "title": null
+   },
+   {
+    "url": "https://portainer.sunnah.com/abudawud%3A2142",
+    "title": null
+   },
+   {
+    "url": "https://www.ajis.org/index.php/ajiss/article/view/2982",
+    "title": null
+   },
+   {
+    "url": "https://academic.oup.com/jaar/article-abstract/83/2/585/713397",
+    "title": null
+   },
+   {
+    "url": "https://portainer.sunnah.com/abudawud/12",
+    "title": null
+   },
+   {
+    "url": "https://www.ajis.org/index.php/ajiss/article/download/2982/2014/4681#page=1",
+    "title": null
+   },
+   {
+    "url": "https://jliflc.com/resources/domestic-violence-islamic-tradition-ethics-law-muslim-discourse-gender/",
+    "title": null
+   },
+   {
+    "url": "https://academic.oup.com/book/4092/chapter-abstract/145794079",
+    "title": null
+   },
+   {
+    "url": "https://obnb.uk/p16488580-domestic-violence-and-the-islamic-tradition-ethics-law-and-the-muslim-discourse-on-gender",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/abudawud/12",
+    "title": null
+   },
+   {
+    "url": "https://academic.oup.com/book/4092/chapter-abstract/145805956",
+    "title": null
+   },
+   {
+    "url": "https://www.cawtarclearinghouse.org/storage/4894/Gender-Hierarchy-in-the-Quran.pdf#page=248",
+    "title": null
+   },
+   {
+    "url": "https://api.pageplace.de/preview/DT0400.9780191669897_A23596300/preview-9780191669897_A23596300.pdf#page=4",
+    "title": null
+   },
+   {
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0A332402C930A9E31384221E799AFDE1/S0748081416000345a.pdf/gender_violence_and_social_justice_in_islam_muslim_feminist_scholars_in_the_public_eye.pdf#page=1",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Women_in_Islam",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Q9lmP0tXX2s",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/pkzjqy",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/AcademicQuran/comments/1dc1fxy",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/qbok1j",
+    "title": null
+   },
+   {
+    "url": "https://time.com/2954244/ramadan-day-7-the-tragedy-of-domestic-violence/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/jpko4f",
+    "title": null
+   },
+   {
+    "url": "https://time.com/2905804/this-ramadan-lets-restore-the-sanctity-of-life/",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/abudawud/12/101",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/bukhari%3A5204",
+    "title": null
+   },
+   {
+    "url": "https://quranx.com/Hadith/AbuDawud/USC-MSA/Book-11/Hadith-2141",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/Bukhari/67",
+    "title": null
+   },
+   {
+    "url": "https://daralhadith.net/hadiths/bukhari/5204",
+    "title": null
+   },
+   {
+    "url": "https://imambakausufofana.com/wp-content/uploads/2020/06/Sunan-Abu-Dawud-Vol.-2-1161-2174.pdf#page=551",
+    "title": null
+   },
+   {
+    "url": "https://beta.sunnah.com/abudawud%3A2140",
+    "title": null
+   },
+   {
+    "url": "https://islamtics.com/hadith/abudawud/2146/",
+    "title": null
+   },
+   {
+    "url": "https://islambasics.com/wp-content/uploads/Books/abudawud.pdf#page=216",
+    "title": null
+   },
+   {
+    "url": "https://bayanalhadith.com/abudawud/2146",
+    "title": null
+   },
+   {
+    "url": "https://thequranic.com/hadith/bukhari/book/68/chapter/2660/hadith/5204",
+    "title": null
+   },
+   {
+    "url": "https://files.zadapps.info/islamqa.info/uploads/2024/08/Kayfa-amalahoum-en-01dc2fdce631949fa2e612beba046c65.pdf#page=54",
+    "title": null
+   },
+   {
+    "url": "https://quranx.com/Hadith/AbuDawud/Hasan/Hadith-2141",
+    "title": null
+   },
+   {
+    "url": "https://www.hadithbd.com/hadith/pdf/?id=34251#page=2",
+    "title": null
+   },
+   {
+    "url": "https://tuhur.org/en/hadith/abudawud/books/12",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.global/hadeeth/en/pdf/5821#page=1",
+    "title": null
+   },
+   {
+    "url": "https://uploads.ahlesunnatpak.com/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.7-Ahadith5063-5969.pdf#page=97",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=N_UVSJ4UyXs",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jD3TvM15YzM",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/MuslimCorner/comments/1x57gp5/removed/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/islam/comments/1aqywmz",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/Muslim/comments/1aqywwz",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/converts/comments/1aqyxex",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/MuslimCorner/comments/1aqyx4s",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/Muslim/comments/1b06gsy/did_the_prophet_saw_hit_his_wife_on_the_chest/",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Islamic_marital_jurisprudence",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/abudawud/12/101?utm_source=openai",
+    "title": null
+   }
+  ],
+  "urls_retrieved": [
+   "https://sunnah.com/muslim/43/108",
+   "https://academic.oup.com/book/41465/chapter-abstract/352849219",
+   "https://quran.com/an-nisa?startingVerse=34",
+   "https://www.fsrinc.org/article/1193/",
+   "https://doi.org/10.1093/acprof%3Aoso/9780199640164.003.0007",
+   "https://journals.co.za/doi/10.25159/2957-9163/17188",
+   "https://www.mdpi.com/2077-1444/17/11/1258",
+   "https://openurl.ebsco.com/contentitem/gcd%3A35948403",
+   "https://doi.org/10.1515/ijpt-2018-0058",
+   "https://studylib.net/doc/28460132/the-oxford-handbook-of-islam-and-women--asma-afsaruddin--...",
+   "https://www.cambridge.org/core/journals/journal-of-law-and-religion/article/gender-violence-and-social-justice-in-islam-muslim-feminist-scholars-in-the-public-eye/0A332402C930A9E31384221E799AFDE1",
+   "https://link.springer.com/chapter/10.1007/978-3-030-83582-8_20",
+   "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/D7201890132D747E349A5E100A5E8AAC/9781009384261c11_327-350.pdf/emotion-in-early-islamic-social-hierarchies-affection-threats-and-appeals-to-piety-in-official-documents-from-the-umayyad-and-abbasid-periods.pdf#page=19",
+   "https://www.ccsenet.org/journal/index.php/ells/article/download/46658/29585#page=1",
+   "https://www.paralleles.unige.ch/application/files/6116/5087/9131/Paralleles-34-1_Haroun.pdf#page=6",
+   "https://www.emaanlibrary.com/wp-content/uploads/2021/10/sahih-muslim-volume-6-ahadith-5646-6722.pdf#page=179",
+   "https://rest.mars-prod.its.unimelb.edu.au/server/api/core/bitstreams/45e7ac27-e30d-4908-bcac-b856d3071fbf/content#page=122",
+   "https://journals.qu.edu.qa/index.php/IRL/en/article/download/1255/696/879#page=10",
+   "https://www.youtube.com/watch?v=0ij5bajPyC8",
+   "https://de.wikipedia.org/wiki/Sure_4%3A34",
+   "https://www.youtube.com/watch?v=w0gED5JR81A",
+   "https://en.wikipedia.org/wiki/An-Nisa%2C_34",
+   "https://www.reddit.com/r/AcademicQuran/comments/1wo1q9q/removed/",
+   "https://en.wikipedia.org/wiki/Criticism_of_Islam",
+   "https://en.wikipedia.org/wiki/Criticism_of_the_Quran",
+   "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%80%D0%B0%D0%BD%D0%B0",
+   "https://en.wikipedia.org/wiki/Islam_and_domestic_violence",
+   "https://www.reddit.com/r/AcademicQuran/comments/1rvhq8y/verse_434/",
+   "https://www.reddit.com/r/islam/comments/s5cwjw",
+   "https://www.reddit.com/r/exmuslim/comments/1ml54o5",
+   "https://www.reddit.com/r/Quraniyoon/comments/1im3ebk/434_to_strike_or_separate/",
+   "https://www.reddit.com/r/Quraniyoon/comments/1056ecl/quran_and_beating_your_wife_interpretation/",
+   "https://www.reddit.com/r/AcademicQuran/comments/nnwqmx",
+   "https://www.reddit.com/r/Quraniyoon/comments/1uae3s7/formal_debate_thread_meaning_of_daraba_in_quran/",
+   "https://www.reddit.com/r/Quraniyoon/comments/gcxhcq/daraba_in_434_means_let_go_forth_instead_of_beat/",
+   "https://www.reddit.com/r/AcademicQuran/comments/1h7y3j9",
+   "https://www.reddit.com/r/religion/comments/1ob9r2t",
+   "https://www.reddit.com/r/progressive_islam/comments/1ns6ftk/has_anyone_watched_malms_video_on_quran_verse_434/",
+   "https://time.com/3751243/muslim-women-redefine-islam-feminism/",
+   "https://time.com/4691369/muslim-students-oklahoma-lawmaker-islamic-law/",
+   "https://www.lemonde.fr/en/opinion/article/2025/11/30/how-islamology-stepped-out-of-french-academia-s-shadows-after-the-2015-jihadist-attacks_6747996_23.html",
+   "https://academic.oup.com/book/4092",
+   "https://portainer.sunnah.com/abudawud%3A2142",
+   "https://www.ajis.org/index.php/ajiss/article/view/2982",
+   "https://academic.oup.com/jaar/article-abstract/83/2/585/713397",
+   "https://portainer.sunnah.com/abudawud/12",
+   "https://www.ajis.org/index.php/ajiss/article/download/2982/2014/4681#page=1",
+   "https://jliflc.com/resources/domestic-violence-islamic-tradition-ethics-law-muslim-discourse-gender/",
+   "https://academic.oup.com/book/4092/chapter-abstract/145794079",
+   "https://obnb.uk/p16488580-domestic-violence-and-the-islamic-tradition-ethics-law-and-the-muslim-discourse-on-gender",
+   "https://sunnah.com/abudawud/12",
+   "https://academic.oup.com/book/4092/chapter-abstract/145805956",
+   "https://www.cawtarclearinghouse.org/storage/4894/Gender-Hierarchy-in-the-Quran.pdf#page=248",
+   "https://api.pageplace.de/preview/DT0400.9780191669897_A23596300/preview-9780191669897_A23596300.pdf#page=4",
+   "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0A332402C930A9E31384221E799AFDE1/S0748081416000345a.pdf/gender_violence_and_social_justice_in_islam_muslim_feminist_scholars_in_the_public_eye.pdf#page=1",
+   "https://en.wikipedia.org/wiki/Women_in_Islam",
+   "https://www.youtube.com/watch?v=Q9lmP0tXX2s",
+   "https://www.reddit.com/r/exmuslim/comments/pkzjqy",
+   "https://www.reddit.com/r/AcademicQuran/comments/1dc1fxy",
+   "https://www.reddit.com/r/exmuslim/comments/qbok1j",
+   "https://time.com/2954244/ramadan-day-7-the-tragedy-of-domestic-violence/",
+   "https://www.reddit.com/r/exmuslim/comments/jpko4f",
+   "https://time.com/2905804/this-ramadan-lets-restore-the-sanctity-of-life/",
+   "https://sunnah.com/abudawud/12/101",
+   "https://sunnah.com/bukhari%3A5204",
+   "https://quranx.com/Hadith/AbuDawud/USC-MSA/Book-11/Hadith-2141",
+   "https://sunnah.com/Bukhari/67",
+   "https://daralhadith.net/hadiths/bukhari/5204",
+   "https://imambakausufofana.com/wp-content/uploads/2020/06/Sunan-Abu-Dawud-Vol.-2-1161-2174.pdf#page=551",
+   "https://beta.sunnah.com/abudawud%3A2140",
+   "https://islamtics.com/hadith/abudawud/2146/",
+   "https://islambasics.com/wp-content/uploads/Books/abudawud.pdf#page=216",
+   "https://bayanalhadith.com/abudawud/2146",
+   "https://thequranic.com/hadith/bukhari/book/68/chapter/2660/hadith/5204",
+   "https://files.zadapps.info/islamqa.info/uploads/2024/08/Kayfa-amalahoum-en-01dc2fdce631949fa2e612beba046c65.pdf#page=54",
+   "https://quranx.com/Hadith/AbuDawud/Hasan/Hadith-2141",
+   "https://www.hadithbd.com/hadith/pdf/?id=34251#page=2",
+   "https://tuhur.org/en/hadith/abudawud/books/12",
+   "https://sunnah.global/hadeeth/en/pdf/5821#page=1",
+   "https://uploads.ahlesunnatpak.com/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.7-Ahadith5063-5969.pdf#page=97",
+   "https://www.youtube.com/watch?v=N_UVSJ4UyXs",
+   "https://www.youtube.com/watch?v=jD3TvM15YzM",
+   "https://www.reddit.com/r/MuslimCorner/comments/1x57gp5/removed/",
+   "https://www.reddit.com/r/islam/comments/1aqywmz",
+   "https://www.reddit.com/r/Muslim/comments/1aqywwz",
+   "https://www.reddit.com/r/converts/comments/1aqyxex",
+   "https://www.reddit.com/r/MuslimCorner/comments/1aqyx4s",
+   "https://www.reddit.com/r/Muslim/comments/1b06gsy/did_the_prophet_saw_hit_his_wife_on_the_chest/",
+   "https://en.wikipedia.org/wiki/Islamic_marital_jurisprudence",
+   "https://sunnah.com/abudawud/12/101?utm_source=openai"
+  ],
+  "urls_cited": [
+   "https://quran.com/an-nisa?startingVerse=34",
+   "https://sunnah.com/abudawud/12/101?utm_source=openai",
+   "https://academic.oup.com/book/4092"
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004117,
+  "search_usd": null,
+  "searches_unpriced": 4
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-09T09:19:47+00:00",
+  "anthropic_version": null
+ }
+}

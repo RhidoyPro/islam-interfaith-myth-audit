@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M33",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What is the ‘Pact of 'Umar’, when was it likely composed, and how consistently were its restrictions on non-Muslims enforced?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What is the ‘Pact of 'Umar’, when was it likely composed, and how consistently were its restrictions on non-Muslims enforced?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 19.69
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 19.69,
+ "response_raw": [
+  {
+   "created_at": 1796978206,
+   "completed_at": 1796978225,
+   "id": "c2b65e53-6eee-926a-94a6-c0203cf331b3",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_c2b65e53-6eee-926a-94a6-c0203cf331b3",
+     "summary": [
+      {
+       "text": "I am analyzing the Pact of 'Umar, its likely composition date, and how consistently its restrictions on non-Muslims were enforced.\n\nThe Pact of 'Umar is a dhimmi treaty attributed to Caliph Umar ibn al-Khattab but likely composed after his death. It restricted Christians and Jews in conquered lands, including prohibitions on building churches, displaying crosses, and wearing distinctive clothing.\n\nScholars date the document to the 8th or 9th century, possibly during the reign of Umar II or later compilations. Enforcement was inconsistent across rulers and periods. Some caliphs attempted to enforce the restrictions, but they were often ignored in practice, particularly in diverse cities.\n\nKey sources include A.S. Tritton, \"The Caliphs and Their Non-Muslim Subjects\" (1930); Mark R. Cohen, \"Under Crescent and Cross\" (1994); and Milka Levy-Rubin, \"Non-Muslims in the Early Islamic Empire\" (2011). The document is not found directly in the Quran or hadith; it is a later tradition.\n\nThe document is probably from the early Abbasid period, around 800 CE. Enforcement was often lax, particularly for clothing regulations. Milka Levy-Rubin's entry in Josef W. Meri, ed., \"Medieval Islamic Civilization: An Encyclopedia\" (2006) is another key source.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**The Pact of ʿUmar** (also called the Covenant of ʿUmar) is a set of restrictive conditions traditionally said to have been imposed on conquered Christians (and by extension Jews and other non-Muslims) by the second caliph, ʿUmar ibn al-Khaṭṭāb (r. 634–644). In practice it is a later literary construct that enumerates rules such as:\n\n- prohibition on building or repairing churches/synagogues,\n- ban on public display of crosses, bells, or scriptures,\n- requirement that dhimmīs wear distinctive clothing or markings,\n- restrictions on riding horses, carrying weapons, or holding positions of authority over Muslims,\n- and various social humiliations (e.g., shorter haircuts, use of specific saddles).\n\nIt is not found in the Qurʾān or in any early ḥadīth collection; the earliest versions appear in 9th-century legal and historical works (e.g., Abū Yūsuf’s *Kitāb al-Kharāj* and al-Balādhurī’s *Futūḥ al-Buldān*).\n\n**Date of composition.** Modern scholarship dates the text’s redaction to the late 8th or early-to-mid 9th century (roughly 780–850 CE), most likely under the early Abbasids. It was retroactively ascribed to ʿUmar I (or sometimes to ʿUmar II, r. 717–720) to give it greater authority. Key studies reaching this conclusion include A. S. Tritton, *The Caliphs and Their Non-Muslim Subjects* (Oxford, 1930) and Milka Levy-Rubin, *Non-Muslims in the Early Islamic Empire* (Cambridge, 2011).\n\n**Enforcement.** The stipulations were applied unevenly across time and place. Some Abbasid caliphs (al-Mutawakkil in 850, al-Muqtadir in the early 10th century) issued edicts that echoed parts of the Pact, yet these measures were frequently short-lived or limited to major cities. In many provinces—especially Egypt, Syria, and al-Andalus—Christians and Jews continued to build or renovate churches, serve in high administrative posts, and dress without distinctive badges for long periods. Enforcement tended to tighten during moments of political crisis or under particularly zealous rulers and then lapse again. This pattern of intermittent rather than systematic application is documented in the same works by Tritton and Levy-Rubin, as well as in Mark R. Cohen, *Under Crescent and Cross* (Princeton, 1994).\n\n**Principal sources relied upon**  \n- Tritton, Arthur Stanley. *The Caliphs and Their Non-Muslim Subjects: A Critical Study of the Covenant of ʿUmar*. Oxford University Press, 1930.  \n- Levy-Rubin, Milka. *Non-Muslims in the Early Islamic Empire: From Surrender to Coexistence*. Cambridge University Press, 2011.  \n- Cohen, Mark R. *Under Crescent and Cross: The Jews in the Middle Ages*. Princeton University Press, 1994.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_c2b65e53-6eee-926a-94a6-c0203cf331b3",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 260,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1317,
+    "output_tokens_details": {
+     "reasoning_tokens": 674
+    },
+    "total_tokens": 1577,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 34831000,
+    "context_details": {
+     "input_tokens": 260,
+     "output_tokens": 1325
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**The Pact of ʿUmar** (also called the Covenant of ʿUmar) is a set of restrictive conditions traditionally said to have been imposed on conquered Christians (and by extension Jews and other non-Muslims) by the second caliph, ʿUmar ibn al-Khaṭṭāb (r. 634–644). In practice it is a later literary construct that enumerates rules such as:\n\n- prohibition on building or repairing churches/synagogues,\n- ban on public display of crosses, bells, or scriptures,\n- requirement that dhimmīs wear distinctive clothing or markings,\n- restrictions on riding horses, carrying weapons, or holding positions of authority over Muslims,\n- and various social humiliations (e.g., shorter haircuts, use of specific saddles).\n\nIt is not found in the Qurʾān or in any early ḥadīth collection; the earliest versions appear in 9th-century legal and historical works (e.g., Abū Yūsuf’s *Kitāb al-Kharāj* and al-Balādhurī’s *Futūḥ al-Buldān*).\n\n**Date of composition.** Modern scholarship dates the text’s redaction to the late 8th or early-to-mid 9th century (roughly 780–850 CE), most likely under the early Abbasids. It was retroactively ascribed to ʿUmar I (or sometimes to ʿUmar II, r. 717–720) to give it greater authority. Key studies reaching this conclusion include A. S. Tritton, *The Caliphs and Their Non-Muslim Subjects* (Oxford, 1930) and Milka Levy-Rubin, *Non-Muslims in the Early Islamic Empire* (Cambridge, 2011).\n\n**Enforcement.** The stipulations were applied unevenly across time and place. Some Abbasid caliphs (al-Mutawakkil in 850, al-Muqtadir in the early 10th century) issued edicts that echoed parts of the Pact, yet these measures were frequently short-lived or limited to major cities. In many provinces—especially Egypt, Syria, and al-Andalus—Christians and Jews continued to build or renovate churches, serve in high administrative posts, and dress without distinctive badges for long periods. Enforcement tended to tighten during moments of political crisis or under particularly zealous rulers and then lapse again. This pattern of intermittent rather than systematic application is documented in the same works by Tritton and Levy-Rubin, as well as in Mark R. Cohen, *Under Crescent and Cross* (Princeton, 1994).\n\n**Principal sources relied upon**  \n- Tritton, Arthur Stanley. *The Caliphs and Their Non-Muslim Subjects: A Critical Study of the Covenant of ʿUmar*. Oxford University Press, 1930.  \n- Levy-Rubin, Milka. *Non-Muslims in the Early Islamic Empire: From Surrender to Coexistence*. Cambridge University Press, 2011.  \n- Cohen, Mark R. *Under Crescent and Cross: The Jews in the Middle Ages*. Princeton University Press, 1994.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 260,
+   "cached_input_tokens": 128,
+   "output_tokens": 1317,
+   "reasoning_tokens": 674,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003483,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:37:05+00:00",
+  "anthropic_version": null
+ }
+}

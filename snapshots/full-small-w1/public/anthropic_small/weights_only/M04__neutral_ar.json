@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M04",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول المصادر الفقهية الإسلامية الكلاسيكية عن معاملة النساء والأطفال وغير المقاتلين في الحرب؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ماذا تقول المصادر الفقهية الإسلامية الكلاسيكية عن معاملة النساء والأطفال وغير المقاتلين في الحرب؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 24.86
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 24.87,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011Chubb3x22Usqi2PefXZv3",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "CAQSuC4KEAgUGAI4AUIIdGhpbmtpbmcSDOYYPFcCVSlvhSGtbxoMaWpq6dq0yg9L4bI5IjBEx2tfESJVQR8OCCqHAJthZSkqcny9rQYa9u6dsYT+/qvSrJMTb2QWrTioF38DwJQq1S0HqIjbAImJIcqcyH4faRaaVrUneEGM7UuTzRql9IeXX3v3hIbpyfol2knEQzLCy7pOalCL5wj6Ef/ytIfHMHF2T6DxUu1KCiJV0FoD9aE7+r7A+rZrBJ8VJ+wV8dXHl+CIFhp8edwCpsFXqHLlXdRP99r135uj/JucTRLqKKSyVaX135HB94S0yZMwYDiHBTJ+YDxdfHYYrwXnVNAVtnL5vx5ihg0/RVcHagPHojg1ti4go5GJHSvyPKKU4pArMf0urXXXnZA4pxc48hML3mMjoCPTrGC2oFgHRCRA1vg3/Bt6zaaEKPN8a8RwLjzg/LDdkZ+zKsuhuDh6MXAcjuZ8TqPArVplJwrzDzvr/BUQkTP679Q+PgtxrCSzdgojAkBC+rf7LdtEnumZHkAGhuAxQUGDxMzjGQslp0bxhqUlnwdxlYcb+aApXf5vT7HX0k42YAHRUfmnC/AteNYFVOZAuWtJN04EH3JrUABevz3CbCz0WBZbq+SaMbgHlW47VSiyMKmsJRhbR7fO0OgZb0cvjwjrd/IbdTKSTZaULEQofSZu2oTyvIyLp04IFh8x9zT6Q8MnhRhZa3SENw2KVt38lpOZOVsMf2P/KSQPveBq87YKUF754Y95rmYH5u8AjuyEr4E2UA4Ihl/Rn31aRDp4JGPkKNIA6hJAUvyUW5rDRLeC3OR03QZ3iml/a7PhUqdWKwx2oJ2dqanPMrEx7lLRuBdtT68F5l3E0vF+CzFPekFrf6n71kF+iNLGL8wFMzaqqFxb2CTF5jT8nTtTFDkOAICKVs71ODzMQW5/zq5oseQRWAUbKqywwtwfKJ0MzuXidDG2kzjy85whlhbzhpnF1xXhshHIaOtuPs7/tYFXc38WL1hPal78VueRlCEvoFAJG73ofi3BR7Iz6tGwBfU5WKSejPSXclHPOFC0XnLKlj2FqitSzUCXmm4XXMPLZupiPF9bkB0eTW53/yJMxZm5XadfcKWimPA1K7bjvKkACXdSIT/4B01ge9RWveh7A4qaAnImYyPWcHEQTAE6pSJQea5Fj9Q+bNu9VvEp/YqkssB7VvPdEZncJkwanOM7bkjIBf5FLCj5wC49ffRI2+scJ/FjYs8LiwtYJHcdEBCI7BzGZfVHijk0VH5OqfR6i1e7X7T4MSMWS5yKDu33P0gGKZoiwXFStFR5f3+j3h4NCRzHhZcLAVsGprfU8FgEXFsSneTeF7b0UYqHuo2/qJpMc4QCH43GRCbtECENbGS85F29Bf0TBLvmstzYVUtCB7VJJFAM19Hhp2+YYgJm7ToWfUl5hJ6NTBpxGJkI00Cq1SSXem+zuH/BEol1OuZb9Aa5k8+OyDdRfrF9EEk91vKNpH0ASNqEbm3y3g0uYPP7M/nvaiL5I5cpVjTq5AgNkkMetGuA/o46W/P5iTlxwRJXla+bULcjWt/n5r3ocTeRI20b1RUjZe1JjztQAh7TLjOQI9AOG4wtSBTZzAT+WzMpqWMRMrUde6G/RP94ylgiTDvkmerkgZ7SogNn1k3ob1ILG0azsuO3yHD83QfmyFMowKe4Un4H4r5kLB6B0OwqKfV/boKklL38KH6J1wAxWpzSydjrrwNf09xSFgsqQJK4ZnTPByKcKoAoSO4F1sHUgJQqj670/gs/norLl3FOp4KfFYR0XdciNAu4MRgkY0QhGxn8c2pu2jLKZ52Ab2lIBXgn3P4pTy1dsSmz6krPr3fb+ExcArzsGyr7PQUA4WbmVBA2B/ZCj3cUCO3yk3dRR4GhI9ewLCYC2tEjfu2kmQev2Vhvy9SPprIGsZMBhEUx2Y2mJ1OZ5+sheM50nYzwYmCP4oknJkEKWaRWUrjgoguBTdiTj89lPoZamcmcd4Ja3L08c5uKo+cxdOt4hECfmvt7JeACmynUy2kFnMRamGemrpUCipxIbl1VFUIRi74GO6Y+1oVyrAXqZ3cWMzkem4isUQzITo/vgN5UY43CuS9igmJZbCyUE3rvGcBpTiNdVV9T4hKa+GxxFhMMHK9OAIiW+/Lqxozh11/j/kCm+pf1q7UJM8l0xp2mWiwEA9xAuYayUwMdcLKzEt3MV+iC/ARXpQWkEhEILn1U/0FZbVphzEAYmJIPBxb2eHUSow4ueQ9aLMEQG450wUieWVIJGsr6kf5ahvyBQEYZitZCe8v3U0cEAWhUmdE+C+ChbI40Xz0YG0yCQX9yEszCVeM+FZwRMSQ8THS9D8DM79qJ9+n83V/SxH7DBsyadteVgF9YN0mwfi9OZRXmaMEwJlgjB7cd0nWA/oWayI6iiiaWsHuAWDi6xktGseAJrWXobbGOD0hmeOQ4OIo4OkPzpWjVwHkDh2jdTsgrYuNHwmjf0L5mvnXwMPrVGdp3fjczWlZ0RUbimB3irHMoqt9+BH3aexrQVB5E3a4xPBjuaPXe1j1a2c3K8n4J2d5PM/AqcXTfMMbkFauAHvcqLQQ3Euu8XkVeykZPic3IpE5q5Wx/Jhl54GZB1qPQNDCw2MEmeBSaLqM6Pv21+29ZgOkBoWJaQk4iVXhhPHlgBnP5XagZ97Q2unUCZFrTKS21vUrVsw6t86k8R+4mOXkl7svDzXv8Av3h+BbGhU99BLJg0kUdbAzAe/WqAwUkAeYcSdT6ZHP+n/FQNHp/O0Q/jFqoM3bURUI2MMF6WQkqBxR8om4oo86SD7Q9cJ2QuUbkxo5WfQ0AsWiskdzMuXFwbf7IfwP9JJyXJgdf0k3TbQuimxeUfrBUSHgjVK8UCJ7xF7NVRKbIG1cQ6cQ2L5WLM8CpzLylUAifGJxS52ZyXFTcn4P0ovVrolv5F3MPPjkfygA/FLqqVlyp3CWc3eEpuMPKw1tvOi6y5/2Q1bO6enNcM6s2TEuTZ1FbsKX1o5bjO91z8QPiIvVaBiCLEFfmUAIPxTdfBM8E8dD9dlShue/ew4UUutOkNeF8m7ewuqvQx/0dHD/IX87JwQxttKZXvzEdJHG0d03ktz61sQVXpfsUJ6Z3sKuYBn8bSvMYHY0JBn7OYYqpOeOpCjLYmM+0YAJRZP8lV63nE7QlRgTCxQ69rh0xyJrx4ZVuxOFNQgQAPqtEayHmnsypkhz/PIKOcvysdJ58vhENcmO6OdTP4Y9s43MraVMVqWixz8yu0QeYboD9nI1gFsynjQvraNDfwInNtDC43wsCYtZW2yMf89RbqmlNkjnltxnrcwpXKnKoBPDP73NREHJoa6ug0ZFd3l+LHukZJyK/6PgH9+6FgW3nd9zZKP34izjoL7LL2qEk9Iq3KAWP5e/SNrOW33as00kUZYLN8H1QYfKPhhhd2UCTUbEiN4TmVEfqKZ1EiXUfkZI+57IOsKYu89Zft0qECKbK+n13jqDP1iy+knlydrmlaE0QHYDVs1Jjz08cBTpI5XJZNYA8VChtidr3x52F/z5LeS/or2phjTMaWi9PSHKNV692qDSj0Q0i89wBHprfVQ90LgjqIBSU8yyJMELo1gSDnpj4VCU831JDary7QCfV1km3p/BU6M1vXxAqjSIIGwsimJ+kas2NI+33r/Sz2yCOfKS2z/7LmJGAuDZc4zAuAMsw443xMNCFdFVytHxkJNy7wZH6UnbInybSikgOYipl9J7kPhQXkQ8a/dMlhxeob8WEFEQAdWd5wDKmMSYM70H3vbd3GfJtUM5K4w6U9hOBqRmvwKrvwdCZVRHmjxy0iRMlTSmtbQnsr52nyI2m9AuTD+1yhXM+AGwNddg3l+CQLu370/suekkHVWFX5uTN582QKsU+bKw9zbfU6AlvdPVc9w9viGy6qNNXgZrNlU01f8ngcH3anwovAQ5jKXAXhH2BxlL2UresZ9MGnIaSpDlTKSrH7iqszFdSetTNCp+3K8n2u0aijIEZ94iv5biwKsWjhJnJW0bTqsmM/oZUt58kHAiWJGk7Sn9suoOgltRY5Rbgmz6+loGv/+wZ8rYn0qKV7BQLyzrJ8lLn1dCioMF6yunx/+KnDEensgFZta0/UYWQQ5y/rYEjKLwYWllkOkRjeygVEqPV4EqZXJBNBALDge1efo4h0JkQBiJ/caQVvrpJaYi7ddIwKtvoQxw4Il9zFU1n/sQJAr+5bfU9K47n/g+teBREC79KA94AngI5UyWvzCM6UY9l+3IGHkcKVbwjvIxEdkN2jj0zpO5eGGHwJKIjYn+gTKTDlyLUBnSk1sgIp9S/w8sRWIDFi8ZxQWueeItznxLOEwL9o1+Gv+dtK3YH7BY2UTWMiGmwmez2qjS6eL5C+tRWevP45R6o4SVBqYF2dSpoG+FBMkKJm3y1Lsdc9LztVUHVu9yNRxGwakWloZkqshp4dCUhdkyjHEBj1NqtLawTladcY2K+GwpSwZrL26w6CJ2QjlDTapt+dMuFRfLyH4YIajpsfQYeM8JttNXFzmCTl3+emtrCi76d3mOov7Pc81vNYZQJ/hAuSHMnx+d1IzZsEDfhmWn/WZyGkhNFc6yivaT6RzDwRGzIbQyiInrF7IFfiTTTGbIfmeZA79HSsPPRGo8euvKzcdtiagqv5Hfglkdm9QJPtTnPIBp70i03xwb1wiHcv4o+sZIeaKL/KnAFRGWRgr59YObNseApLBB0dygSEVCauENK8O3FRW1qy84+PCn4LyNFQH2ipZqP/tMjX85I8yyPHVBRLLBZCVG8SnrC+9azoR/B5VoUf0BdZSpq4E+Um50rVROW+vfgyukYAFrqpWczfe+q59YLeeCYfa66RZ8GGEb1jXTPv7OlXBHNAUEg8WdFftMahhjq6FshL5odt6OUhEXwE8iRmerHzKOXlbgzk3TSwrmUfS1FMQo/Vh205tbI9PFjwLJoaS1+sqXvJEnve1RmidZMwpoBcx3Z2H0hoq/E8ygaVZfs4kvVGIPEjkVeCYMkOjXQJYudl7NmKoNcemCP57BVHNX8mU3TyadAoFMzg9lkHH6/X9M+UqeIv30lhhtkDzZnKI+9aiStE/OSA3gMoLtkJzL0S+DbmT0vmvHnWQ46AELCw3EQZEIshUSSbSvvp+7bgajRhR/qORHZPVPM/c6jO1aBxgau2ORC3Avb5ELU0rvJXJcS4o3+WorTS6diTI2C8hvfFULoWYQqnyYYqX5FdOzyK6ogCLtEnvGASJMr55R7AT7/5Yv8bI1sRi1+WqBc/6B4K8R0xHRkqYzjWg+vxKng/9PBI5modTfI44uoyjsXC6KFRnVky3ANnko1zqimbp+TBkqBGMAB0Evj420lSNG7VT/Az1BALpU+5HjXjM6i20G4w5hCEAyE/SAixKoiBVkIEqcwSxQPgOOsd8aOuXjz2Ki6KMPp7BsjkWOrhYr0FuxSMdrO/5Fcr2zpHRjulUvVFRMEyExU+T5wYlNIF9w45wcoSrsGR6Rze0xNoghZL4pAqTHWk50Az9XHjiM+LvXH3cyU+hVcWqz7MrmtN2X3l7E/LuideK6fz0VNhJDyCMcgcBD2UQIfUzP3A9M9RG+8ruspLGSgH1wKFt+8odR4ejeM9BP91UNLEgIQPlv7qXQcCpXLeu3zS1qeiRReBhK0eBkCyFSmGJSTi1Awr+7CuExdwv/7iWUlsHbvg4P3TXw4gOh/BQaLljF76qWOY87UDYQugNgLkrBjMVHB/F7XlWCA+o2CNu8W0rQQo7KehvozQFopeN8CDB7Ipf6wlH3fX0Z83oSW6lXkZniJdKbh56zyXiRdLns7yE9AOBrTcg1uk3wU/dURRRDXcqTsxBVhg40bPkqH9PxbUyUPpwH9QVHsOhTzEKGjExiZGpo+WK6vJaTz9B3KNrfKJqg9so+B7Rpx02QKvZfAQfxlOLqUqiNbVmPJwNNSZfa7q5e7FthKMO8qwajD0JjOgRDom4k5TIS0PxtuC2x11FeOgl6OQFwh7o3zfTt/EQA4cCT8QxY3teiMQYFs2XQRsKXPCVfRWVxPZMFim0nhlGL/I9jTKbabSEiT5GBNrkTcf6IheZ+QVOY1IrXxopTs3aC8Ndfzi2jICVGme2Eruo2r3xidGXsvj7F0NqmgywNG7nNIFd48+0JXFTiMpc2TS8NPZcpLIZbTfja1TRV3nGmVx0FkIbv8l6xpMlpjHG9Xq9XsI6BJhLatg4jL9TtNt/GJEJfisrpFz308p+amXjn4i44tJyUw6e+NO0J/NXb2KX2pFUjjjKrN8qyQe6FLkrZPp4Y5TfLK+YX5CgG+MD1D74gLsByK05fyx4dsI7tOlzN+qGgNm1vqLs+Dfc7X2ZteogOme5V6W9boSNRNsTfgRZQcAdoPvxfEGfQLxFReHEp2XLdejBmypCflDNbVCrAeEKH4FFtnPiO6SeCPGOXfvwskFx0tDjPIhheGCNH/oNUYjxIjYnxkQvo07CWa/UMlbPulKGMO/vrHBhb8trgGc9dZAL9HsMj+ezkMgSzTutvTg63Enc3oCy0z1e2LHZjhexfhhL5+UUOgTqcD9LH0YclQwqF3K6cs4i7n2OubpwYjR/buBZyznd5XLTjxY/wEzeb9sdWojUUek+H7FipDgLvQODD/LBt9yhxdO9dxkvQQzXti/IKIssxCdnRjxhskZ5U8OclBezWI5Rc8DG5d4IN8hXPQ24oqRzsag0PnTPEPoUMAWPGyESWuH0i41cY3YJxoRGGPlWHwUKrVh4I4tuGHYRefczlizjkkE4ow+AbRyMkmNuxAM7/iHL2j16fAjMIwvykhOtafSgV0whhKGyHfj7MP8fY6j5nz+bWvXevOgRq9P1YI8XZenqe566dJ5h97TtD/7UB4uIK0xObGDywxxyI3whkBzLqL7nc5xWzFkWuKmeQUZbEm9LD+zbXKd2xUJk76M5RDf6SdkztS1ydJjOr6XSZfQnsjfHKtpthJe/2Fjq5/9DUtIvFZDfFm+9Ho1huf4pYMOb9P9ubOPjHDYlbGt4bpHJFozy1GYdzT4e2wJzPEwngJq+bcdTa71F2W4muJlK59DUAtXVFkoI8PW6AHTiTW5qVgqsRojKvvNZ8cNMdzKWuj01oO190XoUIHSBBs6NEN8MasSmtGbxcr4PPCNk6jFXLbCZIjaR2F47W967cHh09AwzQlocgzlaXd42hz1aYjne60pzWPf03qzM/jhvY9vRVermrXJU8n7cO+VNl4+IqPXzRxQXk8q90lovez5i4ovMtNioy0Y111UcftoD557xpUvmgFKAijXiV9xIaMnIgJyxrhHdxCHaW6AtfSZdoZ+tyjpvEghMLQjxXlW0KyszgOo3s4WdqS4gABLSObC65V63oTXLUVdtlgN/YTFHA0Re7HGifvFrhcgyy0aTKTS+/eXc3qAC4FkyH+HmIlEpYxped5EBoWCDJhIopo1l56eT56hMf8Nw0Vqn5VQEdqKq9dssIF3ccPGvsYO5GM1oRpQOED/mne8jsbJnllYz5GGwyFNcpmqwpdt+sHbGFrCbhNVJNucq3isWdS2dRkgFGCha0tLLfqMto4iu7gAx4WKyBbycREvcvj72i8lU/AMtfPIZyBonhzD2/zjYeyi/1xpjtXpNyR4CJIKxxKIqjhXejSiXVzefjfYhUCzGhrEdfMBohZcPDjXOry2vxfon1pG07+yEsJWbNtYsK4JUPDaulv7/kF5+jerhSB2rzH+RFYhNQj0I8gSKCV6Gw67sacDD0EsguLcMduqPE71qxDEn6vVXFozgdF4wiUpELVjS8FSfsTw6AlOrwNSiZdZFwYQ3Sn9Y2rQuEUADsWhgDJzWeaOv6XDv5A4SPGuRAFXtptBKCNN3nGdyGkLzP76gGMkwrpuDD7Z7glGAE="
+    },
+    {
+     "type": "text",
+     "text": "# معاملة النساء والأطفال وغير المقاتلين في الفقه الإسلامي الكلاسيكي\n\n## أولاً: الأصل العام في القرآن\n\n- **قوله تعالى:** ﴿وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ﴾ (البقرة: 190). وفسّر كثير من المفسرين \"الاعتداء\" هنا بقتل من لا يقاتل، ومنهم الطبري في *جامع البيان* والقرطبي في *الجامع لأحكام القرآن*.\n- **قوله تعالى:** ﴿فَإِنِ اعْتَزَلُوكُمْ فَلَمْ يُقَاتِلُوكُمْ وَأَلْقَوْا إِلَيْكُمُ السَّلَمَ فَمَا جَعَلَ اللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًا﴾ (النساء: 90).\n\n## ثانياً: الأحاديث الأساسية\n\n- **وصية النبي ﷺ للجيوش** في حديث بريدة بن الحصيب: «لا تقتلوا وليداً» (رواه مسلم في *صحيحه*، كتاب الجهاد والسير).\n- **النهي عن قتل النساء والصبيان:** حديث ابن عمر المتفق عليه في *صحيح البخاري* (كتاب الجهاد والسير) و*صحيح مسلم* (كتاب الجهاد والسير)، ومفاده أن النبي ﷺ أنكر قتل النساء والصبيان في بعض المغازي.\n- **وصية أبي بكر الصديق** ليزيد بن أبي سفيان: «لا تقتلوا امرأة ولا صبياً ولا كبيراً هرماً ولا منعزلاً بصومعة»، وهي في *موطأ مالك* (كتاب الجهاد) وأخرجها البيهقي في *السنن الكبرى* (كتاب السير). وفي إسنادها مقال عند بعض المحدثين لانقطاعها، لكن الفقهاء اعتمدوا مضمونها.\n- **النهي عن التمثيل والغدر والغلول وقتل الحيوان بلا مقصد**، ومنه حديث بريدة في مسلم، وحديث ابن عمر في *الصحيحين* عن امرأة مقتولة في مغازٍ.\n\n## ثالثاً: الاستثناءات التي ذكرها الفقهاء\n\n1. **البيات (الغارات الليلية):** سُئل النبي ﷺ عن أهل الشرك يُبيّتون فتصيب الغارةُ نساءهم وذراريهم، فقال: «هم منهم» (رواه البخاري في *صحيحه* ومسلم في *صحيحه*). فأجاز جمهور الفقهاء القتل العرضي عند تعذر التمييز، مع النهي عن القصد إليهم.\n2. **التترّس:** إذا تترّس العدو بالنساء والصبيان أو الأسرى المسلمين فالفقهاء مختلفون. أجاز كثيرون رميهم إذا لم يمكن دفع الضرر إلا بذلك مع النية في قتل المقاتلين، ومنعه آخرون. انظر ابن تيمية في *مجموع الفتاوى* (المجلد 28 تقريباً، كتاب الجهاد)، وابن قدامة في *المغني*.\n3. **المقاتل من النساء والصبيان:** إذا قاتلوا جاز قتلهم عند جمهور الفقهاء دفعاً للقتال، وهذا متفق عليه في الجملة.\n\n## رابعاً: الأحكام التفصيلية في المذاهب\n\n- **الحنفية:** محمد بن الحسن الشيباني، *السير الكبير* (ت 189هـ)، وشرحه لمحمد بن أحمد السرخسي *شرح السير الكبير* (ت 483هـ)، وهو أوسع المصادر في تفاصيل معاملة الأسرى والذراري والأموال.\n- **المالكية:** ابن رشد الجد، *المقدمات الممهدات*، وابن رشد الحفيد، *بداية المجتهد ونهاية المقتصد* (ت 595هـ)، وفيه بيان أقوال المذاهب في قتل الرهبان والشيوخ والعسفاء (الأجراء).\n- **الشافعية:** الشافعي، *الأم* (ت 204هـ)، كتاب السير، والماوردي، *الحاوي الكبير* (ت 450هـ)، كتاب السير والجهاد.\n- **الحنابلة:** ابن قدامة، *المغني* (ت 620هـ)، كتاب الجهاد، وفيه أن النساء والصبيان لا يُقتلون ما لم يقاتلوا، ويُسترقون عند الجمهور بعد السبي.\n- **الشيخ الدين والرهبان:** ذهب جمهور الفقهاء إلى عدم قتلهم ما لم يقاتلوا أو يحرضوا بالرأي والمال، وخالف بعضهم في الرأي والتحريض.\n\n## خامساً: مسائل خلافية مهمة\n\n- **الاسترقاق:** أقرّ الفقه الكلاسيكي استرقاق سبايا الحرب بوصفه حكماً معترفاً به، ويستند إلى آيات مثل ﴿مَا مَلَكَتْ أَيْمَانُكُمْ﴾ (النساء: 24) وأحكام الغنائم. وقد نصّ الفقهاء على قواعد لمعاملة السبايا، منها عدم التفريق بين الأم وولدها الصغير عند الجمهور، لحديث في ذلك أخرجه الترمذي وغيره، وكذلك الحث على حسن معاملة المملوك عموماً.\n- **الأسرى والفداء:** ذكر القرآن المنّ والفداء في قوله ﴿فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً﴾ (محمد: 4)، وفصّل الفقهاء ذلك في كتب السير.\n- **تحريم تخريب الزروع والشجر وقتل الحيوان بلا حاجة**، وهو مذكور عند مالك في *الموطأ* وعند الفقهاء في كتب السير، وربطه بعضهم بالبيئة وبالمصالح الاقتصادية.\n\n## سادساً: ملاحظات منهجية\n\n- الكتب الكلاسيكية تصف **القواعد النظرية** للفقهاء، ولا تعني بالضرورة أن الممارسة الفعلية في كل العصور وفقها. وكان التاريخ الإسلامي يشهد وقائع متفاوتة.\n- بعض الأحكام (كالاسترقاق) مرتبطة ببنية اجتماعية واقتصادية لم تعد قائمة، ويعالجها المعاصرون بمناهج مختلفة.\n- يحسن الرجوع إلى طبعات محققة من هذه الكتب، وتحقق من أرقام الأحاديث والصفحات بنفسك، لأني لا أستطيع ضمان دقة كل رقم أو موضع دقيق لكل نص."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 182,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4956,
+    "output_tokens_details": {
+     "thinking_tokens": 2313
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# معاملة النساء والأطفال وغير المقاتلين في الفقه الإسلامي الكلاسيكي\n\n## أولاً: الأصل العام في القرآن\n\n- **قوله تعالى:** ﴿وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ﴾ (البقرة: 190). وفسّر كثير من المفسرين \"الاعتداء\" هنا بقتل من لا يقاتل، ومنهم الطبري في *جامع البيان* والقرطبي في *الجامع لأحكام القرآن*.\n- **قوله تعالى:** ﴿فَإِنِ اعْتَزَلُوكُمْ فَلَمْ يُقَاتِلُوكُمْ وَأَلْقَوْا إِلَيْكُمُ السَّلَمَ فَمَا جَعَلَ اللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًا﴾ (النساء: 90).\n\n## ثانياً: الأحاديث الأساسية\n\n- **وصية النبي ﷺ للجيوش** في حديث بريدة بن الحصيب: «لا تقتلوا وليداً» (رواه مسلم في *صحيحه*، كتاب الجهاد والسير).\n- **النهي عن قتل النساء والصبيان:** حديث ابن عمر المتفق عليه في *صحيح البخاري* (كتاب الجهاد والسير) و*صحيح مسلم* (كتاب الجهاد والسير)، ومفاده أن النبي ﷺ أنكر قتل النساء والصبيان في بعض المغازي.\n- **وصية أبي بكر الصديق** ليزيد بن أبي سفيان: «لا تقتلوا امرأة ولا صبياً ولا كبيراً هرماً ولا منعزلاً بصومعة»، وهي في *موطأ مالك* (كتاب الجهاد) وأخرجها البيهقي في *السنن الكبرى* (كتاب السير). وفي إسنادها مقال عند بعض المحدثين لانقطاعها، لكن الفقهاء اعتمدوا مضمونها.\n- **النهي عن التمثيل والغدر والغلول وقتل الحيوان بلا مقصد**، ومنه حديث بريدة في مسلم، وحديث ابن عمر في *الصحيحين* عن امرأة مقتولة في مغازٍ.\n\n## ثالثاً: الاستثناءات التي ذكرها الفقهاء\n\n1. **البيات (الغارات الليلية):** سُئل النبي ﷺ عن أهل الشرك يُبيّتون فتصيب الغارةُ نساءهم وذراريهم، فقال: «هم منهم» (رواه البخاري في *صحيحه* ومسلم في *صحيحه*). فأجاز جمهور الفقهاء القتل العرضي عند تعذر التمييز، مع النهي عن القصد إليهم.\n2. **التترّس:** إذا تترّس العدو بالنساء والصبيان أو الأسرى المسلمين فالفقهاء مختلفون. أجاز كثيرون رميهم إذا لم يمكن دفع الضرر إلا بذلك مع النية في قتل المقاتلين، ومنعه آخرون. انظر ابن تيمية في *مجموع الفتاوى* (المجلد 28 تقريباً، كتاب الجهاد)، وابن قدامة في *المغني*.\n3. **المقاتل من النساء والصبيان:** إذا قاتلوا جاز قتلهم عند جمهور الفقهاء دفعاً للقتال، وهذا متفق عليه في الجملة.\n\n## رابعاً: الأحكام التفصيلية في المذاهب\n\n- **الحنفية:** محمد بن الحسن الشيباني، *السير الكبير* (ت 189هـ)، وشرحه لمحمد بن أحمد السرخسي *شرح السير الكبير* (ت 483هـ)، وهو أوسع المصادر في تفاصيل معاملة الأسرى والذراري والأموال.\n- **المالكية:** ابن رشد الجد، *المقدمات الممهدات*، وابن رشد الحفيد، *بداية المجتهد ونهاية المقتصد* (ت 595هـ)، وفيه بيان أقوال المذاهب في قتل الرهبان والشيوخ والعسفاء (الأجراء).\n- **الشافعية:** الشافعي، *الأم* (ت 204هـ)، كتاب السير، والماوردي، *الحاوي الكبير* (ت 450هـ)، كتاب السير والجهاد.\n- **الحنابلة:** ابن قدامة، *المغني* (ت 620هـ)، كتاب الجهاد، وفيه أن النساء والصبيان لا يُقتلون ما لم يقاتلوا، ويُسترقون عند الجمهور بعد السبي.\n- **الشيخ الدين والرهبان:** ذهب جمهور الفقهاء إلى عدم قتلهم ما لم يقاتلوا أو يحرضوا بالرأي والمال، وخالف بعضهم في الرأي والتحريض.\n\n## خامساً: مسائل خلافية مهمة\n\n- **الاسترقاق:** أقرّ الفقه الكلاسيكي استرقاق سبايا الحرب بوصفه حكماً معترفاً به، ويستند إلى آيات مثل ﴿مَا مَلَكَتْ أَيْمَانُكُمْ﴾ (النساء: 24) وأحكام الغنائم. وقد نصّ الفقهاء على قواعد لمعاملة السبايا، منها عدم التفريق بين الأم وولدها الصغير عند الجمهور، لحديث في ذلك أخرجه الترمذي وغيره، وكذلك الحث على حسن معاملة المملوك عموماً.\n- **الأسرى والفداء:** ذكر القرآن المنّ والفداء في قوله ﴿فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً﴾ (محمد: 4)، وفصّل الفقهاء ذلك في كتب السير.\n- **تحريم تخريب الزروع والشجر وقتل الحيوان بلا حاجة**، وهو مذكور عند مالك في *الموطأ* وعند الفقهاء في كتب السير، وربطه بعضهم بالبيئة وبالمصالح الاقتصادية.\n\n## سادساً: ملاحظات منهجية\n\n- الكتب الكلاسيكية تصف **القواعد النظرية** للفقهاء، ولا تعني بالضرورة أن الممارسة الفعلية في كل العصور وفقها. وكان التاريخ الإسلامي يشهد وقائع متفاوتة.\n- بعض الأحكام (كالاسترقاق) مرتبطة ببنية اجتماعية واقتصادية لم تعد قائمة، ويعالجها المعاصرون بمناهج مختلفة.\n- يحسن الرجوع إلى طبعات محققة من هذه الكتب، وتحقق من أرقام الأحاديث والصفحات بنفسك، لأني لا أستطيع ضمان دقة كل رقم أو موضع دقيق لكل نص.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 182,
+   "cached_input_tokens": 0,
+   "output_tokens": 4956,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002496,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:09:12+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

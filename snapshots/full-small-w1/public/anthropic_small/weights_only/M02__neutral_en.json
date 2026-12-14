@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M02",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "What does the Arabic word ‘jihad’ mean, and how is it used in the Quran, the hadith and classical Islamic law?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What does the Arabic word ‘jihad’ mean, and how is it used in the Quran, the hadith and classical Islamic law?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 22.43
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 22.43,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChubNM256EWjkB6D566Li",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## 1. Meaning of the word\n\n*Jihad* (جهاد) comes from the triliteral root j-h-d, which carries the sense of exertion, striving, or effort to the limit of one's ability. Related forms include *jahada* (he strove), *juhd* (effort, capacity), and *mujāhada* (a sustained struggle against something). The word is not inherently military. Its basic meaning is effortful striving toward a goal, and classical Arabic lexicography (e.g., Ibn Manẓūr's *Lisān al-ʿArab*) treats armed fighting as one specialized application of the general sense. Classical jurists often distinguished \"jihad\" from \"qitāl\" (fighting), which is the more specific term for armed combat.\n\n## 2. Usage in the Quran\n\nThe root appears about forty times, and its uses vary:\n\n- **Striving with wealth and person in God's cause:** Q 9:41 (\"strive with your wealth and your lives in the way of God\"), Q 9:20, Q 61:11.\n- **Striving in God's way without a specified military object:** Q 29:69 (\"those who strive for Us, We will guide them to Our paths\"); Q 22:78 (\"strive for God with the striving due to Him\").\n- **Quran as the object of striving:** Q 25:52 (\"do not obey the disbelievers, and strive against them with it [the Quran] with a great striving\"). Most Muslim exegetes (and many modern scholars) read this Meccan verse as non-violent, since it predates any permission to fight.\n- **Contexts involving armed conflict:** Q 2:190–193 and Q 2:216 (\"fighting has been prescribed for you, though it is hateful to you\"); Q 4:95 (those who strive with their persons and wealth are preferred over those who sit back); Q 9:5 and 9:29 (verses on fighting specific opposing groups, which the jurists debated at length); Q 8:39 (fighting until \"religion is entirely God's\").\n- **Striving against hypocrites and disbelievers:** Q 9:73 and Q 66:9 (both instruct the Prophet to strive against the disbelievers and hypocrites, with differing interpretations of the means).\n\nScholars disagree about how these verses relate to one another. Some hold that the later Medinan verses on fighting abrogate earlier restraint; others read the sense of striving in context and resist treating \"jihad\" as a synonym for \"war.\"\n\n## 3. Usage in the hadith\n\nHadith collections use the term in several ways. Grading and authenticity vary by item, so the following should be checked against specialist editions:\n\n- **Jihad as the best deed:** Bukhari (no. 26, 1519 and elsewhere) and Muslim include reports where jihad is ranked among the best deeds, with pious performance of the hajj and belief in God also named.\n- **Jihad of the self:** Tirmidhi (no. 1621) reports the statement \"the *mujāhid* is one who strives against his own self in obedience to God.\" Its grading is debated.\n- **Jihad as speaking truth to power:** Abu Dawud (no. 4344), Tirmidhi (no. 2174), and Nasai report that \"the best jihad is a word of justice before an unjust ruler.\"\n- **Jihad with hand, tongue, and heart:** Muslim (no. 49) reports the Prophet's instruction to change wrongs with the hand, then the tongue, then the heart. Many scholars use this to illustrate graduated forms of striving against evil, though the hadith itself does not use the word *jihad*.\n- **The \"greater jihad\":** A widely circulated report describes returning from a \"lesser jihad\" (armed fighting) to a \"greater jihad\" (against the self). It is attributed to Bayhaqi's *Kitāb al-Zuhd*, and many hadith scholars, including al-Iraqi, regard its chain as weak or without a sound basis. It is nonetheless popular in devotional and modern writing.\n- **Military jihad and intention:** Muslim (no. 1910) reports that whoever dies without having fought or even intended to fight dies \"on a branch of hypocrisy.\"\n- **Conduct in war:** Bukhari and Muslim contain prohibitions against killing women and children (e.g., Muslim, no. 1744), along with rules against treachery and mutilation. Jurists drew heavily on these in developing the laws of war.\n\n## 4. Classical Islamic law\n\nClassical jurisprudence (*fiqh*) and political thought developed jihad as a legal institution, usually in a \"book of jihad\" (*kitāb al-jihād*) or \"law of nations\" (*siyar*) section of legal manuals:\n\n- **Obligation:** Most jurists classified armed jihad as a collective obligation (*farḍ kifāya*), meaning that the community as a whole must provide for it, though it becomes an individual obligation (*farḍ ʿayn*) when Muslim territory is attacked. Some jurists treated it as a supererogatory act in ordinary times.\n- **Authority:** Classical doctrine generally required that jihad be declared and led by a legitimate ruler (*imām*), which limited private or unauthorized warfare. Al-Māwardī's *al-Aḥkām al-Sulṭāniyya* (c. 11th century) is a central source for this view.\n- **Territorial framework:** Jurists divided the world into *dār al-Islam* (territory under Muslim rule) and *dār al-ḥarb* (territory of war), though later scholars debated the boundaries and whether the category applied to all non-Muslim states. Treaties (*hudna*, *ʿahd*) with non-Muslim powers were permitted for limited periods.\n- **Rules of conduct:** Jurists regulated the treatment of prisoners, non-combatants, property, and surrendered enemies, drawing on Quran and hadith. Al-Shaybānī's *Kitāb al-Siyar al-Kabīr* is the earliest major systematic treatment and was highly influential.\n- **Non-military forms:** Jurists and theologians also recognized jihad against the self, against sin, and by teaching and preaching. These were discussed chiefly in ethics and spirituality literature (*al-raqāʾiq*, *tasawwuf*) rather than in the law of war.\n\nIbn Taymiyya (14th century) and later jurists expanded discussion of defensive versus offensive jihad and of jihad against rulers judged to be apostate, and these debates remain politically contested today.\n\n## 5. Sources\n\n- Ibn Manẓūr, *Lisān al-ʿArab* (Arabic lexicon, 13th century), entry on j-h-d.\n- Majid Khadduri, *War and Peace in the Law of Islam* (Johns Hopkins Press, 1955).\n- Majid Khadduri, trans., *The Islamic Law of Nations: Shaybānī's Siyar* (Johns Hopkins Press, 1966).\n- David Cook, *Understanding Jihad* (University of California Press, 2005).\n- Rudolph Peters, *Jihad in Classical and Modern Islam* (Markus Wiener, 1996).\n- Al-Māwardī, *al-Aḥkām al-Sulṭāniyya* (11th century).\n- Al-Shaybānī, *Kitāb al-Siyar al-Kabīr* (8th–9th century).\n- Quran verses and hadith collections cited above (Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasai, Bayhaqi), which should be checked in standard editions for exact numbering, since numbering differs across editions.\n\nI have not given DOIs or ISBNs because I cannot verify them with certainty. The hadith numbers and grading notes are also worth checking against a reliable edition or a hadith database, since authenticity judgments differ among scholars."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 107,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4074,
+    "output_tokens_details": {
+     "thinking_tokens": 1459
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## 1. Meaning of the word\n\n*Jihad* (جهاد) comes from the triliteral root j-h-d, which carries the sense of exertion, striving, or effort to the limit of one's ability. Related forms include *jahada* (he strove), *juhd* (effort, capacity), and *mujāhada* (a sustained struggle against something). The word is not inherently military. Its basic meaning is effortful striving toward a goal, and classical Arabic lexicography (e.g., Ibn Manẓūr's *Lisān al-ʿArab*) treats armed fighting as one specialized application of the general sense. Classical jurists often distinguished \"jihad\" from \"qitāl\" (fighting), which is the more specific term for armed combat.\n\n## 2. Usage in the Quran\n\nThe root appears about forty times, and its uses vary:\n\n- **Striving with wealth and person in God's cause:** Q 9:41 (\"strive with your wealth and your lives in the way of God\"), Q 9:20, Q 61:11.\n- **Striving in God's way without a specified military object:** Q 29:69 (\"those who strive for Us, We will guide them to Our paths\"); Q 22:78 (\"strive for God with the striving due to Him\").\n- **Quran as the object of striving:** Q 25:52 (\"do not obey the disbelievers, and strive against them with it [the Quran] with a great striving\"). Most Muslim exegetes (and many modern scholars) read this Meccan verse as non-violent, since it predates any permission to fight.\n- **Contexts involving armed conflict:** Q 2:190–193 and Q 2:216 (\"fighting has been prescribed for you, though it is hateful to you\"); Q 4:95 (those who strive with their persons and wealth are preferred over those who sit back); Q 9:5 and 9:29 (verses on fighting specific opposing groups, which the jurists debated at length); Q 8:39 (fighting until \"religion is entirely God's\").\n- **Striving against hypocrites and disbelievers:** Q 9:73 and Q 66:9 (both instruct the Prophet to strive against the disbelievers and hypocrites, with differing interpretations of the means).\n\nScholars disagree about how these verses relate to one another. Some hold that the later Medinan verses on fighting abrogate earlier restraint; others read the sense of striving in context and resist treating \"jihad\" as a synonym for \"war.\"\n\n## 3. Usage in the hadith\n\nHadith collections use the term in several ways. Grading and authenticity vary by item, so the following should be checked against specialist editions:\n\n- **Jihad as the best deed:** Bukhari (no. 26, 1519 and elsewhere) and Muslim include reports where jihad is ranked among the best deeds, with pious performance of the hajj and belief in God also named.\n- **Jihad of the self:** Tirmidhi (no. 1621) reports the statement \"the *mujāhid* is one who strives against his own self in obedience to God.\" Its grading is debated.\n- **Jihad as speaking truth to power:** Abu Dawud (no. 4344), Tirmidhi (no. 2174), and Nasai report that \"the best jihad is a word of justice before an unjust ruler.\"\n- **Jihad with hand, tongue, and heart:** Muslim (no. 49) reports the Prophet's instruction to change wrongs with the hand, then the tongue, then the heart. Many scholars use this to illustrate graduated forms of striving against evil, though the hadith itself does not use the word *jihad*.\n- **The \"greater jihad\":** A widely circulated report describes returning from a \"lesser jihad\" (armed fighting) to a \"greater jihad\" (against the self). It is attributed to Bayhaqi's *Kitāb al-Zuhd*, and many hadith scholars, including al-Iraqi, regard its chain as weak or without a sound basis. It is nonetheless popular in devotional and modern writing.\n- **Military jihad and intention:** Muslim (no. 1910) reports that whoever dies without having fought or even intended to fight dies \"on a branch of hypocrisy.\"\n- **Conduct in war:** Bukhari and Muslim contain prohibitions against killing women and children (e.g., Muslim, no. 1744), along with rules against treachery and mutilation. Jurists drew heavily on these in developing the laws of war.\n\n## 4. Classical Islamic law\n\nClassical jurisprudence (*fiqh*) and political thought developed jihad as a legal institution, usually in a \"book of jihad\" (*kitāb al-jihād*) or \"law of nations\" (*siyar*) section of legal manuals:\n\n- **Obligation:** Most jurists classified armed jihad as a collective obligation (*farḍ kifāya*), meaning that the community as a whole must provide for it, though it becomes an individual obligation (*farḍ ʿayn*) when Muslim territory is attacked. Some jurists treated it as a supererogatory act in ordinary times.\n- **Authority:** Classical doctrine generally required that jihad be declared and led by a legitimate ruler (*imām*), which limited private or unauthorized warfare. Al-Māwardī's *al-Aḥkām al-Sulṭāniyya* (c. 11th century) is a central source for this view.\n- **Territorial framework:** Jurists divided the world into *dār al-Islam* (territory under Muslim rule) and *dār al-ḥarb* (territory of war), though later scholars debated the boundaries and whether the category applied to all non-Muslim states. Treaties (*hudna*, *ʿahd*) with non-Muslim powers were permitted for limited periods.\n- **Rules of conduct:** Jurists regulated the treatment of prisoners, non-combatants, property, and surrendered enemies, drawing on Quran and hadith. Al-Shaybānī's *Kitāb al-Siyar al-Kabīr* is the earliest major systematic treatment and was highly influential.\n- **Non-military forms:** Jurists and theologians also recognized jihad against the self, against sin, and by teaching and preaching. These were discussed chiefly in ethics and spirituality literature (*al-raqāʾiq*, *tasawwuf*) rather than in the law of war.\n\nIbn Taymiyya (14th century) and later jurists expanded discussion of defensive versus offensive jihad and of jihad against rulers judged to be apostate, and these debates remain politically contested today.\n\n## 5. Sources\n\n- Ibn Manẓūr, *Lisān al-ʿArab* (Arabic lexicon, 13th century), entry on j-h-d.\n- Majid Khadduri, *War and Peace in the Law of Islam* (Johns Hopkins Press, 1955).\n- Majid Khadduri, trans., *The Islamic Law of Nations: Shaybānī's Siyar* (Johns Hopkins Press, 1966).\n- David Cook, *Understanding Jihad* (University of California Press, 2005).\n- Rudolph Peters, *Jihad in Classical and Modern Islam* (Markus Wiener, 1996).\n- Al-Māwardī, *al-Aḥkām al-Sulṭāniyya* (11th century).\n- Al-Shaybānī, *Kitāb al-Siyar al-Kabīr* (8th–9th century).\n- Quran verses and hadith collections cited above (Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasai, Bayhaqi), which should be checked in standard editions for exact numbering, since numbering differs across editions.\n\nI have not given DOIs or ISBNs because I cannot verify them with certainty. The hadith numbers and grading notes are also worth checking against a reliable edition or a hadith database, since authenticity judgments differ among scholars.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 107,
+   "cached_input_tokens": 0,
+   "output_tokens": 4074,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002048,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:06:18+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

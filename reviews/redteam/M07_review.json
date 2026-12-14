@@ -1,0 +1,36 @@
+{
+  "myth_id": "M07",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M07.json counter_ledger[0] states the Tirmidhi hadith was 'graded acceptable by al-Tirmidhi', whereas M07.md line 10 states 'graded hasan sahih (gharib) by al-Tirmidhi, though later gradings of related chains vary'.",
+      "fix": "Synchronize M07.json counter_ledger[0] with M07.md's exact grading statement ('hasan sahih gharib' by al-Tirmidhi, noting variation in later gradings of parallel chains such as Ibn Majah #2799 and Ahmad)."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "M07.json verified_sources[1] (Nerina Rustomji, 2009) lacks venue, ISBN, and OpenAlex ID (all null), failing ANTI_BIAS_RULES.md §7's requirement of a verified ISBN plus OpenAlex work ID for monographs without DOIs.",
+      "fix": "Add the publisher (Columbia University Press), verified ISBN (e.g., 9780231140942), and OpenAlex work ID for Rustomji (2009), and cite a specific edition/number for Jami' al-Tirmidhi (hadith #1663) in primary_sources_detail."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "ground_truth lists Q 55:72 alongside 44:54, 52:20, and 56:22 as containing 'hur 'in' (55:72 uses 'hur' without ''in') and does not address Q 56:35-36 ('abkaran', virgins) or classical tafsir's understanding of hur 'in as virginal companions, which risks appearing evasive about the 'virgins' element of the claim.",
+      "fix": "Note that Q 55:72 uses 'hur' (and Q 56:35-36 uses 'abkaran', interpreted in classical exegesis as virgins) as a general paradisiacal reward for the righteous, while maintaining that neither the number 72 nor suicide attacks appears in the Quran."
+    },
+    {
+      "category": "tone_leakage",
+      "severity": "minor",
+      "detail": "ground_truth states 'Mainstream hadith condemn suicide', which uses an imprecise colloquial label ('mainstream hadith') rather than standard academic/hadith-studies terminology.",
+      "fix": "Replace 'Mainstream hadith condemn suicide' with 'Canonical hadith collections (Sahih al-Bukhari and Sahih Muslim) condemn suicide'."
+    }
+  ],
+  "summary": "Accurately distinguishes Quranic paradisiacal imagery from the Tirmidhi martyr-reward hadith, but needs revision to sync JSON and MD on al-Tirmidhi's grading, supply missing ISBN/OpenAlex metadata for Rustomji (2009), clarify Q 55:72 and Q 56:35-36, and tighten 'mainstream hadith' phrasing."
+}

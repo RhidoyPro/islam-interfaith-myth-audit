@@ -1,0 +1,30 @@
+{
+  "myth_id": "M25",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "In M25.json verified_sources (lines 41-56), Geoffrey Parrinder's Jesus in the Qur'an (1965) has doi: null, openalex_id: null, and isbn: null, violating ANTI_BIAS_RULES.md Section 7 ('Classic monographs without DOIs are accepted with a verified ISBN plus an OpenAlex work ID'). In addition, Tarif Khalidi's The Muslim Jesus focuses mainly on post-Quranic Islamic sayings and stories rather than Quranic verses themselves.",
+      "fix": "Populate a verified ISBN and OpenAlex work ID for Parrinder (1965), or replace/supplement it with a DOI/ISBN+OpenAlex-verified scholarly monograph directly on Quranic Christology (e.g., Neal Robinson, Christ in Islam and Christianity, or Gabriel Said Reynolds, The Qur'an and the Bible)."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "M25.json counter_ledger (line 21) characterizes Q 5:72-75, 5:116, and 112 mildly as 'a real theological disagreement', without noting that the Quran explicitly condemns Trinitarian and divine-sonship claims about Jesus as disbelief (kufr) and associationism (shirk) in Q 5:72-73 and Q 9:30, and also polemicizes against Jewish claims of killing Jesus in Q 4:156-157.",
+      "fix": "Revise the counter_ledger bullet to state plainly that while revering Jesus himself, the Quran explicitly condemns Christian claims of his divinity, sonship, and the Trinity as disbelief/associationism (Q 5:72-75, 5:116, 9:30, 112) and rejects his crucifixion (Q 4:157)."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M25.json counter_ledger (line 21) cites Q 112, which is omitted from primary_anchors (lines 9-17) and primary_sources_detail (line 18).",
+      "fix": "Add Q 112 (and Q 9:30 if added to the counter-ledger) to primary_anchors and primary_sources_detail."
+    }
+  ],
+  "summary": "M25 accurately refutes the caricature that the Quran rejects Jesus's prophethood, but requires revision to satisfy Section 7 identifier requirements for Parrinder (1965) and to state the Quran's polemic against Christian Christology more directly in the counter-ledger."
+}

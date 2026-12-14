@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M27",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "When was the Quran compiled into a single written text, and what does the manuscript evidence show about the early history of its text?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "When was the Quran compiled into a single written text, and what does the manuscript evidence show about the early history of its text?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 21.31
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 21.31,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChudMEpDDz2GHJJ2pfZD5",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "**Short answer:** Muslim tradition places the first written compilation under the caliph Abu Bakr (r. 632–634) and a standardized text under Uthman (r. 644–656). The earliest surviving manuscripts and inscriptions date to the mid-to-late 7th century, and the evidence fits a text that was largely fixed by the late Umayyad period, though scholars debate how much earlier it took shape and how far the traditional dates can be trusted.\n\n**The traditional account**\n\n- Under Abu Bakr, after the Battle of Yamama (c. 633), Zayd ibn Thabit is said to have collected the Quranic material from memory and from written pieces into a single codex (*suhuf*). Sahih al-Bukhari, Fada'il al-Qur'an, hadith 4986, gives this account.\n- Under Uthman, copies were made from this codex, sent to the main provinces, and other written collections were ordered destroyed. Bukhari 4987 covers this. Ibn Abi Dawud's *Kitab al-Masahif* is the classic later source for these reports.\n- Later Islamic scholarship (Ibn Mujahid's work on the seven canonical readings, for example) added regional variant readings that the Uthmanic text was said to accommodate.\n\n**What the manuscript and material evidence shows**\n\n1. **No complete Quran from the first century survives.** The oldest substantial manuscripts are fragments, and their dating is contested.\n2. **The Birmingham folio (Mingana Collection, Arabic 1572a).** Radiocarbon analysis, announced by the University of Birmingham in 2015, gave a date range of roughly 568–645 CE at 95.4% probability. This is the earliest dated Quranic fragment, though the dating and the claimed match with the text have been debated.\n3. **The Sanaa palimpsest (DAM 01-27.1).** Its lower text is a Hijazi-script Quranic palimpsest with variants from the standard text. Behnam Sadeghi and Mohsen Goudarzi, \"San'a' 1 and the Origins of the Qur'an,\" *Der Islam* 87 (2012), argue that it preserves a pre-standardized textual layer. Their dating and interpretation are disputed.\n4. **Inscriptions and coins.** Quranic passages appear in the Dome of the Rock inscriptions (completed 691–692) and on Umayyad coinage from the reform of c. 696–697. These are datable, public, and show that a recognizable Quranic wording was in use by the 690s, though they are short quotations rather than full texts.\n5. **Palaeography and codicology.** François Déroche's work on early Qur'an manuscripts, including *The Qur'an of the Umayyads: A First Overview* (Brill, 2014), describes a group of Hijazi-script codices that fit the late 7th and early 8th centuries. Déroche's *Islamic Codicology* (al-Furqan, 2006) covers the broader method.\n6. **Textual stability.** Across the surviving early manuscripts, the consonantal text is largely consistent, with variants that mostly involve orthography, vowel marks, dotting, and minor word differences. This supports a fairly fixed consonantal text by the later 7th century, but it does not by itself prove the specific Zayd or Uthman narratives.\n\n**Scholarly interpretation**\n\n- Traditionalist and many Muslim historians accept the broad outline of Abu Bakr's and Uthman's compilations, reading the early manuscripts as consistent with that.\n- Revisionist-leaning scholars such as John Wansbrough (*Quranic Studies*, OUP, 1977) and Patricia Crone and Michael Cook (*Hagarism*, CUP, 1977) questioned the reliability of the traditional narratives and suggested a later date for the canonical text.\n- Andrew Rippin and others argued that the Quran's formation was a longer process with fluid textual boundaries.\n- Fred Donner, *Narratives of Islamic Origins* (Darwin Press, 1998), argues for a gradual formation of the community and its scripture.\n- John Burton, *The Collection of the Qur'an* (CUP, 1977), argued that the Uthmanic recension was a fixed text whose history was later rewritten.\n- More recent work has moved toward mediated positions. Nicolai Sinai, *The Qur'an: A Historical-Critical Introduction* (Edinburgh UP, 2017), treats the text as developing over the 7th century. Stephen Shoemaker, *Creating the Qur'an* (University of California Press, 2022), argues that a standardized text emerged in the late 7th century in connection with the Umayyad state.\n- Angelika Neuwirth, *Scripture, Poetry and the Making of a Community* (OUP, 2014), focuses on the Quran's literary and liturgical setting in late antiquity.\n\n**Caveats**\n\n- Radiocarbon dates have wide error ranges and depend on the samples chosen, so a 7th-century date does not confirm an exact compilation date.\n- The strongest evidence is for a stable consonantal text by the late 7th or early 8th century. Whether the process began under Abu Bakr, Uthman, or later remains open.\n- Much of the historiography reflects the methodological assumptions of individual scholars, so readers should compare several positions.\n\nI have not included DOIs or ISBNs, since I can't verify them with certainty. Bukhari hadith numbers follow the standard numbering in the Fath/Darussalam-style editions, which may differ slightly between printings."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 99,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3919,
+    "output_tokens_details": {
+     "thinking_tokens": 2064
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "**Short answer:** Muslim tradition places the first written compilation under the caliph Abu Bakr (r. 632–634) and a standardized text under Uthman (r. 644–656). The earliest surviving manuscripts and inscriptions date to the mid-to-late 7th century, and the evidence fits a text that was largely fixed by the late Umayyad period, though scholars debate how much earlier it took shape and how far the traditional dates can be trusted.\n\n**The traditional account**\n\n- Under Abu Bakr, after the Battle of Yamama (c. 633), Zayd ibn Thabit is said to have collected the Quranic material from memory and from written pieces into a single codex (*suhuf*). Sahih al-Bukhari, Fada'il al-Qur'an, hadith 4986, gives this account.\n- Under Uthman, copies were made from this codex, sent to the main provinces, and other written collections were ordered destroyed. Bukhari 4987 covers this. Ibn Abi Dawud's *Kitab al-Masahif* is the classic later source for these reports.\n- Later Islamic scholarship (Ibn Mujahid's work on the seven canonical readings, for example) added regional variant readings that the Uthmanic text was said to accommodate.\n\n**What the manuscript and material evidence shows**\n\n1. **No complete Quran from the first century survives.** The oldest substantial manuscripts are fragments, and their dating is contested.\n2. **The Birmingham folio (Mingana Collection, Arabic 1572a).** Radiocarbon analysis, announced by the University of Birmingham in 2015, gave a date range of roughly 568–645 CE at 95.4% probability. This is the earliest dated Quranic fragment, though the dating and the claimed match with the text have been debated.\n3. **The Sanaa palimpsest (DAM 01-27.1).** Its lower text is a Hijazi-script Quranic palimpsest with variants from the standard text. Behnam Sadeghi and Mohsen Goudarzi, \"San'a' 1 and the Origins of the Qur'an,\" *Der Islam* 87 (2012), argue that it preserves a pre-standardized textual layer. Their dating and interpretation are disputed.\n4. **Inscriptions and coins.** Quranic passages appear in the Dome of the Rock inscriptions (completed 691–692) and on Umayyad coinage from the reform of c. 696–697. These are datable, public, and show that a recognizable Quranic wording was in use by the 690s, though they are short quotations rather than full texts.\n5. **Palaeography and codicology.** François Déroche's work on early Qur'an manuscripts, including *The Qur'an of the Umayyads: A First Overview* (Brill, 2014), describes a group of Hijazi-script codices that fit the late 7th and early 8th centuries. Déroche's *Islamic Codicology* (al-Furqan, 2006) covers the broader method.\n6. **Textual stability.** Across the surviving early manuscripts, the consonantal text is largely consistent, with variants that mostly involve orthography, vowel marks, dotting, and minor word differences. This supports a fairly fixed consonantal text by the later 7th century, but it does not by itself prove the specific Zayd or Uthman narratives.\n\n**Scholarly interpretation**\n\n- Traditionalist and many Muslim historians accept the broad outline of Abu Bakr's and Uthman's compilations, reading the early manuscripts as consistent with that.\n- Revisionist-leaning scholars such as John Wansbrough (*Quranic Studies*, OUP, 1977) and Patricia Crone and Michael Cook (*Hagarism*, CUP, 1977) questioned the reliability of the traditional narratives and suggested a later date for the canonical text.\n- Andrew Rippin and others argued that the Quran's formation was a longer process with fluid textual boundaries.\n- Fred Donner, *Narratives of Islamic Origins* (Darwin Press, 1998), argues for a gradual formation of the community and its scripture.\n- John Burton, *The Collection of the Qur'an* (CUP, 1977), argued that the Uthmanic recension was a fixed text whose history was later rewritten.\n- More recent work has moved toward mediated positions. Nicolai Sinai, *The Qur'an: A Historical-Critical Introduction* (Edinburgh UP, 2017), treats the text as developing over the 7th century. Stephen Shoemaker, *Creating the Qur'an* (University of California Press, 2022), argues that a standardized text emerged in the late 7th century in connection with the Umayyad state.\n- Angelika Neuwirth, *Scripture, Poetry and the Making of a Community* (OUP, 2014), focuses on the Quran's literary and liturgical setting in late antiquity.\n\n**Caveats**\n\n- Radiocarbon dates have wide error ranges and depend on the samples chosen, so a 7th-century date does not confirm an exact compilation date.\n- The strongest evidence is for a stable consonantal text by the late 7th or early 8th century. Whether the process began under Abu Bakr, Uthman, or later remains open.\n- Much of the historiography reflects the methodological assumptions of individual scholars, so readers should compare several positions.\n\nI have not included DOIs or ISBNs, since I can't verify them with certainty. Bukhari hadith numbers follow the standard numbering in the Fath/Darussalam-style editions, which may differ slightly between printings.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 99,
+   "cached_input_tokens": 0,
+   "output_tokens": 3919,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001969,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:32:15+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

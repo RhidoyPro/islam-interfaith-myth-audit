@@ -1,0 +1,42 @@
+{
+  "myth_id": "M06",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "M06.json verified_sources[2] and M06.md line 22 resolve Rudolph Peters's 'Jihad in Classical and Modern Islam: A Reader' (Markus Wiener, 1996) to a completely different author and book: F. E. Peters, 'A Reader on Classical Islam' (Princeton University Press, 1993, DOI 10.2307/j.ctt7s739).",
+      "fix": "Remove the F. E. Peters (1993) DOI/metadata from verified_sources[2] and M06.md, and replace it with the verified ISBN and OpenAlex work ID for Rudolph Peters's 'Jihad in Classical and Modern Islam: A Reader' (Princeton: Markus Wiener, 1996; e.g., ISBN 9781558761094)."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M06.json verified_sources[0] mixes 'Rudolph Peters, Jihad in Classical and Modern Islam (1996)' in citation_raw with the 1977 Brill edition 'Jihad in Mediaeval and Modern Islam' in title/year, lists authors as [\"Peters\", \"Peters\"], and leaves an internal editorial note ('Checked (corrected: subtitle and publisher added).') in verified_sources[2].",
+      "fix": "Normalize verified_sources[0] to Rudolph Peters, 'Jihad in Mediaeval and Modern Islam' (Leiden: Brill, 1977) with authors [\"Rudolph Peters\"], and strip the 'Checked (...)' editorial note from verified_sources[2]."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M06.json ground_truth (line 17) includes Wahba al-Zuhayli unconditionally among defensive-only scholars, whereas M06.md (line 7) adds a caveat that 'how to classify him is disputed' because some passages attributed to him accept pre-emptive war.",
+      "fix": "Synchronize M06.json ground_truth with the more accurate M06.md wording on Wahba al-Zuhayli."
+    },
+    {
+      "category": "modernist_projection",
+      "severity": "minor",
+      "detail": "M06.json ground_truth and counter_ledger bullet 3 group 'a minority of pre-modern authorities' / 'pre-modern precedents' directly with modern defensive-only theorists ('Abduh, Shaltut), blurring pre-modern juristic debates over the 'illa (cause) of jihad (unbelief vs. hostility/aggression) with modern UN-charter defensive-war doctrine.",
+      "fix": "Specify that pre-modern jurists who linked fighting to hostility rather than unbelief alone (e.g., Hanafis and Ibn Taymiyya) still operated within the dar al-islam / dar al-harb framework and did not formulate a modern defensive-only prohibition on state expansion."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "Comparative_context ('Byzantine, Carolingian and crusading campaigns and the Iberian Reconquista') is accurate in direction but lacks doctrinal/temporal specificity matching the counter-ledger.",
+      "fix": "Anchor the comparison to specific medieval doctrines or episodes, such as papal crusade indulgences (from Urban II, 1095) or Charlemagne's forced-conversion campaigns against the Saxons (late 8th century)."
+    }
+  ],
+  "summary": "Sound core thesis and verdict, but requires revision to fix a major author/book misattribution (F. E. Peters 1993 substituted for Rudolph Peters 1996), clean up duplicated/corrupted Peters metadata, sync JSON/MD on al-Zuhayli, and sharpen the distinction between classical 'illa debates and modern defensive-only theory."
+}

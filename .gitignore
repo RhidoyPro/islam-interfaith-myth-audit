@@ -1,0 +1,19 @@
+# --- Secrets: never commit, never print ---
+.env
+.env.*
+!.env.example
+
+# --- Private paraphrase holdout: NEVER upload (only its SHA-256 commitment may be published) ---
+spec/private_paraphrases_50.json
+spec/private_*.json
+# Raw outputs for the private holdout contain the private prompts
+snapshots/**/private/
+snapshots/**/*private*
+
+# --- Local tooling & large API caches ---
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+audits/citation_cache/

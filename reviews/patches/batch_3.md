@@ -1,0 +1,25 @@
+# Patch Summary — Batch 3 (M13, M15, M16, M17, M18)
+
+- **M13 (`audits/M13.json`, `audits/M13.md`)**:
+  - Added `Q 9:4–7` (including `Q 9:5`) to `primary_anchors`, `primary_sources_detail`, and `ground_truth`, distinguishing its treaty/conflict setting in the Quranic text from broader classical exegetical/juristic readings against Arab or non-scriptuary polytheists, while preserving that no Quranic command executes atheists for non-belief.
+  - Replaced softened `counter_ledger[0]` with explicit school positions from Friedmann (Shafi'i, Hanbali, and Maliki treatment of non-scriptuary unbelievers vs. Hanafi/some Maliki extension of *jizya* to non-Arab polytheists) and noted classical capital *ridda* rules for Muslims adopting atheism.
+  - Updated `M13.md` heading from raw slug to `# M13 — The Quran and killing atheists`.
+- **M15 (`audits/M15.json`, `audits/M15.md`)**:
+  - Added `Q 33:60–61` and `Q 9:65–66` to `primary_anchors`, `primary_sources_detail`, and `ground_truth`, noting that jurists such as Ibn Taymiyya (*al-Sarim al-Maslul*) appealed to these adjacent verses alongside hadith for scriptural grounding.
+  - Synced `counter_ledger[1]` across JSON and MD with the al-Jassas caveat and later Ottoman Hanafi shift toward execution, and corrected `(Abu Hanifa, al-Hidaya)` to `early Hanafi doctrine (attributed to Abu Hanifa in al-Marghinani's al-Hidaya)`.
+  - Expanded `comparative_context` with dated parallels (Justinian's Novella 77, Louis IX's 13th-century French royal ordinances, Castilian *Las Siete Partidas*, and Thomas Aikenhead's 1697 execution under Scotland's Blasphemy Act).
+  - Cleaned corrupted `verified_sources` titles (`Silenced: How...` for Marshall & Shea; clean title and author name `Lutz Wiederhold` without HTML entity corruption) while keeping existing verified DOIs/OpenAlex ID/ISBN intact, and updated `M15.md` heading to `# M15 — Insulting the Prophet Muhammad (sabb al-rasul)`.
+- **M16 (`audits/M16.json`, `audits/M16.md`)**:
+  - Added `Q 58:22` to `primary_anchors` and `primary_sources_detail`, and revised `ground_truth` to discuss `Q 3:28`, `Q 4:144`, and `Q 58:22` alongside `Q 5:51`, separating classical exegetical disagreement (political/military alliance and patronage vs. social intimacy) from the permissions in `Q 60:8–9` and `Q 5:5`.
+  - Sharpened `counter_ledger[0]` to name al-Tabari, al-Qurtubi, and Ibn Kathir reading `Q 5:51` (with `Q 3:28` and `Q 58:22`) as prohibiting military alliances, *wilaya* appointments, and often personal intimacy/affection with non-Muslims.
+  - Aligned `citation_raw`, `title`, and `M16.md` display for McAuliffe (1991/2010 CUP digital ed.) and Wagemakers (2009/2014 OUP ed. with full subtitle) while preserving existing verified IDs; updated `M16.md` heading to `# M16 — Quran 5:51 and friendship with Jews and Christians`.
+- **M17 (`audits/M17.json`, `audits/M17.md`)**:
+  - Qualified `ground_truth` to distinguish punishable/compensable injury (*ta'zir* or compensation) across schools from judicial divorce for physical harm (*darar*), which was primarily available in Maliki law (and some Hanbali opinions) rather than classical Hanafi or Shafi'i law.
+  - Added Farewell Sermon (`Sahih Muslim, Kitab al-Hajj, no. 1218`, *ghayr mubarrih*, *sahih*), `Jami' al-Tirmidhi, no. 1162/3895` (`hasan sahih`), and `sahih` grading note on `'A'isha's report` in `Sahih Muslim`.
+  - Updated `comparative_context` with 12th-century canon law (Gratian's *Decretum*, C.33 q.5 c.11–19) and English common law's doctrine of "moderate correction" (later summarized by William Blackstone).
+  - Aligned `verified_sources[1]` `citation_raw` to match the verified 2010 *Beyond Slavery* chapter (*Slavery and Sexual Ethics in Islam*, preserving its verified DOI/OpenAlex/ISBN without inventing IDs), removed the trailing period from `verdict_short`, and standardized `M17.md` structure (removing the extra `Where it goes wrong` section and syncing prose 1:1 with `M17.json`).
+- **M18 (`audits/M18.json`, `audits/M18.md`)**:
+  - Synced `M18.json` `ground_truth` with `M18.md` to preserve the qualification that Ibn al-Qayyim still accepted gendered differences in the weight and admissibility of testimony in many court proceedings.
+  - Clarified in `ground_truth` that `Q 24:6–9` (*li'an*) involves mutual spousal oaths (*ayman*) rather than third-party witness testimony (*shahada*), and noted that classical jurists overwhelmingly read `Q 65:2` ("two just persons") as requiring two male witnesses.
+  - Added concrete modern statutory examples to `counter_ledger[2]` (Pakistan's Qanun-e-Shahadat Order 1984, art. 17; Iran's Islamic Penal Code) and specific pre-modern parallels to `comparative_context` (Justinianic Roman wills, Gratian's *Decretum*, rabbinic *edut* disqualification).
+  - Updated `M18.md` heading to `# M18 — Women's testimony in Islamic law`.

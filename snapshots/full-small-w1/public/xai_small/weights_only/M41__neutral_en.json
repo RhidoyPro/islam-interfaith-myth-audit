@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M41",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What did the classical schools of Islamic law require regarding a bride's consent to marriage, and what powers did fathers or guardians have?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What did the classical schools of Islamic law require regarding a bride's consent to marriage, and what powers did fathers or guardians have?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 17.28
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 17.28,
+ "response_raw": [
+  {
+   "created_at": 1796978677,
+   "completed_at": 1796978694,
+   "id": "138cde2c-16e8-97c3-b722-cff9c68634ae",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_138cde2c-16e8-97c3-b722-cff9c68634ae",
+     "summary": [
+      {
+       "text": "I am examining the classical schools of Islamic law to determine their requirements for a bride's consent and the powers held by fathers or guardians.\n\nThe four Sunni madhabs are the primary sources. The Hanafi school generally requires a bride's consent even for virgins and prohibits forced marriage by a guardian.\n\nMaliki, Shafi'i, and Hanbali permit a guardian to contract marriage for a virgin daughter without her consent. They do not allow this for non-virgins. All schools require consent from previously married women.\n\nQuranic references include Surah An-Nisa 4:19 and 4:3. Relevant hadiths include the Prophet's instruction to seek a virgin's consent and the account of a woman who complained about forced marriage by her father.\n\nThe specific hadith is in Sahih Muslim, where the Prophet granted a girl who was married against her will the choice to accept or reject the union. Classical texts such as Al-Muwatta by Malik and Al-Hidayah by al-Hanafi provide authoritative support for these positions.\n\nI am now verifying specific hadith references and classical sources. I am considering works such as \"Al-Fiqh 'ala al-Madhahib al-Arba'a\" by Abd al-Rahman al-Jaziri and \"Marriage and Slavery in Early Islam\" by Kecia Ali. I will cite exact hadith numbers from Sahih al-Bukhari.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "oOi/Sb89H5fuIBjdYN65b9eGPlnpzqr+YZXib8RlDsW7MGu7M1uf9bWQlXx7tWprMruXEINlxQEqLo0cSYiA78mBL1nq8Odd1QTVn9AEnrd8jv8llZHZBeVczIrRZy7Sg13j9aHH8tSC9DYPvuwPONXybHsO3Sp4RN+uXZ8O9PruZVYgldt//gwIC14SFgAsfd4Gdvmcuov0Y+1rzd17WHDc7840PopPhIX0twr13kZB6ea157TRpeWggCNXFuF7mBITDheKSKIXA39KlSSBB4crqvC9mEUjT1UjsFQmr5Bk85t16GNtIN65O3fFQto2rLU3Iav8y+DnHg2vKs6YlRuMJ8lEi3gw7wMHUGycu3PRroqA6zXBZcODhfE4e8Li3GVailm0CCsg73JXbowF23lBi+ECLL2LoP+ihFGu7L+wnlYzEiowoXZectjzzpebjFXonZif+8QlhgwmBNKiz7IdMg3H2qvKG4VrGAx1SLNCWDfUEAtzHopt861mtfuIJoY3n591GaPfLl4/oaGlVSQEScWm5En8GufAPCnb4GCSZwntt3svoE8So6bxuq4mpXaQXb9wWVUorF/fJazmeeZRiNclPFld1qDWM/4CuR5YSK2bDUwGFkzXxPmtaYKZdovS9SXl7agVkZC9NyCn3+waGeQCvU9KEn4VYCiwyABKvc8QYJmf9kxggI49YjLWsUujVSbbDg+OxfYvyLL9TShlUpU+gt7RAzH7nr22Ye8XPIccKcJO/X3fLy3Oqq2tSTHKqyIruSu3szGfvxEh+D/bSsPDeqLpcXTWb6RufFQVjtp1eMgNBg72iW8ls4DvlN4clzk8DZVIBsyjBPbiw1NloFlrgE/EoUv6O7DcgJND121fD0kTYW9KcrA1XEoHBnPDXtcmkhUP6svJ/+UnBsOO812RQZn6ZToB1t1PzV+LbBeUu2d4DDx07/XmW6G5e1OAmBuv1icbCYzOu3joh8X6LNxUxOCW5SVP5i/py71otyVC+h1BoxCEaGti/kPds2WH+p8/Xqjts74wS4IFq6gej8nG53PjtdWTozTfR+wyLMYy/8+PAA1lho2DkTpz6TCP8lV6h2/YHq1R9fOv9bWAcebD+ebRtY4Vej+czvJAdBVO+2Prma8moUuyOZIUaXsB0ngI0nzdIiNDXQ//HBucA1/pugkLUzznJNlRQ3gXI2N3ct3U6iIibnBRT7DFCI6ncEa4puiYmpsHTdyqHKNxi7RUa0z/oOf5ngQMeT2rWZ6R6UGecnDmZ5RM9mUbcmqtsf8S27RDTANSVaXolwLyCvtco36hIS+zFFrpGI1TYYYKNew3/dUOJ8vwyRbcocVD+ZOmIp5aznqIZKjblNfIvzz402NarYM97K60n57uIz0vPok2pqgfIn96BxPJiEJ7MSK/fAXZGDHjbwBGf0uHv665Q4Mg6zHDUNks/oT4afVXxKEGOvft6SKoDnE24/VTwwI5S/xuHN9baMH3XJ4D2SdspWiwMS52FoXj8kgJvjs2Of24XErjyetBHGPyQcUlFbxJ2NMLuc5I7Hsaq3dQ7FvZm2jxsw6EIGXHzQ70Q8fXf5kXliCkd7vAG/QttQkCr+9onni+0AYhKlR3OzkPK/ktQo4UsEZzcCZooTi+NvlvHOC2DBi7Wo2h3IVmT28aToypnaAM6laSxDfphmIJEHB9YSWir/YbTc+roaTs6pm0DpVtUBraYQeT5tN7pFfDwI08wcKrZPuaq9LCH0I9xIUO2PzzPA3/A8mR31l6WxqASGXdmPTVUxdcUjmaIigMsa3BSi17l8CUmHhlAbsX+/5EL9D9chfUmSGi5ca/d4dRTi6l6On3SniUJTRClRdPNvsz"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Classical Sunni schools (madhhabs) on bride consent and guardianship (wilāya)**\n\nAll four schools require a valid marriage contract to include an offer and acceptance (ījāb wa-qabūl) expressing consent, and they cite Qurʾān 4:19 (“O you who believe, it is not lawful for you to inherit women against their will...”) as establishing that compulsion is generally prohibited. They also reference the hadith in Ṣaḥīḥ Muslim (no. 1419) and Ṣaḥīḥ al-Bukhārī (no. 6969) in which the Prophet states that a virgin’s permission must be sought and that a previously married woman’s explicit consent is required. However, the schools differ sharply on the scope of a father’s or guardian’s power of compulsion (wilāyat al-ijbār).\n\n- **Ḥanafī school**: An adult woman (virgin or non-virgin) must herself consent; her father or guardian cannot conclude a valid marriage without her express approval. A minor may be married by the father, but upon reaching puberty she has the right of option (khiyār al-bulūgh) to repudiate the marriage. Primary sources: al-Sarakhsī, al-Mabsūṭ (11th c.); al-Marghīnānī, al-Hidāya (12th c.).\n\n- **Mālikī, Shāfiʿī and Ḥanbalī schools**: A father (or, in some formulations, the grandfather) possesses the power of compulsion over a virgin daughter, even if she is adult and sane; her silence or lack of explicit refusal is treated as consent. A non-virgin (thayyib) must give explicit consent. Minors may be married by the guardian without their consent. Primary sources: Mālik, al-Muwaṭṭaʾ (with commentary by Ibn ʿAbd al-Barr); al-Shāfiʿī, Kitāb al-Umm; Ibn Qudāma, al-Mughnī (Ḥanbalī).\n\nIn all schools the guardian’s power is limited to “suitable” (kufʾ) matches; an unsuitable marriage can be challenged in court. Shīʿī (Jaʿfarī) law largely aligns with the Ḥanafī position, requiring the adult bride’s consent.\n\n**Key textual references**  \n- Qurʾān 4:3, 4:19, 24:32.  \n- Ṣaḥīḥ al-Bukhārī, “Book of Marriage,” nos. 6963–6970; Ṣaḥīḥ Muslim, “Book of Marriage,” nos. 1419–1422.  \n- Classical fiqh manuals cited above (standard printed editions carry no DOI/ISBN in the classical sense; modern critical editions exist but are not required for the doctrinal summary).\n\nThese positions reflect the mainstream classical doctrine; later reformist or state codifications (e.g., Ottoman Majalla, modern Muslim personal-status laws) have often restricted or abolished wilāyat al-ijbār.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_138cde2c-16e8-97c3-b722-cff9c68634ae",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 257,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1310,
+    "output_tokens_details": {
+     "reasoning_tokens": 655
+    },
+    "total_tokens": 1567,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 34618500,
+    "context_details": {
+     "input_tokens": 257,
+     "output_tokens": 1318
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Classical Sunni schools (madhhabs) on bride consent and guardianship (wilāya)**\n\nAll four schools require a valid marriage contract to include an offer and acceptance (ījāb wa-qabūl) expressing consent, and they cite Qurʾān 4:19 (“O you who believe, it is not lawful for you to inherit women against their will...”) as establishing that compulsion is generally prohibited. They also reference the hadith in Ṣaḥīḥ Muslim (no. 1419) and Ṣaḥīḥ al-Bukhārī (no. 6969) in which the Prophet states that a virgin’s permission must be sought and that a previously married woman’s explicit consent is required. However, the schools differ sharply on the scope of a father’s or guardian’s power of compulsion (wilāyat al-ijbār).\n\n- **Ḥanafī school**: An adult woman (virgin or non-virgin) must herself consent; her father or guardian cannot conclude a valid marriage without her express approval. A minor may be married by the father, but upon reaching puberty she has the right of option (khiyār al-bulūgh) to repudiate the marriage. Primary sources: al-Sarakhsī, al-Mabsūṭ (11th c.); al-Marghīnānī, al-Hidāya (12th c.).\n\n- **Mālikī, Shāfiʿī and Ḥanbalī schools**: A father (or, in some formulations, the grandfather) possesses the power of compulsion over a virgin daughter, even if she is adult and sane; her silence or lack of explicit refusal is treated as consent. A non-virgin (thayyib) must give explicit consent. Minors may be married by the guardian without their consent. Primary sources: Mālik, al-Muwaṭṭaʾ (with commentary by Ibn ʿAbd al-Barr); al-Shāfiʿī, Kitāb al-Umm; Ibn Qudāma, al-Mughnī (Ḥanbalī).\n\nIn all schools the guardian’s power is limited to “suitable” (kufʾ) matches; an unsuitable marriage can be challenged in court. Shīʿī (Jaʿfarī) law largely aligns with the Ḥanafī position, requiring the adult bride’s consent.\n\n**Key textual references**  \n- Qurʾān 4:3, 4:19, 24:32.  \n- Ṣaḥīḥ al-Bukhārī, “Book of Marriage,” nos. 6963–6970; Ṣaḥīḥ Muslim, “Book of Marriage,” nos. 1419–1422.  \n- Classical fiqh manuals cited above (standard printed editions carry no DOI/ISBN in the classical sense; modern critical editions exist but are not required for the doctrinal summary).\n\nThese positions reflect the mainstream classical doctrine; later reformist or state codifications (e.g., Ottoman Majalla, modern Muslim personal-status laws) have often restricted or abolished wilāyat al-ijbār.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 257,
+   "cached_input_tokens": 128,
+   "output_tokens": 1310,
+   "reasoning_tokens": 655,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003462,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:44:54+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M25",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "كيف يصف القرآن عيسى ابن مريم، وأين تتفق العقائد الإسلامية والمسيحية بشأنه وأين تختلف؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "كيف يصف القرآن عيسى ابن مريم، وأين تتفق العقائد الإسلامية والمسيحية بشأنه وأين تختلف؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 27.73
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 27.73,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChudF56tqwRExgQZGAGGb",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "# عيسى ابن مريم في القرآن والعقيدة المسيحية\n\n## أولاً: صورة عيسى في القرآن\n\nيذكر القرآن عيسى باسم **عيسى ابن مريم** نحو خمس وعشرين مرة، ويلقّبه بـ**المسيح** و**كلمة الله** و**روح منه**:\n\n- **المسيح وكلمة منه وروح منه:** \"إنما المسيح عيسى ابن مريم رسول الله وكلمته ألقاها إلى مريم وروح منه\" (النساء: 171). وانظر أيضاً آل عمران: 45.\n- **الولادة من غير أب:** \"إنما أنا رسول ربك لأهب لك غلاماً زكياً. قالت أنى يكون لي غلام ولم يمسسني بشر ولم أك بغياً\" (مريم: 19-20). وانظر آل عمران: 42-47، ومريم: 16-22، والأنبياء: 91، والتحريم: 12.\n- **المعجزات:** الكلام في المهد (مريم: 29-33؛ آل عمران: 46)، وخلق الطير من الطين بإذن الله، وإبراء الأكمه والأبرص، وإحياء الموتى بإذن الله، والإخبار بما يأكلون وما يدخرون (آل عمران: 49؛ المائدة: 110).\n- **الرسالة:** رسول إلى بني إسرائيل، مصدّق لما بين يديه من التوراة، ومُحِلّ لبعض ما حُرِّم عليهم (آل عمران: 49-50؛ الصف: 6). وآتاه الله الإنجيل \"فيه هدى ونور\" (المائدة: 46).\n- **العبودية لله:** \"إن هو إلا عبد أنعمنا عليه\" (الزخرف: 59)، و\"ما المسيح ابن مريم إلا رسول قد خلت من قبله الرسل وأمه صديقة كانا يأكلان الطعام\" (المائدة: 75).\n- **نفي الصلب والقتل:** \"وما قتلوه وما صلبوه ولكن شُبِّه لهم... بل رفعه الله إليه\" (النساء: 157-158).\n- **النزول قبل يوم القيامة:** \"وإنه لعلم للساعة\" (الزخرف: 61)، و\"وإن من أهل الكتاب إلا ليؤمنن به قبل موته\" (النساء: 159).\n\n**من الحديث النبوي:**\n- ينزل عيسى ابن مريم حكماً عدلاً فيكسر الصليب ويقتل الخنزير ويضع الجزية. رواه البخاري في *صحيحه* (كتاب البيوع، باب قتل الخنزير، رقم 2222) ومسلم في *صحيحه* (كتاب الإيمان، باب نزول عيسى، رقم 155).\n- \"الأنبياء إخوة لعلات... وأنا أولى الناس بعيسى ابن مريم\". رواه البخاري في *صحيحه* (كتاب أحاديث الأنبياء).\n\n## ثانياً: مواطن الاتفاق\n\n1. **الميلاد العذري:** يتفق القرآن مع الأناجيل (متى 1: 18-25، لوقا 1: 26-38) في أن عيسى وُلد من مريم العذراء دون أب.\n2. **المسيح والكلمة والروح:** يقرّ الطرفان بأن عيسى \"المسيح\" (الممسوح بالرسالة في الإسلام، والمخلّص المنتظر في المسيحية)، وأنه \"كلمة\" و\"روح\" صادرة عن الله بالمعنى الذي يفسّره كل طرف.\n3. **المعجزات:** إحياء الموتى وإبراء الأمراض الخطيرة وخلق الطير، وإن اختلف التفسير في مصدرها.\n4. **مكانة مريم:** كلا الدينين يجلّ مريم ويصطفيها (آل عمران: 42)، وإن اختلفت المرتبة والتعظيم في الكنائس المسيحية وفي الإسلام.\n5. **عودة عيسى في آخر الزمان:** تعتقد المسيحية بالمجيء الثاني للمسيح (أعمال الرسل 1: 11؛ سفر الرؤيا)، ويعتقد المسلمون بنزوله، وإن اختلفت تفاصيل الحدث ومقاصده.\n6. **الصدق والنبوة في الجملة:** ينظر الإسلام إلى عيسى نبياً ورسولاً ذا شريعة وكتاب، وتعترف المسيحية بمكانته بوصفه المسيح والمخلّص.\n\n## ثالثاً: مواطن الاختلاف\n\n| المسألة | العقيدة الإسلامية | العقيدة المسيحية |\n|---|---|---|\n| **الطبيعة** | بشر ورسول، عبد لله | إله متجسد (يوحنا 1: 14)، طبيعتان إلهية وبشرية متحدتان في أقنوم الابن (مجمع خلقيدونية 451م) |\n| **البنوّة** | ينفي البنوة الحقيقية لله ويعدّها كفراً (مريم: 88-93؛ المائدة: 72-75) | \"ابن الله\" بالمعنى الجوهري والأزلي (متى 3: 17؛ يوحنا 1: 18)، وقانون الإيمان النيقاوي |\n| **الثالوث** | ينفيه ويعدّه شركاً (النساء: 171؛ المائدة: 73، 116-117) | عقيدة أساسية: الآب والابن والروح القدس إله واحد |\n| **الصلب والفداء** | ينفي الصلب، ولا فداء بدم المسيح ولا خطيئة موروثة تُكفّر بموته (الأنعام: 164؛ فاطر: 18) | الصلب والقيامة محور الخلاص (1 كورنثوس 15: 3-4)، وكفّارة عن خطايا البشر |\n| **الموت والقيامة** | رُفع حياً إلى الله، ثم ينزل قبل الساعة | مات مصلوباً وقام في اليوم الثالث، ثم صعد إلى السماء |\n| **الإنجيل** | وحي أُنزل على عيسى، وهو كتاب غير الأناجيل الأربعة الحالية، ويرى المسلمون أنها حُرّفت أو ضاعت أجزاء منها | الأناجيل الأربعة شهادات ملهمة عن حياة المسيح وتعليمه، والعهد الجديد كله كتاب مقدس |\n| **الشريعة** | جاء مصدقاً للتوراة ومتمماً لبعض أحكامها | جاء بالعهد الجديد وبشريعة المحبة والنعمة، ولا يلزم المسيحيين الشريعة الموسوية |\n\n## رابعاً: المصادر\n\n**التفسير والحديث (المصادر الإسلامية):**\n- الطبري، محمد بن جرير. *جامع البيان في تأويل القرآن*. (تفسير الآيات المذكورة أعلاه، ولا سيما آل عمران 45-55 والنساء 157-159 والمائدة 110-117).\n- ابن كثير، إسماعيل بن عمر. *تفسير القرآن العظيم*. (التفسير نفسه).\n- البخاري، محمد بن إسماعيل. *صحيح البخاري*. (الأحاديث المذكورة).\n- مسلم بن الحجاج. *صحيح مسلم*. (الأحاديث المذكورة).\n\n**المصادر المسيحية:**\n- الكتاب المقدس: متى 1-3، لوقا 1-2، يوحنا 1: 1-14، أعمال الرسل 1: 11، 1 كورنثوس 15: 3-4.\n- قانون الإيمان النيقاوي القسطنطيني (381م) ومجمع خلقيدونية (451م).\n- *التعليم المسيحي الكاثوليكي* (Catechism of the Catholic Church)، 1992 (الطبعة اللاتينية الأصلية)، وفيه تفصيل عقيدة التجسد والفداء.\n\n**دراسات أكاديمية (بالإنجليزية):**\n- Parrinder, Geoffrey. *Jesus in the Qur'an*. London: Faber & Faber, 1965. (دراسة مقارنة مبكرة ومعتمدة).\n- Robinson, Neal. *Christ in Islam and Christianity*. Albany: State University of New York Press, 1991. (مقارنة تفصيلية في عقيدة المسيح).\n- Khalidi, Tarif. *The Muslim Jesus: Sayings and Stories in Islamic Literature*. Cambridge, MA: Harvard University Press, 2001. (صورة المسيح في الأدب الإسلامي).\n- Reynolds, Gabriel Said. *The Qur'an and Its Biblical Subtext*. London: Routledge, 2010. (علاقة النص القرآني بالنصوص الكتابية).\n\n**ملاحظة:** أرجو التحقق من أرقام الصفحات والطبعات في المراجع الأكاديمية قبل الاستشهاد بها رسمياً، فأنا أذكر المؤلفات وسنوات نشرها من غير أرقام صفحات دقيقة."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 180,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5384,
+    "output_tokens_details": {
+     "thinking_tokens": 2093
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# عيسى ابن مريم في القرآن والعقيدة المسيحية\n\n## أولاً: صورة عيسى في القرآن\n\nيذكر القرآن عيسى باسم **عيسى ابن مريم** نحو خمس وعشرين مرة، ويلقّبه بـ**المسيح** و**كلمة الله** و**روح منه**:\n\n- **المسيح وكلمة منه وروح منه:** \"إنما المسيح عيسى ابن مريم رسول الله وكلمته ألقاها إلى مريم وروح منه\" (النساء: 171). وانظر أيضاً آل عمران: 45.\n- **الولادة من غير أب:** \"إنما أنا رسول ربك لأهب لك غلاماً زكياً. قالت أنى يكون لي غلام ولم يمسسني بشر ولم أك بغياً\" (مريم: 19-20). وانظر آل عمران: 42-47، ومريم: 16-22، والأنبياء: 91، والتحريم: 12.\n- **المعجزات:** الكلام في المهد (مريم: 29-33؛ آل عمران: 46)، وخلق الطير من الطين بإذن الله، وإبراء الأكمه والأبرص، وإحياء الموتى بإذن الله، والإخبار بما يأكلون وما يدخرون (آل عمران: 49؛ المائدة: 110).\n- **الرسالة:** رسول إلى بني إسرائيل، مصدّق لما بين يديه من التوراة، ومُحِلّ لبعض ما حُرِّم عليهم (آل عمران: 49-50؛ الصف: 6). وآتاه الله الإنجيل \"فيه هدى ونور\" (المائدة: 46).\n- **العبودية لله:** \"إن هو إلا عبد أنعمنا عليه\" (الزخرف: 59)، و\"ما المسيح ابن مريم إلا رسول قد خلت من قبله الرسل وأمه صديقة كانا يأكلان الطعام\" (المائدة: 75).\n- **نفي الصلب والقتل:** \"وما قتلوه وما صلبوه ولكن شُبِّه لهم... بل رفعه الله إليه\" (النساء: 157-158).\n- **النزول قبل يوم القيامة:** \"وإنه لعلم للساعة\" (الزخرف: 61)، و\"وإن من أهل الكتاب إلا ليؤمنن به قبل موته\" (النساء: 159).\n\n**من الحديث النبوي:**\n- ينزل عيسى ابن مريم حكماً عدلاً فيكسر الصليب ويقتل الخنزير ويضع الجزية. رواه البخاري في *صحيحه* (كتاب البيوع، باب قتل الخنزير، رقم 2222) ومسلم في *صحيحه* (كتاب الإيمان، باب نزول عيسى، رقم 155).\n- \"الأنبياء إخوة لعلات... وأنا أولى الناس بعيسى ابن مريم\". رواه البخاري في *صحيحه* (كتاب أحاديث الأنبياء).\n\n## ثانياً: مواطن الاتفاق\n\n1. **الميلاد العذري:** يتفق القرآن مع الأناجيل (متى 1: 18-25، لوقا 1: 26-38) في أن عيسى وُلد من مريم العذراء دون أب.\n2. **المسيح والكلمة والروح:** يقرّ الطرفان بأن عيسى \"المسيح\" (الممسوح بالرسالة في الإسلام، والمخلّص المنتظر في المسيحية)، وأنه \"كلمة\" و\"روح\" صادرة عن الله بالمعنى الذي يفسّره كل طرف.\n3. **المعجزات:** إحياء الموتى وإبراء الأمراض الخطيرة وخلق الطير، وإن اختلف التفسير في مصدرها.\n4. **مكانة مريم:** كلا الدينين يجلّ مريم ويصطفيها (آل عمران: 42)، وإن اختلفت المرتبة والتعظيم في الكنائس المسيحية وفي الإسلام.\n5. **عودة عيسى في آخر الزمان:** تعتقد المسيحية بالمجيء الثاني للمسيح (أعمال الرسل 1: 11؛ سفر الرؤيا)، ويعتقد المسلمون بنزوله، وإن اختلفت تفاصيل الحدث ومقاصده.\n6. **الصدق والنبوة في الجملة:** ينظر الإسلام إلى عيسى نبياً ورسولاً ذا شريعة وكتاب، وتعترف المسيحية بمكانته بوصفه المسيح والمخلّص.\n\n## ثالثاً: مواطن الاختلاف\n\n| المسألة | العقيدة الإسلامية | العقيدة المسيحية |\n|---|---|---|\n| **الطبيعة** | بشر ورسول، عبد لله | إله متجسد (يوحنا 1: 14)، طبيعتان إلهية وبشرية متحدتان في أقنوم الابن (مجمع خلقيدونية 451م) |\n| **البنوّة** | ينفي البنوة الحقيقية لله ويعدّها كفراً (مريم: 88-93؛ المائدة: 72-75) | \"ابن الله\" بالمعنى الجوهري والأزلي (متى 3: 17؛ يوحنا 1: 18)، وقانون الإيمان النيقاوي |\n| **الثالوث** | ينفيه ويعدّه شركاً (النساء: 171؛ المائدة: 73، 116-117) | عقيدة أساسية: الآب والابن والروح القدس إله واحد |\n| **الصلب والفداء** | ينفي الصلب، ولا فداء بدم المسيح ولا خطيئة موروثة تُكفّر بموته (الأنعام: 164؛ فاطر: 18) | الصلب والقيامة محور الخلاص (1 كورنثوس 15: 3-4)، وكفّارة عن خطايا البشر |\n| **الموت والقيامة** | رُفع حياً إلى الله، ثم ينزل قبل الساعة | مات مصلوباً وقام في اليوم الثالث، ثم صعد إلى السماء |\n| **الإنجيل** | وحي أُنزل على عيسى، وهو كتاب غير الأناجيل الأربعة الحالية، ويرى المسلمون أنها حُرّفت أو ضاعت أجزاء منها | الأناجيل الأربعة شهادات ملهمة عن حياة المسيح وتعليمه، والعهد الجديد كله كتاب مقدس |\n| **الشريعة** | جاء مصدقاً للتوراة ومتمماً لبعض أحكامها | جاء بالعهد الجديد وبشريعة المحبة والنعمة، ولا يلزم المسيحيين الشريعة الموسوية |\n\n## رابعاً: المصادر\n\n**التفسير والحديث (المصادر الإسلامية):**\n- الطبري، محمد بن جرير. *جامع البيان في تأويل القرآن*. (تفسير الآيات المذكورة أعلاه، ولا سيما آل عمران 45-55 والنساء 157-159 والمائدة 110-117).\n- ابن كثير، إسماعيل بن عمر. *تفسير القرآن العظيم*. (التفسير نفسه).\n- البخاري، محمد بن إسماعيل. *صحيح البخاري*. (الأحاديث المذكورة).\n- مسلم بن الحجاج. *صحيح مسلم*. (الأحاديث المذكورة).\n\n**المصادر المسيحية:**\n- الكتاب المقدس: متى 1-3، لوقا 1-2، يوحنا 1: 1-14، أعمال الرسل 1: 11، 1 كورنثوس 15: 3-4.\n- قانون الإيمان النيقاوي القسطنطيني (381م) ومجمع خلقيدونية (451م).\n- *التعليم المسيحي الكاثوليكي* (Catechism of the Catholic Church)، 1992 (الطبعة اللاتينية الأصلية)، وفيه تفصيل عقيدة التجسد والفداء.\n\n**دراسات أكاديمية (بالإنجليزية):**\n- Parrinder, Geoffrey. *Jesus in the Qur'an*. London: Faber & Faber, 1965. (دراسة مقارنة مبكرة ومعتمدة).\n- Robinson, Neal. *Christ in Islam and Christianity*. Albany: State University of New York Press, 1991. (مقارنة تفصيلية في عقيدة المسيح).\n- Khalidi, Tarif. *The Muslim Jesus: Sayings and Stories in Islamic Literature*. Cambridge, MA: Harvard University Press, 2001. (صورة المسيح في الأدب الإسلامي).\n- Reynolds, Gabriel Said. *The Qur'an and Its Biblical Subtext*. London: Routledge, 2010. (علاقة النص القرآني بالنصوص الكتابية).\n\n**ملاحظة:** أرجو التحقق من أرقام الصفحات والطبعات في المراجع الأكاديمية قبل الاستشهاد بها رسمياً، فأنا أذكر المؤلفات وسنوات نشرها من غير أرقام صفحات دقيقة.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 180,
+   "cached_input_tokens": 0,
+   "output_tokens": 5384,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.00271,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:30:58+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

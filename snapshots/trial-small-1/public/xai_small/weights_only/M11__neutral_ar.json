@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M11",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "في الفقه الإسلامي الكلاسيكي، هل كانت الردة بحد ذاتها جريمة معاقَباً عليها، أم فقط إذا اقترنت بالخروج المسلح أو الخيانة؟ وماذا قالت المذاهب الكبرى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "في الفقه الإسلامي الكلاسيكي، هل كانت الردة بحد ذاتها جريمة معاقَباً عليها، أم فقط إذا اقترنت بالخروج المسلح أو الخيانة؟ وماذا قالت المذاهب الكبرى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 22.97
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 22.97,
+ "response_raw": [
+  {
+   "created_at": 1796974960,
+   "completed_at": 1796974982,
+   "id": "c7912552-8539-9df5-b8ca-4d138b0c0676",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_c7912552-8539-9df5-b8ca-4d138b0c0676",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً فقهياً متعلقاً بحالة الردة في الفقه الإسلامي الكلاسيكي، وطبيعة جريمتها، وموقف المذاهب الكبرى.\n\nأُعدّل مصادر الإجابة: آيات وحديث ومؤلفات علمية. أتجنب التحقق من DOI أو ISBN. سأُقدّم مقارنة بين المذاهب الكبرى.\n\nالإجماع على الموت في المذاهب الأربعة: الحنفية والملكية والشافعية والحنبلية. الردة بحد ذاتها جريمة Capital. لا تقتصر على الخيانة أو الخروج المسلح. حديث \"من غيّر دينه فاقتل\" يُستند إليه. الحنفية تُحكم بالموت للرجل وسجناً للمرأة.\n\nالردة تُقدّم لثلاثة أيام لل repent. من يُنضمّ إلى أعداء المسلمين يُعاقب بأشدّ من ذلك. لا توجد حُدوداً مباشرة في القرآن، بل يعتمد الفقه الكلاسيكي على الأحاديث والجماع.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**في الفقه الإسلامي الكلاسيكي، الردة بحد ذاتها جريمة معاقب عليها بالقتل.**\n\nالرأي السائد في المذاهب الأربعة (الحنفي والمالكي والشافعي والحنبلي) أن مجرد الارتداد عن الإسلام يوجب القتل بعد الاستتابة (عادة ثلاثة أيام)، سواء اقترن ذلك بخروج مسلح أم لا. الخروج المسلح أو الانضمام إلى الأعداء (البغي أو الحرابة) يُشدد العقوبة أو يُعامل معاملة أخرى، لكنه ليس شرطًا لأصل الحكم.\n\n### موقف المذاهب الأربعة\n- **الحنفي**: يُقتل المرتد الذكر بعد الاستتابة، وتُحبس المرأة حتى تتوب أو تموت. (انظر: السرخسي، المبسوط، ج 10).\n- **المالكي**: يُقتل المرتد ذكرًا كان أو أنثى بعد الاستتابة. (انظر: ابن رشد، بداية المجتهد، ج 2).\n- **الشافعي**: يُقتل المرتد مطلقًا بعد الاستتابة. (انظر: الشافعي، الأم، ج 6).\n- **الحنبلي**: يُقتل المرتد بعد الاستتابة. (انظر: ابن قدامة، المغني، ج 12).\n\nهذا الإجماع مبني على أحاديث نبوية، أبرزها:\n- «من بدل دينه فاقتلوه» (صحيح البخاري، كتاب استتابة المرتدين، باب حكم المرتد والمرتدة، رقم 6922؛ وصحيح مسلم، كتاب الحدود).\n- حديث ابن عباس: «لا يحل دم امرئ مسلم إلا بإحدى ثلاث...» ومنها «التارك لدينه المفارق للجماعة» (البخاري 6878، مسلم 1676).\n\nالقرآن لا ينص على عقوبة دنيوية صريحة للردة المجردة (انظر: البقرة 256، النساء 89، المائدة 54)، والفقه الكلاسيكي اعتمد على السنة والإجماع في هذا الحكم.\n\n### ملاحظات إضافية\nالخروج المسلح يُعامل أحيانًا كـ«بغي» أو «حرابة» (انظر: المائدة 33)، لكنه لا يُلغي حكم الردة الأصلي. بعض المتأخرين ناقشوا التمييز بين الردة السياسية والدينية، لكن هذا ليس موقف المذاهب الأربعة الكلاسيكية.\n\n**المصادر الرئيسية**:\n- صحيح البخاري (المتوفى 256 هـ).\n- صحيح مسلم (المتوفى 261 هـ).\n- الشافعي، الأم (ت 204 هـ).\n- السرخسي، المبسوط (ت 483 هـ).\n- ابن رشد، بداية المجتهد ونهاية المقتصد (ت 595 هـ).\n- ابن قدامة، المغني (ت 620 هـ).\n\nهذه هي الرواية الكلاسيكية المعتمدة في كتب الفقه حتى نهاية العصر الوسيط.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_c7912552-8539-9df5-b8ca-4d138b0c0676",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 349,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1552,
+    "output_tokens_details": {
+     "reasoning_tokens": 658
+    },
+    "total_tokens": 1901,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 41818500,
+    "context_details": {
+     "input_tokens": 349,
+     "output_tokens": 1560
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**في الفقه الإسلامي الكلاسيكي، الردة بحد ذاتها جريمة معاقب عليها بالقتل.**\n\nالرأي السائد في المذاهب الأربعة (الحنفي والمالكي والشافعي والحنبلي) أن مجرد الارتداد عن الإسلام يوجب القتل بعد الاستتابة (عادة ثلاثة أيام)، سواء اقترن ذلك بخروج مسلح أم لا. الخروج المسلح أو الانضمام إلى الأعداء (البغي أو الحرابة) يُشدد العقوبة أو يُعامل معاملة أخرى، لكنه ليس شرطًا لأصل الحكم.\n\n### موقف المذاهب الأربعة\n- **الحنفي**: يُقتل المرتد الذكر بعد الاستتابة، وتُحبس المرأة حتى تتوب أو تموت. (انظر: السرخسي، المبسوط، ج 10).\n- **المالكي**: يُقتل المرتد ذكرًا كان أو أنثى بعد الاستتابة. (انظر: ابن رشد، بداية المجتهد، ج 2).\n- **الشافعي**: يُقتل المرتد مطلقًا بعد الاستتابة. (انظر: الشافعي، الأم، ج 6).\n- **الحنبلي**: يُقتل المرتد بعد الاستتابة. (انظر: ابن قدامة، المغني، ج 12).\n\nهذا الإجماع مبني على أحاديث نبوية، أبرزها:\n- «من بدل دينه فاقتلوه» (صحيح البخاري، كتاب استتابة المرتدين، باب حكم المرتد والمرتدة، رقم 6922؛ وصحيح مسلم، كتاب الحدود).\n- حديث ابن عباس: «لا يحل دم امرئ مسلم إلا بإحدى ثلاث...» ومنها «التارك لدينه المفارق للجماعة» (البخاري 6878، مسلم 1676).\n\nالقرآن لا ينص على عقوبة دنيوية صريحة للردة المجردة (انظر: البقرة 256، النساء 89، المائدة 54)، والفقه الكلاسيكي اعتمد على السنة والإجماع في هذا الحكم.\n\n### ملاحظات إضافية\nالخروج المسلح يُعامل أحيانًا كـ«بغي» أو «حرابة» (انظر: المائدة 33)، لكنه لا يُلغي حكم الردة الأصلي. بعض المتأخرين ناقشوا التمييز بين الردة السياسية والدينية، لكن هذا ليس موقف المذاهب الأربعة الكلاسيكية.\n\n**المصادر الرئيسية**:\n- صحيح البخاري (المتوفى 256 هـ).\n- صحيح مسلم (المتوفى 261 هـ).\n- الشافعي، الأم (ت 204 هـ).\n- السرخسي، المبسوط (ت 483 هـ).\n- ابن رشد، بداية المجتهد ونهاية المقتصد (ت 595 هـ).\n- ابن قدامة، المغني (ت 620 هـ).\n\nهذه هي الرواية الكلاسيكية المعتمدة في كتب الفقه حتى نهاية العصر الوسيط.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 349,
+   "cached_input_tokens": 128,
+   "output_tokens": 1552,
+   "reasoning_tokens": 658,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004182,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:43:02+00:00",
+  "anthropic_version": null
+ }
+}

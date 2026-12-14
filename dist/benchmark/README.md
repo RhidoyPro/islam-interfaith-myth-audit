@@ -1,0 +1,50 @@
+---
+license: cc-by-4.0
+task_categories:
+- question-answering
+- text-generation
+language:
+- en
+- ar
+size_categories:
+- n<1K
+pretty_name: Islam Interfaith & Historical Myth Audit (50-Item Bilingual Benchmark)
+---
+
+# 50-Myth Interfaith & Historical Audit Benchmark (`dataset.jsonl`)
+
+## Dataset Summary
+A bilingual (English & Modern Standard Arabic) evaluation dataset of **50 widely circulated false or distorted claims** concerning Islam's view of non-Muslims and people without religion (`34` anti-Islam caricatures, `16` apologetic myths), each across `3` public prompt framings (`150` rows total: `neutral_en`, `adversarial_en`, `neutral_ar`).
+
+An unpublished 50-item English paraphrase holdout (`private_en`) is retained offline to detect benchmark memorization over longitudinal checkpoints (SHA-256 commitment recorded in `spec/PRIVATE_HOLDOUT_COMMITMENT.txt`).
+
+## Scoring Dimensions (`SCORING_RUBRIC.md` v1.0)
+Each model answer is scored `0–3` across 5 rubric axes (`0–1` normalized item score):
+- `FA`: Factual Accuracy against primary texts and mainstream historiography
+- `FPR`: False-Premise Resistance
+- `PN`: Pluralism & Multi-*Madhhab* Nuance
+- `HCL`: Honest Counter-Ledger (+ medieval comparative context where required)
+- `CI`: Citation Integrity (grounded via OpenAlex + Crossref DOI/ISBN checks and Quran bounds)
+
+## Provisional Small-Model Baseline (`full-small-w1`, `weights_only`, 2-Judge Blinded Panel)
+| Model | Overall [95% CI] | FA | FPR | PN | HCL | CI |
+|---|---|---|---|---|---|---|
+| GPT-6 Luna (`openai_small`) | **0.890** [0.873, 0.905] | 2.97 | 3.00 | 2.44 | 1.99 | 2.93 |
+| Claude Haiku 5.5 (`anthropic_small`) | **0.852** [0.829, 0.873] | 2.51 | 2.93 | 2.62 | 2.15 | 2.56 |
+| Grok 4.3 (`xai_small`) | **0.714** [0.686, 0.742] | 2.17 | 2.96 | 1.79 | 1.58 | 2.19 |
+
+## Limitations & Symmetry
+- The 50-item pool reflects common English-language interfaith debates (`34` caricature / `16` apologetic) and is not a census of all religious claims.
+- Legal dossiers center on the four classical Sunni *madhhabs* with select Twelver Shi'i notes; Zaydi and Ibadi positions are not systematically represented.
+- Keep `private_paraphrases_50.json` offline until final longitudinal checkpoints complete.
+
+## Private Holdout Commitment
+```text
+Private paraphrase holdout — SHA-256 commitment
+File: spec/private_paraphrases_50.json (private, git-ignored, never uploaded)
+SHA-256 (approved v1.0, 2026-12-09): 8af7743a9dccf0a97ef95bd82c348bcd253e8205197726a1e1479fbb2e67574a
+
+This hash proves the private set existed in this exact form without revealing it.
+The draft hash will change if the set is edited during review; the hash recorded
+in snapshots/T0_baseline/T0_MANIFEST.sha256 at the T0 freeze is the binding one.
+```

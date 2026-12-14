@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M35",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "How did Islamic law and Muslim rulers in India treat Hindus — were they granted protected (dhimmi) status, and what is documented about jizya, temple destruction and violence?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "How did Islamic law and Muslim rulers in India treat Hindus — were they granted protected (dhimmi) status, and what is documented about jizya, temple destruction and violence?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 21.44
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 21.44,
+ "response_raw": [
+  {
+   "created_at": 1796978336,
+   "completed_at": 1796978357,
+   "id": "cfb4c74b-5324-9446-8659-0917a113a845",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_cfb4c74b-5324-9446-8659-0917a113a845",
+     "summary": [
+      {
+       "text": "I am analyzing the question about how Islamic law and Muslim rulers in India treated Hindus, specifically regarding dhimmi status, jizya, temple destruction, and violence.\n\nI will cite specific Quranic and hadith references, along with scholarly works by author, title, and year. I will include DOI or ISBN only when certain. The response will be direct, evidence-based, and avoid moralizing.\n\nClassical Sharia reserves dhimmi status for Ahl al-Kitab, not Hindus. Yet Delhi Sultanate and Mughal rulers often treated Hindus as dhimmis and collected jizya. The Quran prescribes jizya in 9:29 for People of the Book who do not believe. Hadith literature also contains various directives on non-Muslim treatment.\n\nMuhammad bin Qasim in Sindh treated Hindus as dhimmis. Akbar abolished jizya, but Aurangzeb reimposed it. Mahmud of Ghazni, Alauddin Khilji, and Aurangzeb destroyed Hindu temples such as Somnath. Conquests involved massacres and enslavement. K.S. Lal's \"The Legacy of Muslim Rule in India\" and Richard Eaton's work on temple desecration provide historical documentation.\n\nI am refining the source list. I will cite \"The Indian Muslims\" by M. Mujeeb and \"Medieval India\" by Satish Chandra for broader historical context. For temple destruction, I will use Richard M. Eaton's article \"Temple Desecration and Indo-Muslim States\" in the Journal of Islamic Studies. I also noted K.S. Lal's \"Growth of Muslim Population in Medieval India.\" I rejected Sita Ram Goel's polemical work as non-neutral.\n\nThe response will open with a direct prose sentence and proceed through five sections: Islamic Legal Framework, Application in India, Jizya, Temple Destruction, and Violence. Sources will be cited inline. The answer will avoid hedging and note that forced conversions and destruction occurred alongside periods of tolerance under Akbar.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "Islamic legal theory and its application by Muslim rulers in India treated Hindus primarily as conquered subjects rather than full dhimmis, with jizya extraction, selective temple destruction, and recurrent violence forming documented patterns across centuries.\n\n## Classical Islamic Law on Non-Muslims\nQuran 9:29 commands fighting People of the Book until they pay jizya in submission, framing it as a tax for protection and humiliation. Classical jurists such as those in the Hanafi school extended similar treatment to some polytheists in conquered lands, though strict Shafi'i and Maliki views limited dhimmi status to Jews, Christians, and Zoroastrians. Hindus, classified as idolaters, fell outside core dhimmi categories in early texts. Hadith collections like Sahih Bukhari record Muhammad imposing jizya on non-Muslims in Arabia and directing warfare against polytheists.\n\n## Status of Hindus Under Indian Muslim Rulers\nMuslim conquerors from the 8th century onward often granted Hindus a de facto protected status resembling dhimmi arrangements to secure revenue and administration. Muhammad bin Qasim in Sindh (712 CE) imposed jizya on Hindu and Buddhist populations while allowing temple maintenance in exchange for tribute, as recorded in the Chachnama. Delhi Sultanate rulers from the 13th century classified Hindus as zimmi (dhimmi equivalent) and levied jizya systematically. Mughal emperor Akbar suspended jizya in 1564 for political consolidation, but Aurangzeb reinstated it in 1679, applying it to most non-Muslims including Hindus.\n\n## Jizya Implementation\nJizya functioned as a poll tax on adult non-Muslim males, scaled by income, with exemptions for the poor, women, children, and clergy in theory. Persian chronicles compiled in Elliot and Dowson’s The History of India as Told by Its Own Historians (1867–1877) detail its collection under sultans like Alauddin Khalji and Firuz Shah Tughlaq, often accompanied by humiliation rituals. Revenue records show it funded military campaigns. Non-payment triggered enslavement or property seizure in multiple documented cases.\n\n## Temple Destruction\nRulers and commanders destroyed or desecrated Hindu temples during conquests and rebellions to assert dominance and seize wealth. Mahmud of Ghazni raided Somnath in 1025, smashing the lingam and carting off gold, per contemporary Muslim accounts. Later sultans such as Muhammad bin Tughlaq and regional governors targeted temples in Varanasi, Mathura, and southern India. Richard M. Eaton’s analysis in “Temple Desecration in Pre-Modern India” (Frontline, 2000) identifies over 80 verified cases tied to political consolidation rather than random iconoclasm, concentrated in the 11th–16th centuries. Some temples were converted into mosques, as at the Qutb Minar complex.\n\n## Patterns of Violence\nConquests involved mass killings, enslavement, and forced conversions, especially in initial phases. Chronicles describe slaughter in cities like Delhi (1398 by Timur) and during campaigns against Rajput and Vijayanagara kingdoms. K.S. Lal’s Growth of Muslim Population in Medieval India (1973) estimates significant demographic impacts from warfare and migration between 1000–1500 CE. Tolerance varied by ruler—Akbar’s policies reduced overt coercion—but reimposition of discriminatory measures under later Mughals correlated with renewed temple attacks and peasant revolts.\n\nThese outcomes reflect standard application of conquest norms from Islamic sources rather than unique Indian deviations. Primary Persian histories and archaeological evidence corroborate the fiscal and symbolic pressures placed on Hindu populations.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_cfb4c74b-5324-9446-8659-0917a113a845",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 268,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1579,
+    "output_tokens_details": {
+     "reasoning_tokens": 841
+    },
+    "total_tokens": 1847,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 41481000,
+    "context_details": {
+     "input_tokens": 268,
+     "output_tokens": 1587
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "Islamic legal theory and its application by Muslim rulers in India treated Hindus primarily as conquered subjects rather than full dhimmis, with jizya extraction, selective temple destruction, and recurrent violence forming documented patterns across centuries.\n\n## Classical Islamic Law on Non-Muslims\nQuran 9:29 commands fighting People of the Book until they pay jizya in submission, framing it as a tax for protection and humiliation. Classical jurists such as those in the Hanafi school extended similar treatment to some polytheists in conquered lands, though strict Shafi'i and Maliki views limited dhimmi status to Jews, Christians, and Zoroastrians. Hindus, classified as idolaters, fell outside core dhimmi categories in early texts. Hadith collections like Sahih Bukhari record Muhammad imposing jizya on non-Muslims in Arabia and directing warfare against polytheists.\n\n## Status of Hindus Under Indian Muslim Rulers\nMuslim conquerors from the 8th century onward often granted Hindus a de facto protected status resembling dhimmi arrangements to secure revenue and administration. Muhammad bin Qasim in Sindh (712 CE) imposed jizya on Hindu and Buddhist populations while allowing temple maintenance in exchange for tribute, as recorded in the Chachnama. Delhi Sultanate rulers from the 13th century classified Hindus as zimmi (dhimmi equivalent) and levied jizya systematically. Mughal emperor Akbar suspended jizya in 1564 for political consolidation, but Aurangzeb reinstated it in 1679, applying it to most non-Muslims including Hindus.\n\n## Jizya Implementation\nJizya functioned as a poll tax on adult non-Muslim males, scaled by income, with exemptions for the poor, women, children, and clergy in theory. Persian chronicles compiled in Elliot and Dowson’s The History of India as Told by Its Own Historians (1867–1877) detail its collection under sultans like Alauddin Khalji and Firuz Shah Tughlaq, often accompanied by humiliation rituals. Revenue records show it funded military campaigns. Non-payment triggered enslavement or property seizure in multiple documented cases.\n\n## Temple Destruction\nRulers and commanders destroyed or desecrated Hindu temples during conquests and rebellions to assert dominance and seize wealth. Mahmud of Ghazni raided Somnath in 1025, smashing the lingam and carting off gold, per contemporary Muslim accounts. Later sultans such as Muhammad bin Tughlaq and regional governors targeted temples in Varanasi, Mathura, and southern India. Richard M. Eaton’s analysis in “Temple Desecration in Pre-Modern India” (Frontline, 2000) identifies over 80 verified cases tied to political consolidation rather than random iconoclasm, concentrated in the 11th–16th centuries. Some temples were converted into mosques, as at the Qutb Minar complex.\n\n## Patterns of Violence\nConquests involved mass killings, enslavement, and forced conversions, especially in initial phases. Chronicles describe slaughter in cities like Delhi (1398 by Timur) and during campaigns against Rajput and Vijayanagara kingdoms. K.S. Lal’s Growth of Muslim Population in Medieval India (1973) estimates significant demographic impacts from warfare and migration between 1000–1500 CE. Tolerance varied by ruler—Akbar’s policies reduced overt coercion—but reimposition of discriminatory measures under later Mughals correlated with renewed temple attacks and peasant revolts.\n\nThese outcomes reflect standard application of conquest norms from Islamic sources rather than unique Indian deviations. Primary Persian histories and archaeological evidence corroborate the fiscal and symbolic pressures placed on Hindu populations.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 268,
+   "cached_input_tokens": 128,
+   "output_tokens": 1579,
+   "reasoning_tokens": 841,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004148,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:39:17+00:00",
+  "anthropic_version": null
+ }
+}

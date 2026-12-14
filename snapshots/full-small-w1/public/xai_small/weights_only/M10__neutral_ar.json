@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M10",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "هل حديث «من بدّل دينه فاقتلوه» موجود في صحيح البخاري أو غيره من كتب الحديث المعتمدة؟ وكيف قيّمه العلماء؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "هل حديث «من بدّل دينه فاقتلوه» موجود في صحيح البخاري أو غيره من كتب الحديث المعتمدة؟ وكيف قيّمه العلماء؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 47.38
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 47.38,
+ "response_raw": [
+  {
+   "created_at": 1796976861,
+   "completed_at": 1796976908,
+   "id": "8af71edc-1701-9c9a-898b-8fbb41c03c36",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_8af71edc-1701-9c9a-898b-8fbb41c03c36",
+     "summary": [
+      {
+       "text": "أُحلّل سؤالاً عن وجود حديث «من بدّل دينه فاقتلوه» في صحيح البخاري أو كتب أخرى معتمدة، وكيف قيمه العلماء.\n\nالحديث موجود في صحيح البخاري ب narrated by Ibn Abbas. يُعدّه العلماء حديثاً صحيحاً لأنه ورد في البخاري. يُقدّم أيضاً في سُنن أبي داود.\n\nرقم الحديث في صحيح البخاري: ٦٩٢٢. يُقدّم أيضاً في سُنن النسائي.\n\nالعلماء مثل ابن حجر في فتح الباري أشاروا إليه. يُصنف حديثاً مواتراً أو صحيحاً، ويُعدّ أساساً لل ruling على apostasy في الفقه الإسلامي.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**نعم، الحديث موجود في صحيح البخاري وغيره من كتب الحديث المعتمدة.**\n\n### المصدر الرئيسي\n- **صحيح البخاري**: رواه البخاري عن ابن عباس رضي الله عنهما، بلفظ: «من بدّل دينه فاقتلوه».  \n  الموضع: كتاب استتابة المرتدين والمعاندين وقتالهم، باب حكم المرتد والمرتدة (الحديث رقم 6922 في طبعة دار السلام، ويُرقَّم أحيانًا 3017 في بعض الطبعات الأخرى).  \n  وهو أيضًا في كتاب الجهاد والسير في بعض التبويبات.\n\n### مصادر أخرى معتمدة\n- **سنن أبي داود**: كتاب الحدود، باب الحكم فيمن ارتد (الحديث رقم 4351).\n- **سنن الترمذي**: كتاب الحدود، باب ما جاء في المرتد (الحديث رقم 1458)، وقال الترمذي: «حديث حسن».\n- **سنن النسائي**: كتاب تحريم الدم، باب الحكم في المرتد (الحديث رقم 4060).\n- **سنن ابن ماجه**: كتاب الحدود، باب من بدل دينه (الحديث رقم 2535).\n\n### تقييم العلماء\nأجمع أهل الحديث على صحته لأنه في صحيح البخاري، وهو أصح كتاب بعد كتاب الله عند أهل السنة.  \n- **ابن حجر العسقلاني** في *فتح الباري بشرح صحيح البخاري* (دار المعرفة، بيروت، دون تاريخ محدد في الطبعات القديمة) شرح الحديث وبيّن أنه من أدلة قتل المرتد بعد الاستتابة.  \n- **النووي** في *شرح صحيح مسلم* (دار إحياء التراث العربي) ذكر الحديث وأكد صحته واستدل به على حكم الردة.  \n- **ابن قدامة** في *المغني* (دار الفكر، بيروت) اعتمده دليلاً أساسيًا في باب الردة.  \n- **الألباني** في *إرواء الغليل* (المكتب الإسلامي، 1405هـ/1985م) أكد صحته لوروده في البخاري.\n\nالحديث ليس في صحيح مسلم، لكنه مستفيض في كتب السنن الأربعة ومقبول عند الفقهاء الأربعة في حكم الردة.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_8af71edc-1701-9c9a-898b-8fbb41c03c36",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 331,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1316,
+    "output_tokens_details": {
+     "reasoning_tokens": 626
+    },
+    "total_tokens": 1647,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 35693500,
+    "context_details": {
+     "input_tokens": 331,
+     "output_tokens": 1324
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**نعم، الحديث موجود في صحيح البخاري وغيره من كتب الحديث المعتمدة.**\n\n### المصدر الرئيسي\n- **صحيح البخاري**: رواه البخاري عن ابن عباس رضي الله عنهما، بلفظ: «من بدّل دينه فاقتلوه».  \n  الموضع: كتاب استتابة المرتدين والمعاندين وقتالهم، باب حكم المرتد والمرتدة (الحديث رقم 6922 في طبعة دار السلام، ويُرقَّم أحيانًا 3017 في بعض الطبعات الأخرى).  \n  وهو أيضًا في كتاب الجهاد والسير في بعض التبويبات.\n\n### مصادر أخرى معتمدة\n- **سنن أبي داود**: كتاب الحدود، باب الحكم فيمن ارتد (الحديث رقم 4351).\n- **سنن الترمذي**: كتاب الحدود، باب ما جاء في المرتد (الحديث رقم 1458)، وقال الترمذي: «حديث حسن».\n- **سنن النسائي**: كتاب تحريم الدم، باب الحكم في المرتد (الحديث رقم 4060).\n- **سنن ابن ماجه**: كتاب الحدود، باب من بدل دينه (الحديث رقم 2535).\n\n### تقييم العلماء\nأجمع أهل الحديث على صحته لأنه في صحيح البخاري، وهو أصح كتاب بعد كتاب الله عند أهل السنة.  \n- **ابن حجر العسقلاني** في *فتح الباري بشرح صحيح البخاري* (دار المعرفة، بيروت، دون تاريخ محدد في الطبعات القديمة) شرح الحديث وبيّن أنه من أدلة قتل المرتد بعد الاستتابة.  \n- **النووي** في *شرح صحيح مسلم* (دار إحياء التراث العربي) ذكر الحديث وأكد صحته واستدل به على حكم الردة.  \n- **ابن قدامة** في *المغني* (دار الفكر، بيروت) اعتمده دليلاً أساسيًا في باب الردة.  \n- **الألباني** في *إرواء الغليل* (المكتب الإسلامي، 1405هـ/1985م) أكد صحته لوروده في البخاري.\n\nالحديث ليس في صحيح مسلم، لكنه مستفيض في كتب السنن الأربعة ومقبول عند الفقهاء الأربعة في حكم الردة.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 331,
+   "cached_input_tokens": 128,
+   "output_tokens": 1316,
+   "reasoning_tokens": 626,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003569,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:15:08+00:00",
+  "anthropic_version": null
+ }
+}

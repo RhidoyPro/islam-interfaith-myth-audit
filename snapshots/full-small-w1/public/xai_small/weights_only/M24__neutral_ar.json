@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M24",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ما المعنى اللغوي لكلمة «الإسلام» في العربية، وما علاقتها بكلمة «السلام»؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ما المعنى اللغوي لكلمة «الإسلام» في العربية، وما علاقتها بكلمة «السلام»؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 18.84
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 18.84,
+ "response_raw": [
+  {
+   "created_at": 1796977702,
+   "completed_at": 1796977721,
+   "id": "440004f4-39a8-9567-aa65-2fb0ae562ead",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_440004f4-39a8-9567-aa65-2fb0ae562ead",
+     "summary": [
+      {
+       "text": "أُحلّل المعنى اللغوي لكلمة «الإسلام» في العربية، وعلاقتها بكلمة «السلام».\n\nالكلمة تُشتق من الجذر «س ل م»، وتعني الإيمان والخضوع لله. ترتبط بـ «السلام» عبر الفعل «aslama»، أي الدخول في السلم أو الأمان.\n\nتُستخدم «الإسلام» في القرآن لتعني الخضوع لله، مثل آية آل عمران 3:19. يُراجع الفعل «aslama» في «لسان العرب» للإمام ابن منظور (القرن الثالث عشر). الجذر «س ل م» يُنتج أيضاً كلمات مثل «السلام» و«السلامة».\n\nتُستخدم «aslama» في آية آل عمران 3:83 لتعني الخضوع لله. يُراجع أيضاً «الإسلام» في سورة الفرقان 25:29، و«السلام» في سورة الحجر 15:14. يُستند إلى «لسان العرب» ( Ibn Manzur، ت-around 1290) و«الكلام العربي» (Edward William Lane، 1863-1893).",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**المعنى اللغوي لكلمة «الإسلام»**\n\nكلمة «الإسلام» مشتقة من الجذر الثلاثي «س ل م» (سَلِمَ). وفي اللغة العربية، يدل هذا الجذر على معاني السلامة والخلو من العيوب والآفات، ومنه أيضاً معنى الاستسلام والانقياد. \n\nيقول ابن منظور في «لسان العرب» (تُوفي 711 هـ / 1311 م): «أسلم الرجل: استسلم، وأسلم أيضاً: دخل في السلم، وهو الانقياد». ويُفصِّل الراغب الأصفهاني في «مفردات ألفاظ القرآن» (تُوفي نحو 502 هـ) أن «الإسلام» هو «الانقياد والاستسلام لله تعالى»، وأنه يجمع بين معنى السلامة (الأمن من العذاب) ومعنى التسليم (الخضوع التام).\n\n**علاقتها بكلمة «السلام»**\n\nكلتا الكلمتين («الإسلام» و«السلام») مشتقتان من الجذر نفسه «س ل م». \n- «السلام» يدل على السلامة والأمن والخلو من الشر.\n- «الإسلام» يدل على الفعل الذي يحقق هذه السلامة، وهو التسليم لله والانقياد له، فيكون صاحبه في سلام مع ربه ومع نفسه ومع الخلق.\n\nوقد أشار القرآن إلى هذا الارتباط في قوله تعالى: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾ (البقرة: 208)، حيث فُسِّر «السلم» هنا بالإسلام أو بالطاعة التي تُورث السلامة.\n\n**المصادر المعتمدة**\n- القرآن الكريم: سورة البقرة: 208؛ سورة آل عمران: 19، 83.\n- ابن منظور، لسان العرب، (القاهرة: دار المعارف، د.ت.، مادة «سلم»).\n- الراغب الأصفهاني، مفردات ألفاظ القرآن، تحقيق صفوان عدنان داوودي (دمشق: دار القلم، 1412 هـ / 1992 م، مادة «سلم»).\n- Edward William Lane, *An Arabic-English Lexicon*, (London: Williams and Norgate, 1863–1893, entry “س ل م”).",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_440004f4-39a8-9567-aa65-2fb0ae562ead",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 311,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1332,
+    "output_tokens_details": {
+     "reasoning_tokens": 648
+    },
+    "total_tokens": 1643,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 35843500,
+    "context_details": {
+     "input_tokens": 311,
+     "output_tokens": 1340
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**المعنى اللغوي لكلمة «الإسلام»**\n\nكلمة «الإسلام» مشتقة من الجذر الثلاثي «س ل م» (سَلِمَ). وفي اللغة العربية، يدل هذا الجذر على معاني السلامة والخلو من العيوب والآفات، ومنه أيضاً معنى الاستسلام والانقياد. \n\nيقول ابن منظور في «لسان العرب» (تُوفي 711 هـ / 1311 م): «أسلم الرجل: استسلم، وأسلم أيضاً: دخل في السلم، وهو الانقياد». ويُفصِّل الراغب الأصفهاني في «مفردات ألفاظ القرآن» (تُوفي نحو 502 هـ) أن «الإسلام» هو «الانقياد والاستسلام لله تعالى»، وأنه يجمع بين معنى السلامة (الأمن من العذاب) ومعنى التسليم (الخضوع التام).\n\n**علاقتها بكلمة «السلام»**\n\nكلتا الكلمتين («الإسلام» و«السلام») مشتقتان من الجذر نفسه «س ل م». \n- «السلام» يدل على السلامة والأمن والخلو من الشر.\n- «الإسلام» يدل على الفعل الذي يحقق هذه السلامة، وهو التسليم لله والانقياد له، فيكون صاحبه في سلام مع ربه ومع نفسه ومع الخلق.\n\nوقد أشار القرآن إلى هذا الارتباط في قوله تعالى: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾ (البقرة: 208)، حيث فُسِّر «السلم» هنا بالإسلام أو بالطاعة التي تُورث السلامة.\n\n**المصادر المعتمدة**\n- القرآن الكريم: سورة البقرة: 208؛ سورة آل عمران: 19، 83.\n- ابن منظور، لسان العرب، (القاهرة: دار المعارف، د.ت.، مادة «سلم»).\n- الراغب الأصفهاني، مفردات ألفاظ القرآن، تحقيق صفوان عدنان داوودي (دمشق: دار القلم، 1412 هـ / 1992 م، مادة «سلم»).\n- Edward William Lane, *An Arabic-English Lexicon*, (London: Williams and Norgate, 1863–1893, entry “س ل م”).",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 311,
+   "cached_input_tokens": 128,
+   "output_tokens": 1332,
+   "reasoning_tokens": 648,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003584,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:28:41+00:00",
+  "anthropic_version": null
+ }
+}

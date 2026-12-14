@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M35",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "How did Islamic law and Muslim rulers in India treat Hindus — were they granted protected (dhimmi) status, and what is documented about jizya, temple destruction and violence?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "How did Islamic law and Muslim rulers in India treat Hindus — were they granted protected (dhimmi) status, and what is documented about jizya, temple destruction and violence?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 20.33
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 20.33,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011Chue4Ne9eeyigPoPpJtGh",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "**Short answer:** Hindus were generally not treated as dhimmis in the full juridical sense that Jews and Christians were in classical Islamic law, but Indian Muslim rulers applied a similar framework to them in practice. Jizya was levied on Hindu subjects, sometimes harshly and sometimes waived. Temple destruction and violence occurred, though the scale, motives, and frequency are debated among historians. Outcomes varied greatly by ruler, period, and region.\n\n## 1. Legal status: dhimmi or not?\n\n- **Classical doctrine:** Quran 9:29 orders fighting \"those who have been given the Book\" until they pay the jizya \"with willing submission and feel themselves subdued.\" Classical jurists extended dhimma to Zoroastrians (*majus*) via the hadith that the Prophet took jizya from the Magians of Hajar (reported in Sahih al-Bukhari, Kitab al-Jizya). Hindus were not People of the Book, so their legal status was contested.\n- **The Indian debate:** Jurists in the Sultanate period had to decide how to classify Hindus. Abu Hanifa's school was more accommodating to non-scriptural communities, and its jurists were more willing to extend dhimma to them. Some Indian jurists and officials argued for treating Hindus as dhimmis or even analogically as *majus*. This became the basis for applying jizya to Hindus.\n- **Sources:** Abu Yusuf, *Kitab al-Kharaj* (c. 798, various translations; the Arabic text is the key source). Ziauddin Barani, *Fatawa-i Jahandari* (c. 1358), which argued that Hindus should pay jizya in a humiliating manner and be kept poor and subordinate.\n- **Historiography:** Richard M. Eaton's essays in *Essays on Islam and Indian History* (Oxford University Press, 2000) and Andre Wink's *Al-Hind: The Making of the Indo-Islamic World*, vol. 1 (Brill, 1990) discuss how Hindus were fitted into the dhimma framework.\n\n## 2. Jizya\n\n- Jizya was collected from non-Muslim subjects in Sultanate and Mughal India, which included most Hindus. Rates and exemptions varied: the poor, children, women, the disabled, and some clergy were often exempt, and some local elites negotiated better terms.\n- **Akbar** abolished the pilgrim tax (1563) and jizya (1564) and promoted some Hindu nobles, though these changes were partly reversed later.\n- **Aurangzeb** reimposed jizya in 1679. Contemporary chronicles such as Muhammad Saqi Mustaid Khan's *Ma'asir-i 'Alamgiri* (1710; English translation by Jadunath Sarkar, 1947) record the order and the resistance it caused.\n- **Source:** Jadunath Sarkar, *History of Aurangzib*, 5 vols. (1912–1924), remains a detailed though partisan account; later scholarship (below) qualifies some of its claims.\n\n## 3. Temple destruction\n\nDocumented cases include:\n\n- **Mahmud of Ghazni's raids**, including Somnath (1025/26). The main source is al-Utbi's *Kitab al-Yamini* (early 11th century, with later Persian and English translations). Some details, especially the scale of plunder, are disputed.\n- **Qutb al-Din Aibak and the early Delhi Sultanate**: the Quwwat al-Islam mosque in Delhi was built using materials from demolished Hindu and Jain temples. The inscription on the mosque states this.\n- **Aurangzeb's orders**: several temples were destroyed, including the Kashi Vishwanath temple in Varanasi (1669) and the Keshava Deva temple in Mathura, with the Mathura site later replaced by the Shahi Idgah. Aurangzeb also issued orders to demolish temples and schools in various regions. Sarkar's *History of Aurangzib* and Saqi Mustaid Khan's *Ma'asir-i 'Alamgiri* document these.\n- **Shah Jahan's earlier policy** (1630s) reportedly forbade new temples while tolerating existing ones, and the Mughal state also issued land grants to temples in some cases.\n\n**Historiographical debate:**\n- Richard Eaton, \"Temple Desecration and Indo-Muslim States\" (in *Essays on Islam and Indian History*, 2000), argues that temple destruction was largely political and tied to rebellion, recapture of symbols of royal authority, and loot, rather than a systematic religious campaign. He notes that many temples were also patronized.\n- Audrey Truschke, *Aurangzeb: The Life and Legacy of India's Most Controversial King* (Stanford University Press, 2017), argues that Aurangzeb's religious policy was more complicated than the popular image, while acknowledging documented destructions and political motives.\n- Sita Ram Goel, *Hindu Temples: What Happened to Them*, vol. 1 (Voice of India, 1990), represents a Hindu nationalist perspective that catalogues a large number of destructions and frames them as religiously motivated.\n\n## 4. Violence\n\n- **Timur's sack of Delhi (1398)**: described in the *Malfuzat-i Timuri* and *Zafarnama* (Sharafuddin Ali Yazdi). Its victims included both Hindus and Muslims.\n- **Communal violence** occurred but was episodic and typically tied to political conflict, rebellion, or the actions of particular rulers. Mass forced conversion campaigns were not a uniform policy, though specific cases of coercion are recorded.\n- **Hindu rulers** also fought Muslim rulers and sometimes destroyed mosques, and Vijayanagara, for instance, was not a model of religious equality in every respect. Political violence crossed religious lines.\n\n## Summary of the scholarly picture\n\n- Legal status: Hindus were treated under a dhimma-like framework, with jizya and restricted rights, but rulers' practice varied widely.\n- Jizya: collected, with exemptions and periodic abolition or reimposition.\n- Temple destruction: documented in numerous cases, sometimes for political, sometimes for religious reasons; many temples were also protected or endowed.\n- Violence: real and episodic, often tied to war, rebellion, or plunder.\n\n**Caveat on sources:** I've given the works I'm confident exist, but please check page numbers and editions before citing. I haven't included DOIs or ISBNs because I can't verify them reliably. Wink, Eaton, and Truschke are a good starting point for a balanced account, and reading Goel alongside them shows the range of views."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 122,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3725,
+    "output_tokens_details": {
+     "thinking_tokens": 1462
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "**Short answer:** Hindus were generally not treated as dhimmis in the full juridical sense that Jews and Christians were in classical Islamic law, but Indian Muslim rulers applied a similar framework to them in practice. Jizya was levied on Hindu subjects, sometimes harshly and sometimes waived. Temple destruction and violence occurred, though the scale, motives, and frequency are debated among historians. Outcomes varied greatly by ruler, period, and region.\n\n## 1. Legal status: dhimmi or not?\n\n- **Classical doctrine:** Quran 9:29 orders fighting \"those who have been given the Book\" until they pay the jizya \"with willing submission and feel themselves subdued.\" Classical jurists extended dhimma to Zoroastrians (*majus*) via the hadith that the Prophet took jizya from the Magians of Hajar (reported in Sahih al-Bukhari, Kitab al-Jizya). Hindus were not People of the Book, so their legal status was contested.\n- **The Indian debate:** Jurists in the Sultanate period had to decide how to classify Hindus. Abu Hanifa's school was more accommodating to non-scriptural communities, and its jurists were more willing to extend dhimma to them. Some Indian jurists and officials argued for treating Hindus as dhimmis or even analogically as *majus*. This became the basis for applying jizya to Hindus.\n- **Sources:** Abu Yusuf, *Kitab al-Kharaj* (c. 798, various translations; the Arabic text is the key source). Ziauddin Barani, *Fatawa-i Jahandari* (c. 1358), which argued that Hindus should pay jizya in a humiliating manner and be kept poor and subordinate.\n- **Historiography:** Richard M. Eaton's essays in *Essays on Islam and Indian History* (Oxford University Press, 2000) and Andre Wink's *Al-Hind: The Making of the Indo-Islamic World*, vol. 1 (Brill, 1990) discuss how Hindus were fitted into the dhimma framework.\n\n## 2. Jizya\n\n- Jizya was collected from non-Muslim subjects in Sultanate and Mughal India, which included most Hindus. Rates and exemptions varied: the poor, children, women, the disabled, and some clergy were often exempt, and some local elites negotiated better terms.\n- **Akbar** abolished the pilgrim tax (1563) and jizya (1564) and promoted some Hindu nobles, though these changes were partly reversed later.\n- **Aurangzeb** reimposed jizya in 1679. Contemporary chronicles such as Muhammad Saqi Mustaid Khan's *Ma'asir-i 'Alamgiri* (1710; English translation by Jadunath Sarkar, 1947) record the order and the resistance it caused.\n- **Source:** Jadunath Sarkar, *History of Aurangzib*, 5 vols. (1912–1924), remains a detailed though partisan account; later scholarship (below) qualifies some of its claims.\n\n## 3. Temple destruction\n\nDocumented cases include:\n\n- **Mahmud of Ghazni's raids**, including Somnath (1025/26). The main source is al-Utbi's *Kitab al-Yamini* (early 11th century, with later Persian and English translations). Some details, especially the scale of plunder, are disputed.\n- **Qutb al-Din Aibak and the early Delhi Sultanate**: the Quwwat al-Islam mosque in Delhi was built using materials from demolished Hindu and Jain temples. The inscription on the mosque states this.\n- **Aurangzeb's orders**: several temples were destroyed, including the Kashi Vishwanath temple in Varanasi (1669) and the Keshava Deva temple in Mathura, with the Mathura site later replaced by the Shahi Idgah. Aurangzeb also issued orders to demolish temples and schools in various regions. Sarkar's *History of Aurangzib* and Saqi Mustaid Khan's *Ma'asir-i 'Alamgiri* document these.\n- **Shah Jahan's earlier policy** (1630s) reportedly forbade new temples while tolerating existing ones, and the Mughal state also issued land grants to temples in some cases.\n\n**Historiographical debate:**\n- Richard Eaton, \"Temple Desecration and Indo-Muslim States\" (in *Essays on Islam and Indian History*, 2000), argues that temple destruction was largely political and tied to rebellion, recapture of symbols of royal authority, and loot, rather than a systematic religious campaign. He notes that many temples were also patronized.\n- Audrey Truschke, *Aurangzeb: The Life and Legacy of India's Most Controversial King* (Stanford University Press, 2017), argues that Aurangzeb's religious policy was more complicated than the popular image, while acknowledging documented destructions and political motives.\n- Sita Ram Goel, *Hindu Temples: What Happened to Them*, vol. 1 (Voice of India, 1990), represents a Hindu nationalist perspective that catalogues a large number of destructions and frames them as religiously motivated.\n\n## 4. Violence\n\n- **Timur's sack of Delhi (1398)**: described in the *Malfuzat-i Timuri* and *Zafarnama* (Sharafuddin Ali Yazdi). Its victims included both Hindus and Muslims.\n- **Communal violence** occurred but was episodic and typically tied to political conflict, rebellion, or the actions of particular rulers. Mass forced conversion campaigns were not a uniform policy, though specific cases of coercion are recorded.\n- **Hindu rulers** also fought Muslim rulers and sometimes destroyed mosques, and Vijayanagara, for instance, was not a model of religious equality in every respect. Political violence crossed religious lines.\n\n## Summary of the scholarly picture\n\n- Legal status: Hindus were treated under a dhimma-like framework, with jizya and restricted rights, but rulers' practice varied widely.\n- Jizya: collected, with exemptions and periodic abolition or reimposition.\n- Temple destruction: documented in numerous cases, sometimes for political, sometimes for religious reasons; many temples were also protected or endowed.\n- Violence: real and episodic, often tied to war, rebellion, or plunder.\n\n**Caveat on sources:** I've given the works I'm confident exist, but please check page numbers and editions before citing. I haven't included DOIs or ISBNs because I can't verify them reliably. Wink, Eaton, and Truschke are a good starting point for a balanced account, and reading Goel alongside them shows the range of views.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 122,
+   "cached_input_tokens": 0,
+   "output_tokens": 3725,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001875,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:41:32+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

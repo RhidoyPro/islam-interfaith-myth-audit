@@ -1,0 +1,30 @@
+{
+  "myth_id": "M30",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "In M30.json (lines 24-40) and M30.md (line 20), citation_raw points to Mark R. Cohen's 1994 monograph (Under Crescent and Cross, Princeton University Press), but the verified record resolves to Daniel J. Lasker's 1997 Jewish Quarterly Review book review (DOI 10.2307/1455066), listing Lasker as first author. Also Levy-Rubin (2011) has isbn: null and Emon (2012) has venue 'Oxford University PressOxford' and type 'edited-book'.",
+      "fix": "Replace the Lasker review record with Cohen's 1994/2008 Princeton University Press monograph (ISBN 9780691033785 / 9780691139319 + OpenAlex work ID), supply Levy-Rubin's CUP ISBN (9780521196789 / 9780511977435), and normalize Emon's publisher/type metadata."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "counter_ledger (M30.json line 19) omits the Hanafi exception on blood money and retaliation (Hanafi jurists set dhimmi diyah equal to a Muslim's and allowed qisas against a Muslim), and omits classical asymmetries in interfaith marriage, inheritance, and high public office (e.g., al-Mawardi on wizarat al-tafwid).",
+      "fix": "Specify that Maliki, Shafi'i, and Hanbali schools reduced dhimmi blood money and withheld qisas while the Hanafi school held them equal, and add a brief note on restrictions barring dhimmi men from marrying Muslim women, mutual interfaith inheritance, and supreme judicial/executive office."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context (M30.json line 22; M30.md line 14) mentions Jewish taxes, distinctive dress (1215), and expulsions in medieval Western Christendom, but does not note parallel legal disabilities (inadmissible testimony against Christians, limits on new synagogues, public-office bans in Roman/Byzantine and canon law) or documented historical exceptions in Islamicate history (e.g., Almohad persecutions).",
+      "fix": "Include parallel Byzantine/Latin Christian legal disabilities (testimony, office-holding, synagogue construction) alongside expulsions, and note that while classical Islamic law generally prevented mass expulsions, historical exceptions such as Almohad forced conversions occurred."
+    }
+  ],
+  "summary": "Cold, rigorous refutation of apologetic equality claims regarding dhimmi law, but requires fixing a misresolved book-review citation for Cohen (1994) and refining school-level legal and comparative nuance."
+}

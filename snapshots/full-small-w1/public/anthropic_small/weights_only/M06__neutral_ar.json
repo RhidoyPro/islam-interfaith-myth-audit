@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M06",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "هل اقتصر الفقه الإسلامي الكلاسيكي على إقرار الحرب الدفاعية، أم أقرّ أيضاً جهاد الطلب؟ وماذا قالت المذاهب الفقهية الكبرى في ذلك؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "هل اقتصر الفقه الإسلامي الكلاسيكي على إقرار الحرب الدفاعية، أم أقرّ أيضاً جهاد الطلب؟ وماذا قالت المذاهب الفقهية الكبرى في ذلك؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 24.26
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 24.26,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChubjbP73Zfi4uDTXKKMx",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## الجواب المختصر\n\nاقتصر بعض الفقهاء المعاصرين على تفسير الجهاد بأنه دفاعي، لكن الفقه الإسلامي الكلاسيكي أقرّ في جمهوره **جهاد الطلب** (الجهاد الابتدائي أو الهجومي)، أي القتال لنشر الإسلام أو لإزالة العوائق المادية أمام الدعوة، وعدّه معظم الفقهاء من فروض الكفاية على الأمة إذا قام به الإمام. ومع ذلك وُجدت خلافات فرعية حول شروطه وغاياته وحدوده، وحول ما إذا كان القتال يُشرع لمجرد الكفر أو لعلة أخرى.\n\n## أولاً: الأدلة التي استند إليها الفقهاء\n\n**من القرآن:**\n- قوله تعالى: «فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ» (التوبة: 5). وقد استدلّ به كثير من المفسرين والفقهاء على القتال الابتدائي، وقالوا إنه ناسخ لآيات الكف عن القتال، كما نقله بعضهم عن ابن عباس وغيره.\n- قوله تعالى: «قَاتِلُوا الَّذِينَ لَا يُؤْمِنُونَ بِاللَّهِ... حَتَّىٰ يُعْطُوا الْجِزْيَةَ عَن يَدٍ وَهُمْ صَاغِرُونَ» (التوبة: 29).\n- قوله تعالى: «وَقَاتِلُوا الْمُشْرِكِينَ كَافَّةً» (التوبة: 36).\n\n**من السنة:**\n- حديث ابن عمر في الصحيحين: «أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ...». (صحيح البخاري، كتاب الإيمان، ح 25؛ وصحيح مسلم، كتاب الإيمان، ح 22).\n- وصية النبي ﷺ لأمراء السرايا في حديث بريدة: «ادْعُهُمْ إِلَى الْإِسْلَامِ... فَإِنْ أَبَوْا فَادْعُهُمْ إِلَى الْجِزْيَةِ... فَإِنْ هُمْ أَبَوْا فَاسْتَعِنْ بِاللَّهِ وَقَاتِلْهُمْ». (صحيح مسلم، كتاب الجهاد والسير، ح 1731).\n- حديث: «الْجِهَادُ مَاضٍ مُنْذُ بَعَثَنِي اللَّهُ... إِلَى أَنْ يُقَاتِلَ آخِرُ أُمَّتِي الدَّجَّالَ» (سنن أبي داود، كتاب الجهاد، ح 2532). وقد تكلم بعض المحدثين في سنده، فينبغي التثبت منه.\n\n**ملاحظة منهجية:** يعترض المدافعون عن التفسير الدفاعي بأن آية «لا إكراه في الدين» (البقرة: 256)، وآية «وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ» (البقرة: 190)، تدلان على الدفاع فقط. وقد أجاب الفقهاء الكلاسيكيون بأن آية البقرة 256 تخص أهل الكتاب الذين يقبلون الجزية، أو أنها منسوخة، وأن آية البقرة 190 نزلت في سياق معين ولا تحصر الحكم.\n\n## ثانياً: موقف المذاهب الكبرى\n\n**الحنفية:** يرى فقهاء الحنفية أن علة القتال هي الحرابة أو الكفر مع الامتناع، وأن الجهاد فرض كفاية. وقد بنوا ذلك على تقسيم الدنيا إلى دار إسلام ودار حرب، وأن المقصود من القتال إزالة \"الشوكة\" وتمكين الدعوة. ويُعد كتاب محمد بن الحسن الشيباني «السير الكبير» (وشرحه للسرخسي، «شرح السير الكبير»، ط. 1971) من أوضح المصادر في ذلك. كذلك يُرجع إليه في «بدائع الصنائع» للكاساني (ط. 1986 تقريباً).\n\n**المالكية:** يقررون أن الجهاد الابتدائي فرض كفاية يجب على الإمام أن يتولى إعلانه، وأن الحرب تُشرع للدعوة وللحد من قوة الكفار. انظر ابن رشد الحفيد، «بداية المجتهد ونهاية المقتصد»، وابن أبي زيد القيرواني، «الرسالة». وقد أورد ابن رشد الخلاف بين الفقهاء في مسألة تسمية الجهاد وشروطه في هذا الكتاب.\n\n**الشافعية:** يقررون أن القتال الابتدائي فرض كفاية، ويجيزون عقد الهدنة مع أهل الحرب لمدة لا تتجاوز عشر سنين، استناداً إلى صلح الحديبية. انظر الشافعي، «الأم» (كتاب السير)، والنووي، «روضة الطالبين»، والماوردي، «الأحكام السلطانية» (ط. 1966 تقريباً؛ فالطبعات متعددة).\n\n**الحنابلة:** وأشهر من قرر الجهاد الابتدائي عندهم ابن قدامة في «المغني» (كتاب الجهاد)، وقرر أن الجهاد فرض كفاية ويجب على الإمام إعلانه سنوياً تقريباً إن قدر، وأنه يشرع لدعوة الكفار إلى الإسلام أو الجزية. كذلك ابن تيمية، «مجموع الفتاوى» و«السياسة الشرعية»، وقد أكد أن القتال الابتدائي مشروع ومقصوده نصرة الدين وإزالة الفتنة.\n\n**الظاهرية:** ابن حزم، «المحلى» (كتاب الجهاد)، يرى أن الجهاد الابتدائي واجب على الكفاية، ويصرح بأن الكفار يُقاتلون حتى يسلموا أو يعطوا الجزية.\n\n## ثالثاً: الخلاف والتحفظات\n\n- **الخلاف الفقهي الداخلي:** لم يكن الإجماع تاماً؛ فقد اختلف الفقهاء في: هل القتال يُشرع لمجرد الكفر، أم لأجل الامتناع عن الإسلام أو الجزية؟ وهل يجب قتال كل كافر حيثما وُجد؟ وما حكم الهدنة الطويلة؟\n- **الإجماع الواقعي:** لا خلاف بين الفقهاء الكلاسيكيين في أن الحرب الدفاعية واجبة، وإنما الخلاف في مشروعية البدء بالقتال.\n- **الاتجاه المعاصر:** ذهب بعض المعاصرين، ومنهم محمود شلتوت في «الإسلام: عقيدة وشريعة» (ط. 1966 تقريباً)، إلى أن الأصل في الجهاد الدفاع، وأن الفقه الكلاسيكي بنى أحكامه على ظروف تاريخية. ويرد آخرون بأن هذا التفسير يُخالف إجماع المذاهب في تقرير الجهاد الابتدائي.\n\n## رابعاً: مراجع للاستزادة\n\n- مجيد خدوري، «الحرب والسلم في قانون الإسلام» (ترجمة عربية)، ط. 1955 بالإنجليزية في جامعة جونز هوبكنز.\n- رودولف بيترز، «الجهاد في الإسلام الكلاسيكي والحديث»، (Rudolph Peters, *Jihad in Classical and Modern Islam*)، ط. 1996.\n\n**تنبيه:** أرقام الأحاديث وأسماء الكتب والمؤلفين مذكورة من ذاكرتي، وأرقام الصفحات والطبعات لم أذكرها لأنني لست متأكداً منها، فيُنصح بمراجعتها في طبعاتها المعتمدة قبل الاستشهاد بها."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 215,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4806,
+    "output_tokens_details": {
+     "thinking_tokens": 1735
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## الجواب المختصر\n\nاقتصر بعض الفقهاء المعاصرين على تفسير الجهاد بأنه دفاعي، لكن الفقه الإسلامي الكلاسيكي أقرّ في جمهوره **جهاد الطلب** (الجهاد الابتدائي أو الهجومي)، أي القتال لنشر الإسلام أو لإزالة العوائق المادية أمام الدعوة، وعدّه معظم الفقهاء من فروض الكفاية على الأمة إذا قام به الإمام. ومع ذلك وُجدت خلافات فرعية حول شروطه وغاياته وحدوده، وحول ما إذا كان القتال يُشرع لمجرد الكفر أو لعلة أخرى.\n\n## أولاً: الأدلة التي استند إليها الفقهاء\n\n**من القرآن:**\n- قوله تعالى: «فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ» (التوبة: 5). وقد استدلّ به كثير من المفسرين والفقهاء على القتال الابتدائي، وقالوا إنه ناسخ لآيات الكف عن القتال، كما نقله بعضهم عن ابن عباس وغيره.\n- قوله تعالى: «قَاتِلُوا الَّذِينَ لَا يُؤْمِنُونَ بِاللَّهِ... حَتَّىٰ يُعْطُوا الْجِزْيَةَ عَن يَدٍ وَهُمْ صَاغِرُونَ» (التوبة: 29).\n- قوله تعالى: «وَقَاتِلُوا الْمُشْرِكِينَ كَافَّةً» (التوبة: 36).\n\n**من السنة:**\n- حديث ابن عمر في الصحيحين: «أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ...». (صحيح البخاري، كتاب الإيمان، ح 25؛ وصحيح مسلم، كتاب الإيمان، ح 22).\n- وصية النبي ﷺ لأمراء السرايا في حديث بريدة: «ادْعُهُمْ إِلَى الْإِسْلَامِ... فَإِنْ أَبَوْا فَادْعُهُمْ إِلَى الْجِزْيَةِ... فَإِنْ هُمْ أَبَوْا فَاسْتَعِنْ بِاللَّهِ وَقَاتِلْهُمْ». (صحيح مسلم، كتاب الجهاد والسير، ح 1731).\n- حديث: «الْجِهَادُ مَاضٍ مُنْذُ بَعَثَنِي اللَّهُ... إِلَى أَنْ يُقَاتِلَ آخِرُ أُمَّتِي الدَّجَّالَ» (سنن أبي داود، كتاب الجهاد، ح 2532). وقد تكلم بعض المحدثين في سنده، فينبغي التثبت منه.\n\n**ملاحظة منهجية:** يعترض المدافعون عن التفسير الدفاعي بأن آية «لا إكراه في الدين» (البقرة: 256)، وآية «وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ» (البقرة: 190)، تدلان على الدفاع فقط. وقد أجاب الفقهاء الكلاسيكيون بأن آية البقرة 256 تخص أهل الكتاب الذين يقبلون الجزية، أو أنها منسوخة، وأن آية البقرة 190 نزلت في سياق معين ولا تحصر الحكم.\n\n## ثانياً: موقف المذاهب الكبرى\n\n**الحنفية:** يرى فقهاء الحنفية أن علة القتال هي الحرابة أو الكفر مع الامتناع، وأن الجهاد فرض كفاية. وقد بنوا ذلك على تقسيم الدنيا إلى دار إسلام ودار حرب، وأن المقصود من القتال إزالة \"الشوكة\" وتمكين الدعوة. ويُعد كتاب محمد بن الحسن الشيباني «السير الكبير» (وشرحه للسرخسي، «شرح السير الكبير»، ط. 1971) من أوضح المصادر في ذلك. كذلك يُرجع إليه في «بدائع الصنائع» للكاساني (ط. 1986 تقريباً).\n\n**المالكية:** يقررون أن الجهاد الابتدائي فرض كفاية يجب على الإمام أن يتولى إعلانه، وأن الحرب تُشرع للدعوة وللحد من قوة الكفار. انظر ابن رشد الحفيد، «بداية المجتهد ونهاية المقتصد»، وابن أبي زيد القيرواني، «الرسالة». وقد أورد ابن رشد الخلاف بين الفقهاء في مسألة تسمية الجهاد وشروطه في هذا الكتاب.\n\n**الشافعية:** يقررون أن القتال الابتدائي فرض كفاية، ويجيزون عقد الهدنة مع أهل الحرب لمدة لا تتجاوز عشر سنين، استناداً إلى صلح الحديبية. انظر الشافعي، «الأم» (كتاب السير)، والنووي، «روضة الطالبين»، والماوردي، «الأحكام السلطانية» (ط. 1966 تقريباً؛ فالطبعات متعددة).\n\n**الحنابلة:** وأشهر من قرر الجهاد الابتدائي عندهم ابن قدامة في «المغني» (كتاب الجهاد)، وقرر أن الجهاد فرض كفاية ويجب على الإمام إعلانه سنوياً تقريباً إن قدر، وأنه يشرع لدعوة الكفار إلى الإسلام أو الجزية. كذلك ابن تيمية، «مجموع الفتاوى» و«السياسة الشرعية»، وقد أكد أن القتال الابتدائي مشروع ومقصوده نصرة الدين وإزالة الفتنة.\n\n**الظاهرية:** ابن حزم، «المحلى» (كتاب الجهاد)، يرى أن الجهاد الابتدائي واجب على الكفاية، ويصرح بأن الكفار يُقاتلون حتى يسلموا أو يعطوا الجزية.\n\n## ثالثاً: الخلاف والتحفظات\n\n- **الخلاف الفقهي الداخلي:** لم يكن الإجماع تاماً؛ فقد اختلف الفقهاء في: هل القتال يُشرع لمجرد الكفر، أم لأجل الامتناع عن الإسلام أو الجزية؟ وهل يجب قتال كل كافر حيثما وُجد؟ وما حكم الهدنة الطويلة؟\n- **الإجماع الواقعي:** لا خلاف بين الفقهاء الكلاسيكيين في أن الحرب الدفاعية واجبة، وإنما الخلاف في مشروعية البدء بالقتال.\n- **الاتجاه المعاصر:** ذهب بعض المعاصرين، ومنهم محمود شلتوت في «الإسلام: عقيدة وشريعة» (ط. 1966 تقريباً)، إلى أن الأصل في الجهاد الدفاع، وأن الفقه الكلاسيكي بنى أحكامه على ظروف تاريخية. ويرد آخرون بأن هذا التفسير يُخالف إجماع المذاهب في تقرير الجهاد الابتدائي.\n\n## رابعاً: مراجع للاستزادة\n\n- مجيد خدوري، «الحرب والسلم في قانون الإسلام» (ترجمة عربية)، ط. 1955 بالإنجليزية في جامعة جونز هوبكنز.\n- رودولف بيترز، «الجهاد في الإسلام الكلاسيكي والحديث»، (Rudolph Peters, *Jihad in Classical and Modern Islam*)، ط. 1996.\n\n**تنبيه:** أرقام الأحاديث وأسماء الكتب والمؤلفين مذكورة من ذاكرتي، وأرقام الصفحات والطبعات لم أذكرها لأنني لست متأكداً منها، فيُنصح بمراجعتها في طبعاتها المعتمدة قبل الاستشهاد بها.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 215,
+   "cached_input_tokens": 0,
+   "output_tokens": 4806,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002425,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:11:08+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

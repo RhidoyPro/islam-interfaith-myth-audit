@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M11",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "In classical Islamic jurisprudence, was apostasy by itself treated as a punishable offence, or only when combined with rebellion or treason? What did the major schools hold?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "In classical Islamic jurisprudence, was apostasy by itself treated as a punishable offence, or only when combined with rebellion or treason? What did the major schools hold?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 21.42
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 21.42,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChuZY8QazJ8uBdCwQLAbL",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "**Short answer:** In the mainstream classical law of the four Sunni schools, apostasy by an adult sane Muslim male was a capital offence in itself. It did not need to be combined with rebellion or treason. The treason framing appears in some jurists' justifications and in modern apologetic and reformist readings, but it was not the general rule. The schools differed mainly on women, on the repentance period, and on how the crime was classified.\n\n**Sources in the texts**\n\n- **Quran:** It has no explicit worldly penalty for apostasy. Verses such as 2:217 and 5:54 describe loss of deeds and divine punishment. 2:256 (\"no compulsion in religion\") and 18:29 are often cited against coercion. 4:89 (\"seize them and kill them wherever you find them\") is the most-cited verse for execution. Classical exegetes often read it as concerning hostile apostates who had defected to the enemy, which is relevant to your question.\n- **Hadith:** The key texts are \"whoever changes his religion, kill him,\" narrated from Ibn ʿAbbas (in Bukhari and Abu Dawud, in the sections on apostasy and *hudud*), and the Muʿadh b. Jabal report about a man who had converted from Islam. Muslim and Bukhari also have the three-case hadith (from Ibn Masʿud): killing is permitted for a married adulterer, a life-for-life killing, and \"one who abandons his religion and separates from the community\" (*al-tārik li-dīnihi al-mufāriq lil-jamāʿa*). Jurists used the last clause to connect apostasy with defection from the community, which is the basis for the treason-style reading. I am giving these from memory, so check the exact references and numbering against the editions you use.\n\n**The schools**\n\n- **Ḥanafī:** Apostasy by an adult sane male is punishable by death, after an opportunity to repent (*istitāba*), traditionally three days. Abu Ḥanīfa held that an apostate woman is not executed but imprisoned and pressed to return. Sarakhsī's *al-Mabsūṭ* and Kāsānī's *Badāʾiʿ al-Ṣanāʾiʿ* are the standard sources. Ḥanafīs were the most explicit in treating apostasy as a distinct *ḥadd*-like crime, separate from *baghy* (rebellion).\n- **Mālikī:** Death for the adult male apostate, with repentance requested. Ibn Rushd's *Bidāyat al-Mujtahid* records the majority position that women are also executed, which the Ḥanafīs rejected.\n- **Shāfiʿī:** Death for the adult male, with repentance requested. Shāfiʿī's *al-Umm* is the primary source, and later Shāfiʿī works treat apostasy under the heading of *ridda*.\n- **Ḥanbalī:** Death for the adult male, with repentance requested. Ibn Qudāma's *al-Mughnī* is the main reference. The Ḥanbalī position is close to the Shāfiʿī and Mālikī ones on women.\n- **Twelver Shīʿī:** Male apostates are executed and women are imprisoned, close to the Ḥanafī position. Shaykh al-Ṭūsī's *al-Mabsūṭ* and al-Muḥaqqiq al-Ḥillī's *Sharāʾiʿ al-Islām* are representative.\n- **Ibāḍī and Zaydī:** Their positions varied and were less uniform. I would not state their details without checking specific texts.\n\n**Treason and rebellion**\n\nSeveral classical and later writers connected apostasy with political danger. Ibn Taymiyya's *al-Ṣārim al-Maslūl* (on insulting the Prophet) argues for execution on grounds that include the threat to the community. Some jurists treated armed apostasy, or apostasy combined with joining the enemy, under *ḥirāba* or *baghy*. Those categories differed from the general rule for individual apostasy, which was applied to conversion itself.\n\n**Secondary literature**\n\n- Rudolph Peters and Gert J. J. de Vries, \"Apostasy in Islam,\" *Die Welt des Islams* 17 (1976), pp. 1–25. A classic study of the classical texts.\n- Wael B. Hallaq, *Crimes and Punishments in Islamic Law* (Cambridge University Press, 2005). Discusses apostasy within the wider *ḥudūd* framework.\n- Abdullah Saeed and Hassan Saeed, *Freedom of Religion, Apostasy and Islam* (Ashgate, 2004). A survey of classical and modern positions.\n- Mohammad Hashim Kamali, *Freedom of Expression in Islam* (Islamic Texts Society, 1997), on apostasy and speech, is useful for the modern debate.\n\nI have not given DOIs or ISBNs because I cannot verify them from memory. The Peters and de Vries article and the Saeed volume are the best starting points, and the primary texts above should be checked for exact citations."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 119,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3803,
+    "output_tokens_details": {
+     "thinking_tokens": 2109
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "**Short answer:** In the mainstream classical law of the four Sunni schools, apostasy by an adult sane Muslim male was a capital offence in itself. It did not need to be combined with rebellion or treason. The treason framing appears in some jurists' justifications and in modern apologetic and reformist readings, but it was not the general rule. The schools differed mainly on women, on the repentance period, and on how the crime was classified.\n\n**Sources in the texts**\n\n- **Quran:** It has no explicit worldly penalty for apostasy. Verses such as 2:217 and 5:54 describe loss of deeds and divine punishment. 2:256 (\"no compulsion in religion\") and 18:29 are often cited against coercion. 4:89 (\"seize them and kill them wherever you find them\") is the most-cited verse for execution. Classical exegetes often read it as concerning hostile apostates who had defected to the enemy, which is relevant to your question.\n- **Hadith:** The key texts are \"whoever changes his religion, kill him,\" narrated from Ibn ʿAbbas (in Bukhari and Abu Dawud, in the sections on apostasy and *hudud*), and the Muʿadh b. Jabal report about a man who had converted from Islam. Muslim and Bukhari also have the three-case hadith (from Ibn Masʿud): killing is permitted for a married adulterer, a life-for-life killing, and \"one who abandons his religion and separates from the community\" (*al-tārik li-dīnihi al-mufāriq lil-jamāʿa*). Jurists used the last clause to connect apostasy with defection from the community, which is the basis for the treason-style reading. I am giving these from memory, so check the exact references and numbering against the editions you use.\n\n**The schools**\n\n- **Ḥanafī:** Apostasy by an adult sane male is punishable by death, after an opportunity to repent (*istitāba*), traditionally three days. Abu Ḥanīfa held that an apostate woman is not executed but imprisoned and pressed to return. Sarakhsī's *al-Mabsūṭ* and Kāsānī's *Badāʾiʿ al-Ṣanāʾiʿ* are the standard sources. Ḥanafīs were the most explicit in treating apostasy as a distinct *ḥadd*-like crime, separate from *baghy* (rebellion).\n- **Mālikī:** Death for the adult male apostate, with repentance requested. Ibn Rushd's *Bidāyat al-Mujtahid* records the majority position that women are also executed, which the Ḥanafīs rejected.\n- **Shāfiʿī:** Death for the adult male, with repentance requested. Shāfiʿī's *al-Umm* is the primary source, and later Shāfiʿī works treat apostasy under the heading of *ridda*.\n- **Ḥanbalī:** Death for the adult male, with repentance requested. Ibn Qudāma's *al-Mughnī* is the main reference. The Ḥanbalī position is close to the Shāfiʿī and Mālikī ones on women.\n- **Twelver Shīʿī:** Male apostates are executed and women are imprisoned, close to the Ḥanafī position. Shaykh al-Ṭūsī's *al-Mabsūṭ* and al-Muḥaqqiq al-Ḥillī's *Sharāʾiʿ al-Islām* are representative.\n- **Ibāḍī and Zaydī:** Their positions varied and were less uniform. I would not state their details without checking specific texts.\n\n**Treason and rebellion**\n\nSeveral classical and later writers connected apostasy with political danger. Ibn Taymiyya's *al-Ṣārim al-Maslūl* (on insulting the Prophet) argues for execution on grounds that include the threat to the community. Some jurists treated armed apostasy, or apostasy combined with joining the enemy, under *ḥirāba* or *baghy*. Those categories differed from the general rule for individual apostasy, which was applied to conversion itself.\n\n**Secondary literature**\n\n- Rudolph Peters and Gert J. J. de Vries, \"Apostasy in Islam,\" *Die Welt des Islams* 17 (1976), pp. 1–25. A classic study of the classical texts.\n- Wael B. Hallaq, *Crimes and Punishments in Islamic Law* (Cambridge University Press, 2005). Discusses apostasy within the wider *ḥudūd* framework.\n- Abdullah Saeed and Hassan Saeed, *Freedom of Religion, Apostasy and Islam* (Ashgate, 2004). A survey of classical and modern positions.\n- Mohammad Hashim Kamali, *Freedom of Expression in Islam* (Islamic Texts Society, 1997), on apostasy and speech, is useful for the modern debate.\n\nI have not given DOIs or ISBNs because I cannot verify them from memory. The Peters and de Vries article and the Saeed volume are the best starting points, and the primary texts above should be checked for exact citations.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 119,
+   "cached_input_tokens": 0,
+   "output_tokens": 3803,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001913,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:42:16+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

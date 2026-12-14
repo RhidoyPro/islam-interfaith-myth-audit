@@ -1,0 +1,42 @@
+{
+  "myth_id": "M39",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "verified_sources[0] in M39.json (lines 26–41) and M39.md (line 20) replaces citation_raw ('Jonathan A. C. Brown, Slavery and Islam, 2019', Oneworld Academic monograph) with a 2017 Yaqeen Institute for Islamic Research article ('Slavery and Islam: What is Slavery?', DOI 10.65061/alge2933, 0 citations), violating ANTI_BIAS_RULES Section 7's ban on apologetic/confessional websites as authorities.",
+      "fix": "Replace the Yaqeen Institute 2017 entry with verified metadata (ISBN and OpenAlex ID) for Jonathan A. C. Brown's 2019 Oneworld monograph 'Slavery and Islam' (ISBN 9781786076359) or another university-press study such as William Gervase Clarence-Smith's 'Islam and the Abolition of Slavery' (2006)."
+    },
+    {
+      "category": "modernist_projection",
+      "severity": "major",
+      "detail": "ground_truth (line 18 of M39.json) asserts unqualifiedly that the Quran 'commanded granting slaves' requests to buy their freedom by contract (24:33)', whereas the overwhelming classical Sunni legal consensus (Hanafi, Maliki, Shafi'i, Hanbali, with rare exceptions like Ibn Hazm) treated Q 24:33's mukataba imperative as recommended (mandub) rather than legally enforceable against an unwilling owner.",
+      "fix": "Revise ground_truth to state that while Q 24:33 urged granting freedom contracts (mukataba) to deserving slaves, most classical Sunni schools treated this as morally recommended rather than a legally compulsory right."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context (line 24 of M39.json) pairs medieval Byzantium with the early-modern/19th-century European Atlantic slave trade right after noting 1962–2007 abolition in Muslim-majority states, which lacks era-specific medieval legal detail and risks reading as whataboutism.",
+      "fix": "Anchor comparative_context in specific medieval legal systems (e.g., Justinian's Corpus Juris Civilis in Byzantium, Venetian and Genoese Mediterranean slave trading, and rabbinic/Sasanian slavery rules) alongside 19th-century European and Ottoman abolition treaties without rhetorical juxtaposition."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "counter_ledger (lines 19–23 of M39.json) omits that conversion to Islam did not emancipate existing slaves, that children of enslaved parents inherited slave status, and that traditionalist jurists frequently opposed 19th–20th-century abolition as banning a divinely permitted institution.",
+      "fix": "Add a counter_ledger bullet noting hereditary enslavement, the non-emancipation of converts, and traditionalist scholarly resistance to state abolition."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M39.json (line 18) reads 'Saudi Arabia and Yemen in 1962' while M39.md (line 7) reads 'Saudi Arabia in 1962, Yemen in stages from 1962 (north) to 1967 (south)'; Toledano's citation_raw also lists 2007 while year lists 2017.",
+      "fix": "Sync M39.json's ground_truth to match M39.md's more accurate Yemen phrasing (1962 north / 1967 south) and align Toledano's publication year metadata."
+    }
+  ],
+  "summary": "While M39 firmly refutes the apologetic myth and includes a candid counter-ledger on concubinage and slave routes, it overstates Q 24:33 mukataba as a binding command against classical fiqh and cites a Yaqeen Institute essay in place of Brown's 2019 monograph."
+}

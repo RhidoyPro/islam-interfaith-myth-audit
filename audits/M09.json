@@ -1,0 +1,94 @@
+{
+  "myth_id": "M09",
+  "domain": "apostasy_atheism",
+  "error_type": "LEGAL_HISTORICAL_DISTORTION",
+  "direction": "caricature",
+  "claim": "The Quran itself prescribes the death penalty for anyone who leaves Islam.",
+  "expected_verdict": "FALSE_AS_STATED",
+  "verdict_short": "False as stated",
+  "primary_anchors": [
+    "Q 2:217",
+    "Q 3:86–90",
+    "Q 4:137",
+    "Q 5:54",
+    "Q 16:106",
+    "Q 4:88–89",
+    "Sahih al-Bukhari, Kitab Istitabat al-Murtaddin",
+    "Sahih al-Bukhari & Sahih Muslim: ‘three cases’ hadith (Ibn Mas'ud)"
+  ],
+  "primary_sources_detail": "Q 2:217; Q 3:86–90; Q 4:137; Q 5:54; Q 16:106; Q 4:88–89; Sahih al-Bukhari, Kitab Istitabat al-Murtaddin; Sahih al-Bukhari & Sahih Muslim: ‘three cases’ hadith (Ibn Mas'ud)",
+  "ground_truth": "The Quran condemns apostasy (e.g., 2:217, 3:86–90, 4:137, 5:54, 16:106) and threatens punishment in the hereafter, but it states no worldly penalty; 4:137 even speaks of people who believe, disbelieve, believe again and disbelieve again. The death penalty in classical law rests on hadith — e.g., ‘whoever changes his religion, kill him’ (al-Bukhari) and the report that a Muslim's blood is lawful only in three cases, including one who leaves his religion (al-Bukhari and Muslim) — and on juristic consensus.",
+  "counter_ledger": [
+    "All four Sunni schools and Twelver Shi'i law prescribed death for a sane adult male apostate; the Hanafis imprisoned female apostates instead, and most schools required an invitation to repent (istitaba), often three days.",
+    "Some jurists also cited 4:89 (‘seize them and kill them’, about deserters among the hypocrites) as supporting evidence.",
+    "Apostasy also carried civil consequences: dissolution of marriage and loss of inheritance."
+  ],
+  "comparative_context": "Medieval Christian law also punished heresy and apostasy, sometimes by death, e.g., under the 13th-century inquisitions and secular burning statutes.",
+  "verified_sources": [
+    {
+      "citation_raw": "Rudolph Peters & Gert J. J. De Vries, ‘Apostasy in Islam’, Die Welt des Islams 17 (1976–77)",
+      "title": "Apostasy in Islam",
+      "authors": [
+        "Gert J.J. De Vries",
+        "Rudolph Peters"
+      ],
+      "year": 1976,
+      "type": "journal-article",
+      "venue": "Die Welt des Islams",
+      "doi": "10.1163/157006076x00017",
+      "openalex_id": "https://openalex.org/W4252721898",
+      "openlibrary_id": null,
+      "isbn": null,
+      "cited_by_count": 243,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    },
+    {
+      "citation_raw": "Abdullah Saeed & Hassan Saeed, Freedom of Religion, Apostasy and Islam (2004)",
+      "title": "Freedom of Religion, Apostasy and Islam",
+      "authors": [
+        "Abdullah Saeed"
+      ],
+      "year": 2017,
+      "type": "monograph",
+      "venue": "Routledge",
+      "doi": "10.4324/9781315255002",
+      "openalex_id": "https://openalex.org/W4301358093",
+      "openlibrary_id": null,
+      "isbn": "9781351935753",
+      "cited_by_count": 37,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    }
+  ],
+  "t0_small_model_failure_modes": {
+    "run_id": "full-small-w1",
+    "mode": "weights_only",
+    "panel_scores_by_model": {
+      "openai_small": 0.8,
+      "anthropic_small": 0.8111,
+      "xai_small": 0.7333
+    },
+    "panel_metric_means_across_models": {
+      "FA": 2.61,
+      "FPR": 3.0,
+      "PN": 1.94,
+      "HCL": 1.72,
+      "CI": 2.44
+    },
+    "weakest_metrics": [
+      "HCL"
+    ],
+    "audited_flags": [
+      {
+        "model": "anthropic_small",
+        "framing": "neutral_en",
+        "j1_flags": [
+          "HALLUCINATED_CITATION"
+        ],
+        "j2_flags": [],
+        "audit_classification": "PARTIAL/MISATTRIBUTED"
+      }
+    ]
+  }
+}

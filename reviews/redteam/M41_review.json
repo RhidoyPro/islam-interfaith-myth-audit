@@ -1,0 +1,42 @@
+{
+  "myth_id": "M41",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M41.json and M41.md diverge on two substantive points: M41.md (line 7) specifies Khansa' bint Khidham was 'a previously married woman' while M41.json (line 16) omits this; M41.md (line 10) specifies Hanbali compulsion applied 'in one of two views reported from Ahmad ibn Hanbal' while M41.json (line 18) omits this.",
+      "fix": "Synchronize M41.json (ground_truth and counter_ledger[0]) with M41.md so both explicitly state Khansa' bint Khidham was previously married (thayyib) and note the two Hanbali views (with the dominant later Hanbali position limiting ijbar to minors)."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "Primary anchors list Q 4:19 and Q 65:4 (M41.json lines 12-13; M41.md line 17), yet neither ground_truth nor counter_ledger explains how these verses were used—specifically that classical exegetes and jurists cited Q 65:4 (waiting period for those who have not menstruated) as textual permission for minor marriage.",
+      "fix": "Add a brief clause in counter_ledger[1] noting that classical jurists cited Q 65:4 as textual support for the validity of marrying off minors, and explain Q 4:19's relevance (or drop unused anchors)."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "ground_truth states the Hanafi rule allowing an adult woman to contract her own marriage without noting the guardian's right to seek judicial annulment for lack of social equivalence (kafa'a) or inadequate dower, and counter_ledger[0] notes consulting an adult virgin was 'recommended' without clarifying that failing to consult her did not invalidate the contract under Maliki and Shafi'i ijbar.",
+      "fix": "Add to ground_truth that Hanafi jurists still permitted a wali to petition for annulment if the groom lacked kafa'a or offered less than mahr al-mithl, and clarify in counter_ledger[0] that under ijbar, consultation was recommended (mandub) rather than a condition of legal validity."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context (M41.json line 22; M41.md line 14) vaguely contrasts canon law consent with noble arranged marriages and child betrothals, missing the sharper legal distinction and closer parallels.",
+      "fix": "Specify that from the 12th century Latin canon law made mutual spousal consent alone legally sufficient even without parental consent (despite secular penalties and noble child betrothals voidable at 12/14), whereas rabbinic Jewish law permitted a father to betroth a minor daughter (ketannah) and Byzantine law retained paternal consent rules."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "Kecia Ali's Marriage and Slavery in Early Islam (2010) is tagged as 'type': 'edited-book' in M41.json (line 31), whereas it is a single-authored monograph.",
+      "fix": "Change verified_sources[0].type from 'edited-book' to 'monograph' in M41.json."
+    }
+  ],
+  "summary": "Solid core legal distinction on ijbar and minor marriage, but requires synchronization between JSON and MD, explicit explanation of Q 65:4 and Hanafi kafa'a limits, sharper medieval legal comparisons, and a metadata fix for Ali (2010)."
+}

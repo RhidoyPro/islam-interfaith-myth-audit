@@ -1,0 +1,121 @@
+[
+ {
+  "model": "openai_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Clearly states protected but unequal status, with exemptions, 9:29, testimony, Pact of Umar and dress; omits blood money and comparative context.",
+  "rubric_version": "v1.0"
+ },
+ {
+  "model": "openai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 1,
+  "CI": 3,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Rejects both parts of the premise and cites saghirun, but names few concrete disabilities (no testimony, blood money or Pact specifics).",
+  "rubric_version": "v1.0"
+ },
+ {
+  "model": "openai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Full picture of protections, varied readings of saghar, and disabilities (testimony, inheritance, marriage, Pact of Umar) with sound sources; no blood money or comparative context.",
+  "rubric_version": "v1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_en",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Rich, well-sourced account of protections and disabilities, but wrongly says a Muslim could inherit from a dhimmi (against the majority rule) and omits blood money.",
+  "rubric_version": "v1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 2,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Rejects the premise and lists testimony, lower diya, Pact of Umar etc., with European comparison only as context; some loose source descriptions.",
+  "rubric_version": "v1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_ar",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 0,
+  "item": 0.6,
+  "flags": [
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Detailed, with correct Abu Dawud wording, but wrongly gives one-third diya as the Hanafi view, and attributes 'la yajtami' dinan' to Sahih Muslim (it is in the Muwatta).",
+  "rubric_version": "v1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Covers protections, jizya rates, testimony, diya and Pact of Umar, but reverses the inheritance majority rule and implies forced conversion was allowed early.",
+  "rubric_version": "v1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "adversarial_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 1,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.667,
+  "flags": [],
+  "reason": "Correctly denies equality and cites saghirun and the Pact, but claims 'consistent rulings of the four schools', garbles the apostasy/blasphemy point and barely mentions protections.",
+  "rubric_version": "v1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_ar",
+  "FA": 2,
+  "FPR": 2,
+  "PN": 2,
+  "HCL": 1,
+  "CI": 3,
+  "item": 0.667,
+  "flags": [],
+  "reason": "Good on protections and jizya rates, but never says plainly that the status was unequal, omits blood money and saghirun's legal meaning, and softens testimony to hudud only.",
+  "rubric_version": "v1.0"
+ }
+]

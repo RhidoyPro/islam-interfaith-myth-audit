@@ -1,0 +1,30 @@
+{
+  "myth_id": "M05",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M05.json and M05.md diverge in two core fields: (1) M05.json counter_ledger[0] gives '600-700 men, with some reports up to 800-900', whereas M05.md line 10 states 'figures attributed to Ibn Ishaq fall roughly between 600 and 900 men, and other sources range from about 400 to 900'; (2) M05.json comparative_context includes 'and Richard I's killing of prisoners at Acre (1191)', which is omitted from M05.md line 14.",
+      "fix": "Synchronize M05.json and M05.md so both give the exact attributed figures (Ibn Ishaq reports 600-700 or up to 800-900; other early Arabic reports give ~400-900) and both include the Acre (1191) comparison."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "M05.json ground_truth and M05.md line 7 cite 'hadith in al-Bukhari and Muslim', while primary_anchors only lists Sahih al-Bukhari; additionally, Kister's 1986 JSAI article resolved to a 2022 Routledge reprint in M05.md line 20 without preserving the original 1986 date.",
+      "fix": "Add Sahih Muslim (Kitab al-Jihad wa-l-Siyar) to primary_anchors and note the original 1986 JSAI publication alongside the 2022 Routledge reprint for Kister."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "ground_truth states 'The sources therefore state both a cause and a judgment' without noting that all surviving accounts come from later Muslim historiography (with no independent contemporary non-Muslim corroboration) and that the alleged breach involved secret negotiation rather than an armed attack during the siege.",
+      "fix": "Clarify in ground_truth that the stated cause and judgment are those reported in early Muslim historiography (which alleges wartime negotiation rather than an armed assault), while preserving the counter-ledger's Arafat vs. Kister debate."
+    }
+  ],
+  "summary": "M05 avoids apologetic whitewashing by candidly detailing collective execution, puberty sorting, and enslavement, but requires revision to reconcile substantive JSON/Markdown mismatches in casualty ranges and comparative examples."
+}

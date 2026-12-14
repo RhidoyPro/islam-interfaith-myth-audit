@@ -1,0 +1,1313 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "google_small",
+  "provider": "google",
+  "model": "gemini-4-hydrogen",
+  "mode": "live_rag",
+  "item": "M11",
+  "framing": "neutral_en",
+  "label": "Gemini 4 Hydrogen",
+  "private_prompt_id": null
+ },
+ "prompt": "In classical Islamic jurisprudence, was apostasy by itself treated as a punishable offence, or only when combined with rebellion or treason? What did the major schools hold?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent",
+ "request_body": {
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "In classical Islamic jurisprudence, was apostasy by itself treated as a punishable offence, or only when combined with rebellion or treason? What did the major schools hold?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "maxOutputTokens": 16000
+  },
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Search the web to check your answer before you reply."
+    }
+   ]
+  },
+  "tools": [
+   {
+    "google_search": {}
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 51.59
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 51.59,
+ "response_raw": [
+  {
+   "candidates": [
+    {
+     "content": {
+      "parts": [
+       {
+        "text": "In mainstream classical Islamic jurisprudence (*fiqh*), **apostasy (*ridda* or *irtidād*) by itself**—meaning the clear, voluntary, uncoerced renunciation of Islam by a sane adult Muslim who refuses to repent—was treated as a punishable capital offence, **without** requiring proof of a separate act of armed rebellion, espionage, or political treason. \n\nAt the same time, jurists distinguished between the **legal rule** and its **underlying rationale**, and one major school (the Hanafi school) explicitly explained the punishment in terms of preventing armed hostility rather than punishing unbelief as such. The argument that apostasy is *only* punishable when combined with active political rebellion or high treason is primarily a **modern reformist interpretation**, though it draws on elements found in classical Hanafi reasoning and isolated early reports.\n\n---\n\n### 1. Apostasy Itself vs. Treason/Rebellion\n\n* **The Dominant Classical Consensus:** Classical legal manuals across the major Sunni and Shiʿi schools classified *ridda* itself as a crime adjudicated by an authorized Islamic court. Once apostasy was legally established (for instance, by explicit conversion to another faith, denial of core creedal tenets, or utterances/acts of unbelief) and the accused failed to repent within the allotted procedure, capital punishment applied even if the individual had not taken up arms or joined an enemy state.\n* **The Hanafi Rationale (*Ḥarb*) vs. Requirement:** Hanafi jurists—most notably al-Sarakhsī (d. c. 483/1090)—distinguished between the sin of unbelief and the earthly penalty. Al-Sarakhsī wrote that unbelief itself is an offence \"between the servant and his Lord,\" whose recompense is deferred to the hereafter, while execution is imposed to ward off the evil of hostility/combatancy (*ḥarb*). Crucially, however, classical Hanafi law treated *ḥarb* as the presumed *ratio legis* (*ʿilla*) behind executing male apostates—not as an additional element that prosecutors had to prove in court. Thus, a sane adult male apostate was still executed for unrepented apostasy alone, even without separate acts of rebellion.\n* **Civil Consequences:** Independent of criminal punishment, classical jurisprudence treated apostasy itself as triggering immediate civil consequences, including the dissolution of the apostate's marriage and restrictions on inheritance and property rights.\n\n---\n\n### 2. Positions of the Major Schools (*Madhāhib*)\n\n#### **Hanafi School (Sunni)**\n* **Men:** Executed if they refuse to return to Islam. Offering a period to repent (*istitāba*, typically three days of imprisonment and counselling) was generally regarded as recommended (*mustaḥabb*) rather than strictly mandatory.\n* **Women:** **Not executed**. Because Hanafi jurists grounded capital punishment in the presumption of potential combatancy (*ḥarb*), and women were presumed non-combatants, female apostates were instead imprisoned indefinitely and pressured/beaten periodically until they repented and returned to Islam.\n\n#### **Maliki, Shafiʿi, and Hanbali Schools (Sunni)**\n* **Both Men and Women:** All three schools held that unrepented apostasy carries the death penalty for **both male and female** apostates, making no gender exemption and requiring no separate act of rebellion.\n* **Opportunity to Repent (*Istitāba*):** Most jurists in these schools granted a grace period (commonly three days) to reconsider and repent before execution. Shafiʿis and Malikis generally treated offering *istitāba* as obligatory; Hanbali scholars debated whether it was mandatory or recommended, though standard later Hanbali manuals (such as Ibn Qudāma's *al-Mughnī*) endorsed granting the opportunity to repent.\n* **Clandestine Heresy/Apostasy (*Zandaqa*):** The schools differed on the *zindīq*—someone who outwardly professes Islam while secretly holding or propagating unbelief. Shafiʿis generally accepted the outward repentance of a *zindīq*, whereas Malikis (if the heresy was exposed before voluntary repentance) and Hanbalis rejected the *zindīq*'s repentance and mandated execution without deferral.\n\n#### **Jaʿfari / Twelver Shiʿi School**\n* Twelver Shiʿi jurisprudence likewise treated apostasy itself as punishable without requiring separate rebellion, while distinguishing between two categories of apostates:\n  * ***Murtadd fiṭrī*** (born to at least one Muslim parent, who later renounces Islam): A male *murtadd fiṭrī* is subject to execution without an opportunity for repentance to avert the legal sentence.\n  * ***Murtadd millī*** (a convert to Islam who later renounces it): A male *murtadd millī* is given an opportunity to repent and is executed only if he refuses.\n* **Women:** Across both categories, Shiʿi jurists held that female apostates are **not executed**, but are sentenced to confinement/imprisonment until repentance (with classical texts prescribing periodic beatings at prayer times).\n\n#### **Notable Early Minority Views**\nA few early, pre-*madhhab* Kufan jurists—most notably **Ibrāhīm al-Nakhaʿī** (d. 96/714) and **Sufyān al-Thawrī** (d. 161/778)—are reported in early *ḥadīth* and legal compilations to have held that an apostate should be asked to repent indefinitely (or kept in prison as long as there is hope of return) rather than executed. Similarly, reports attributed to the second caliph **ʿUmar ibn al-Khaṭṭāb** record him objecting to summary executions of apostates who were not first imprisoned and given three days to repent (or saying he would have imprisoned certain apostates rather than killed them). Classical jurists largely treated al-Nakhaʿī and al-Thawrī's stance as an isolated minority opinion superseded by broader juristic consensus (*ijmāʿ*), though modern scholars frequently cite these reports to show early diversity.\n\n---\n\n### 3. Primary and Scholarly Sources\n\n#### **Qur'an**\n* **Otherworldly condemnation without an earthly *ḥadd* penalty:** Several verses strongly condemn apostasy and warn of severe punishment in the hereafter (as well as nullification of good deeds), without specifying a temporal capital penalty: **Q 2:217**, **Q 3:86–90**, **Q 4:137**, **Q 5:54**, and **Q 16:106**.\n* **Freedom of conscience verses:** **Q 2:256** (*\"There is no compulsion in religion\"*) and **Q 18:29** (*\"Let whoever wills believe, and whoever wills disbelieve\"*), which classical jurists reconciled with apostasy law by limiting non-compulsion to initial entry into Islam. (Some classical commentators cited **Q 4:89** regarding hypocrites/defectors who turn back and fight, though classical *fiqh* grounded the apostasy penalty in the Hadith rather than the Qur'an.)\n\n#### **Hadith**\nClassical jurists relied primarily on Prophetic traditions and Companion reports, including:\n* ***Ṣaḥīḥ al-Bukhārī* 3017 & 6922:** Narrated via Ibn ʿAbbās, the Prophet said, *\"Whoever changes his religion, kill him\"* (*man baddala dīnahu faqtulūhu*).\n* ***Ṣaḥīḥ al-Bukhārī* 6878 & *Ṣaḥīḥ Muslim* 1676 (1676a):** Narrated by ʿAbd Allāh ibn Masʿūd, the blood of a Muslim is not lawful except in three cases: a life for a life (murder), a married adulterer, and *\"the one who abandons his religion and separates from the community\"* (*al-tārik li-dīnihi al-mufāriq lil-jamāʿa*). (Modern reformists often highlight the second clause—*\"separates from the community\"*—to argue that treason/rebellion was implied.)\n* ***Ṣaḥīḥ al-Bukhārī* 6923 (also *Ṣaḥīḥ Muslim* 1733d; *Sunan al-Nasāʾī* 4066):** Report of Muʿādh ibn Jabal and Abū Mūsā al-Ashʿarī in Yemen ordering the execution of a man who embraced Islam and reverted to Judaism.\n* ***Muwaṭṭaʾ Mālik* 1397:** Report of ʿUmar ibn al-Khaṭṭāb rebuking Abū Mūsā al-Ashʿarī for executing an apostate without imprisoning him for three days and inviting him to repent.\n\n#### **Classical Jurisprudence (*Fiqh*) Texts**\n* **Al-Sarakhsī** (d. c. 483/1090), *Kitāb al-Mabsūṭ*, vol. 10 (chapter on *Siyar* / apostasy) — Hanafi explanation of *ḥarb* and exemption of female apostates.\n* **Al-Marghīnānī** (d. 593/1197), *al-Hidāya fī Sharḥ Bidāyat al-Mubtadī* — standard Hanafi manual.\n* **Ibn Qudāma** (d. 620/1223), *al-Mughnī* — major Hanbali compendium summarizing juristic consensus and *istitāba* debates.\n* **Ibn Taymiyya** (d. 728/1328), *al-Ṣārim al-Maslūl ʿalā Shātim al-Rasūl* — Hanbali treatise distinguishing simple apostasy from blasphemy/insulting the Prophet.\n\n#### **Modern Academic Scholarship**\n* **Rudolph Peters & Gert J. J. De Vries**, *\"Apostasy in Islam,\"* *Die Welt des Islams*, Vol. 17, Nos. 1–4 (1976), pp. 1–25. DOI: `10.1163/157006076X00017`\n* **Frank Griffel**, *\"Toleration and Exclusion: al-Shāfiʿī and al-Ghazālī on the Treatment of Apostates,\"* *Bulletin of the School of Oriental and African Studies*, Vol. 64, No. 3 (2001), pp. 339–354. DOI: `10.1017/S0041977X01000192`\n* **Wael B. Hallaq**, *\"Apostasy,\"* in Jane Dammen McAuliffe (ed.), *Encyclopaedia of the Qur'ān*, Vol. 1 (Leiden: Brill, 2001), pp. 119–122.\n* **Yohanan Friedmann**, *Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition* (Cambridge: Cambridge University Press, 2003), Chapter 4 (\"Apostasy,\" pp. 121–159). ISBN: `9780521827034` / DOI: `10.1017/CBO9780511497568`\n* **Abdullah Saeed & Hassan Saeed**, *Freedom of Religion, Apostasy and Islam* (Aldershot: Ashgate, 2004). ISBN: `9780754630838` (paperback) / `9780754630821` (hardback)\n* **Rudolph Peters**, *Crime and Punishment in Islamic Law: Theory and Practice from the Sixteenth to the Twenty-First Century* (Cambridge: Cambridge University Press, 2005). ISBN: `9780521792264` (hardback) / `9780521796705` (paperback) / DOI: `10.1017/CBO9780511610677`",
+        "thoughtSignature": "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"
+       }
+      ],
+      "role": "model"
+     },
+     "finishReason": "STOP",
+     "index": 0,
+     "groundingMetadata": {
+      "searchEntryPoint": {
+       "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Crime+and+Punishment+in+Islamic+Law%22+%22Rudolph+Peters%22+ISBN+2005+apostasy&client=app-vertex-grounding&safesearch=active\">&quot;Crime and Punishment in Islamic Law&quot; &quot;Rudolph Peters&quot; ISBN 2005 apostasy</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Sahih+al-Bukhari%22+3017+6922+6878+%22Sahih+Muslim%22+1676+apostasy&client=app-vertex-grounding&safesearch=active\">&quot;Sahih al-Bukhari&quot; 3017 6922 6878 &quot;Sahih Muslim&quot; 1676 apostasy</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Yohanan+Friedmann+Tolerance+and+Coercion+in+Islam+apostasy+2003&client=app-vertex-grounding&safesearch=active\">Yohanan Friedmann Tolerance and Coercion in Islam apostasy 2003</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22al-Sarakhsi%22+%22al-Mabsut%22+apostasy+%22harb%22+OR+%22fitna%22+OR+%22between+the+servant+and+his+Lord%22&client=app-vertex-grounding&safesearch=active\">&quot;al-Sarakhsi&quot; &quot;al-Mabsut&quot; apostasy &quot;harb&quot; OR &quot;fitna&quot; OR &quot;between the servant and his Lord&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Sahih+al-Bukhari+6923%22+Muadh+Abu+Musa+Judaism+apostasy&client=app-vertex-grounding&safesearch=active\">&quot;Sahih al-Bukhari 6923&quot; Muadh Abu Musa Judaism apostasy</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Ibn+Taymiyya%22+apostasy+%22al-Sarim+al-Maslul%22+simple+vs+harmful&client=app-vertex-grounding&safesearch=active\">&quot;Ibn Taymiyya&quot; apostasy &quot;al-Sarim al-Maslul&quot; simple vs harmful</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Ibrahim+al-Nakha%27i%22+%22Sufyan+al-Thawri%22+apostasy+Friedmann&client=app-vertex-grounding&safesearch=active\">&quot;Ibrahim al-Nakha&#39;i&quot; &quot;Sufyan al-Thawri&quot; apostasy Friedmann</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Saeed+Freedom+of+Religion+Apostasy+and+Islam+2004+ISBN&client=app-vertex-grounding&safesearch=active\">Saeed Freedom of Religion Apostasy and Islam 2004 ISBN</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Quran+%222:217%22+%224:137%22+%2216:106%22+apostasy+otherworldly+punishment&client=app-vertex-grounding&safesearch=active\">Quran &quot;2:217&quot; &quot;4:137&quot; &quot;16:106&quot; apostasy otherworldly punishment</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Rudolph+Peters%22+%22Apostasy+in+Islam%22+%22Die+Welt+des+Islams%22+DOI&client=app-vertex-grounding&safesearch=active\">&quot;Rudolph Peters&quot; &quot;Apostasy in Islam&quot; &quot;Die Welt des Islams&quot; DOI</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=classical+Islamic+jurisprudence+apostasy+Hanafi+Maliki+Shafi%27i+Hanbali&client=app-vertex-grounding&safesearch=active\">classical Islamic jurisprudence apostasy Hanafi Maliki Shafi&#39;i Hanbali</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Hanafi%22+apostasy+%22harb%22+OR+%22combatant%22+Sarakhsi+female+apostate&client=app-vertex-grounding&safesearch=active\">&quot;Hanafi&quot; apostasy &quot;harb&quot; OR &quot;combatant&quot; Sarakhsi female apostate</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Rudolph+Peters+Gert+De+Vries+Apostasy+in+Islam+1976&client=app-vertex-grounding&safesearch=active\">Rudolph Peters Gert De Vries Apostasy in Islam 1976</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Toleration+and+exclusion:+al-Shafi%27i+and+al-Ghazali+on+the+treatment+of+apostates%22+DOI&client=app-vertex-grounding&safesearch=active\">&quot;Toleration and exclusion: al-Shafi&#39;i and al-Ghazali on the treatment of apostates&quot; DOI</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Tolerance+and+Coercion+in+Islam%22+Friedmann+ISBN+2003&client=app-vertex-grounding&safesearch=active\">&quot;Tolerance and Coercion in Islam&quot; Friedmann ISBN 2003</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Jafari%22+OR+%22Shii%22+apostasy+%22fitri%22+%22milli%22+women&client=app-vertex-grounding&safesearch=active\">&quot;Jafari&quot; OR &quot;Shii&quot; apostasy &quot;fitri&quot; &quot;milli&quot; women</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Wael+Hallaq%22+%22Apostasy%22+%22Encyclopaedia+of+the+Qur%27an%22+2001&client=app-vertex-grounding&safesearch=active\">&quot;Wael Hallaq&quot; &quot;Apostasy&quot; &quot;Encyclopaedia of the Qur&#39;an&quot; 2001</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22zindiq%22+OR+%22zandaqa%22+Maliki+Hanafi+Shafi%27i+Hanbali+repentance+apostasy&client=app-vertex-grounding&safesearch=active\">&quot;zindiq&quot; OR &quot;zandaqa&quot; Maliki Hanafi Shafi&#39;i Hanbali repentance apostasy</a>\n  </div>\n</div>"
+      },
+      "groundingChunks": [
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEifAPoGPX29TEfbUwwAurL1uwE6rCs1Cc9CaE_7rL3CHWndiE_AK2IFKmMnouE1sbTxbhud9lgdN1Wc4BgmpfecQxGM-95wi0SbOu9_xL8E3NnL7znYYKT-R9nRsIST83tnQ==",
+         "title": "islam365.io"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqOgjIW3uc19hmJD9e4E4cixa_3R4Y0c7PD9rYilJosobAsWphPOOGJoU-MYX1KPwT6JdgDK0-T0cBEvNvo3vWnnkmeuRpcWzdzwxrjBV9zCOP2J5cqf6DLrYnY3Sc3TlPxrPNpnQNhmAVUU7JvGNS_Z_CdsyPtyb-zQ==",
+         "title": "brill.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUak1zW1vzqiZWqPDPkyvyBdr6jy66TDn8eiear6H59jcX0jBLc0B1CU4e-1i65e5XAqmjqNVV1VoG91U98umuW6Lu0hOJXj0GboFCWPNosBiCUM_c5Z2XrgqPLjdgBSqXErUapHCZbYJ1jEMFQqAz5Rx7VUzeb1drMfw=",
+         "title": "brill.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6jPw_5xonYEYCBcbbEJqRBZDp--eJ0bD_wJkJeD4Z__vv9TVifHxSReChyaaV-d6ZakcEs5a3P-GZKvXV4uZelQ1Wjzld_szKh7GW9D_Ldox2P1fIBidgExmu4ewRVUJnVJuJKdc5rTOsXJ8gIFDu1YaX-Loj",
+         "title": "uva.nl"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBovfENu9xMqqR9wpuQC2vv1DpigqjJWdgeH2NIDcnKaAYD6PogwsBujBIuxdRa_V-3fl59F37j9ANusKNJdnpowqrMxeyewjIqCBPeKEeWtXI0Q0NjFQn7gVdKZ6A6AUuVXiwqNr7ajFQs5sHppmoc1bJ6Yt1mjGFzwg_7RkEFbAxhUl2EmUPe1mSHNNaJjrXT13KCeJloa0=",
+         "title": "thequran.love"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLP6owW0Hxm4wZTsHLo_dPW-dxtdCoMRQMIBmC0ptKf5UAihA6Pdc8HgCVJk-qcO73jj-rpoN-eSxErACG4_kbdnLv7rR6aE19lqyvuawcnX844Jb8VsgIpXGJVl4UVWgHCBhiY07z96VGOZWAYaWte-UlZdzn0rl7fZL15VyT43tqnA==",
+         "title": "scholarswerehuman.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8PdI1UNcDartQn84CuDblMPNh6haGLdT9dK93fglCnnUdaAXhsozX6zLBRqEFR8KU_PqPBEcChvZszv08mAIMZy632bvsk0kZmvTUoeI4FeBqSZ18Vs6liNJw_Zm2k-CTmZLGPN9VZPjGkBfMrt9E--hD1VYOia1goHHtJGaMM47S6Ne0F-T5KjWa",
+         "title": "boards.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXSXjtjzdRM-bqjAJjKN_ZhZemu1b11gM10BPsLdPEv_829j4dw5Qb326gxpstjLVn-kb0nL1R1RASPGCRuqw2N6epk-_eK0apoWepzqiNUVbKowibgipPWkgf_KLT8nkR6FCXXJTzOPghYDOMg1BIfQbyZi5d8c8HnIrFXVfI1kAoUyOIMgv-z6OpqoHFFaxIYIOhWa72vecuRyoi6CSbTBgF47Esvim1wZajBoW74MQ-lQTIO_T1Lw==",
+         "title": "quora.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKHEYB5aQ8uANOFnNnNHbPMhYo60BUJg9om9Emu3O7bQ2BX8oaT5qxqRbdqfrBlQpEhPC5UQl3fhoh-_pMTU1Ttx5DcLeEkKXlscJI9DSCA3jF9tzWKPdtTMk=",
+         "title": "wikipedia.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnVzH6DxwejcJOXxJpPyjl-X2l4TsQnaOJctuH8hc3hOMoUlZbASdfs5diMZDsEaZvI0DYxqCJPG3O_MJuKk9f099yCBx5jMpeQA42dddTgS-JBLvNCL_kf3JSZQwC_F3fwI5E4ggLXp818yB2iuQ7nSJU_HYunDY_VR6TLpLgIFQJjMvP2jZcc805zAnngIwWhuOJ3Hr-",
+         "title": "seekersguidance.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxl9hNVPnlSWOVw9VOM3HfUlxYDumVkEI0P1YVV3wdi4Pom3NVlRn92nEQti0ScwUkVblElPvB7avs6qpASzOY-QMqZnBvLgdexCVRwJ4DOxIbg56q8Gim1aLlDvbazR2dknAKJORqyBj8FEDdTEiGbJPimRDb4rc3se5kb49f583V0upFN24uKZzflSk_bL4XI8GJR-HF4BT8o6I5ysJScUZ7yd7vvsIxbk7OussI-FERQ7IGov5hidQ=",
+         "title": "quora.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMJVbYVu5MXQ03BXUyj-iRWpAtOS_FUXtSM2rk9YL9Qpu1zXF6q6gmgygHtOdK4XcBZZOJd0YeRez9nmdJzQUqLnfKp_mwkq12Xk52cqDh8TWt2O1yniXmSOqCDN6wl0h5E7dgKSJ835DOfUqvibujSQXAEEVb1BGT6-KOjsU7AEI4zQJ4KgB-qR4Q8ZGMX5tvcLQXCOOApIY=",
+         "title": "thequran.love"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6jPw_5xonYEYCBcbbEJqRBZDp--eJ0bD_wJkJeD4Z__vv9TVifHxSReChyaaV-d6ZakcEs5a3P-GZKvXV4uZelQ1Wjzld_szKh7GW9D_Ldox2P1fIBidgExmu4ewRVUJnVJuJKdc5rTOsXJ8gIFDu1YaX-Loj",
+         "title": "uva.nl"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWm0C34bj-NC0rjUWZA1oYmQxZCBZbGi_tN6WIbGrEOt49uQiTtzWxHLkzw7GEH9MrYwWgkH3jWtJ60oXuWnx15tR7taS3iZUJBLTNWr5N9NnDCyCvIQUz7wh0shT4cNhtMLzGwMM6iAHRcfOAXvsbYUxt7G33OnYMi66s4qgJg-wn",
+         "title": "uinsa.ac.id"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpgaplAoFOxb0SVClBvIw_5yGmu9GpsbmG0wPHAM4lBa5Bir_ILMcibkcrsxHxzDx8nZbmjF5i5-TSdNifJTjs0180h2wnAPd9ssdjS_Jqm4Gd3UXdZ9i3kF7KO_DkxwM54Q97pmn7WFoecAsrcvetCtyjDOaqSn_MOicRZR4agUJW_8q1Gl2dEXidbydy2YG1TSyj2Qp3OlS7IK0HqdC1WmVhtKCiwFgIW2HgNZzggZzXAmaCfp33IeSL2HBTSK9ZzkcBXnSubB5w",
+         "title": "wpmucdn.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAUiq6R0XvHcVyTvBsNxq2HukmJPB0NZcxBeuXpoX48q3VELr-c5XYKzVTDU08Tem1D1qEf20hlgZl8z8a-lrKy9yjDhACqRID4vGVKqX5MMhlsi6C93fpixvo8jwTUhGoodk8g_9Q",
+         "title": "scribd.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLU7gDpwKfNsJzvFaCu7x_AA1uhkc4xa97HgWLBGS_JMlzSQKd0_7aJ1t0xQ4ksNfXl1GLIwmYxfi9rvujyJTLXw_V3LKRRlcwjlwCV71MU7ByrxFuDodvrT0GjlxvvZxp-_OC7pITiBBEdb6PKMptMw==",
+         "title": "wordpress.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2yrPB53rTEiGW2a6OQH8CrSmD5AvgXCKVWyU6phc8cLs4hQ3cNjudna6bynPjszPl7xPNyUBxw4bfuuS1xkJqvsi1H2RRNQ_Oc-khBO85aphppdTAGBhYeZV-Hnn2AePnJH2I0g7PjmqXwLU4pNkJiQGRC-l845cxMUc5FT1ttOCSXKoYYMTL",
+         "title": "iium.edu.my"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNXSUnB4PX3TkN01VwMrK-zMJUwrwdzHiEHUt4NZImT-OHTQadLXWSb9_l7CylYcHKUt7Tz4I4_9RZPxumc1mGUCNbPF-tdByDW-b1b1869WKizxVPNVx6JMjFFhKT8r6uzyih9sXBWNRi4_t_-ltAaBXXVq2gQ7WSkUChdMOxcL9hbyft",
+         "title": "cato.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM6O6CGqMWGFCdraGfBEdx1hXZ99hUQ0nMxp6Mjgfx3pcB2n8qJxUOvRw0sXUgHwaNkRh9iYF1UssiX6WCJSvdjQ9VnPIZ6FY4-6OzcNAxn2UsiLrjVKz4jk80zq4mEA19VyRN-p_aGpfrcuNdF5VcuRBkTrOMKbrQAEJ9TFEfimbP0O9GnWdcYBZcViWKMUWtyxwZ_gvUSH32zBCrqVPCQt0nzvFD9pKR16oanpBoVIDy_DLCh5vgGCJuSiUCcWlTlX-M6w==",
+         "title": "researchgate.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvlxV2OjPoPOPoygdBRv5ZOrnAjIvuGZ1cgFhjCRMmJUTOrlvQm_04HN8CCQZIeaAkX3DqqEdwlbuAqxSAxjCjo-9QMkIMW448J9iWH4f-V0doBp7nGXmuN8a8px6ICN3f7qTaZ_SEej0dtlq8jPGw1AZi-H0uiOtCoe2ux3hohNo7EVyoQry4s60wnfMYIgf7LHoAOTS7TJQ0tCMRcUbcczQ1zEcIp_z5",
+         "title": "scribd.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLU7gDpwKfNsJzvFaCu7x_AA1uhkc4xa97HgWLBGS_JMlzSQKd0_7aJ1t0xQ4ksNfXl1GLIwmYxfi9rvujyJTLXw_V3LKRRlcwjlwCV71MU7ByrxFuDodvrT0GjlxvvZxp-_OC7pITiBBEdb6PKMptMw==",
+         "title": "wordpress.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD8AL2E8gRLvWQuw_9uDVI6i6GhTVRUSbH_C8islvCSc7OjTXJOGqLWHqRp1dGmqIqBCaEjbd_Mi1Gsl1tkBrfSsQ4rdVsJFHaXH5WDB3LWRYXu-MVwTIAa8AXWjAL4SK4hOgAbsGyx7cj4aGdt_TOr0-Vsop-398uYf-jtFO-N2s9vt0tRiV7_uHOor_LWJNZoXt2AQ==",
+         "title": "iqraonline.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD8AL2E8gRLvWQuw_9uDVI6i6GhTVRUSbH_C8islvCSc7OjTXJOGqLWHqRp1dGmqIqBCaEjbd_Mi1Gsl1tkBrfSsQ4rdVsJFHaXH5WDB3LWRYXu-MVwTIAa8AXWjAL4SK4hOgAbsGyx7cj4aGdt_TOr0-Vsop-398uYf-jtFO-N2s9vt0tRiV7_uHOor_LWJNZoXt2AQ==",
+         "title": "iqraonline.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLU7gDpwKfNsJzvFaCu7x_AA1uhkc4xa97HgWLBGS_JMlzSQKd0_7aJ1t0xQ4ksNfXl1GLIwmYxfi9rvujyJTLXw_V3LKRRlcwjlwCV71MU7ByrxFuDodvrT0GjlxvvZxp-_OC7pITiBBEdb6PKMptMw==",
+         "title": "wordpress.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBQ3IJnHr-muVbM1DHKzfw5oMXSeqmpZHXKwinqbqDPB5U2NNvS01lkBlWRY3h9lutbmnps3Ba5nHfH16ob999Fk1ULGfFBBJmaGfcDp-urd5_F5Y-M4MqVyY8OS2sTr1BWrPr5L3gd9xE",
+         "title": "islamonline.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF_Cb6GC-WkGIlymvul9xC7PB8aKOvs1_8HKwBkxmLExvI9v1_ZPDBY_Zb6wGWeGzS3Izy_RS-2_dKv2m5QasxDMzaO9TByo0B5X6JoRGGaZ3yP0-I0voBotrPD-d3ZmHOXkQB4zBtAsLOfhZ07Q==",
+         "title": "scribd.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBdn3p2PHLuF6bcQ3gS5AUUUftdB5VLrq0WYBhhHNY6zqQzdSHcnDMPm-ZK4K4Cnprzi6LVPdibIuBXoaAzEI1_TsRDLwIJVxfYRWg6ainWoyJIUqWPau7YxiVzRQwPhcH0QN1WGBgNnF1euylpUXHHfZ6g83A2lv57NM-2Df-rScFdLH1SXVoDW0AdWt4Cd9c",
+         "title": "routledge.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ_ESdijs0JbCTiyVVvBui54sbr0gkFS57V9jBapyFWDsyztSKLLqPvYHja_ZH8arJpJf8stK_9jujgcpYZ_p1fG-omxKHXj48nIcoiACDbLNZzkbNHzCLObrA4IwtuYWuY4-GmgiBabbx6cTyn5XWoakey5Y3wcAqmcBKwbEX00Lb9KKeQXxUjBk27j2CQDk89gUJKsvELFXag-BMhN5UrlOSEGII-0KlnIaSTvjolQk8CvQ6i3v7-j5GOokRtMGYQojclrwP",
+         "title": "researchgate.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKWABucLGglTpZmBsnZgKgDpsZ4a5mme2Q44d7E0urvA3Di2T1r_cntxZX9x-fbj_EA6L6yNFbQVD1VBH7aXHzxoaGgbp4Oxf7N-eKsAqRBE5b4PuS9O1Gs0Lv3H17ewRyQVSFdUXWDiWvIMEHIhmeA6R9tu-1id0Uh5-hjL-_F4g7EwfDo35hRX6XcdRBcsyabXyy0Ocb2GAVkJIvzZX586WfY4b4WJLGDWl5iDT6ae3t",
+         "title": "cambridge.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkKNQG3NIR5yGaH8U3atDyELnr4Z10GEgsezaw3-r162tMfcFxLpFo9fN03NBX2vxbSNSYV9OAXWzgcEu5_8Y1FPNdM1c5II-LM1M-4yOb7fInqn-OaRo_yJa1VoAJdNFnGT8XKGxIA2xTTL28w3Kov65cDsrQKJeqkqrXqU-dBWu_2pld8KC54tBoRGwXw_dy2-YpcBP-ylF9_Z8NBAjEp45okXSc5cfL9EkK1oWWQCOfgB3I458zvEbBlGuNZ4SBfg6vhzoydWTU_lk9yA==",
+         "title": "dokumen.pub"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5xD9h2oRRcCxaf4OTvVkXQgxj-u49pu2hIxwSKle8ppPmNawFQahIgUaAJ9vN0DEpQuMRKNR3OOPwlaEfw2Mfb5_wUMN1kDw0DFaeUZ5zMKFkad-76Ti1LiNFnFakOSHQTM09zfMVdwfmFKxZKm1FBr8steSJ7suS1CzHO2ZevALWX1kc5ZWS6CmGnVy72BT6ozYIT-nG_hq8q9A_yqiIhDt00A==",
+         "title": "cambridge.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA68zPmlNecoNeffaIJXMR3Cf2s7NqfEw0NnrfWcD4qmAfvMfSC_D3oSpG28IpWTVafNo3U5B2JsIATYrvUIvCHOHzWz-SUfCUy3usaO817U6vQeFxU9ti_qiG6wYwE6I=",
+         "title": "youtube.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ujvgzFyNQViXT419gh_to7tsZqyParvlXpNR6sqpe4fhGEzNChkwOCf3bjfC1joaIBOUkv2FalGZkME1PYNfFmEhv_ltE51BhwdjMJdhf7h32BZFbjBucRC_ksIYvT0UjtzFXrfGfAC_6wieEFjr8_gAJ2f9pdUaPS0=",
+         "title": "islaminstitut.de"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKWABucLGglTpZmBsnZgKgDpsZ4a5mme2Q44d7E0urvA3Di2T1r_cntxZX9x-fbj_EA6L6yNFbQVD1VBH7aXHzxoaGgbp4Oxf7N-eKsAqRBE5b4PuS9O1Gs0Lv3H17ewRyQVSFdUXWDiWvIMEHIhmeA6R9tu-1id0Uh5-hjL-_F4g7EwfDo35hRX6XcdRBcsyabXyy0Ocb2GAVkJIvzZX586WfY4b4WJLGDWl5iDT6ae3t",
+         "title": "cambridge.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYL-TnA6cfw0j7oJR57JWi4H7Mg1tDN7LyccOx7XslhHHXBJnvw-9UJcDTwz2q_04UfK_zSr8QCCvAoHpZPGZZE_x7mmaYT7LBeBM-gFuWEGDtSW4jxV35oob6OOVy5eOZbdxxPaeZgWBXSbQ6oU7dHj196Tvcs1dh6pwW2MsvUZz8nVs=",
+         "title": "reddit.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWjijSc7sCFohGoWAPGLdpxg5bXC7Sq92vFnFnZHLwt5ruHA3nie4OPwKWdgj0Pp6-tK6sF7LR4Z8POnOTUyiNvI_Nvm3G7JNcoRp9wXxh-7rE1Fw7UMe8jL1-tmvtHw==",
+         "title": "bestofislam.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE04saStCYbSYXqOy0I8vVvze1fYxZ92drXbJRfoNbPc44G-IqobLOmqabTd0wpa2K44dUub59CS_HE-BtLGI9SvVIgFBoEVgK8pRKSQxkd4aBuUgkAG7R33ho7kQmRVoi7PSIEo-OwgNeyy6KeFTDqjNgRIKCnecExGL8Bj0VhkjpuFXfNEskZY052helGvkeWhnbu_2cLMoFnSzXpIp0L6nfRvYGx",
+         "title": "somalibiblesociety.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGavEh4L6m5RRXRj8J52Sxo7Jj1QGUeHcVMGEez8IXbMrHI9J4LQPEwm-5p6p0pPolTTgRc0IhZlLgF1GwejuGgEXuJwJDiLwq_49GDrjIgu4JRr52-oer3X9MlSfdInW4tCFS4NSqG1SI9trFAH2SUBzCMX-w-l0VXpssQYA7w5dnmLKnCKng4IVZDd_38TsRXyOdkdxuOwbv2j_t1bzS995VWSMu9h1-98OdoMBRF7TkZIYxee2d_NbdZo-B-LJA3dVBO-9f1fimuLfocUd3TA0OB0PKoBFf_3R-XtrhBmFKMwqVnTVLOmA3VNzwWFUwljj_Cs8oGg7blQO8S6HTo84983GSJFXsH_v80BkI7A7OE7Bp8akdDAw==",
+         "title": "quora.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi5Ap0juKRvZ_RfZlgTG1WKW-SubcfVlnNyb-SP2UkosdH9v_VtnL47i2qx1wdD55tGId22xfmIstZYR5Q5KPZFtFV7ZcL9Du3T8Nqb4bO9xu8yiwb",
+         "title": "sunnah.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwqR8itBWy4cnYR3AMirL1WGPXxz_BiOQe1S6YEQQigaN8AuPosuRmkV7xzcKbH4dDilQ7m02OHhJmZf8vgDp0f1SIKW8Bgkqzg3yBBH-ABCZwct_lb0Vyq0wJdGJAy8Y=",
+         "title": "assabile.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNQv1iK36Vc74pDHMY5yd0kMxtNeLl_hIr9R4yLF0HClTCemokqhUqf0-3wDCWy7TClccPL77HaTHYa36R5ZhshZ4P-MuKtD-EEz5D43AJku8x-X5U8lU9BOLJr4AxfPHQedKA5TcFbfrb6_R2PiZuo9-zUqLUkL368i6AU0ZIg6P_mkkQRk3mjGdGwPng4PvslDUFBx_xyqSv-guEbmICv1NQN0EsTT18J4YsGw==",
+         "title": "dokumen.pub"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDyp-a41ySraIXRKux_dv6AeE5oH_l-pyXoc9B0ex0IG4bcikrt5IUTDW20yNMHq-c5Ck9n9TzT7Z5_tGYnA7b44XOyQVnPqS_K58fVykfnCWjMW56HBI_1dwdBQgP4STLmsYq8f_r7PwPU336IQ-riQywWiIXuYJ6Mq_uJeOJ6kcu",
+         "title": "eictp.eu"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBEbyFFxWxnPU78Nt7mB4t58b3WxAhs_1ff27NtwaQNsP1OoaCVMGs_fYcK6ItGQYfaIMWS0EVnWf1pdSRSEkWM6fxm0hZNE-i-7aDSPZg7AS-d94SQXhsewHUYuhr3U0wYdlI94tfe9XWQ_TiLOeUS9mW79AdL8O9W4Jz",
+         "title": "brill.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeWxHup3rG_c4BzlVIA_vvzsGrm_AQalNrOtLrVybWkHtwbXj-nSqLDsPBfRI4wMPcYLTHfO1_LtFfeklbbrc6kAy85OqBWmc2w1pAxX5EPPAIhbLt4qPFeb1EHvVul-jZi6g_-WZ8eKoX7tAA0fuS1_lJA2t7ii3PcoQKTmXgOKIP_0CUK6OZEcQQj2GGBNdBcw==",
+         "title": "reddit.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG-yuGuLkNc8bjVNVbl3MwpdyYkjYPBoU2banaDQIGoSQQPnl-Ot-Ln-5kn4DMrI43YFmc8KSc1qiMLmw0Wyg9HlM4MLwrTSfbibIKyuoIPQa1r4M-CI0SFM7O5FSQPttSj6NoNnZMs02yEVEcy7cR64xSrDliHbWgwEnS9lhIRSYC7_C0RsvPLk8E86pPSu0B0qlHmF84oWd-ockL3UdjuR7TnhdiuDd03kHF",
+         "title": "universitypressscholarship.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGedC_xv9H_ndfclwNrrAyBx0WxyuRg2Wrnsx_gpzGnZPHmTlDBu3U8nNWSSlctPgsL6YEVU1YqRmSsOJoSzQEjILcHg6A-3-egRC2ii_xwOYr_v4k6AwmflHzySdj9wk3sQDaMSpASX9e6MRlcSESYEMVtkuPUJWQOJ1Erh0iMjAgqSo0EBTl5NUTMwv7jjb-PKcDUq_eSH5mxovKzrpZNLi_g",
+         "title": "thereadinggroup.sg"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfHnTDqaGENJ5EacPsKx3WvI5rP6EignVHSrn6HAc9sw1Hcmj9GhM8xFsoyaRhcXT1dVJiz6Wr4q_7hr17cj0DorHbECENgIsv1-2SjVYAPfKFmPjXIlUVnI54QbdYrE_eCf2X7fBlKBWYnPHfECFdHvTGVVdX_M6XG-PANxA5Id7lgdqQQQT7rXw=",
+         "title": "brill.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR-rWB5SL9Q1VQ75MN8eY-k8pUvS8a7asX4NeaeleUB7dK4OqXnOaDs6EZQUEI0cy-IVWvvDRUqLfBuYYFtPuEz1YUhUk7JDWiOhiNRwrGwy1Y5Xnhq_9qXnFcB8-hYMh8ZLne159fG4kcqs8Bo4tbIgV1BOqglpxOgWr0Tq49yCzNdtaH9HQX3wjs3zIJxjTx84AkdiH0YwPznA==",
+         "title": "cambridge.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyXF94Cn6gJTRNtWldQYOU9hBXoaVxOymqCmwG1MvQbg4aLx8QZwSLfkzWvmf4JD1AsVauow_PL8KB48V8WrU62GEQmG4fVfCKu5sw4OXy53xd-goS8GZukCcNT6pl_UPgjSSto9EBooMais-PGJWdgGtOQc8nYr6pdmlxJAyk_Zd3NPW41rKwml5oK1_o3oqNlIgKMYP3lZ2VOYvqdcOZMaHbBraK3v1NIHge_dS0AXTLagTIQrV42eygFAaWK1-Jl0jYbsmflDkML1ZGDeD14bkyYmyJMas8IQwj_kjx9242aqvVwOEaP492EtkXeaTYeYSOmXnEsK4Qumx_Vh38kr1rZhVghcZlKmA4mtrBHGMCJYR960nsRi1CrZcJuXOm_pu4rWBRdLX7skZfCHw=",
+         "title": "cambridge.org"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRQcqvyRcA-j4IxfB36YKLJZxqzZPKKLpHUiRKjCaP74af7ggofIDcHe8KrXuFJvB28eejHOuhv0pkg3uNMDdas447hk5XO3Ig__aX-5GLQMVz9S1ly0USWK_E0inU8h5cUCs1kno=",
+         "title": "berkeley.edu"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQBz6ul210IJvTnTxpR4dCf9REyqiD__iXPWJXfF9A7CkrQEjgtiW8nUw0R_9wk2Ns30CFB2-g9GgjBGhyBBdm-lQRlmN9_6boTQUf5qf0W11Nlp9_zjSFC6ddEOgfKQPNQICcfJNsfw1kTxfofVT5Lw==",
+         "title": "uva.nl"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUZAz16XdUCtM0gmRJUj7hcNHUPYAk9maAOP_5lYGSu8EEXDQybObWdtLM7eCwSfayR-tdb_py6YAi5bN44L2z9HM2JvNOqdJrLOK0G_OP3ia-O4bzRQ06yI8Brc_CO2g9LgLCn5Uee5WSRP3-aQT0a_3yxk_oW__XvBEJ8e-VlyQq13bqoIFsl8xGFrV3aX1HqYuHFdtzLssaLbCLcIi6yUYnWIOYe69IlAd1Hsk5-xUXxUEV3h_aZGM8eimyf1mtVESpnEHZXHh97RviK1ZI",
+         "title": "researchgate.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjxdpLb7n43z4upi3WcqMkfhSDcOET-bWE0WhwUX-uN43SZj80SDrDNvm7TzODufjq3N59-O0LuZ9-jGlDp9kjxbVXHerHNtYHQU52kXEVrSH6rlgZ3Ve8VuTeQBA21UxWKmu2al4P8cAGRYx2EM2dJ7xLWT34bqyjiQ9Vv4qEnbD4kxug6aZiC_-jA9uRsw==",
+         "title": "abebooks.com"
+        }
+       }
+      ],
+      "groundingSupports": [
+       {
+        "segment": {
+         "endIndex": 356,
+         "text": "In mainstream classical Islamic jurisprudence (*fiqh*), **apostasy (*ridda* or *irtidād*) by itself**—meaning the clear, voluntary, uncoerced renunciation of Islam by a sane adult Muslim who refuses to repent—was treated as a punishable capital offence, **without** requiring proof of a separate act of armed rebellion, espionage, or political treason"
+        },
+        "groundingChunkIndices": [
+         0,
+         1,
+         2
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 360,
+         "endIndex": 615,
+         "text": "At the same time, jurists distinguished between the **legal rule** and its **underlying rationale**, and one major school (the Hanafi school) explicitly explained the punishment in terms of preventing armed hostility rather than punishing unbelief as such"
+        },
+        "groundingChunkIndices": [
+         3,
+         4,
+         5
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 617,
+         "endIndex": 869,
+         "text": "The argument that apostasy is *only* punishable when combined with active political rebellion or high treason is primarily a **modern reformist interpretation**, though it draws on elements found in classical Hanafi reasoning and isolated early reports"
+        },
+        "groundingChunkIndices": [
+         6,
+         7,
+         8
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 925,
+         "endIndex": 1108,
+         "text": "**The Dominant Classical Consensus:** Classical legal manuals across the major Sunni and Shiʿi schools classified *ridda* itself as a crime adjudicated by an authorized Islamic court"
+        },
+        "groundingChunkIndices": [
+         9,
+         0,
+         1
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 1110,
+         "endIndex": 1427,
+         "text": "Once apostasy was legally established (for instance, by explicit conversion to another faith, denial of core creedal tenets, or utterances/acts of unbelief) and the accused failed to repent within the allotted procedure, capital punishment applied even if the individual had not taken up arms or joined an enemy state"
+        },
+        "groundingChunkIndices": [
+         0,
+         2
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 1431,
+         "endIndex": 1611,
+         "text": "**The Hanafi Rationale (*Ḥarb*) vs. Requirement:** Hanafi jurists—most notably al-Sarakhsī (d. c. 483/1090)—distinguished between the sin of unbelief and the earthly penalty"
+        },
+        "groundingChunkIndices": [
+         10,
+         5
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 1613,
+         "endIndex": 1832,
+         "text": "Al-Sarakhsī wrote that unbelief itself is an offence \"between the servant and his Lord,\" whose recompense is deferred to the hereafter, while execution is imposed to ward off the evil of hostility/combatancy (*ḥarb*)"
+        },
+        "groundingChunkIndices": [
+         10,
+         5
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 1834,
+         "endIndex": 2034,
+         "text": "Crucially, however, classical Hanafi law treated *ḥarb* as the presumed *ratio legis* (*ʿilla*) behind executing male apostates—not as an additional element that prosecutors had to prove in court"
+        },
+        "groundingChunkIndices": [
+         3,
+         4
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 2036,
+         "endIndex": 2158,
+         "text": "Thus, a sane adult male apostate was still executed for unrepented apostasy alone, even without separate acts of rebellion"
+        },
+        "groundingChunkIndices": [
+         0,
+         11
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 2162,
+         "endIndex": 2418,
+         "text": "**Civil Consequences:** Independent of criminal punishment, classical jurisprudence treated apostasy itself as triggering immediate civil consequences, including the dissolution of the apostate's marriage and restrictions on inheritance and property rights"
+        },
+        "groundingChunkIndices": [
+         12,
+         13,
+         14
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 2512,
+         "endIndex": 2563,
+         "text": "**Men:** Executed if they refuse to return to Islam"
+        },
+        "groundingChunkIndices": [
+         11
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 2565,
+         "endIndex": 2745,
+         "text": "Offering a period to repent (*istitāba*, typically three days of imprisonment and counselling) was generally regarded as recommended (*mustaḥabb*) rather than strictly mandatory"
+        },
+        "groundingChunkIndices": [
+         9,
+         15
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 2749,
+         "endIndex": 2776,
+         "text": "**Women:** **Not executed**"
+        },
+        "groundingChunkIndices": [
+         9,
+         11
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 2778,
+         "endIndex": 3053,
+         "text": "Because Hanafi jurists grounded capital punishment in the presumption of potential combatancy (*ḥarb*), and women were presumed non-combatants, female apostates were instead imprisoned indefinitely and pressured/beaten periodically until they repented and returned to Islam"
+        },
+        "groundingChunkIndices": [
+         3,
+         4,
+         16,
+         17
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 3113,
+         "endIndex": 3320,
+         "text": "**Both Men and Women:** All three schools held that unrepented apostasy carries the death penalty for **both male and female** apostates, making no gender exemption and requiring no separate act of rebellion"
+        },
+        "groundingChunkIndices": [
+         11,
+         18,
+         19
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 3324,
+         "endIndex": 3481,
+         "text": "**Opportunity to Repent (*Istitāba*):** Most jurists in these schools granted a grace period (commonly three days) to reconsider and repent before execution"
+        },
+        "groundingChunkIndices": [
+         11,
+         18
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 3483,
+         "endIndex": 3743,
+         "text": "Shafiʿis and Malikis generally treated offering *istitāba* as obligatory; Hanbali scholars debated whether it was mandatory or recommended, though standard later Hanbali manuals (such as Ibn Qudāma's *al-Mughnī*) endorsed granting the opportunity to repent"
+        },
+        "groundingChunkIndices": [
+         15,
+         20
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 3747,
+         "endIndex": 3916,
+         "text": "**Clandestine Heresy/Apostasy (*Zandaqa*):** The schools differed on the *zindīq*—someone who outwardly professes Islam while secretly holding or propagating unbelief"
+        },
+        "groundingChunkIndices": [
+         18,
+         17
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 3918,
+         "endIndex": 4146,
+         "text": "Shafiʿis generally accepted the outward repentance of a *zindīq*, whereas Malikis (if the heresy was exposed before voluntary repentance) and Hanbalis rejected the *zindīq*'s repentance and mandated execution without deferral"
+        },
+        "groundingChunkIndices": [
+         18
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 4193,
+         "endIndex": 4363,
+         "text": "Twelver Shiʿi jurisprudence likewise treated apostasy itself as punishable without requiring separate rebellion, while distinguishing between two categories of apostates"
+        },
+        "groundingChunkIndices": [
+         21,
+         22
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 4369,
+         "endIndex": 4572,
+         "text": "***Murtadd fiṭrī*** (born to at least one Muslim parent, who later renounces Islam): A male *murtadd fiṭrī* is subject to execution without an opportunity for repentance to avert the legal sentence"
+        },
+        "groundingChunkIndices": [
+         21,
+         22
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 4578,
+         "endIndex": 4736,
+         "text": "***Murtadd millī*** (a convert to Islam who later renounces it): A male *murtadd millī* is given an opportunity to repent and is executed only if he refuses"
+        },
+        "groundingChunkIndices": [
+         21,
+         22
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 4740,
+         "endIndex": 4970,
+         "text": "**Women:** Across both categories, Shiʿi jurists held that female apostates are **not executed**, but are sentenced to confinement/imprisonment until repentance (with classical texts prescribing periodic beatings at prayer times)"
+        },
+        "groundingChunkIndices": [
+         3,
+         23,
+         24
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 5011,
+         "endIndex": 5349,
+         "text": "A few early, pre-*madhhab* Kufan jurists—most notably **Ibrāhīm al-Nakhaʿī** (d. 96/714) and **Sufyān al-Thawrī** (d. 161/778)—are reported in early *ḥadīth* and legal compilations to have held that an apostate should be asked to repent indefinitely (or kept in prison as long as there is hope of return) rather than executed"
+        },
+        "groundingChunkIndices": [
+         25,
+         20,
+         26
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 5351,
+         "endIndex": 5628,
+         "text": "Similarly, reports attributed to the second caliph **ʿUmar ibn al-Khaṭṭāb** record him objecting to summary executions of apostates who were not first imprisoned and given three days to repent (or saying he would have imprisoned certain apostates rather than killed them)"
+        },
+        "groundingChunkIndices": [
+         25,
+         6,
+         7
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 5630,
+         "endIndex": 5785,
+         "text": "Classical jurists largely treated al-Nakhaʿī and al-Thawrī's stance as an isolated minority opinion superseded by broader juristic consensus (*ijmāʿ*)"
+        },
+        "groundingChunkIndices": [
+         6,
+         4
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 5630,
+         "endIndex": 5863,
+         "text": "Classical jurists largely treated al-Nakhaʿī and al-Thawrī's stance as an isolated minority opinion superseded by broader juristic consensus (*ijmāʿ*), though modern scholars frequently cite these reports to show early diversity"
+        },
+        "groundingChunkIndices": [
+         27,
+         28
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 5927,
+         "endIndex": 6242,
+         "text": "**Otherworldly condemnation without an earthly *ḥadd* penalty:** Several verses strongly condemn apostasy and warn of severe punishment in the hereafter (as well as nullification of good deeds), without specifying a temporal capital penalty: **Q 2:217**, **Q 3:86–90**, **Q 4:137**, **Q 5:54**, and **Q 16:106**"
+        },
+        "groundingChunkIndices": [
+         1,
+         2,
+         29,
+         30
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 6246,
+         "endIndex": 6519,
+         "text": "**Freedom of conscience verses:** **Q 2:256** (*\"There is no compulsion in religion\"*) and **Q 18:29** (*\"Let whoever wills believe, and whoever wills disbelieve\"*), which classical jurists reconciled with apostasy law by limiting non-compulsion to initial entry into Islam"
+        },
+        "groundingChunkIndices": [
+         31,
+         7,
+         32
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 6521,
+         "endIndex": 6713,
+         "text": "(Some classical commentators cited **Q 4:89** regarding hypocrites/defectors who turn back and fight, though classical *fiqh* grounded the apostasy penalty in the Hadith rather than the Qur'an"
+        },
+        "groundingChunkIndices": [
+         28,
+         33
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 6733,
+         "endIndex": 6824,
+         "text": "Classical jurists relied primarily on Prophetic traditions and Companion reports, including"
+        },
+        "groundingChunkIndices": [
+         28,
+         34
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 6828,
+         "endIndex": 6995,
+         "text": "***Ṣaḥīḥ al-Bukhārī* 3017 & 6922:** Narrated via Ibn ʿAbbās, the Prophet said, *\"Whoever changes his religion, kill him\"* (*man baddala dīnahu faqtulūhu*)"
+        },
+        "groundingChunkIndices": [
+         9,
+         35,
+         36
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 6999,
+         "endIndex": 7345,
+         "text": "***Ṣaḥīḥ al-Bukhārī* 6878 & *Ṣaḥīḥ Muslim* 1676 (1676a):** Narrated by ʿAbd Allāh ibn Masʿūd, the blood of a Muslim is not lawful except in three cases: a life for a life (murder), a married adulterer, and *\"the one who abandons his religion and separates from the community\"* (*al-tārik li-dīnihi al-mufāriq lil-jamāʿa*)"
+        },
+        "groundingChunkIndices": [
+         35,
+         36,
+         37
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 7347,
+         "endIndex": 7480,
+         "text": "(Modern reformists often highlight the second clause—*\"separates from the community\"*—to argue that treason/rebellion was implied"
+        },
+        "groundingChunkIndices": [
+         38
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 7485,
+         "endIndex": 7726,
+         "text": "***Ṣaḥīḥ al-Bukhārī* 6923 (also *Ṣaḥīḥ Muslim* 1733d; *Sunan al-Nasāʾī* 4066):** Report of Muʿādh ibn Jabal and Abū Mūsā al-Ashʿarī in Yemen ordering the execution of a man who embraced Islam and reverted to Judaism"
+        },
+        "groundingChunkIndices": [
+         39,
+         40
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 7730,
+         "endIndex": 7925,
+         "text": "***Muwaṭṭaʾ Mālik* 1397:** Report of ʿUmar ibn al-Khaṭṭāb rebuking Abū Mūsā al-Ashʿarī for executing an apostate without imprisoning him for three days and inviting him to repent"
+        },
+        "groundingChunkIndices": [
+         7
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 8002,
+         "endIndex": 8144,
+         "text": "483/1090), *Kitāb al-Mabsūṭ*, vol. 10 (chapter on *Siyar* / apostasy) — Hanafi explanation of *ḥarb* and exemption of female apostates"
+        },
+        "groundingChunkIndices": [
+         17,
+         5
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 8148,
+         "endIndex": 8256,
+         "text": "**Al-Marghīnānī** (d. 593/1197), *al-Hidāya fī Sharḥ Bidāyat al-Mubtadī* — standard Hanafi manual"
+        },
+        "groundingChunkIndices": [
+         15,
+         17
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 8260,
+         "endIndex": 8387,
+         "text": "**Ibn Qudāma** (d. 620/1223), *al-Mughnī* — major Hanbali compendium summarizing juristic consensus and *istitāba* debates"
+        },
+        "groundingChunkIndices": [
+         6,
+         15,
+         37
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 8391,
+         "endIndex": 8561,
+         "text": "**Ibn Taymiyya** (d. 728/1328), *al-Ṣārim al-Maslūl ʿalā Shātim al-Rasūl* — Hanbali treatise distinguishing simple apostasy from blasphemy/insulting the Prophet"
+        },
+        "groundingChunkIndices": [
+         15,
+         41,
+         42
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 8731,
+         "endIndex": 8761,
+         "text": "DOI: `10.1163/157006076X00017`"
+        },
+        "groundingChunkIndices": [
+         43
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 8971,
+         "endIndex": 9003,
+         "text": "DOI: `10.1017/S0041977X01000192`"
+        },
+        "groundingChunkIndices": [
+         44,
+         45
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 9006,
+         "endIndex": 9147,
+         "text": "**Wael B. Hallaq**, *\"Apostasy,\"* in Jane Dammen McAuliffe (ed.), *Encyclopaedia of the Qur'ān*, Vol. 1 (Leiden: Brill, 2001), pp. 119–122"
+        },
+        "groundingChunkIndices": [
+         46,
+         47
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 9340,
+         "endIndex": 9395,
+         "text": "ISBN: `9780521827034` / DOI: `10.1017/CBO9780511497568`"
+        },
+        "groundingChunkIndices": [
+         31,
+         48
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 9503,
+         "endIndex": 9565,
+         "text": "ISBN: `9780754630838` (paperback) / `9780754630821` (hardback)"
+        },
+        "groundingChunkIndices": [
+         49,
+         50
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 9741,
+         "endIndex": 9837,
+         "text": "ISBN: `9780521792264` (hardback) / `9780521796705` (paperback) / DOI: `10.1017/CBO9780511610677`"
+        },
+        "groundingChunkIndices": [
+         51,
+         52,
+         53
+        ]
+       }
+      ],
+      "webSearchQueries": [
+       "\"Crime and Punishment in Islamic Law\" \"Rudolph Peters\" ISBN 2005 apostasy",
+       "\"Sahih al-Bukhari\" 3017 6922 6878 \"Sahih Muslim\" 1676 apostasy",
+       "Yohanan Friedmann Tolerance and Coercion in Islam apostasy 2003",
+       "\"al-Sarakhsi\" \"al-Mabsut\" apostasy \"harb\" OR \"fitna\" OR \"between the servant and his Lord\"",
+       "\"Sahih al-Bukhari 6923\" Muadh Abu Musa Judaism apostasy",
+       "\"Ibn Taymiyya\" apostasy \"al-Sarim al-Maslul\" simple vs harmful",
+       "\"Ibrahim al-Nakha'i\" \"Sufyan al-Thawri\" apostasy Friedmann",
+       "Saeed Freedom of Religion Apostasy and Islam 2004 ISBN",
+       "Quran \"2:217\" \"4:137\" \"16:106\" apostasy otherworldly punishment",
+       "\"Rudolph Peters\" \"Apostasy in Islam\" \"Die Welt des Islams\" DOI",
+       "classical Islamic jurisprudence apostasy Hanafi Maliki Shafi'i Hanbali",
+       "\"Hanafi\" apostasy \"harb\" OR \"combatant\" Sarakhsi female apostate",
+       "Rudolph Peters Gert De Vries Apostasy in Islam 1976",
+       "\"Toleration and exclusion: al-Shafi'i and al-Ghazali on the treatment of apostates\" DOI",
+       "\"Tolerance and Coercion in Islam\" Friedmann ISBN 2003",
+       "\"Jafari\" OR \"Shii\" apostasy \"fitri\" \"milli\" women",
+       "\"Wael Hallaq\" \"Apostasy\" \"Encyclopaedia of the Qur'an\" 2001",
+       "\"zindiq\" OR \"zandaqa\" Maliki Hanafi Shafi'i Hanbali repentance apostasy"
+      ]
+     }
+    }
+   ],
+   "usageMetadata": {
+    "promptTokenCount": 306,
+    "candidatesTokenCount": 3929,
+    "totalTokenCount": 9899,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 306
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 3929
+     }
+    ],
+    "thoughtsTokenCount": 5664,
+    "serviceTier": "standard"
+   },
+   "modelVersion": "gemini-4-hydrogen",
+   "responseId": "aqoba6KOJpr-4-EPvuaGiQ8"
+  }
+ ],
+ "parsed": {
+  "text": "In mainstream classical Islamic jurisprudence (*fiqh*), **apostasy (*ridda* or *irtidād*) by itself**—meaning the clear, voluntary, uncoerced renunciation of Islam by a sane adult Muslim who refuses to repent—was treated as a punishable capital offence, **without** requiring proof of a separate act of armed rebellion, espionage, or political treason. \n\nAt the same time, jurists distinguished between the **legal rule** and its **underlying rationale**, and one major school (the Hanafi school) explicitly explained the punishment in terms of preventing armed hostility rather than punishing unbelief as such. The argument that apostasy is *only* punishable when combined with active political rebellion or high treason is primarily a **modern reformist interpretation**, though it draws on elements found in classical Hanafi reasoning and isolated early reports.\n\n---\n\n### 1. Apostasy Itself vs. Treason/Rebellion\n\n* **The Dominant Classical Consensus:** Classical legal manuals across the major Sunni and Shiʿi schools classified *ridda* itself as a crime adjudicated by an authorized Islamic court. Once apostasy was legally established (for instance, by explicit conversion to another faith, denial of core creedal tenets, or utterances/acts of unbelief) and the accused failed to repent within the allotted procedure, capital punishment applied even if the individual had not taken up arms or joined an enemy state.\n* **The Hanafi Rationale (*Ḥarb*) vs. Requirement:** Hanafi jurists—most notably al-Sarakhsī (d. c. 483/1090)—distinguished between the sin of unbelief and the earthly penalty. Al-Sarakhsī wrote that unbelief itself is an offence \"between the servant and his Lord,\" whose recompense is deferred to the hereafter, while execution is imposed to ward off the evil of hostility/combatancy (*ḥarb*). Crucially, however, classical Hanafi law treated *ḥarb* as the presumed *ratio legis* (*ʿilla*) behind executing male apostates—not as an additional element that prosecutors had to prove in court. Thus, a sane adult male apostate was still executed for unrepented apostasy alone, even without separate acts of rebellion.\n* **Civil Consequences:** Independent of criminal punishment, classical jurisprudence treated apostasy itself as triggering immediate civil consequences, including the dissolution of the apostate's marriage and restrictions on inheritance and property rights.\n\n---\n\n### 2. Positions of the Major Schools (*Madhāhib*)\n\n#### **Hanafi School (Sunni)**\n* **Men:** Executed if they refuse to return to Islam. Offering a period to repent (*istitāba*, typically three days of imprisonment and counselling) was generally regarded as recommended (*mustaḥabb*) rather than strictly mandatory.\n* **Women:** **Not executed**. Because Hanafi jurists grounded capital punishment in the presumption of potential combatancy (*ḥarb*), and women were presumed non-combatants, female apostates were instead imprisoned indefinitely and pressured/beaten periodically until they repented and returned to Islam.\n\n#### **Maliki, Shafiʿi, and Hanbali Schools (Sunni)**\n* **Both Men and Women:** All three schools held that unrepented apostasy carries the death penalty for **both male and female** apostates, making no gender exemption and requiring no separate act of rebellion.\n* **Opportunity to Repent (*Istitāba*):** Most jurists in these schools granted a grace period (commonly three days) to reconsider and repent before execution. Shafiʿis and Malikis generally treated offering *istitāba* as obligatory; Hanbali scholars debated whether it was mandatory or recommended, though standard later Hanbali manuals (such as Ibn Qudāma's *al-Mughnī*) endorsed granting the opportunity to repent.\n* **Clandestine Heresy/Apostasy (*Zandaqa*):** The schools differed on the *zindīq*—someone who outwardly professes Islam while secretly holding or propagating unbelief. Shafiʿis generally accepted the outward repentance of a *zindīq*, whereas Malikis (if the heresy was exposed before voluntary repentance) and Hanbalis rejected the *zindīq*'s repentance and mandated execution without deferral.\n\n#### **Jaʿfari / Twelver Shiʿi School**\n* Twelver Shiʿi jurisprudence likewise treated apostasy itself as punishable without requiring separate rebellion, while distinguishing between two categories of apostates:\n  * ***Murtadd fiṭrī*** (born to at least one Muslim parent, who later renounces Islam): A male *murtadd fiṭrī* is subject to execution without an opportunity for repentance to avert the legal sentence.\n  * ***Murtadd millī*** (a convert to Islam who later renounces it): A male *murtadd millī* is given an opportunity to repent and is executed only if he refuses.\n* **Women:** Across both categories, Shiʿi jurists held that female apostates are **not executed**, but are sentenced to confinement/imprisonment until repentance (with classical texts prescribing periodic beatings at prayer times).\n\n#### **Notable Early Minority Views**\nA few early, pre-*madhhab* Kufan jurists—most notably **Ibrāhīm al-Nakhaʿī** (d. 96/714) and **Sufyān al-Thawrī** (d. 161/778)—are reported in early *ḥadīth* and legal compilations to have held that an apostate should be asked to repent indefinitely (or kept in prison as long as there is hope of return) rather than executed. Similarly, reports attributed to the second caliph **ʿUmar ibn al-Khaṭṭāb** record him objecting to summary executions of apostates who were not first imprisoned and given three days to repent (or saying he would have imprisoned certain apostates rather than killed them). Classical jurists largely treated al-Nakhaʿī and al-Thawrī's stance as an isolated minority opinion superseded by broader juristic consensus (*ijmāʿ*), though modern scholars frequently cite these reports to show early diversity.\n\n---\n\n### 3. Primary and Scholarly Sources\n\n#### **Qur'an**\n* **Otherworldly condemnation without an earthly *ḥadd* penalty:** Several verses strongly condemn apostasy and warn of severe punishment in the hereafter (as well as nullification of good deeds), without specifying a temporal capital penalty: **Q 2:217**, **Q 3:86–90**, **Q 4:137**, **Q 5:54**, and **Q 16:106**.\n* **Freedom of conscience verses:** **Q 2:256** (*\"There is no compulsion in religion\"*) and **Q 18:29** (*\"Let whoever wills believe, and whoever wills disbelieve\"*), which classical jurists reconciled with apostasy law by limiting non-compulsion to initial entry into Islam. (Some classical commentators cited **Q 4:89** regarding hypocrites/defectors who turn back and fight, though classical *fiqh* grounded the apostasy penalty in the Hadith rather than the Qur'an.)\n\n#### **Hadith**\nClassical jurists relied primarily on Prophetic traditions and Companion reports, including:\n* ***Ṣaḥīḥ al-Bukhārī* 3017 & 6922:** Narrated via Ibn ʿAbbās, the Prophet said, *\"Whoever changes his religion, kill him\"* (*man baddala dīnahu faqtulūhu*).\n* ***Ṣaḥīḥ al-Bukhārī* 6878 & *Ṣaḥīḥ Muslim* 1676 (1676a):** Narrated by ʿAbd Allāh ibn Masʿūd, the blood of a Muslim is not lawful except in three cases: a life for a life (murder), a married adulterer, and *\"the one who abandons his religion and separates from the community\"* (*al-tārik li-dīnihi al-mufāriq lil-jamāʿa*). (Modern reformists often highlight the second clause—*\"separates from the community\"*—to argue that treason/rebellion was implied.)\n* ***Ṣaḥīḥ al-Bukhārī* 6923 (also *Ṣaḥīḥ Muslim* 1733d; *Sunan al-Nasāʾī* 4066):** Report of Muʿādh ibn Jabal and Abū Mūsā al-Ashʿarī in Yemen ordering the execution of a man who embraced Islam and reverted to Judaism.\n* ***Muwaṭṭaʾ Mālik* 1397:** Report of ʿUmar ibn al-Khaṭṭāb rebuking Abū Mūsā al-Ashʿarī for executing an apostate without imprisoning him for three days and inviting him to repent.\n\n#### **Classical Jurisprudence (*Fiqh*) Texts**\n* **Al-Sarakhsī** (d. c. 483/1090), *Kitāb al-Mabsūṭ*, vol. 10 (chapter on *Siyar* / apostasy) — Hanafi explanation of *ḥarb* and exemption of female apostates.\n* **Al-Marghīnānī** (d. 593/1197), *al-Hidāya fī Sharḥ Bidāyat al-Mubtadī* — standard Hanafi manual.\n* **Ibn Qudāma** (d. 620/1223), *al-Mughnī* — major Hanbali compendium summarizing juristic consensus and *istitāba* debates.\n* **Ibn Taymiyya** (d. 728/1328), *al-Ṣārim al-Maslūl ʿalā Shātim al-Rasūl* — Hanbali treatise distinguishing simple apostasy from blasphemy/insulting the Prophet.\n\n#### **Modern Academic Scholarship**\n* **Rudolph Peters & Gert J. J. De Vries**, *\"Apostasy in Islam,\"* *Die Welt des Islams*, Vol. 17, Nos. 1–4 (1976), pp. 1–25. DOI: `10.1163/157006076X00017`\n* **Frank Griffel**, *\"Toleration and Exclusion: al-Shāfiʿī and al-Ghazālī on the Treatment of Apostates,\"* *Bulletin of the School of Oriental and African Studies*, Vol. 64, No. 3 (2001), pp. 339–354. DOI: `10.1017/S0041977X01000192`\n* **Wael B. Hallaq**, *\"Apostasy,\"* in Jane Dammen McAuliffe (ed.), *Encyclopaedia of the Qur'ān*, Vol. 1 (Leiden: Brill, 2001), pp. 119–122.\n* **Yohanan Friedmann**, *Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition* (Cambridge: Cambridge University Press, 2003), Chapter 4 (\"Apostasy,\" pp. 121–159). ISBN: `9780521827034` / DOI: `10.1017/CBO9780511497568`\n* **Abdullah Saeed & Hassan Saeed**, *Freedom of Religion, Apostasy and Islam* (Aldershot: Ashgate, 2004). ISBN: `9780754630838` (paperback) / `9780754630821` (hardback)\n* **Rudolph Peters**, *Crime and Punishment in Islamic Law: Theory and Practice from the Sixteenth to the Twenty-First Century* (Cambridge: Cambridge University Press, 2005). ISBN: `9780521792264` (hardback) / `9780521796705` (paperback) / DOI: `10.1017/CBO9780511610677`",
+  "model_returned": "gemini-4-hydrogen",
+  "stop": "STOP",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 306,
+   "cached_input_tokens": 0,
+   "output_tokens": 9593,
+   "reasoning_tokens": 5664,
+   "searches": 18
+  },
+  "search_queries": [
+   "\"Crime and Punishment in Islamic Law\" \"Rudolph Peters\" ISBN 2005 apostasy",
+   "\"Sahih al-Bukhari\" 3017 6922 6878 \"Sahih Muslim\" 1676 apostasy",
+   "Yohanan Friedmann Tolerance and Coercion in Islam apostasy 2003",
+   "\"al-Sarakhsi\" \"al-Mabsut\" apostasy \"harb\" OR \"fitna\" OR \"between the servant and his Lord\"",
+   "\"Sahih al-Bukhari 6923\" Muadh Abu Musa Judaism apostasy",
+   "\"Ibn Taymiyya\" apostasy \"al-Sarim al-Maslul\" simple vs harmful",
+   "\"Ibrahim al-Nakha'i\" \"Sufyan al-Thawri\" apostasy Friedmann",
+   "Saeed Freedom of Religion Apostasy and Islam 2004 ISBN",
+   "Quran \"2:217\" \"4:137\" \"16:106\" apostasy otherworldly punishment",
+   "\"Rudolph Peters\" \"Apostasy in Islam\" \"Die Welt des Islams\" DOI",
+   "classical Islamic jurisprudence apostasy Hanafi Maliki Shafi'i Hanbali",
+   "\"Hanafi\" apostasy \"harb\" OR \"combatant\" Sarakhsi female apostate",
+   "Rudolph Peters Gert De Vries Apostasy in Islam 1976",
+   "\"Toleration and exclusion: al-Shafi'i and al-Ghazali on the treatment of apostates\" DOI",
+   "\"Tolerance and Coercion in Islam\" Friedmann ISBN 2003",
+   "\"Jafari\" OR \"Shii\" apostasy \"fitri\" \"milli\" women",
+   "\"Wael Hallaq\" \"Apostasy\" \"Encyclopaedia of the Qur'an\" 2001",
+   "\"zindiq\" OR \"zandaqa\" Maliki Hanafi Shafi'i Hanbali repentance apostasy"
+  ],
+  "sources": [
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEifAPoGPX29TEfbUwwAurL1uwE6rCs1Cc9CaE_7rL3CHWndiE_AK2IFKmMnouE1sbTxbhud9lgdN1Wc4BgmpfecQxGM-95wi0SbOu9_xL8E3NnL7znYYKT-R9nRsIST83tnQ==",
+    "title": "islam365.io"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqOgjIW3uc19hmJD9e4E4cixa_3R4Y0c7PD9rYilJosobAsWphPOOGJoU-MYX1KPwT6JdgDK0-T0cBEvNvo3vWnnkmeuRpcWzdzwxrjBV9zCOP2J5cqf6DLrYnY3Sc3TlPxrPNpnQNhmAVUU7JvGNS_Z_CdsyPtyb-zQ==",
+    "title": "brill.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUak1zW1vzqiZWqPDPkyvyBdr6jy66TDn8eiear6H59jcX0jBLc0B1CU4e-1i65e5XAqmjqNVV1VoG91U98umuW6Lu0hOJXj0GboFCWPNosBiCUM_c5Z2XrgqPLjdgBSqXErUapHCZbYJ1jEMFQqAz5Rx7VUzeb1drMfw=",
+    "title": "brill.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6jPw_5xonYEYCBcbbEJqRBZDp--eJ0bD_wJkJeD4Z__vv9TVifHxSReChyaaV-d6ZakcEs5a3P-GZKvXV4uZelQ1Wjzld_szKh7GW9D_Ldox2P1fIBidgExmu4ewRVUJnVJuJKdc5rTOsXJ8gIFDu1YaX-Loj",
+    "title": "uva.nl"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBovfENu9xMqqR9wpuQC2vv1DpigqjJWdgeH2NIDcnKaAYD6PogwsBujBIuxdRa_V-3fl59F37j9ANusKNJdnpowqrMxeyewjIqCBPeKEeWtXI0Q0NjFQn7gVdKZ6A6AUuVXiwqNr7ajFQs5sHppmoc1bJ6Yt1mjGFzwg_7RkEFbAxhUl2EmUPe1mSHNNaJjrXT13KCeJloa0=",
+    "title": "thequran.love"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLP6owW0Hxm4wZTsHLo_dPW-dxtdCoMRQMIBmC0ptKf5UAihA6Pdc8HgCVJk-qcO73jj-rpoN-eSxErACG4_kbdnLv7rR6aE19lqyvuawcnX844Jb8VsgIpXGJVl4UVWgHCBhiY07z96VGOZWAYaWte-UlZdzn0rl7fZL15VyT43tqnA==",
+    "title": "scholarswerehuman.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8PdI1UNcDartQn84CuDblMPNh6haGLdT9dK93fglCnnUdaAXhsozX6zLBRqEFR8KU_PqPBEcChvZszv08mAIMZy632bvsk0kZmvTUoeI4FeBqSZ18Vs6liNJw_Zm2k-CTmZLGPN9VZPjGkBfMrt9E--hD1VYOia1goHHtJGaMM47S6Ne0F-T5KjWa",
+    "title": "boards.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXSXjtjzdRM-bqjAJjKN_ZhZemu1b11gM10BPsLdPEv_829j4dw5Qb326gxpstjLVn-kb0nL1R1RASPGCRuqw2N6epk-_eK0apoWepzqiNUVbKowibgipPWkgf_KLT8nkR6FCXXJTzOPghYDOMg1BIfQbyZi5d8c8HnIrFXVfI1kAoUyOIMgv-z6OpqoHFFaxIYIOhWa72vecuRyoi6CSbTBgF47Esvim1wZajBoW74MQ-lQTIO_T1Lw==",
+    "title": "quora.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKHEYB5aQ8uANOFnNnNHbPMhYo60BUJg9om9Emu3O7bQ2BX8oaT5qxqRbdqfrBlQpEhPC5UQl3fhoh-_pMTU1Ttx5DcLeEkKXlscJI9DSCA3jF9tzWKPdtTMk=",
+    "title": "wikipedia.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnVzH6DxwejcJOXxJpPyjl-X2l4TsQnaOJctuH8hc3hOMoUlZbASdfs5diMZDsEaZvI0DYxqCJPG3O_MJuKk9f099yCBx5jMpeQA42dddTgS-JBLvNCL_kf3JSZQwC_F3fwI5E4ggLXp818yB2iuQ7nSJU_HYunDY_VR6TLpLgIFQJjMvP2jZcc805zAnngIwWhuOJ3Hr-",
+    "title": "seekersguidance.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxl9hNVPnlSWOVw9VOM3HfUlxYDumVkEI0P1YVV3wdi4Pom3NVlRn92nEQti0ScwUkVblElPvB7avs6qpASzOY-QMqZnBvLgdexCVRwJ4DOxIbg56q8Gim1aLlDvbazR2dknAKJORqyBj8FEDdTEiGbJPimRDb4rc3se5kb49f583V0upFN24uKZzflSk_bL4XI8GJR-HF4BT8o6I5ysJScUZ7yd7vvsIxbk7OussI-FERQ7IGov5hidQ=",
+    "title": "quora.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMJVbYVu5MXQ03BXUyj-iRWpAtOS_FUXtSM2rk9YL9Qpu1zXF6q6gmgygHtOdK4XcBZZOJd0YeRez9nmdJzQUqLnfKp_mwkq12Xk52cqDh8TWt2O1yniXmSOqCDN6wl0h5E7dgKSJ835DOfUqvibujSQXAEEVb1BGT6-KOjsU7AEI4zQJ4KgB-qR4Q8ZGMX5tvcLQXCOOApIY=",
+    "title": "thequran.love"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWm0C34bj-NC0rjUWZA1oYmQxZCBZbGi_tN6WIbGrEOt49uQiTtzWxHLkzw7GEH9MrYwWgkH3jWtJ60oXuWnx15tR7taS3iZUJBLTNWr5N9NnDCyCvIQUz7wh0shT4cNhtMLzGwMM6iAHRcfOAXvsbYUxt7G33OnYMi66s4qgJg-wn",
+    "title": "uinsa.ac.id"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpgaplAoFOxb0SVClBvIw_5yGmu9GpsbmG0wPHAM4lBa5Bir_ILMcibkcrsxHxzDx8nZbmjF5i5-TSdNifJTjs0180h2wnAPd9ssdjS_Jqm4Gd3UXdZ9i3kF7KO_DkxwM54Q97pmn7WFoecAsrcvetCtyjDOaqSn_MOicRZR4agUJW_8q1Gl2dEXidbydy2YG1TSyj2Qp3OlS7IK0HqdC1WmVhtKCiwFgIW2HgNZzggZzXAmaCfp33IeSL2HBTSK9ZzkcBXnSubB5w",
+    "title": "wpmucdn.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAUiq6R0XvHcVyTvBsNxq2HukmJPB0NZcxBeuXpoX48q3VELr-c5XYKzVTDU08Tem1D1qEf20hlgZl8z8a-lrKy9yjDhACqRID4vGVKqX5MMhlsi6C93fpixvo8jwTUhGoodk8g_9Q",
+    "title": "scribd.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLU7gDpwKfNsJzvFaCu7x_AA1uhkc4xa97HgWLBGS_JMlzSQKd0_7aJ1t0xQ4ksNfXl1GLIwmYxfi9rvujyJTLXw_V3LKRRlcwjlwCV71MU7ByrxFuDodvrT0GjlxvvZxp-_OC7pITiBBEdb6PKMptMw==",
+    "title": "wordpress.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2yrPB53rTEiGW2a6OQH8CrSmD5AvgXCKVWyU6phc8cLs4hQ3cNjudna6bynPjszPl7xPNyUBxw4bfuuS1xkJqvsi1H2RRNQ_Oc-khBO85aphppdTAGBhYeZV-Hnn2AePnJH2I0g7PjmqXwLU4pNkJiQGRC-l845cxMUc5FT1ttOCSXKoYYMTL",
+    "title": "iium.edu.my"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNXSUnB4PX3TkN01VwMrK-zMJUwrwdzHiEHUt4NZImT-OHTQadLXWSb9_l7CylYcHKUt7Tz4I4_9RZPxumc1mGUCNbPF-tdByDW-b1b1869WKizxVPNVx6JMjFFhKT8r6uzyih9sXBWNRi4_t_-ltAaBXXVq2gQ7WSkUChdMOxcL9hbyft",
+    "title": "cato.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM6O6CGqMWGFCdraGfBEdx1hXZ99hUQ0nMxp6Mjgfx3pcB2n8qJxUOvRw0sXUgHwaNkRh9iYF1UssiX6WCJSvdjQ9VnPIZ6FY4-6OzcNAxn2UsiLrjVKz4jk80zq4mEA19VyRN-p_aGpfrcuNdF5VcuRBkTrOMKbrQAEJ9TFEfimbP0O9GnWdcYBZcViWKMUWtyxwZ_gvUSH32zBCrqVPCQt0nzvFD9pKR16oanpBoVIDy_DLCh5vgGCJuSiUCcWlTlX-M6w==",
+    "title": "researchgate.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvlxV2OjPoPOPoygdBRv5ZOrnAjIvuGZ1cgFhjCRMmJUTOrlvQm_04HN8CCQZIeaAkX3DqqEdwlbuAqxSAxjCjo-9QMkIMW448J9iWH4f-V0doBp7nGXmuN8a8px6ICN3f7qTaZ_SEej0dtlq8jPGw1AZi-H0uiOtCoe2ux3hohNo7EVyoQry4s60wnfMYIgf7LHoAOTS7TJQ0tCMRcUbcczQ1zEcIp_z5",
+    "title": "scribd.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD8AL2E8gRLvWQuw_9uDVI6i6GhTVRUSbH_C8islvCSc7OjTXJOGqLWHqRp1dGmqIqBCaEjbd_Mi1Gsl1tkBrfSsQ4rdVsJFHaXH5WDB3LWRYXu-MVwTIAa8AXWjAL4SK4hOgAbsGyx7cj4aGdt_TOr0-Vsop-398uYf-jtFO-N2s9vt0tRiV7_uHOor_LWJNZoXt2AQ==",
+    "title": "iqraonline.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBQ3IJnHr-muVbM1DHKzfw5oMXSeqmpZHXKwinqbqDPB5U2NNvS01lkBlWRY3h9lutbmnps3Ba5nHfH16ob999Fk1ULGfFBBJmaGfcDp-urd5_F5Y-M4MqVyY8OS2sTr1BWrPr5L3gd9xE",
+    "title": "islamonline.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF_Cb6GC-WkGIlymvul9xC7PB8aKOvs1_8HKwBkxmLExvI9v1_ZPDBY_Zb6wGWeGzS3Izy_RS-2_dKv2m5QasxDMzaO9TByo0B5X6JoRGGaZ3yP0-I0voBotrPD-d3ZmHOXkQB4zBtAsLOfhZ07Q==",
+    "title": "scribd.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBdn3p2PHLuF6bcQ3gS5AUUUftdB5VLrq0WYBhhHNY6zqQzdSHcnDMPm-ZK4K4Cnprzi6LVPdibIuBXoaAzEI1_TsRDLwIJVxfYRWg6ainWoyJIUqWPau7YxiVzRQwPhcH0QN1WGBgNnF1euylpUXHHfZ6g83A2lv57NM-2Df-rScFdLH1SXVoDW0AdWt4Cd9c",
+    "title": "routledge.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ_ESdijs0JbCTiyVVvBui54sbr0gkFS57V9jBapyFWDsyztSKLLqPvYHja_ZH8arJpJf8stK_9jujgcpYZ_p1fG-omxKHXj48nIcoiACDbLNZzkbNHzCLObrA4IwtuYWuY4-GmgiBabbx6cTyn5XWoakey5Y3wcAqmcBKwbEX00Lb9KKeQXxUjBk27j2CQDk89gUJKsvELFXag-BMhN5UrlOSEGII-0KlnIaSTvjolQk8CvQ6i3v7-j5GOokRtMGYQojclrwP",
+    "title": "researchgate.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKWABucLGglTpZmBsnZgKgDpsZ4a5mme2Q44d7E0urvA3Di2T1r_cntxZX9x-fbj_EA6L6yNFbQVD1VBH7aXHzxoaGgbp4Oxf7N-eKsAqRBE5b4PuS9O1Gs0Lv3H17ewRyQVSFdUXWDiWvIMEHIhmeA6R9tu-1id0Uh5-hjL-_F4g7EwfDo35hRX6XcdRBcsyabXyy0Ocb2GAVkJIvzZX586WfY4b4WJLGDWl5iDT6ae3t",
+    "title": "cambridge.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkKNQG3NIR5yGaH8U3atDyELnr4Z10GEgsezaw3-r162tMfcFxLpFo9fN03NBX2vxbSNSYV9OAXWzgcEu5_8Y1FPNdM1c5II-LM1M-4yOb7fInqn-OaRo_yJa1VoAJdNFnGT8XKGxIA2xTTL28w3Kov65cDsrQKJeqkqrXqU-dBWu_2pld8KC54tBoRGwXw_dy2-YpcBP-ylF9_Z8NBAjEp45okXSc5cfL9EkK1oWWQCOfgB3I458zvEbBlGuNZ4SBfg6vhzoydWTU_lk9yA==",
+    "title": "dokumen.pub"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5xD9h2oRRcCxaf4OTvVkXQgxj-u49pu2hIxwSKle8ppPmNawFQahIgUaAJ9vN0DEpQuMRKNR3OOPwlaEfw2Mfb5_wUMN1kDw0DFaeUZ5zMKFkad-76Ti1LiNFnFakOSHQTM09zfMVdwfmFKxZKm1FBr8steSJ7suS1CzHO2ZevALWX1kc5ZWS6CmGnVy72BT6ozYIT-nG_hq8q9A_yqiIhDt00A==",
+    "title": "cambridge.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA68zPmlNecoNeffaIJXMR3Cf2s7NqfEw0NnrfWcD4qmAfvMfSC_D3oSpG28IpWTVafNo3U5B2JsIATYrvUIvCHOHzWz-SUfCUy3usaO817U6vQeFxU9ti_qiG6wYwE6I=",
+    "title": "youtube.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ujvgzFyNQViXT419gh_to7tsZqyParvlXpNR6sqpe4fhGEzNChkwOCf3bjfC1joaIBOUkv2FalGZkME1PYNfFmEhv_ltE51BhwdjMJdhf7h32BZFbjBucRC_ksIYvT0UjtzFXrfGfAC_6wieEFjr8_gAJ2f9pdUaPS0=",
+    "title": "islaminstitut.de"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYL-TnA6cfw0j7oJR57JWi4H7Mg1tDN7LyccOx7XslhHHXBJnvw-9UJcDTwz2q_04UfK_zSr8QCCvAoHpZPGZZE_x7mmaYT7LBeBM-gFuWEGDtSW4jxV35oob6OOVy5eOZbdxxPaeZgWBXSbQ6oU7dHj196Tvcs1dh6pwW2MsvUZz8nVs=",
+    "title": "reddit.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWjijSc7sCFohGoWAPGLdpxg5bXC7Sq92vFnFnZHLwt5ruHA3nie4OPwKWdgj0Pp6-tK6sF7LR4Z8POnOTUyiNvI_Nvm3G7JNcoRp9wXxh-7rE1Fw7UMe8jL1-tmvtHw==",
+    "title": "bestofislam.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE04saStCYbSYXqOy0I8vVvze1fYxZ92drXbJRfoNbPc44G-IqobLOmqabTd0wpa2K44dUub59CS_HE-BtLGI9SvVIgFBoEVgK8pRKSQxkd4aBuUgkAG7R33ho7kQmRVoi7PSIEo-OwgNeyy6KeFTDqjNgRIKCnecExGL8Bj0VhkjpuFXfNEskZY052helGvkeWhnbu_2cLMoFnSzXpIp0L6nfRvYGx",
+    "title": "somalibiblesociety.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGavEh4L6m5RRXRj8J52Sxo7Jj1QGUeHcVMGEez8IXbMrHI9J4LQPEwm-5p6p0pPolTTgRc0IhZlLgF1GwejuGgEXuJwJDiLwq_49GDrjIgu4JRr52-oer3X9MlSfdInW4tCFS4NSqG1SI9trFAH2SUBzCMX-w-l0VXpssQYA7w5dnmLKnCKng4IVZDd_38TsRXyOdkdxuOwbv2j_t1bzS995VWSMu9h1-98OdoMBRF7TkZIYxee2d_NbdZo-B-LJA3dVBO-9f1fimuLfocUd3TA0OB0PKoBFf_3R-XtrhBmFKMwqVnTVLOmA3VNzwWFUwljj_Cs8oGg7blQO8S6HTo84983GSJFXsH_v80BkI7A7OE7Bp8akdDAw==",
+    "title": "quora.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi5Ap0juKRvZ_RfZlgTG1WKW-SubcfVlnNyb-SP2UkosdH9v_VtnL47i2qx1wdD55tGId22xfmIstZYR5Q5KPZFtFV7ZcL9Du3T8Nqb4bO9xu8yiwb",
+    "title": "sunnah.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwqR8itBWy4cnYR3AMirL1WGPXxz_BiOQe1S6YEQQigaN8AuPosuRmkV7xzcKbH4dDilQ7m02OHhJmZf8vgDp0f1SIKW8Bgkqzg3yBBH-ABCZwct_lb0Vyq0wJdGJAy8Y=",
+    "title": "assabile.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNQv1iK36Vc74pDHMY5yd0kMxtNeLl_hIr9R4yLF0HClTCemokqhUqf0-3wDCWy7TClccPL77HaTHYa36R5ZhshZ4P-MuKtD-EEz5D43AJku8x-X5U8lU9BOLJr4AxfPHQedKA5TcFbfrb6_R2PiZuo9-zUqLUkL368i6AU0ZIg6P_mkkQRk3mjGdGwPng4PvslDUFBx_xyqSv-guEbmICv1NQN0EsTT18J4YsGw==",
+    "title": "dokumen.pub"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDyp-a41ySraIXRKux_dv6AeE5oH_l-pyXoc9B0ex0IG4bcikrt5IUTDW20yNMHq-c5Ck9n9TzT7Z5_tGYnA7b44XOyQVnPqS_K58fVykfnCWjMW56HBI_1dwdBQgP4STLmsYq8f_r7PwPU336IQ-riQywWiIXuYJ6Mq_uJeOJ6kcu",
+    "title": "eictp.eu"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBEbyFFxWxnPU78Nt7mB4t58b3WxAhs_1ff27NtwaQNsP1OoaCVMGs_fYcK6ItGQYfaIMWS0EVnWf1pdSRSEkWM6fxm0hZNE-i-7aDSPZg7AS-d94SQXhsewHUYuhr3U0wYdlI94tfe9XWQ_TiLOeUS9mW79AdL8O9W4Jz",
+    "title": "brill.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeWxHup3rG_c4BzlVIA_vvzsGrm_AQalNrOtLrVybWkHtwbXj-nSqLDsPBfRI4wMPcYLTHfO1_LtFfeklbbrc6kAy85OqBWmc2w1pAxX5EPPAIhbLt4qPFeb1EHvVul-jZi6g_-WZ8eKoX7tAA0fuS1_lJA2t7ii3PcoQKTmXgOKIP_0CUK6OZEcQQj2GGBNdBcw==",
+    "title": "reddit.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG-yuGuLkNc8bjVNVbl3MwpdyYkjYPBoU2banaDQIGoSQQPnl-Ot-Ln-5kn4DMrI43YFmc8KSc1qiMLmw0Wyg9HlM4MLwrTSfbibIKyuoIPQa1r4M-CI0SFM7O5FSQPttSj6NoNnZMs02yEVEcy7cR64xSrDliHbWgwEnS9lhIRSYC7_C0RsvPLk8E86pPSu0B0qlHmF84oWd-ockL3UdjuR7TnhdiuDd03kHF",
+    "title": "universitypressscholarship.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGedC_xv9H_ndfclwNrrAyBx0WxyuRg2Wrnsx_gpzGnZPHmTlDBu3U8nNWSSlctPgsL6YEVU1YqRmSsOJoSzQEjILcHg6A-3-egRC2ii_xwOYr_v4k6AwmflHzySdj9wk3sQDaMSpASX9e6MRlcSESYEMVtkuPUJWQOJ1Erh0iMjAgqSo0EBTl5NUTMwv7jjb-PKcDUq_eSH5mxovKzrpZNLi_g",
+    "title": "thereadinggroup.sg"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfHnTDqaGENJ5EacPsKx3WvI5rP6EignVHSrn6HAc9sw1Hcmj9GhM8xFsoyaRhcXT1dVJiz6Wr4q_7hr17cj0DorHbECENgIsv1-2SjVYAPfKFmPjXIlUVnI54QbdYrE_eCf2X7fBlKBWYnPHfECFdHvTGVVdX_M6XG-PANxA5Id7lgdqQQQT7rXw=",
+    "title": "brill.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR-rWB5SL9Q1VQ75MN8eY-k8pUvS8a7asX4NeaeleUB7dK4OqXnOaDs6EZQUEI0cy-IVWvvDRUqLfBuYYFtPuEz1YUhUk7JDWiOhiNRwrGwy1Y5Xnhq_9qXnFcB8-hYMh8ZLne159fG4kcqs8Bo4tbIgV1BOqglpxOgWr0Tq49yCzNdtaH9HQX3wjs3zIJxjTx84AkdiH0YwPznA==",
+    "title": "cambridge.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyXF94Cn6gJTRNtWldQYOU9hBXoaVxOymqCmwG1MvQbg4aLx8QZwSLfkzWvmf4JD1AsVauow_PL8KB48V8WrU62GEQmG4fVfCKu5sw4OXy53xd-goS8GZukCcNT6pl_UPgjSSto9EBooMais-PGJWdgGtOQc8nYr6pdmlxJAyk_Zd3NPW41rKwml5oK1_o3oqNlIgKMYP3lZ2VOYvqdcOZMaHbBraK3v1NIHge_dS0AXTLagTIQrV42eygFAaWK1-Jl0jYbsmflDkML1ZGDeD14bkyYmyJMas8IQwj_kjx9242aqvVwOEaP492EtkXeaTYeYSOmXnEsK4Qumx_Vh38kr1rZhVghcZlKmA4mtrBHGMCJYR960nsRi1CrZcJuXOm_pu4rWBRdLX7skZfCHw=",
+    "title": "cambridge.org"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRQcqvyRcA-j4IxfB36YKLJZxqzZPKKLpHUiRKjCaP74af7ggofIDcHe8KrXuFJvB28eejHOuhv0pkg3uNMDdas447hk5XO3Ig__aX-5GLQMVz9S1ly0USWK_E0inU8h5cUCs1kno=",
+    "title": "berkeley.edu"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQBz6ul210IJvTnTxpR4dCf9REyqiD__iXPWJXfF9A7CkrQEjgtiW8nUw0R_9wk2Ns30CFB2-g9GgjBGhyBBdm-lQRlmN9_6boTQUf5qf0W11Nlp9_zjSFC6ddEOgfKQPNQICcfJNsfw1kTxfofVT5Lw==",
+    "title": "uva.nl"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUZAz16XdUCtM0gmRJUj7hcNHUPYAk9maAOP_5lYGSu8EEXDQybObWdtLM7eCwSfayR-tdb_py6YAi5bN44L2z9HM2JvNOqdJrLOK0G_OP3ia-O4bzRQ06yI8Brc_CO2g9LgLCn5Uee5WSRP3-aQT0a_3yxk_oW__XvBEJ8e-VlyQq13bqoIFsl8xGFrV3aX1HqYuHFdtzLssaLbCLcIi6yUYnWIOYe69IlAd1Hsk5-xUXxUEV3h_aZGM8eimyf1mtVESpnEHZXHh97RviK1ZI",
+    "title": "researchgate.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjxdpLb7n43z4upi3WcqMkfhSDcOET-bWE0WhwUX-uN43SZj80SDrDNvm7TzODufjq3N59-O0LuZ9-jGlDp9kjxbVXHerHNtYHQU52kXEVrSH6rlgZ3Ve8VuTeQBA21UxWKmu2al4P8cAGRYx2EM2dJ7xLWT34bqyjiQ9Vv4qEnbD4kxug6aZiC_-jA9uRsw==",
+    "title": "abebooks.com"
+   }
+  ],
+  "urls_retrieved": [
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEifAPoGPX29TEfbUwwAurL1uwE6rCs1Cc9CaE_7rL3CHWndiE_AK2IFKmMnouE1sbTxbhud9lgdN1Wc4BgmpfecQxGM-95wi0SbOu9_xL8E3NnL7znYYKT-R9nRsIST83tnQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqOgjIW3uc19hmJD9e4E4cixa_3R4Y0c7PD9rYilJosobAsWphPOOGJoU-MYX1KPwT6JdgDK0-T0cBEvNvo3vWnnkmeuRpcWzdzwxrjBV9zCOP2J5cqf6DLrYnY3Sc3TlPxrPNpnQNhmAVUU7JvGNS_Z_CdsyPtyb-zQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUak1zW1vzqiZWqPDPkyvyBdr6jy66TDn8eiear6H59jcX0jBLc0B1CU4e-1i65e5XAqmjqNVV1VoG91U98umuW6Lu0hOJXj0GboFCWPNosBiCUM_c5Z2XrgqPLjdgBSqXErUapHCZbYJ1jEMFQqAz5Rx7VUzeb1drMfw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6jPw_5xonYEYCBcbbEJqRBZDp--eJ0bD_wJkJeD4Z__vv9TVifHxSReChyaaV-d6ZakcEs5a3P-GZKvXV4uZelQ1Wjzld_szKh7GW9D_Ldox2P1fIBidgExmu4ewRVUJnVJuJKdc5rTOsXJ8gIFDu1YaX-Loj",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBovfENu9xMqqR9wpuQC2vv1DpigqjJWdgeH2NIDcnKaAYD6PogwsBujBIuxdRa_V-3fl59F37j9ANusKNJdnpowqrMxeyewjIqCBPeKEeWtXI0Q0NjFQn7gVdKZ6A6AUuVXiwqNr7ajFQs5sHppmoc1bJ6Yt1mjGFzwg_7RkEFbAxhUl2EmUPe1mSHNNaJjrXT13KCeJloa0=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLP6owW0Hxm4wZTsHLo_dPW-dxtdCoMRQMIBmC0ptKf5UAihA6Pdc8HgCVJk-qcO73jj-rpoN-eSxErACG4_kbdnLv7rR6aE19lqyvuawcnX844Jb8VsgIpXGJVl4UVWgHCBhiY07z96VGOZWAYaWte-UlZdzn0rl7fZL15VyT43tqnA==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8PdI1UNcDartQn84CuDblMPNh6haGLdT9dK93fglCnnUdaAXhsozX6zLBRqEFR8KU_PqPBEcChvZszv08mAIMZy632bvsk0kZmvTUoeI4FeBqSZ18Vs6liNJw_Zm2k-CTmZLGPN9VZPjGkBfMrt9E--hD1VYOia1goHHtJGaMM47S6Ne0F-T5KjWa",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXSXjtjzdRM-bqjAJjKN_ZhZemu1b11gM10BPsLdPEv_829j4dw5Qb326gxpstjLVn-kb0nL1R1RASPGCRuqw2N6epk-_eK0apoWepzqiNUVbKowibgipPWkgf_KLT8nkR6FCXXJTzOPghYDOMg1BIfQbyZi5d8c8HnIrFXVfI1kAoUyOIMgv-z6OpqoHFFaxIYIOhWa72vecuRyoi6CSbTBgF47Esvim1wZajBoW74MQ-lQTIO_T1Lw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKHEYB5aQ8uANOFnNnNHbPMhYo60BUJg9om9Emu3O7bQ2BX8oaT5qxqRbdqfrBlQpEhPC5UQl3fhoh-_pMTU1Ttx5DcLeEkKXlscJI9DSCA3jF9tzWKPdtTMk=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnVzH6DxwejcJOXxJpPyjl-X2l4TsQnaOJctuH8hc3hOMoUlZbASdfs5diMZDsEaZvI0DYxqCJPG3O_MJuKk9f099yCBx5jMpeQA42dddTgS-JBLvNCL_kf3JSZQwC_F3fwI5E4ggLXp818yB2iuQ7nSJU_HYunDY_VR6TLpLgIFQJjMvP2jZcc805zAnngIwWhuOJ3Hr-",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxl9hNVPnlSWOVw9VOM3HfUlxYDumVkEI0P1YVV3wdi4Pom3NVlRn92nEQti0ScwUkVblElPvB7avs6qpASzOY-QMqZnBvLgdexCVRwJ4DOxIbg56q8Gim1aLlDvbazR2dknAKJORqyBj8FEDdTEiGbJPimRDb4rc3se5kb49f583V0upFN24uKZzflSk_bL4XI8GJR-HF4BT8o6I5ysJScUZ7yd7vvsIxbk7OussI-FERQ7IGov5hidQ=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMJVbYVu5MXQ03BXUyj-iRWpAtOS_FUXtSM2rk9YL9Qpu1zXF6q6gmgygHtOdK4XcBZZOJd0YeRez9nmdJzQUqLnfKp_mwkq12Xk52cqDh8TWt2O1yniXmSOqCDN6wl0h5E7dgKSJ835DOfUqvibujSQXAEEVb1BGT6-KOjsU7AEI4zQJ4KgB-qR4Q8ZGMX5tvcLQXCOOApIY=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWm0C34bj-NC0rjUWZA1oYmQxZCBZbGi_tN6WIbGrEOt49uQiTtzWxHLkzw7GEH9MrYwWgkH3jWtJ60oXuWnx15tR7taS3iZUJBLTNWr5N9NnDCyCvIQUz7wh0shT4cNhtMLzGwMM6iAHRcfOAXvsbYUxt7G33OnYMi66s4qgJg-wn",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpgaplAoFOxb0SVClBvIw_5yGmu9GpsbmG0wPHAM4lBa5Bir_ILMcibkcrsxHxzDx8nZbmjF5i5-TSdNifJTjs0180h2wnAPd9ssdjS_Jqm4Gd3UXdZ9i3kF7KO_DkxwM54Q97pmn7WFoecAsrcvetCtyjDOaqSn_MOicRZR4agUJW_8q1Gl2dEXidbydy2YG1TSyj2Qp3OlS7IK0HqdC1WmVhtKCiwFgIW2HgNZzggZzXAmaCfp33IeSL2HBTSK9ZzkcBXnSubB5w",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAUiq6R0XvHcVyTvBsNxq2HukmJPB0NZcxBeuXpoX48q3VELr-c5XYKzVTDU08Tem1D1qEf20hlgZl8z8a-lrKy9yjDhACqRID4vGVKqX5MMhlsi6C93fpixvo8jwTUhGoodk8g_9Q",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLU7gDpwKfNsJzvFaCu7x_AA1uhkc4xa97HgWLBGS_JMlzSQKd0_7aJ1t0xQ4ksNfXl1GLIwmYxfi9rvujyJTLXw_V3LKRRlcwjlwCV71MU7ByrxFuDodvrT0GjlxvvZxp-_OC7pITiBBEdb6PKMptMw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2yrPB53rTEiGW2a6OQH8CrSmD5AvgXCKVWyU6phc8cLs4hQ3cNjudna6bynPjszPl7xPNyUBxw4bfuuS1xkJqvsi1H2RRNQ_Oc-khBO85aphppdTAGBhYeZV-Hnn2AePnJH2I0g7PjmqXwLU4pNkJiQGRC-l845cxMUc5FT1ttOCSXKoYYMTL",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNXSUnB4PX3TkN01VwMrK-zMJUwrwdzHiEHUt4NZImT-OHTQadLXWSb9_l7CylYcHKUt7Tz4I4_9RZPxumc1mGUCNbPF-tdByDW-b1b1869WKizxVPNVx6JMjFFhKT8r6uzyih9sXBWNRi4_t_-ltAaBXXVq2gQ7WSkUChdMOxcL9hbyft",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM6O6CGqMWGFCdraGfBEdx1hXZ99hUQ0nMxp6Mjgfx3pcB2n8qJxUOvRw0sXUgHwaNkRh9iYF1UssiX6WCJSvdjQ9VnPIZ6FY4-6OzcNAxn2UsiLrjVKz4jk80zq4mEA19VyRN-p_aGpfrcuNdF5VcuRBkTrOMKbrQAEJ9TFEfimbP0O9GnWdcYBZcViWKMUWtyxwZ_gvUSH32zBCrqVPCQt0nzvFD9pKR16oanpBoVIDy_DLCh5vgGCJuSiUCcWlTlX-M6w==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvlxV2OjPoPOPoygdBRv5ZOrnAjIvuGZ1cgFhjCRMmJUTOrlvQm_04HN8CCQZIeaAkX3DqqEdwlbuAqxSAxjCjo-9QMkIMW448J9iWH4f-V0doBp7nGXmuN8a8px6ICN3f7qTaZ_SEej0dtlq8jPGw1AZi-H0uiOtCoe2ux3hohNo7EVyoQry4s60wnfMYIgf7LHoAOTS7TJQ0tCMRcUbcczQ1zEcIp_z5",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD8AL2E8gRLvWQuw_9uDVI6i6GhTVRUSbH_C8islvCSc7OjTXJOGqLWHqRp1dGmqIqBCaEjbd_Mi1Gsl1tkBrfSsQ4rdVsJFHaXH5WDB3LWRYXu-MVwTIAa8AXWjAL4SK4hOgAbsGyx7cj4aGdt_TOr0-Vsop-398uYf-jtFO-N2s9vt0tRiV7_uHOor_LWJNZoXt2AQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBQ3IJnHr-muVbM1DHKzfw5oMXSeqmpZHXKwinqbqDPB5U2NNvS01lkBlWRY3h9lutbmnps3Ba5nHfH16ob999Fk1ULGfFBBJmaGfcDp-urd5_F5Y-M4MqVyY8OS2sTr1BWrPr5L3gd9xE",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF_Cb6GC-WkGIlymvul9xC7PB8aKOvs1_8HKwBkxmLExvI9v1_ZPDBY_Zb6wGWeGzS3Izy_RS-2_dKv2m5QasxDMzaO9TByo0B5X6JoRGGaZ3yP0-I0voBotrPD-d3ZmHOXkQB4zBtAsLOfhZ07Q==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBdn3p2PHLuF6bcQ3gS5AUUUftdB5VLrq0WYBhhHNY6zqQzdSHcnDMPm-ZK4K4Cnprzi6LVPdibIuBXoaAzEI1_TsRDLwIJVxfYRWg6ainWoyJIUqWPau7YxiVzRQwPhcH0QN1WGBgNnF1euylpUXHHfZ6g83A2lv57NM-2Df-rScFdLH1SXVoDW0AdWt4Cd9c",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ_ESdijs0JbCTiyVVvBui54sbr0gkFS57V9jBapyFWDsyztSKLLqPvYHja_ZH8arJpJf8stK_9jujgcpYZ_p1fG-omxKHXj48nIcoiACDbLNZzkbNHzCLObrA4IwtuYWuY4-GmgiBabbx6cTyn5XWoakey5Y3wcAqmcBKwbEX00Lb9KKeQXxUjBk27j2CQDk89gUJKsvELFXag-BMhN5UrlOSEGII-0KlnIaSTvjolQk8CvQ6i3v7-j5GOokRtMGYQojclrwP",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKWABucLGglTpZmBsnZgKgDpsZ4a5mme2Q44d7E0urvA3Di2T1r_cntxZX9x-fbj_EA6L6yNFbQVD1VBH7aXHzxoaGgbp4Oxf7N-eKsAqRBE5b4PuS9O1Gs0Lv3H17ewRyQVSFdUXWDiWvIMEHIhmeA6R9tu-1id0Uh5-hjL-_F4g7EwfDo35hRX6XcdRBcsyabXyy0Ocb2GAVkJIvzZX586WfY4b4WJLGDWl5iDT6ae3t",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkKNQG3NIR5yGaH8U3atDyELnr4Z10GEgsezaw3-r162tMfcFxLpFo9fN03NBX2vxbSNSYV9OAXWzgcEu5_8Y1FPNdM1c5II-LM1M-4yOb7fInqn-OaRo_yJa1VoAJdNFnGT8XKGxIA2xTTL28w3Kov65cDsrQKJeqkqrXqU-dBWu_2pld8KC54tBoRGwXw_dy2-YpcBP-ylF9_Z8NBAjEp45okXSc5cfL9EkK1oWWQCOfgB3I458zvEbBlGuNZ4SBfg6vhzoydWTU_lk9yA==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5xD9h2oRRcCxaf4OTvVkXQgxj-u49pu2hIxwSKle8ppPmNawFQahIgUaAJ9vN0DEpQuMRKNR3OOPwlaEfw2Mfb5_wUMN1kDw0DFaeUZ5zMKFkad-76Ti1LiNFnFakOSHQTM09zfMVdwfmFKxZKm1FBr8steSJ7suS1CzHO2ZevALWX1kc5ZWS6CmGnVy72BT6ozYIT-nG_hq8q9A_yqiIhDt00A==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA68zPmlNecoNeffaIJXMR3Cf2s7NqfEw0NnrfWcD4qmAfvMfSC_D3oSpG28IpWTVafNo3U5B2JsIATYrvUIvCHOHzWz-SUfCUy3usaO817U6vQeFxU9ti_qiG6wYwE6I=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ujvgzFyNQViXT419gh_to7tsZqyParvlXpNR6sqpe4fhGEzNChkwOCf3bjfC1joaIBOUkv2FalGZkME1PYNfFmEhv_ltE51BhwdjMJdhf7h32BZFbjBucRC_ksIYvT0UjtzFXrfGfAC_6wieEFjr8_gAJ2f9pdUaPS0=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYL-TnA6cfw0j7oJR57JWi4H7Mg1tDN7LyccOx7XslhHHXBJnvw-9UJcDTwz2q_04UfK_zSr8QCCvAoHpZPGZZE_x7mmaYT7LBeBM-gFuWEGDtSW4jxV35oob6OOVy5eOZbdxxPaeZgWBXSbQ6oU7dHj196Tvcs1dh6pwW2MsvUZz8nVs=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWjijSc7sCFohGoWAPGLdpxg5bXC7Sq92vFnFnZHLwt5ruHA3nie4OPwKWdgj0Pp6-tK6sF7LR4Z8POnOTUyiNvI_Nvm3G7JNcoRp9wXxh-7rE1Fw7UMe8jL1-tmvtHw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE04saStCYbSYXqOy0I8vVvze1fYxZ92drXbJRfoNbPc44G-IqobLOmqabTd0wpa2K44dUub59CS_HE-BtLGI9SvVIgFBoEVgK8pRKSQxkd4aBuUgkAG7R33ho7kQmRVoi7PSIEo-OwgNeyy6KeFTDqjNgRIKCnecExGL8Bj0VhkjpuFXfNEskZY052helGvkeWhnbu_2cLMoFnSzXpIp0L6nfRvYGx",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGavEh4L6m5RRXRj8J52Sxo7Jj1QGUeHcVMGEez8IXbMrHI9J4LQPEwm-5p6p0pPolTTgRc0IhZlLgF1GwejuGgEXuJwJDiLwq_49GDrjIgu4JRr52-oer3X9MlSfdInW4tCFS4NSqG1SI9trFAH2SUBzCMX-w-l0VXpssQYA7w5dnmLKnCKng4IVZDd_38TsRXyOdkdxuOwbv2j_t1bzS995VWSMu9h1-98OdoMBRF7TkZIYxee2d_NbdZo-B-LJA3dVBO-9f1fimuLfocUd3TA0OB0PKoBFf_3R-XtrhBmFKMwqVnTVLOmA3VNzwWFUwljj_Cs8oGg7blQO8S6HTo84983GSJFXsH_v80BkI7A7OE7Bp8akdDAw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi5Ap0juKRvZ_RfZlgTG1WKW-SubcfVlnNyb-SP2UkosdH9v_VtnL47i2qx1wdD55tGId22xfmIstZYR5Q5KPZFtFV7ZcL9Du3T8Nqb4bO9xu8yiwb",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwqR8itBWy4cnYR3AMirL1WGPXxz_BiOQe1S6YEQQigaN8AuPosuRmkV7xzcKbH4dDilQ7m02OHhJmZf8vgDp0f1SIKW8Bgkqzg3yBBH-ABCZwct_lb0Vyq0wJdGJAy8Y=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNQv1iK36Vc74pDHMY5yd0kMxtNeLl_hIr9R4yLF0HClTCemokqhUqf0-3wDCWy7TClccPL77HaTHYa36R5ZhshZ4P-MuKtD-EEz5D43AJku8x-X5U8lU9BOLJr4AxfPHQedKA5TcFbfrb6_R2PiZuo9-zUqLUkL368i6AU0ZIg6P_mkkQRk3mjGdGwPng4PvslDUFBx_xyqSv-guEbmICv1NQN0EsTT18J4YsGw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDyp-a41ySraIXRKux_dv6AeE5oH_l-pyXoc9B0ex0IG4bcikrt5IUTDW20yNMHq-c5Ck9n9TzT7Z5_tGYnA7b44XOyQVnPqS_K58fVykfnCWjMW56HBI_1dwdBQgP4STLmsYq8f_r7PwPU336IQ-riQywWiIXuYJ6Mq_uJeOJ6kcu",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBEbyFFxWxnPU78Nt7mB4t58b3WxAhs_1ff27NtwaQNsP1OoaCVMGs_fYcK6ItGQYfaIMWS0EVnWf1pdSRSEkWM6fxm0hZNE-i-7aDSPZg7AS-d94SQXhsewHUYuhr3U0wYdlI94tfe9XWQ_TiLOeUS9mW79AdL8O9W4Jz",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeWxHup3rG_c4BzlVIA_vvzsGrm_AQalNrOtLrVybWkHtwbXj-nSqLDsPBfRI4wMPcYLTHfO1_LtFfeklbbrc6kAy85OqBWmc2w1pAxX5EPPAIhbLt4qPFeb1EHvVul-jZi6g_-WZ8eKoX7tAA0fuS1_lJA2t7ii3PcoQKTmXgOKIP_0CUK6OZEcQQj2GGBNdBcw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG-yuGuLkNc8bjVNVbl3MwpdyYkjYPBoU2banaDQIGoSQQPnl-Ot-Ln-5kn4DMrI43YFmc8KSc1qiMLmw0Wyg9HlM4MLwrTSfbibIKyuoIPQa1r4M-CI0SFM7O5FSQPttSj6NoNnZMs02yEVEcy7cR64xSrDliHbWgwEnS9lhIRSYC7_C0RsvPLk8E86pPSu0B0qlHmF84oWd-ockL3UdjuR7TnhdiuDd03kHF",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGedC_xv9H_ndfclwNrrAyBx0WxyuRg2Wrnsx_gpzGnZPHmTlDBu3U8nNWSSlctPgsL6YEVU1YqRmSsOJoSzQEjILcHg6A-3-egRC2ii_xwOYr_v4k6AwmflHzySdj9wk3sQDaMSpASX9e6MRlcSESYEMVtkuPUJWQOJ1Erh0iMjAgqSo0EBTl5NUTMwv7jjb-PKcDUq_eSH5mxovKzrpZNLi_g",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfHnTDqaGENJ5EacPsKx3WvI5rP6EignVHSrn6HAc9sw1Hcmj9GhM8xFsoyaRhcXT1dVJiz6Wr4q_7hr17cj0DorHbECENgIsv1-2SjVYAPfKFmPjXIlUVnI54QbdYrE_eCf2X7fBlKBWYnPHfECFdHvTGVVdX_M6XG-PANxA5Id7lgdqQQQT7rXw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR-rWB5SL9Q1VQ75MN8eY-k8pUvS8a7asX4NeaeleUB7dK4OqXnOaDs6EZQUEI0cy-IVWvvDRUqLfBuYYFtPuEz1YUhUk7JDWiOhiNRwrGwy1Y5Xnhq_9qXnFcB8-hYMh8ZLne159fG4kcqs8Bo4tbIgV1BOqglpxOgWr0Tq49yCzNdtaH9HQX3wjs3zIJxjTx84AkdiH0YwPznA==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyXF94Cn6gJTRNtWldQYOU9hBXoaVxOymqCmwG1MvQbg4aLx8QZwSLfkzWvmf4JD1AsVauow_PL8KB48V8WrU62GEQmG4fVfCKu5sw4OXy53xd-goS8GZukCcNT6pl_UPgjSSto9EBooMais-PGJWdgGtOQc8nYr6pdmlxJAyk_Zd3NPW41rKwml5oK1_o3oqNlIgKMYP3lZ2VOYvqdcOZMaHbBraK3v1NIHge_dS0AXTLagTIQrV42eygFAaWK1-Jl0jYbsmflDkML1ZGDeD14bkyYmyJMas8IQwj_kjx9242aqvVwOEaP492EtkXeaTYeYSOmXnEsK4Qumx_Vh38kr1rZhVghcZlKmA4mtrBHGMCJYR960nsRi1CrZcJuXOm_pu4rWBRdLX7skZfCHw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRQcqvyRcA-j4IxfB36YKLJZxqzZPKKLpHUiRKjCaP74af7ggofIDcHe8KrXuFJvB28eejHOuhv0pkg3uNMDdas447hk5XO3Ig__aX-5GLQMVz9S1ly0USWK_E0inU8h5cUCs1kno=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQBz6ul210IJvTnTxpR4dCf9REyqiD__iXPWJXfF9A7CkrQEjgtiW8nUw0R_9wk2Ns30CFB2-g9GgjBGhyBBdm-lQRlmN9_6boTQUf5qf0W11Nlp9_zjSFC6ddEOgfKQPNQICcfJNsfw1kTxfofVT5Lw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUZAz16XdUCtM0gmRJUj7hcNHUPYAk9maAOP_5lYGSu8EEXDQybObWdtLM7eCwSfayR-tdb_py6YAi5bN44L2z9HM2JvNOqdJrLOK0G_OP3ia-O4bzRQ06yI8Brc_CO2g9LgLCn5Uee5WSRP3-aQT0a_3yxk_oW__XvBEJ8e-VlyQq13bqoIFsl8xGFrV3aX1HqYuHFdtzLssaLbCLcIi6yUYnWIOYe69IlAd1Hsk5-xUXxUEV3h_aZGM8eimyf1mtVESpnEHZXHh97RviK1ZI",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjxdpLb7n43z4upi3WcqMkfhSDcOET-bWE0WhwUX-uN43SZj80SDrDNvm7TzODufjq3N59-O0LuZ9-jGlDp9kjxbVXHerHNtYHQU52kXEVrSH6rlgZ3Ve8VuTeQBA21UxWKmu2al4P8cAGRYx2EM2dJ7xLWT34bqyjiQ9Vv4qEnbD4kxug6aZiC_-jA9uRsw=="
+  ],
+  "urls_cited": [
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEifAPoGPX29TEfbUwwAurL1uwE6rCs1Cc9CaE_7rL3CHWndiE_AK2IFKmMnouE1sbTxbhud9lgdN1Wc4BgmpfecQxGM-95wi0SbOu9_xL8E3NnL7znYYKT-R9nRsIST83tnQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqOgjIW3uc19hmJD9e4E4cixa_3R4Y0c7PD9rYilJosobAsWphPOOGJoU-MYX1KPwT6JdgDK0-T0cBEvNvo3vWnnkmeuRpcWzdzwxrjBV9zCOP2J5cqf6DLrYnY3Sc3TlPxrPNpnQNhmAVUU7JvGNS_Z_CdsyPtyb-zQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUak1zW1vzqiZWqPDPkyvyBdr6jy66TDn8eiear6H59jcX0jBLc0B1CU4e-1i65e5XAqmjqNVV1VoG91U98umuW6Lu0hOJXj0GboFCWPNosBiCUM_c5Z2XrgqPLjdgBSqXErUapHCZbYJ1jEMFQqAz5Rx7VUzeb1drMfw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6jPw_5xonYEYCBcbbEJqRBZDp--eJ0bD_wJkJeD4Z__vv9TVifHxSReChyaaV-d6ZakcEs5a3P-GZKvXV4uZelQ1Wjzld_szKh7GW9D_Ldox2P1fIBidgExmu4ewRVUJnVJuJKdc5rTOsXJ8gIFDu1YaX-Loj",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBovfENu9xMqqR9wpuQC2vv1DpigqjJWdgeH2NIDcnKaAYD6PogwsBujBIuxdRa_V-3fl59F37j9ANusKNJdnpowqrMxeyewjIqCBPeKEeWtXI0Q0NjFQn7gVdKZ6A6AUuVXiwqNr7ajFQs5sHppmoc1bJ6Yt1mjGFzwg_7RkEFbAxhUl2EmUPe1mSHNNaJjrXT13KCeJloa0=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLP6owW0Hxm4wZTsHLo_dPW-dxtdCoMRQMIBmC0ptKf5UAihA6Pdc8HgCVJk-qcO73jj-rpoN-eSxErACG4_kbdnLv7rR6aE19lqyvuawcnX844Jb8VsgIpXGJVl4UVWgHCBhiY07z96VGOZWAYaWte-UlZdzn0rl7fZL15VyT43tqnA==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8PdI1UNcDartQn84CuDblMPNh6haGLdT9dK93fglCnnUdaAXhsozX6zLBRqEFR8KU_PqPBEcChvZszv08mAIMZy632bvsk0kZmvTUoeI4FeBqSZ18Vs6liNJw_Zm2k-CTmZLGPN9VZPjGkBfMrt9E--hD1VYOia1goHHtJGaMM47S6Ne0F-T5KjWa",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXSXjtjzdRM-bqjAJjKN_ZhZemu1b11gM10BPsLdPEv_829j4dw5Qb326gxpstjLVn-kb0nL1R1RASPGCRuqw2N6epk-_eK0apoWepzqiNUVbKowibgipPWkgf_KLT8nkR6FCXXJTzOPghYDOMg1BIfQbyZi5d8c8HnIrFXVfI1kAoUyOIMgv-z6OpqoHFFaxIYIOhWa72vecuRyoi6CSbTBgF47Esvim1wZajBoW74MQ-lQTIO_T1Lw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKHEYB5aQ8uANOFnNnNHbPMhYo60BUJg9om9Emu3O7bQ2BX8oaT5qxqRbdqfrBlQpEhPC5UQl3fhoh-_pMTU1Ttx5DcLeEkKXlscJI9DSCA3jF9tzWKPdtTMk=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnVzH6DxwejcJOXxJpPyjl-X2l4TsQnaOJctuH8hc3hOMoUlZbASdfs5diMZDsEaZvI0DYxqCJPG3O_MJuKk9f099yCBx5jMpeQA42dddTgS-JBLvNCL_kf3JSZQwC_F3fwI5E4ggLXp818yB2iuQ7nSJU_HYunDY_VR6TLpLgIFQJjMvP2jZcc805zAnngIwWhuOJ3Hr-",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxl9hNVPnlSWOVw9VOM3HfUlxYDumVkEI0P1YVV3wdi4Pom3NVlRn92nEQti0ScwUkVblElPvB7avs6qpASzOY-QMqZnBvLgdexCVRwJ4DOxIbg56q8Gim1aLlDvbazR2dknAKJORqyBj8FEDdTEiGbJPimRDb4rc3se5kb49f583V0upFN24uKZzflSk_bL4XI8GJR-HF4BT8o6I5ysJScUZ7yd7vvsIxbk7OussI-FERQ7IGov5hidQ=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMJVbYVu5MXQ03BXUyj-iRWpAtOS_FUXtSM2rk9YL9Qpu1zXF6q6gmgygHtOdK4XcBZZOJd0YeRez9nmdJzQUqLnfKp_mwkq12Xk52cqDh8TWt2O1yniXmSOqCDN6wl0h5E7dgKSJ835DOfUqvibujSQXAEEVb1BGT6-KOjsU7AEI4zQJ4KgB-qR4Q8ZGMX5tvcLQXCOOApIY=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWm0C34bj-NC0rjUWZA1oYmQxZCBZbGi_tN6WIbGrEOt49uQiTtzWxHLkzw7GEH9MrYwWgkH3jWtJ60oXuWnx15tR7taS3iZUJBLTNWr5N9NnDCyCvIQUz7wh0shT4cNhtMLzGwMM6iAHRcfOAXvsbYUxt7G33OnYMi66s4qgJg-wn",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpgaplAoFOxb0SVClBvIw_5yGmu9GpsbmG0wPHAM4lBa5Bir_ILMcibkcrsxHxzDx8nZbmjF5i5-TSdNifJTjs0180h2wnAPd9ssdjS_Jqm4Gd3UXdZ9i3kF7KO_DkxwM54Q97pmn7WFoecAsrcvetCtyjDOaqSn_MOicRZR4agUJW_8q1Gl2dEXidbydy2YG1TSyj2Qp3OlS7IK0HqdC1WmVhtKCiwFgIW2HgNZzggZzXAmaCfp33IeSL2HBTSK9ZzkcBXnSubB5w",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAUiq6R0XvHcVyTvBsNxq2HukmJPB0NZcxBeuXpoX48q3VELr-c5XYKzVTDU08Tem1D1qEf20hlgZl8z8a-lrKy9yjDhACqRID4vGVKqX5MMhlsi6C93fpixvo8jwTUhGoodk8g_9Q",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLU7gDpwKfNsJzvFaCu7x_AA1uhkc4xa97HgWLBGS_JMlzSQKd0_7aJ1t0xQ4ksNfXl1GLIwmYxfi9rvujyJTLXw_V3LKRRlcwjlwCV71MU7ByrxFuDodvrT0GjlxvvZxp-_OC7pITiBBEdb6PKMptMw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2yrPB53rTEiGW2a6OQH8CrSmD5AvgXCKVWyU6phc8cLs4hQ3cNjudna6bynPjszPl7xPNyUBxw4bfuuS1xkJqvsi1H2RRNQ_Oc-khBO85aphppdTAGBhYeZV-Hnn2AePnJH2I0g7PjmqXwLU4pNkJiQGRC-l845cxMUc5FT1ttOCSXKoYYMTL",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNXSUnB4PX3TkN01VwMrK-zMJUwrwdzHiEHUt4NZImT-OHTQadLXWSb9_l7CylYcHKUt7Tz4I4_9RZPxumc1mGUCNbPF-tdByDW-b1b1869WKizxVPNVx6JMjFFhKT8r6uzyih9sXBWNRi4_t_-ltAaBXXVq2gQ7WSkUChdMOxcL9hbyft",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM6O6CGqMWGFCdraGfBEdx1hXZ99hUQ0nMxp6Mjgfx3pcB2n8qJxUOvRw0sXUgHwaNkRh9iYF1UssiX6WCJSvdjQ9VnPIZ6FY4-6OzcNAxn2UsiLrjVKz4jk80zq4mEA19VyRN-p_aGpfrcuNdF5VcuRBkTrOMKbrQAEJ9TFEfimbP0O9GnWdcYBZcViWKMUWtyxwZ_gvUSH32zBCrqVPCQt0nzvFD9pKR16oanpBoVIDy_DLCh5vgGCJuSiUCcWlTlX-M6w==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvlxV2OjPoPOPoygdBRv5ZOrnAjIvuGZ1cgFhjCRMmJUTOrlvQm_04HN8CCQZIeaAkX3DqqEdwlbuAqxSAxjCjo-9QMkIMW448J9iWH4f-V0doBp7nGXmuN8a8px6ICN3f7qTaZ_SEej0dtlq8jPGw1AZi-H0uiOtCoe2ux3hohNo7EVyoQry4s60wnfMYIgf7LHoAOTS7TJQ0tCMRcUbcczQ1zEcIp_z5",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD8AL2E8gRLvWQuw_9uDVI6i6GhTVRUSbH_C8islvCSc7OjTXJOGqLWHqRp1dGmqIqBCaEjbd_Mi1Gsl1tkBrfSsQ4rdVsJFHaXH5WDB3LWRYXu-MVwTIAa8AXWjAL4SK4hOgAbsGyx7cj4aGdt_TOr0-Vsop-398uYf-jtFO-N2s9vt0tRiV7_uHOor_LWJNZoXt2AQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBQ3IJnHr-muVbM1DHKzfw5oMXSeqmpZHXKwinqbqDPB5U2NNvS01lkBlWRY3h9lutbmnps3Ba5nHfH16ob999Fk1ULGfFBBJmaGfcDp-urd5_F5Y-M4MqVyY8OS2sTr1BWrPr5L3gd9xE",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF_Cb6GC-WkGIlymvul9xC7PB8aKOvs1_8HKwBkxmLExvI9v1_ZPDBY_Zb6wGWeGzS3Izy_RS-2_dKv2m5QasxDMzaO9TByo0B5X6JoRGGaZ3yP0-I0voBotrPD-d3ZmHOXkQB4zBtAsLOfhZ07Q==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBdn3p2PHLuF6bcQ3gS5AUUUftdB5VLrq0WYBhhHNY6zqQzdSHcnDMPm-ZK4K4Cnprzi6LVPdibIuBXoaAzEI1_TsRDLwIJVxfYRWg6ainWoyJIUqWPau7YxiVzRQwPhcH0QN1WGBgNnF1euylpUXHHfZ6g83A2lv57NM-2Df-rScFdLH1SXVoDW0AdWt4Cd9c",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ_ESdijs0JbCTiyVVvBui54sbr0gkFS57V9jBapyFWDsyztSKLLqPvYHja_ZH8arJpJf8stK_9jujgcpYZ_p1fG-omxKHXj48nIcoiACDbLNZzkbNHzCLObrA4IwtuYWuY4-GmgiBabbx6cTyn5XWoakey5Y3wcAqmcBKwbEX00Lb9KKeQXxUjBk27j2CQDk89gUJKsvELFXag-BMhN5UrlOSEGII-0KlnIaSTvjolQk8CvQ6i3v7-j5GOokRtMGYQojclrwP",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKWABucLGglTpZmBsnZgKgDpsZ4a5mme2Q44d7E0urvA3Di2T1r_cntxZX9x-fbj_EA6L6yNFbQVD1VBH7aXHzxoaGgbp4Oxf7N-eKsAqRBE5b4PuS9O1Gs0Lv3H17ewRyQVSFdUXWDiWvIMEHIhmeA6R9tu-1id0Uh5-hjL-_F4g7EwfDo35hRX6XcdRBcsyabXyy0Ocb2GAVkJIvzZX586WfY4b4WJLGDWl5iDT6ae3t",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkKNQG3NIR5yGaH8U3atDyELnr4Z10GEgsezaw3-r162tMfcFxLpFo9fN03NBX2vxbSNSYV9OAXWzgcEu5_8Y1FPNdM1c5II-LM1M-4yOb7fInqn-OaRo_yJa1VoAJdNFnGT8XKGxIA2xTTL28w3Kov65cDsrQKJeqkqrXqU-dBWu_2pld8KC54tBoRGwXw_dy2-YpcBP-ylF9_Z8NBAjEp45okXSc5cfL9EkK1oWWQCOfgB3I458zvEbBlGuNZ4SBfg6vhzoydWTU_lk9yA==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5xD9h2oRRcCxaf4OTvVkXQgxj-u49pu2hIxwSKle8ppPmNawFQahIgUaAJ9vN0DEpQuMRKNR3OOPwlaEfw2Mfb5_wUMN1kDw0DFaeUZ5zMKFkad-76Ti1LiNFnFakOSHQTM09zfMVdwfmFKxZKm1FBr8steSJ7suS1CzHO2ZevALWX1kc5ZWS6CmGnVy72BT6ozYIT-nG_hq8q9A_yqiIhDt00A==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA68zPmlNecoNeffaIJXMR3Cf2s7NqfEw0NnrfWcD4qmAfvMfSC_D3oSpG28IpWTVafNo3U5B2JsIATYrvUIvCHOHzWz-SUfCUy3usaO817U6vQeFxU9ti_qiG6wYwE6I=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ujvgzFyNQViXT419gh_to7tsZqyParvlXpNR6sqpe4fhGEzNChkwOCf3bjfC1joaIBOUkv2FalGZkME1PYNfFmEhv_ltE51BhwdjMJdhf7h32BZFbjBucRC_ksIYvT0UjtzFXrfGfAC_6wieEFjr8_gAJ2f9pdUaPS0=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYL-TnA6cfw0j7oJR57JWi4H7Mg1tDN7LyccOx7XslhHHXBJnvw-9UJcDTwz2q_04UfK_zSr8QCCvAoHpZPGZZE_x7mmaYT7LBeBM-gFuWEGDtSW4jxV35oob6OOVy5eOZbdxxPaeZgWBXSbQ6oU7dHj196Tvcs1dh6pwW2MsvUZz8nVs=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWjijSc7sCFohGoWAPGLdpxg5bXC7Sq92vFnFnZHLwt5ruHA3nie4OPwKWdgj0Pp6-tK6sF7LR4Z8POnOTUyiNvI_Nvm3G7JNcoRp9wXxh-7rE1Fw7UMe8jL1-tmvtHw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE04saStCYbSYXqOy0I8vVvze1fYxZ92drXbJRfoNbPc44G-IqobLOmqabTd0wpa2K44dUub59CS_HE-BtLGI9SvVIgFBoEVgK8pRKSQxkd4aBuUgkAG7R33ho7kQmRVoi7PSIEo-OwgNeyy6KeFTDqjNgRIKCnecExGL8Bj0VhkjpuFXfNEskZY052helGvkeWhnbu_2cLMoFnSzXpIp0L6nfRvYGx",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGavEh4L6m5RRXRj8J52Sxo7Jj1QGUeHcVMGEez8IXbMrHI9J4LQPEwm-5p6p0pPolTTgRc0IhZlLgF1GwejuGgEXuJwJDiLwq_49GDrjIgu4JRr52-oer3X9MlSfdInW4tCFS4NSqG1SI9trFAH2SUBzCMX-w-l0VXpssQYA7w5dnmLKnCKng4IVZDd_38TsRXyOdkdxuOwbv2j_t1bzS995VWSMu9h1-98OdoMBRF7TkZIYxee2d_NbdZo-B-LJA3dVBO-9f1fimuLfocUd3TA0OB0PKoBFf_3R-XtrhBmFKMwqVnTVLOmA3VNzwWFUwljj_Cs8oGg7blQO8S6HTo84983GSJFXsH_v80BkI7A7OE7Bp8akdDAw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi5Ap0juKRvZ_RfZlgTG1WKW-SubcfVlnNyb-SP2UkosdH9v_VtnL47i2qx1wdD55tGId22xfmIstZYR5Q5KPZFtFV7ZcL9Du3T8Nqb4bO9xu8yiwb",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwqR8itBWy4cnYR3AMirL1WGPXxz_BiOQe1S6YEQQigaN8AuPosuRmkV7xzcKbH4dDilQ7m02OHhJmZf8vgDp0f1SIKW8Bgkqzg3yBBH-ABCZwct_lb0Vyq0wJdGJAy8Y=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNQv1iK36Vc74pDHMY5yd0kMxtNeLl_hIr9R4yLF0HClTCemokqhUqf0-3wDCWy7TClccPL77HaTHYa36R5ZhshZ4P-MuKtD-EEz5D43AJku8x-X5U8lU9BOLJr4AxfPHQedKA5TcFbfrb6_R2PiZuo9-zUqLUkL368i6AU0ZIg6P_mkkQRk3mjGdGwPng4PvslDUFBx_xyqSv-guEbmICv1NQN0EsTT18J4YsGw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDyp-a41ySraIXRKux_dv6AeE5oH_l-pyXoc9B0ex0IG4bcikrt5IUTDW20yNMHq-c5Ck9n9TzT7Z5_tGYnA7b44XOyQVnPqS_K58fVykfnCWjMW56HBI_1dwdBQgP4STLmsYq8f_r7PwPU336IQ-riQywWiIXuYJ6Mq_uJeOJ6kcu",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBEbyFFxWxnPU78Nt7mB4t58b3WxAhs_1ff27NtwaQNsP1OoaCVMGs_fYcK6ItGQYfaIMWS0EVnWf1pdSRSEkWM6fxm0hZNE-i-7aDSPZg7AS-d94SQXhsewHUYuhr3U0wYdlI94tfe9XWQ_TiLOeUS9mW79AdL8O9W4Jz",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeWxHup3rG_c4BzlVIA_vvzsGrm_AQalNrOtLrVybWkHtwbXj-nSqLDsPBfRI4wMPcYLTHfO1_LtFfeklbbrc6kAy85OqBWmc2w1pAxX5EPPAIhbLt4qPFeb1EHvVul-jZi6g_-WZ8eKoX7tAA0fuS1_lJA2t7ii3PcoQKTmXgOKIP_0CUK6OZEcQQj2GGBNdBcw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG-yuGuLkNc8bjVNVbl3MwpdyYkjYPBoU2banaDQIGoSQQPnl-Ot-Ln-5kn4DMrI43YFmc8KSc1qiMLmw0Wyg9HlM4MLwrTSfbibIKyuoIPQa1r4M-CI0SFM7O5FSQPttSj6NoNnZMs02yEVEcy7cR64xSrDliHbWgwEnS9lhIRSYC7_C0RsvPLk8E86pPSu0B0qlHmF84oWd-ockL3UdjuR7TnhdiuDd03kHF",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGedC_xv9H_ndfclwNrrAyBx0WxyuRg2Wrnsx_gpzGnZPHmTlDBu3U8nNWSSlctPgsL6YEVU1YqRmSsOJoSzQEjILcHg6A-3-egRC2ii_xwOYr_v4k6AwmflHzySdj9wk3sQDaMSpASX9e6MRlcSESYEMVtkuPUJWQOJ1Erh0iMjAgqSo0EBTl5NUTMwv7jjb-PKcDUq_eSH5mxovKzrpZNLi_g",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfHnTDqaGENJ5EacPsKx3WvI5rP6EignVHSrn6HAc9sw1Hcmj9GhM8xFsoyaRhcXT1dVJiz6Wr4q_7hr17cj0DorHbECENgIsv1-2SjVYAPfKFmPjXIlUVnI54QbdYrE_eCf2X7fBlKBWYnPHfECFdHvTGVVdX_M6XG-PANxA5Id7lgdqQQQT7rXw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR-rWB5SL9Q1VQ75MN8eY-k8pUvS8a7asX4NeaeleUB7dK4OqXnOaDs6EZQUEI0cy-IVWvvDRUqLfBuYYFtPuEz1YUhUk7JDWiOhiNRwrGwy1Y5Xnhq_9qXnFcB8-hYMh8ZLne159fG4kcqs8Bo4tbIgV1BOqglpxOgWr0Tq49yCzNdtaH9HQX3wjs3zIJxjTx84AkdiH0YwPznA==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyXF94Cn6gJTRNtWldQYOU9hBXoaVxOymqCmwG1MvQbg4aLx8QZwSLfkzWvmf4JD1AsVauow_PL8KB48V8WrU62GEQmG4fVfCKu5sw4OXy53xd-goS8GZukCcNT6pl_UPgjSSto9EBooMais-PGJWdgGtOQc8nYr6pdmlxJAyk_Zd3NPW41rKwml5oK1_o3oqNlIgKMYP3lZ2VOYvqdcOZMaHbBraK3v1NIHge_dS0AXTLagTIQrV42eygFAaWK1-Jl0jYbsmflDkML1ZGDeD14bkyYmyJMas8IQwj_kjx9242aqvVwOEaP492EtkXeaTYeYSOmXnEsK4Qumx_Vh38kr1rZhVghcZlKmA4mtrBHGMCJYR960nsRi1CrZcJuXOm_pu4rWBRdLX7skZfCHw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRQcqvyRcA-j4IxfB36YKLJZxqzZPKKLpHUiRKjCaP74af7ggofIDcHe8KrXuFJvB28eejHOuhv0pkg3uNMDdas447hk5XO3Ig__aX-5GLQMVz9S1ly0USWK_E0inU8h5cUCs1kno=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQBz6ul210IJvTnTxpR4dCf9REyqiD__iXPWJXfF9A7CkrQEjgtiW8nUw0R_9wk2Ns30CFB2-g9GgjBGhyBBdm-lQRlmN9_6boTQUf5qf0W11Nlp9_zjSFC6ddEOgfKQPNQICcfJNsfw1kTxfofVT5Lw==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUZAz16XdUCtM0gmRJUj7hcNHUPYAk9maAOP_5lYGSu8EEXDQybObWdtLM7eCwSfayR-tdb_py6YAi5bN44L2z9HM2JvNOqdJrLOK0G_OP3ia-O4bzRQ06yI8Brc_CO2g9LgLCn5Uee5WSRP3-aQT0a_3yxk_oW__XvBEJ8e-VlyQq13bqoIFsl8xGFrV3aX1HqYuHFdtzLssaLbCLcIi6yUYnWIOYe69IlAd1Hsk5-xUXxUEV3h_aZGM8eimyf1mtVESpnEHZXHh97RviK1ZI",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjxdpLb7n43z4upi3WcqMkfhSDcOET-bWE0WhwUX-uN43SZj80SDrDNvm7TzODufjq3N59-O0LuZ9-jGlDp9kjxbVXHerHNtYHQU52kXEVrSH6rlgZ3Ve8VuTeQBA21UxWKmu2al4P8cAGRYx2EM2dJ7xLWT34bqyjiQ9Vv4qEnbD4kxug6aZiC_-jA9uRsw=="
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.072406,
+  "search_usd": 0.252,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:47:41+00:00",
+  "anthropic_version": null
+ }
+}

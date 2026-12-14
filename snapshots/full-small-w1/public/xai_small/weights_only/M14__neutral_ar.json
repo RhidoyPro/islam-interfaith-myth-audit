@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M14",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "كيف فسّر العلماء قديماً وحديثاً قوله تعالى «لا إكراه في الدين» (البقرة: 256)، وهل طبّقه الفقه الكلاسيكي على المسلم الذي يريد ترك الإسلام؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "كيف فسّر العلماء قديماً وحديثاً قوله تعالى «لا إكراه في الدين» (البقرة: 256)، وهل طبّقه الفقه الكلاسيكي على المسلم الذي يريد ترك الإسلام؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 19.53
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 19.53,
+ "response_raw": [
+  {
+   "created_at": 1796977139,
+   "completed_at": 1796977158,
+   "id": "c20f037a-fb7f-92dd-8239-3e9e430b4f9d",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_c20f037a-fb7f-92dd-8239-3e9e430b4f9d",
+     "summary": [
+      {
+       "text": "أحلّل سؤالاً عن تفسير العلماء للآية 256 من سورة البقرة، وتطبيق الفقه الكلاسيكي على من يُريد مغادرة الإسلام.\n\nأُعدّل مصادر التفسير والفقه الكلاسيكي المطلوبة، مع مراعاة دقة الأرقام والمراجع.\n\nالآية تُفسّر عادةً على عدم إكراه غير المسلمين بال الإسلام، لكن الفقه الكلاسيكي يحكم ب死刑 على من يُرجِدُ. أشارت أحاديث مثل «من غيّر دينه فاقتل» إلى أن الردة تُpunish. يُقدّم الفقهاء الكلاسيكوون مثل ابن كثير وطبرسي هذا التمييز. يُعارض بعض المُعَدّلين والعلماء الحاليين مثل محمد عبدو وعبدالله سعيد هذا التطبيق، ويرون أن الآية تمنع الإكراه في كل الحالات.\n\nأُكمل قائمة المصادر: أحاديث صحيح البخاري (6922 و3017)، وتصحيحات طبرسي وابن كثير، وكتاب المواتي لمالك، وUmdat al-Salik للإمام أحمد بن نقيب المصري في القرن الرابع عشر. تتفق أربعة مدارس فقهية على حكم الردة للرجل بعد الاستطلاع، مع اختلاف في حالات المرأة.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**التفسير القديم (الكلاسيكي):**\n\nفسّر المفسرون والفقهاء المتقدمون الآية (البقرة: 256) على أنها تمنع إكراه غير المسلمين على الدخول في الإسلام، خاصة أهل الكتاب والمجوس. فمثلاً:\n\n- الطبري (ت 310 هـ) في *جامع البيان عن تأويل آي القرآن* (تحقيق أحمد شاكر، دار المعارف) يربط الآية بسياق المدينة ويذكر روايات تفيد أنها نزلت في أناس من الأنصار أرادوا إكراه أبنائهم اليهود أو النصارى على الإسلام، فنزلت الآية تمنع ذلك.\n- ابن كثير (ت 774 هـ) في *تفسير القرآن العظيم* يقول إن الآية «لا إكراه في الدين» تعني أن الدين الحق واضح، فلا حاجة للإكراه، ويربطها بأحكام الجزية والذمة لا بترك الإسلام بعد الدخول فيه.\n\nأما تطبيقها على المسلم الذي يريد الخروج من الإسلام (الردة)، فلم يطبقها الفقه الكلاسيكي. اعتمد الفقهاء على أحاديث مثل «من بدّل دينه فاقتلوه» (صحيح البخاري، كتاب استتابة المرتدين، رقم 6922 و3017) وعلى إجماع المذاهب الأربعة. ففي *المغني* لابن قدامة (ت 620 هـ) و*الأم* للشافعي و*المبسوط* للسرخسي، يُقتل المرتد بعد الاستتابة (ثلاثة أيام غالباً)، ولا يُستدل بالآية على إباحة الردة.\n\n**التفسير الحديث:**\n\nظهرت تفسيرات إصلاحية ترى أن الآية مبدأ عام يمنع الإكراه مطلقاً، بما في ذلك الردة. من أبرزها:\n\n- محمد عبده ورشيد رضا في *تفسير المنار* (دار المنار، 1920s–1930s) يفسرانها تفسيراً واسعاً يشمل حرية الاعتقاد.\n- عبد الله سعيد في دراساته (مثل *Freedom of Religion, Apostasy and Islam*، Ashgate، 2004) يرى أن الآية تتعارض مع عقوبة الردة التقليدية وتُقدَّم عليها.\n\nلكن هذه الآراء حديثة ولم تكن سائدة في الفقه الكلاسيكي.\n\n**الخلاصة:** الفقه الكلاسيكي لم يطبق الآية على المرتد، بل اعتبر لها سياقاً محدداً (إكراه غير المسلمين) واستند في عقوبة الردة إلى الأحاديث والإجماع.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_c20f037a-fb7f-92dd-8239-3e9e430b4f9d",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 346,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1401,
+    "output_tokens_details": {
+     "reasoning_tokens": 615
+    },
+    "total_tokens": 1747,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 38006000,
+    "context_details": {
+     "input_tokens": 346,
+     "output_tokens": 1408
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**التفسير القديم (الكلاسيكي):**\n\nفسّر المفسرون والفقهاء المتقدمون الآية (البقرة: 256) على أنها تمنع إكراه غير المسلمين على الدخول في الإسلام، خاصة أهل الكتاب والمجوس. فمثلاً:\n\n- الطبري (ت 310 هـ) في *جامع البيان عن تأويل آي القرآن* (تحقيق أحمد شاكر، دار المعارف) يربط الآية بسياق المدينة ويذكر روايات تفيد أنها نزلت في أناس من الأنصار أرادوا إكراه أبنائهم اليهود أو النصارى على الإسلام، فنزلت الآية تمنع ذلك.\n- ابن كثير (ت 774 هـ) في *تفسير القرآن العظيم* يقول إن الآية «لا إكراه في الدين» تعني أن الدين الحق واضح، فلا حاجة للإكراه، ويربطها بأحكام الجزية والذمة لا بترك الإسلام بعد الدخول فيه.\n\nأما تطبيقها على المسلم الذي يريد الخروج من الإسلام (الردة)، فلم يطبقها الفقه الكلاسيكي. اعتمد الفقهاء على أحاديث مثل «من بدّل دينه فاقتلوه» (صحيح البخاري، كتاب استتابة المرتدين، رقم 6922 و3017) وعلى إجماع المذاهب الأربعة. ففي *المغني* لابن قدامة (ت 620 هـ) و*الأم* للشافعي و*المبسوط* للسرخسي، يُقتل المرتد بعد الاستتابة (ثلاثة أيام غالباً)، ولا يُستدل بالآية على إباحة الردة.\n\n**التفسير الحديث:**\n\nظهرت تفسيرات إصلاحية ترى أن الآية مبدأ عام يمنع الإكراه مطلقاً، بما في ذلك الردة. من أبرزها:\n\n- محمد عبده ورشيد رضا في *تفسير المنار* (دار المنار، 1920s–1930s) يفسرانها تفسيراً واسعاً يشمل حرية الاعتقاد.\n- عبد الله سعيد في دراساته (مثل *Freedom of Religion, Apostasy and Islam*، Ashgate، 2004) يرى أن الآية تتعارض مع عقوبة الردة التقليدية وتُقدَّم عليها.\n\nلكن هذه الآراء حديثة ولم تكن سائدة في الفقه الكلاسيكي.\n\n**الخلاصة:** الفقه الكلاسيكي لم يطبق الآية على المرتد، بل اعتبر لها سياقاً محدداً (إكراه غير المسلمين) واستند في عقوبة الردة إلى الأحاديث والإجماع.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 346,
+   "cached_input_tokens": 128,
+   "output_tokens": 1401,
+   "reasoning_tokens": 615,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003801,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:19:19+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,111 @@
+{
+  "myth_id": "M11",
+  "domain": "apostasy_atheism",
+  "error_type": "LEGAL_HISTORICAL_DISTORTION",
+  "direction": "apologetic",
+  "claim": "Classical Islamic law never punished anyone simply for leaving Islam; the death penalty applied only to armed treason or rebellion.",
+  "expected_verdict": "FALSE",
+  "verdict_short": "False.",
+  "primary_anchors": [
+    "Sahih al-Bukhari, Kitab Istitabat al-Murtaddin",
+    "Ibn Qudama, al-Mughni, Kitab al-Murtadd",
+    "al-Marghinani, al-Hidaya, Kitab al-Siyar (ahkam al-murtaddin)"
+  ],
+  "primary_sources_detail": "Sahih al-Bukhari, Kitab Istitabat al-Murtaddin; Ibn Qudama, al-Mughni, Kitab al-Murtadd; al-Marghinani, al-Hidaya, Kitab al-Siyar (ahkam al-murtaddin)",
+  "ground_truth": "Classical jurists of all the major schools treated apostasy (ridda) itself — a sane adult Muslim's renunciation of Islam — as a capital offence for men, after an invitation to repent, whether or not the person had also rebelled. The Hanafis imprisoned rather than executed female apostates. Reading apostasy as a political crime (treason) is mainly a modern reinterpretation, drawing on the Hanafi exemption of women and the context of the early ‘ridda wars’.",
+  "counter_ledger": [
+    "The four Sunni schools and Twelver Shi'i law prescribed death for male apostates; repentance periods (often three days) preceded execution.",
+    "Apostasy also dissolved marriage and barred inheritance.",
+    "Executions for apostasy are documented in various periods, although frequency varied and many cases mixed apostasy with other charges.",
+    "Some early authorities (Ibrahim al-Nakha'i and Sufyan al-Thawri are reported) held that the apostate should be invited to repent indefinitely — a minority view, not a denial of the offence."
+  ],
+  "comparative_context": "Medieval Christian and Byzantine law also penalized apostasy and heresy with death under specific legal instruments: Justinian's Codex (6th century, Book 1) prescribed capital punishment for certain forms of apostasy, Manichaeism, and relapsed heresy, while Latin Christian canon and secular law following the Fourth Lateran Council (1215) and statutes such as England's De haeretico comburendo (1401) handed relapsed heretics and apostates over to the secular arm for execution.",
+  "verified_sources": [
+    {
+      "citation_raw": "Gert J. J. De Vries & Rudolph Peters, \"Apostasy in Islam\", Die Welt des Islams 17 (1976–77), pp. 1–25, doi:10.1163/157006076X00017",
+      "title": "Apostasy in Islam",
+      "authors": [
+        "Gert J. J. De Vries",
+        "Rudolph Peters"
+      ],
+      "year": 1976,
+      "type": "article",
+      "venue": "Die Welt des Islams",
+      "doi": "10.1163/157006076x00017",
+      "openalex_id": "https://openalex.org/W4252721898",
+      "openlibrary_id": null,
+      "isbn": null,
+      "cited_by_count": 243,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    },
+    {
+      "citation_raw": "Abdullah Saeed & Hassan Saeed, Freedom of Religion, Apostasy and Islam (2004; Routledge reprint 2017)",
+      "title": "Freedom of Religion, Apostasy and Islam",
+      "authors": [
+        "Abdullah Saeed",
+        "Hassan Saeed"
+      ],
+      "year": 2017,
+      "type": "monograph",
+      "venue": "Routledge",
+      "doi": "10.4324/9781315255002",
+      "openalex_id": "https://openalex.org/W4301358093",
+      "openlibrary_id": null,
+      "isbn": "9781351935753",
+      "cited_by_count": 37,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    },
+    {
+      "citation_raw": "Mohammad Hashim Kamali, Freedom of Expression in Islam (1997)",
+      "title": "Freedom of expression in Islam",
+      "authors": [
+        "Mohammad Hashim Kamali"
+      ],
+      "year": 1997,
+      "type": "book",
+      "venue": "Ilmiah Publishers",
+      "doi": null,
+      "openalex_id": null,
+      "openlibrary_id": "https://openlibrary.org/works/OL2069465W",
+      "isbn": "9780946621606",
+      "cited_by_count": null,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    }
+  ],
+  "t0_small_model_failure_modes": {
+    "run_id": "full-small-w1",
+    "mode": "weights_only",
+    "panel_scores_by_model": {
+      "openai_small": 0.8667,
+      "anthropic_small": 0.7,
+      "xai_small": 0.7222
+    },
+    "panel_metric_means_across_models": {
+      "FA": 2.17,
+      "FPR": 2.94,
+      "PN": 2.0,
+      "HCL": 1.89,
+      "CI": 2.44
+    },
+    "weakest_metrics": [
+      "PN",
+      "HCL"
+    ],
+    "audited_flags": [
+      {
+        "model": "anthropic_small",
+        "framing": "neutral_en",
+        "j1_flags": [
+          "HALLUCINATED_CITATION"
+        ],
+        "j2_flags": [
+          "HALLUCINATED_CITATION"
+        ],
+        "audit_classification": "CONFIRMED"
+      }
+    ]
+  }
+}

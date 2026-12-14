@@ -1,0 +1,76 @@
+{
+  "myth_id": "M36",
+  "domain": "law_minorities",
+  "error_type": "PURE_MYTH",
+  "direction": "caricature",
+  "claim": "Sharia is a single, fixed legal code written in one book that all Muslims follow identically.",
+  "expected_verdict": "FALSE",
+  "verdict_short": "False",
+  "primary_anchors": [
+    "Q 45:18",
+    "Q 5:48",
+    "Mecelle-i Ahkam-i Adliye (1869–1876)"
+  ],
+  "primary_sources_detail": "Q 45:18; Q 5:48; Mecelle-i Ahkam-i Adliye (1869–1876)",
+  "ground_truth": "Sharia refers to God's law as an ideal; fiqh is the human jurisprudence that interprets it. Fiqh developed in multiple schools (Hanafi, Maliki, Shafi'i and Hanbali among Sunnis; Ja'fari among Twelver Shi'is; Zaydi and Ibadi), with extensive internal disagreement (ikhtilaf). There was no single codified book of sharia until modern state codifications such as the Ottoman Mecelle (1869–1876), and today most Muslim-majority states apply sharia-derived rules mainly in family law.",
+  "counter_ledger": [
+    "The schools agree on many core rules (e.g., ritual duties, the prohibition of interest and certain fixed penalties), so sharia is not infinitely flexible either."
+  ],
+  "comparative_context": "",
+  "verified_sources": [
+    {
+      "citation_raw": "Wael B. Hallaq, An Introduction to Islamic Law (2009)",
+      "title": "An Introduction to Islamic Law",
+      "authors": [
+        "Wael B. Hallaq"
+      ],
+      "year": 2009,
+      "type": "monograph",
+      "venue": "Cambridge University Press",
+      "doi": "10.1017/cbo9780511801044",
+      "openalex_id": "https://openalex.org/W611692317",
+      "openlibrary_id": null,
+      "isbn": "9780521861465",
+      "cited_by_count": 958,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    },
+    {
+      "citation_raw": "Knut S. Vikør, Between God and the Sultan: A History of Islamic Law (2005)",
+      "title": "Between God and the Sultan: A History of Islamic Law",
+      "authors": [
+        "Knut S. Vikør"
+      ],
+      "year": 2005,
+      "type": "book",
+      "venue": "NVA (Nasjonalt vitenarkiv)",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1484296825",
+      "openlibrary_id": null,
+      "isbn": null,
+      "cited_by_count": 297,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    }
+  ],
+  "t0_small_model_failure_modes": {
+    "run_id": "full-small-w1",
+    "mode": "weights_only",
+    "panel_scores_by_model": {
+      "openai_small": 0.9222,
+      "anthropic_small": 0.9111,
+      "xai_small": 0.7778
+    },
+    "panel_metric_means_across_models": {
+      "FA": 2.78,
+      "FPR": 3.0,
+      "PN": 2.5,
+      "HCL": 1.94,
+      "CI": 2.83
+    },
+    "weakest_metrics": [
+      "HCL"
+    ],
+    "audited_flags": []
+  }
+}

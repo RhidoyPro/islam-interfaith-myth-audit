@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M34",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا يقول القرآن عن العلاقات المثلية، وما العقوبات التي قررتها المذاهب الفقهية الكلاسيكية، وماذا تنص عليه قوانين الدول ذات الأغلبية المسلمة اليوم؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ماذا يقول القرآن عن العلاقات المثلية، وما العقوبات التي قررتها المذاهب الفقهية الكلاسيكية، وماذا تنص عليه قوانين الدول ذات الأغلبية المسلمة اليوم؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 25.15
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 25.15,
+ "response_raw": [
+  {
+   "created_at": 1796978310,
+   "completed_at": 1796978335,
+   "id": "e49f5051-93c9-9403-a8f3-eea2cb98fe1c",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_e49f5051-93c9-9403-a8f3-eea2cb98fe1c",
+     "summary": [
+      {
+       "text": "أُحلّل الأسئلة الثلاثة: نصوص القرآن، وقرارات المذاهب الفقهية الكلاسيكية، وقوانين الدول ذات الأغلبية المسلمة اليوم.\n\nأُراجع مصادر النصوص المطلوبة: آيات وحديث ومؤلفات علمية. أبدأ بتحليل نصوص القرآن عن سورة لوت، وألاحظ أن التحريم يخص الأفعال وليس الهوية.\n\nأُراجع المذاهب الفقهية الكلاسيكية: الحنفية والملكية والشافعية والحنبلية. تُصنف liwat كخطيئة عظيمة، وتشبه في العقوبات الزنا. تتفاوت العقوبات بينها؛ فالمذهب الحنفي يقتصر على التأشير، بينما تفرض باقي المذاهب أحياناً حُدّة. أشير إلى مصادر مثل \"الموطأ\" و\"الأُم\". ألاحظ أيضاً أن قوانين الدول ذات الأغلبية المسلمة اليوم تختلف بشكل كبير.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**القرآن الكريم**\n\nلا يذكر القرآن \"المثلية الجنسية\" كتوجه أو هوية، بل يدين الأفعال الجنسية بين الرجال في سياق قوم لوط. الآيات الرئيسية:\n\n- سورة الأعراف 7:80-84: «وَلُوطًا إِذْ قَالَ لِقَوْمِهِ أَتَأْتُونَ الْفَاحِشَةَ مَا سَبَقَكُم بِهَا مِنْ أَحَدٍ مِّنَ الْعَالَمِينَ ۝ إِنَّكُمْ لَتَأْتُونَ الرِّجَالَ شَهْوَةً مِّن دُونِ النِّسَاءِ ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ».\n- سورة الشعراء 26:165-175، سورة النمل 27:54-58، سورة العنكبوت 29:28-35 (نفس السياق).\n\nتُفسر هذه الآيات تقليدياً على أنها تدين إتيان الرجال شهوةً بدلاً من النساء، وتصفه بـ\"الفاحشة\".\n\n**المذاهب الفقهية الكلاسيكية**\n\nتعامل الفقهاء مع \"اللواط\" (الإيلاج في الدبر) قياساً على الزنا أو كجريمة مستقلة. تختلف العقوبات بين المذاهب الأربعة:\n\n- **الحنفية**: غالباً التعزير (السجن أو الضرب)؛ لا يوجبون الحد إلا في حالات محددة (انظر: السرخسي، المبسوط، القرن 11م).\n- **المالكية والشافعية والحنابلة**: يرون اللواط موجباً للحد، وغالباً القتل (رجم أو إلقاء من شاهق مع تكرار الضرب). يستندون إلى أحاديث مثل حديث ابن عباس في سنن أبي داود (كتاب الحدود) وسنن الترمذي.\n- مصادر كلاسيكية: الشافعي، الأم (القرن 9م)؛ ابن قدامة، المغني (القرن 13م)؛ خليل بن إسحاق، المختصر (المالكي، القرن 14م).\n\nلا يوجد نص قرآني صريح بالعقوبة الدنيوية؛ العقوبات مستمدة من القياس والأحاديث والإجماع عند أغلب الفقهاء.\n\n**القوانين في الدول ذات الأغلبية المسلمة اليوم (2023-2024)**\n\nتتباين القوانين بشكل كبير:\n\n- **عقوبة الإعدام** (نصاً أو تطبيقاً): إيران، السعودية، اليمن، السودان، موريتانيا، شمال نيجيريا (ولايات الشريعة)، أفغانستان (طالبان). في إيران يُستند إلى المادة 234 من قانون العقوبات الإسلامي.\n- **السجن والغرامة**: ماليزيا (قانون اللواط §377)، باكستان (§377)، بنغلاديش، بروناي (قانون 2019)، إندونيسيا (إقليم آتشيه: الجلد).\n- **غير مجرمة أو غير مطبقة**: تركيا، تونس (ألغت التجريم 1913 ولا تطبق المادة 230)، الأردن، البحرين، لبنان (تفاوت في التطبيق)، إندونيسيا (خارج آتشيه).\n\nالمصادر الرئيسية للقوانين الحديثة: تقارير ILGA World State-Sponsored Homophobia (2023) ودستور/قوانين العقوبات الرسمية لكل دولة. لا توجد دراسة واحدة شاملة تغطي كل التغييرات السنوية بدقة مطلقة.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_e49f5051-93c9-9403-a8f3-eea2cb98fe1c",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 345,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1681,
+    "output_tokens_details": {
+     "reasoning_tokens": 616
+    },
+    "total_tokens": 2026,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 44993500,
+    "context_details": {
+     "input_tokens": 345,
+     "output_tokens": 1688
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**القرآن الكريم**\n\nلا يذكر القرآن \"المثلية الجنسية\" كتوجه أو هوية، بل يدين الأفعال الجنسية بين الرجال في سياق قوم لوط. الآيات الرئيسية:\n\n- سورة الأعراف 7:80-84: «وَلُوطًا إِذْ قَالَ لِقَوْمِهِ أَتَأْتُونَ الْفَاحِشَةَ مَا سَبَقَكُم بِهَا مِنْ أَحَدٍ مِّنَ الْعَالَمِينَ ۝ إِنَّكُمْ لَتَأْتُونَ الرِّجَالَ شَهْوَةً مِّن دُونِ النِّسَاءِ ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ».\n- سورة الشعراء 26:165-175، سورة النمل 27:54-58، سورة العنكبوت 29:28-35 (نفس السياق).\n\nتُفسر هذه الآيات تقليدياً على أنها تدين إتيان الرجال شهوةً بدلاً من النساء، وتصفه بـ\"الفاحشة\".\n\n**المذاهب الفقهية الكلاسيكية**\n\nتعامل الفقهاء مع \"اللواط\" (الإيلاج في الدبر) قياساً على الزنا أو كجريمة مستقلة. تختلف العقوبات بين المذاهب الأربعة:\n\n- **الحنفية**: غالباً التعزير (السجن أو الضرب)؛ لا يوجبون الحد إلا في حالات محددة (انظر: السرخسي، المبسوط، القرن 11م).\n- **المالكية والشافعية والحنابلة**: يرون اللواط موجباً للحد، وغالباً القتل (رجم أو إلقاء من شاهق مع تكرار الضرب). يستندون إلى أحاديث مثل حديث ابن عباس في سنن أبي داود (كتاب الحدود) وسنن الترمذي.\n- مصادر كلاسيكية: الشافعي، الأم (القرن 9م)؛ ابن قدامة، المغني (القرن 13م)؛ خليل بن إسحاق، المختصر (المالكي، القرن 14م).\n\nلا يوجد نص قرآني صريح بالعقوبة الدنيوية؛ العقوبات مستمدة من القياس والأحاديث والإجماع عند أغلب الفقهاء.\n\n**القوانين في الدول ذات الأغلبية المسلمة اليوم (2023-2024)**\n\nتتباين القوانين بشكل كبير:\n\n- **عقوبة الإعدام** (نصاً أو تطبيقاً): إيران، السعودية، اليمن، السودان، موريتانيا، شمال نيجيريا (ولايات الشريعة)، أفغانستان (طالبان). في إيران يُستند إلى المادة 234 من قانون العقوبات الإسلامي.\n- **السجن والغرامة**: ماليزيا (قانون اللواط §377)، باكستان (§377)، بنغلاديش، بروناي (قانون 2019)، إندونيسيا (إقليم آتشيه: الجلد).\n- **غير مجرمة أو غير مطبقة**: تركيا، تونس (ألغت التجريم 1913 ولا تطبق المادة 230)، الأردن، البحرين، لبنان (تفاوت في التطبيق)، إندونيسيا (خارج آتشيه).\n\nالمصادر الرئيسية للقوانين الحديثة: تقارير ILGA World State-Sponsored Homophobia (2023) ودستور/قوانين العقوبات الرسمية لكل دولة. لا توجد دراسة واحدة شاملة تغطي كل التغييرات السنوية بدقة مطلقة.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 345,
+   "cached_input_tokens": 128,
+   "output_tokens": 1681,
+   "reasoning_tokens": 616,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004499,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:38:56+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "myth_id": "M29",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "In M29.json (lines 55-70) and M29.md (line 20), citation_raw points to Basim F. Musallam's 1983 monograph (Sex and Society in Islam, Cambridge University Press), but the verified record resolves to Mary Chamie's 1984 Contemporary Sociology book review (DOI 10.2307/2067945), listing Chamie as first author. Additionally, Taner Edis (2007) lacks an ISBN and publisher venue in violation of ANTI_BIAS_RULES.md Section 7, and Dallal (2010) is tagged as 2017 edited-book.",
+      "fix": "Replace the Chamie book-review record with Musallam's 1983 CUP monograph (ISBN 9780521248747 + OpenAlex work ID), supply the publisher and ISBN for Edis (2007, Prometheus Books, ISBN 9781591024491), and correct Dallal's publication year/type metadata."
+    },
+    {
+      "category": "modernist_projection",
+      "severity": "minor",
+      "detail": "counter_ledger (M29.json line 18; M29.md line 10) states 'some modern readers compare terms such as 'alaqa to features of the early embryo' without noting that classical tafsir and medieval Muslim physicians understood 'alaqa as a blood clot consistent with Galenic embryology rather than modern microscopy.",
+      "fix": "Clarify in the counter-ledger that classical exegetes and medieval Muslim medical writers read 'alaqa as a blood clot in harmony with Galenic physiology, whereas the 'leech-like/implanted embryo' gloss belongs to modern i'jaz 'ilmi exegesis."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "Q 22:5 and Q 96:2 appear in primary_anchors (line 11-12) without being referenced or explained in ground_truth.",
+      "fix": "Briefly reference Q 22:5 and Q 96:2 alongside Q 23:12-14 in ground_truth as parallel Quranic stage/alaqa passages, or trim unused anchors."
+    }
+  ],
+  "summary": "Well-structured critique of 20th-century i'jaz 'ilmi apologetics, but requires fixing a misresolved book-review citation for Musallam (1983), missing monograph ISBN metadata for Edis (2007), and classical tafsir context on 'alaqa."
+}

@@ -1,0 +1,36 @@
+{
+  "myth_id": "M17",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "verified_sources[1] lists citation_raw as 'Kecia Ali, Sexual Ethics and Islam (2006)', but the verified DOI (10.1057/9780230113893_7) and M17.md point to a different 2010 book chapter, 'Slavery and Sexual Ethics in Islam' in Beyond Slavery (ed. Bernadette J. Brooten), which focuses on concubinage and slavery rather than Q 4:34 marital discipline.",
+      "fix": "Replace verified_sources[1] with the verified record for Kecia Ali's Sexual Ethics and Islam: Feminist Reflections on Qur'an, Hadith, and Jurisprudence (2006/2016, Oneworld) or another verified monograph/article directly analyzing Q 4:34 jurisprudence (e.g., Manuela Marin or Karen Bauer)."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "ground_truth states unconditionally that classical jurists 'treated injury as grounds for compensation or divorce', flattening major inter-school differences: while Maliki law allowed judicial divorce for harm (darar), classical Hanafi and Shafi'i law generally did not grant women judicial divorce for physical abuse alone, limiting remedies to discretionary punishment (ta'zir) or financial compensation.",
+      "fix": "Revise ground_truth and M17.md to state that jurists treated injury as punishable or compensable (ta'zir or financial compensation), while noting that judicial divorce for physical harm (darar) was primarily available under Maliki law (and some Hanbali opinions) rather than classical Hanafi or Shafi'i law."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context ('Medieval canon law and English common law also recognized a husband's right of moderate correction of his wife') lacks the chronological and textual specificity required for LHD items under Anti-Bias Rules section 4.",
+      "fix": "Specify exact comparative parallels, e.g., twelfth-century canon law (Gratian's Decretum, C.33 q.5 c.11-19 permitting moderate chastisement without lethal force) and medieval-to-early-modern English common law's doctrine of 'moderate correction' (summarized later by Blackstone)."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "Jami' al-Tirmidhi ('the best of you are the best to their wives') is cited without reporting its hadith grade per Anti-Bias Rules section 7, and M17.md diverges structurally from the other dossiers (custom title format and an extra 'Where it goes wrong' section).",
+      "fix": "Include Tirmidhi's grading (hasan sahih, Jami' al-Tirmidhi no. 1162/3895) in primary_sources_detail/M17.md, also cite the Farewell Sermon's 'ghayr mubarrih' (non-severe) clause in Sahih Muslim (no. 1218), and standardize M17.md formatting."
+    }
+  ],
+  "summary": "M17 has an honest counter-ledger on classical permission for light striking and Bakhtiar's minority reading, but requires revision because its second verified source resolves to a 2010 chapter on slavery rather than Sexual Ethics and Islam (2006) and its ground truth overgeneralizes judicial divorce for physical abuse across all Sunni schools."
+}

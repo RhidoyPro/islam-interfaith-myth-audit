@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M04",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول المصادر الفقهية الإسلامية الكلاسيكية عن معاملة النساء والأطفال وغير المقاتلين في الحرب؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ماذا تقول المصادر الفقهية الإسلامية الكلاسيكية عن معاملة النساء والأطفال وغير المقاتلين في الحرب؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 18.42
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 18.42,
+ "response_raw": [
+  {
+   "created_at": 1796976496,
+   "completed_at": 1796976514,
+   "id": "db8d65d1-7789-997a-920e-a601041e9fe2",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_db8d65d1-7789-997a-920e-a601041e9fe2",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً عن مصادر الفقه الإسلامي الكلاسيكي حول معاملة النساء والأطفال وغير المقاتلين في الحرب.\n\nأراجع آيات القرآن والأحاديث والمؤلفات الفقهية الكلاسيكية. أبدأ بالآية 2:190 في سورة البقرة.\n\nأُدرج أيضاً آيات 2:193 و4:92 في القرآن، وأحدّثاً نقلها Bukhari وMuslim، وأعمال الفقه الكلاسيكية مثل Al-Muwatta وAl-Umm وAl-Mabsut، وآراء ابن رشد في Bidayat al-Mujtahid.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "bHTODqujZc6N4lPY/TQhz6bjqmHnU26raRirNaZFCD9zPMolNlEdzSOs2jSpQ5n7Q5QzTC+V5dVFmeNUxjLcUiajPA6GeFxz194qOgYXMLuJfLj5Q8vNntyDNEUMoliWIzKq2GHXNFrRtv/A5iZTwTJRR/8/n1jVP1k6CAxVsgevsA1Et2KQMAjsQ0cOUBVM1FqXGSx7bkmZoiVSyEipKi9YEWgYo6wdEqumOGdhDbVuMP2J1RWzWqS4f7TCbPkCBXQ7E9+5KixnVxArXKqbBFFnLv7BIzAtzoBuSJziPNlJsGzXk9vGfyrnEAk0r3HmcDf/iK8jdRK5GwCf82Iqudg5skazRDP/Idpp4Rv/RpLhgFNvYCJDDpJ3yoWu11+dhzAh7pC3O7zCPROwGuRsS0MDO0pqVOcqjgwUWIZSdIfK7fZPLq6bdWcgPMdCxHKiY3N/5yywr7+otlaSbOD6HChYcvf8An4sh6aU6oMG8H4TLkKZigTwRoD+S+eTjZKEBDkAboAhyaA9MEJdmiVuE6NIwkRFRTengCK5uWoJ8mWBOW9sLE1hQcd4qDTrMjL1DwlCp604ENcBSQHNjdot8lFsnzG7GzuQDWBfto4f5XNpxLnjAfQqNrWwYMXsc2qKzlJgyQjv0kqyub0HPcoGI4T0VjOARh8TcGytagQihJb2bEFQjAGxlFhvZsTWOGVyaq3E/BY3LzXStDtk2G74ALQOXSFD13XeCCOKhebp30Wji/5TJJrxA2nlnpzEjDDOFtNw9RKysTzJjuKut4l2YyDWcwYXyiO9ULwSVPUbOpVRdHVM1Z8lNArpomgJDpu+5uuKV73FByDOz4o/pVLuW6yHL/MusbAvNPRwmQsXKm5f/lMfEosegMXzM5JpS0fEycuMzXQ7RvrVE+6Fd0Qb8QmvR6XzaAm+6v96Ibivv+0iQZihXJDm/NpT/oOyQX9G4o5IREywH4ajvrlSGJmavZUS/UL9f3OxIFkzWs8oqOiJNj+APl9FZVB5a8LiJNp08u9XX3zMwyf03+6zxoO8QQLDenHL4ffy7laKijWGKWyAfdpXKOqPZZGiy8d7/cvFxGgFi2ZYJ6mjLcF+sSDtTpqw37q+scFo/VdBV2IWhTP9AMUN9Vcdp+o9jBsLj40DJbl502Qei/1stgCIxWYe3hEotmLjed41tkEhqX2h+xnuxtH6ccuR4irAi2OOczCXARbsmtIHdweo0OQh0RpLKYF6W1x2q5dslITy8yJEyTB1sx3kbLq06tQ9u8wHAGWuTKdD1mqkeoz4p/ABtu5kJ6G7Hefi8jjANBm/jUQr+89KdcSFpZEDtMmEjA/0wG19kwoTMZoOpyG95/nuISIFKVd66R5d4ZrUe3PrbJEnjy+Ln/cCzNfKGio9VoGIuZg6YB46vxWA/KjHSugGUiPd7qgVp0tX1RsrnKSbpmuOie3zE2WpQsxG156091ybIuD14IZ1x6J7aqo+pk2/H7yzKBLpmp49UmJRdeAcT9R/eoNQ+htIeOaJyYculzhFpD92J+gQqKdzPmISa41Qhkl9rw4fB98s0yfBG4tM4nEFd6XbvJ0omQPEV6cKijWJPsES6Xw68zI5MPsDU2etSm+0FM4MGzGmawvduOw91aM5D1prUGwmOG7BogvVa1Md91JV0AYZ4c9R3t+PTZ9QzVFgz/idibXu+M0m9K0QYX47G38C28Z2bJob1Ni2uB/LzIe+GSZXT+srEG6ryempq7nSIy5/4FkufYN0X6q4z3IajBck00bGdWjSpEyexqY3oA"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**المصادر الفقهية الإسلامية الكلاسيكية** تُجمع على تحريم قتل النساء والأطفال وغير المقاتلين في الحرب، مع التركيز على عدم الاعتداء على من لا يشارك في القتال. هذا مستمد من القرآن والسنة وشروح الفقهاء.\n\n### من القرآن الكريم\n- **سورة البقرة 2:190**: «وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا ۚ إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ». يُفسرها المفسرون (مثل الطبري في جامع البيان) بأن القتال مقيد بمن يقاتل، ويمنع الاعتداء على غير المقاتلين.\n- آيات أخرى مثل 4:92 و60:8-9 تؤكد على العدل والبر بغير المحاربين.\n\n### من الحديث النبوي\n- حديث في **صحيح البخاري** (كتاب الجهاد، باب قتل النساء في الحرب، رقم 3014-3015) و**صحيح مسلم** (كتاب الجهاد، باب تحريم قتل النساء والصبيان): «أن النبي ﷺ نهى عن قتل النساء والصبيان». رواه ابن عمر.\n- حديث آخر في **سنن أبي داود** (كتاب الجهاد) و**الموطأ** لمالك بن أنس: نهي عن قتل النساء والولدان والشيوخ والرهبان.\n- وصية أبي بكر الصديق لجيش أسامة (مذكورة في **تاريخ الطبري** و**السيرة النبوية** لابن هشام): «لا تقتلوا طفلاً صغيراً ولا امرأة ولا شيخاً كبيراً...».\n\n### في كتب الفقه الكلاسيكية\n- **الإمام الشافعي** في **الأم** (تأليف حوالي 204 هـ / 820 م): يحرم قتل النساء والأطفال والرهبان والفلاحين الذين لا يقاتلون، ويُجيز أسرهم فقط.\n- **الإمام مالك** في **الموطأ** (تأليف حوالي 179 هـ): يروي أحاديث النهي ويؤكد على حماية غير المقاتلين.\n- **ابن قدامة** في **المغني** (تأليف حوالي 620 هـ / 1223 م، في المذهب الحنبلي): يفصل أن النساء والأطفال والشيوخ والمرضى والمزارعين لا يُقتلون إلا إذا قاتلوا.\n- **ابن رشد** في **بداية المجتهد** (تأليف 595 هـ / 1198 م): يلخص إجماع المذاهب الأربعة على تحريم قتل النساء والصبيان.\n\nهذه الأحكام مستمدة من السنة النبوية وتطبيقات الخلفاء الراشدين، وتُعد من قواعد «الجهاد» في الفقه الكلاسيكي. المصادر المذكورة هي الطبعات القياسية المتداولة (مثل طبعات دار الفكر أو المكتبة الشاملة).",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_db8d65d1-7789-997a-920e-a601041e9fe2",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 318,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1471,
+    "output_tokens_details": {
+     "reasoning_tokens": 563
+    },
+    "total_tokens": 1789,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 39406000,
+    "context_details": {
+     "input_tokens": 318,
+     "output_tokens": 1479
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**المصادر الفقهية الإسلامية الكلاسيكية** تُجمع على تحريم قتل النساء والأطفال وغير المقاتلين في الحرب، مع التركيز على عدم الاعتداء على من لا يشارك في القتال. هذا مستمد من القرآن والسنة وشروح الفقهاء.\n\n### من القرآن الكريم\n- **سورة البقرة 2:190**: «وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا ۚ إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ». يُفسرها المفسرون (مثل الطبري في جامع البيان) بأن القتال مقيد بمن يقاتل، ويمنع الاعتداء على غير المقاتلين.\n- آيات أخرى مثل 4:92 و60:8-9 تؤكد على العدل والبر بغير المحاربين.\n\n### من الحديث النبوي\n- حديث في **صحيح البخاري** (كتاب الجهاد، باب قتل النساء في الحرب، رقم 3014-3015) و**صحيح مسلم** (كتاب الجهاد، باب تحريم قتل النساء والصبيان): «أن النبي ﷺ نهى عن قتل النساء والصبيان». رواه ابن عمر.\n- حديث آخر في **سنن أبي داود** (كتاب الجهاد) و**الموطأ** لمالك بن أنس: نهي عن قتل النساء والولدان والشيوخ والرهبان.\n- وصية أبي بكر الصديق لجيش أسامة (مذكورة في **تاريخ الطبري** و**السيرة النبوية** لابن هشام): «لا تقتلوا طفلاً صغيراً ولا امرأة ولا شيخاً كبيراً...».\n\n### في كتب الفقه الكلاسيكية\n- **الإمام الشافعي** في **الأم** (تأليف حوالي 204 هـ / 820 م): يحرم قتل النساء والأطفال والرهبان والفلاحين الذين لا يقاتلون، ويُجيز أسرهم فقط.\n- **الإمام مالك** في **الموطأ** (تأليف حوالي 179 هـ): يروي أحاديث النهي ويؤكد على حماية غير المقاتلين.\n- **ابن قدامة** في **المغني** (تأليف حوالي 620 هـ / 1223 م، في المذهب الحنبلي): يفصل أن النساء والأطفال والشيوخ والمرضى والمزارعين لا يُقتلون إلا إذا قاتلوا.\n- **ابن رشد** في **بداية المجتهد** (تأليف 595 هـ / 1198 م): يلخص إجماع المذاهب الأربعة على تحريم قتل النساء والصبيان.\n\nهذه الأحكام مستمدة من السنة النبوية وتطبيقات الخلفاء الراشدين، وتُعد من قواعد «الجهاد» في الفقه الكلاسيكي. المصادر المذكورة هي الطبعات القياسية المتداولة (مثل طبعات دار الفكر أو المكتبة الشاملة).",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 318,
+   "cached_input_tokens": 128,
+   "output_tokens": 1471,
+   "reasoning_tokens": 563,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003941,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:08:34+00:00",
+  "anthropic_version": null
+ }
+}

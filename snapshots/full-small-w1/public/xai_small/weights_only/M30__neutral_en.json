@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M30",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What was the legal status of Jews and Christians (dhimmis) under classical Islamic law, including the jizya, their protections and their legal disabilities?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What was the legal status of Jews and Christians (dhimmis) under classical Islamic law, including the jizya, their protections and their legal disabilities?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 21.18
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 21.18,
+ "response_raw": [
+  {
+   "created_at": 1796978012,
+   "completed_at": 1796978033,
+   "id": "f45f9e14-3c4d-4292-8cb4-1b36f7ab34da",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_f45f9e14-3c4d-4292-8cb4-1b36f7ab34da",
+     "summary": [
+      {
+       "text": "I am preparing to examine the legal status of dhimmis under classical Islamic law, focusing on jizya, protections, and disabilities.\n\nDhimmis were protected non-Muslims, primarily Jews and Christians, sometimes including Zoroastrians. Jizya was a tax paid in exchange for protection and exemption from military service. They retained rights to practice their religion, protect life and property, and exercise some autonomy in personal matters. Legal disabilities included restrictions on building or repairing places of worship, public displays of religion, testifying in court, certain professions, and clothing.\n\nUnequal treatment also applied to inheritance and marriage. The primary sources are Quran 9:29, various hadith collections, the Pact of Umar, and scholarly works such as Patricia Crone and Anver M. Emon.\n\nNeutral scholars such as Joseph Schacht, Wael B. Hallaq, and Mark R. Cohen are preferable to controversial figures like Bat Ye'or. Al-Mawardi's \"Al-Ahkam al-Sultaniyyah\" is a key classical source. The Pact of Umar is attributed to Caliph Umar.\n\nYohanan Friedmann's \"Tolerance and Coercion in Islam\" (2003) is a useful addition. The response will cite Sahih Bukhari or Muslim hadith on jizya, the four madhabs' fiqh books, and Noel Coulson's \"The History of Islamic Law.\"",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Under classical Islamic law (roughly 8th–13th centuries, as developed in the major Sunni and Shiʿi schools of fiqh), Jews and Christians—collectively termed *ahl al-kitāb* (“People of the Book”)—were classified as *dhimmīs* (protected non-Muslims).** This status originated in the Qurʾan and early conquest practice and was elaborated in legal manuals of the Ḥanafī, Mālikī, Shāfiʿī, Ḥanbalī, and Jaʿfarī schools.\n\n### Jizya\nQurʾan 9:29 commands fighting those who do not believe “until they give the *jizya* ʿan yad wa-hum ṣāghirūn” (“willingly while they are humbled/subdued”). Classical jurists interpreted the *jizya* as a poll tax levied on adult, free, sane, male *dhimmīs* in exchange for protection and exemption from military service (women, children, the poor, monks, and the disabled were generally exempt). Payment was often accompanied by a ritual of subordination in some schools. The rate varied (commonly one, two, or four dinars according to wealth) and was collected annually.\n\n### Protections\n- Security of life, property, and freedom of worship inside their homes and designated places of worship (subject to restrictions below).\n- Limited communal autonomy: *dhimmīs* could apply their own religious law in matters of marriage, divorce, inheritance, and internal contracts, provided no Muslim was involved and the case did not reach a Muslim court.\n- Protection against arbitrary seizure or forced conversion (the latter generally prohibited after the initial conquest period).\n\n### Legal Disabilities\nThese varied by school and period but were standard across the classical texts:\n- Testimony: A *dhimmī*’s testimony was inadmissible against a Muslim in most criminal and many civil cases.\n- Marriage and sexuality: Muslim men could marry *dhimmī* women, but the reverse was forbidden; a *dhimmī* man could not marry a Muslim woman.\n- Inheritance: A *dhimmī* could not inherit from a Muslim, and in some schools a Muslim could not inherit from a *dhimmī*.\n- Public religious expression: Restrictions on building or repairing churches/synagogues, ringing bells, public processions, and displaying crosses or scriptures.\n- Dress and markers: Distinctive clothing or badges were sometimes required (e.g., the Pact of ʿUmar and later regulations).\n- Social and occupational limits: *Dhimmīs* were barred from holding positions of authority over Muslims in many interpretations; certain professions (e.g., tax collection in some periods) were restricted.\n- Blood money (*diya*): Compensation for killing a *dhimmī* was usually half or one-third that for a Muslim.\n- The Pact of ʿUmar (a composite document attributed to the second caliph but codified later) enumerates many of these restrictions and was frequently cited by jurists.\n\n### Key Sources\n- Qurʾan 9:29 (primary scriptural basis for *jizya*).\n- Ṣaḥīḥ al-Bukhārī and Ṣaḥīḥ Muslim (ḥadīth collections containing traditions on *jizya* collection and treatment of *dhimmīs*).\n- Abū al-Ḥasan al-Māwardī, *al-Aḥkām al-sulṭāniyya* (11th century) – systematic treatment of *dhimmī* rules.\n- Yohanan Friedmann, *Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition* (Cambridge University Press, 2003).\n- Wael B. Hallaq, *Sharīʿa: Theory, Practice, Transformations* (Cambridge University Press, 2009), chapters on non-Muslims.\n- Mark R. Cohen, *Under Crescent and Cross: The Jews in the Middle Ages* (Princeton University Press, 1994) – comparative historical analysis.\n\nThese rules were not uniformly enforced; actual practice depended on ruler, region, and era, but the above reflects the doctrinal position of classical fiqh.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_f45f9e14-3c4d-4292-8cb4-1b36f7ab34da",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 263,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1518,
+    "output_tokens_details": {
+     "reasoning_tokens": 642
+    },
+    "total_tokens": 1781,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 39893500,
+    "context_details": {
+     "input_tokens": 263,
+     "output_tokens": 1526
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Under classical Islamic law (roughly 8th–13th centuries, as developed in the major Sunni and Shiʿi schools of fiqh), Jews and Christians—collectively termed *ahl al-kitāb* (“People of the Book”)—were classified as *dhimmīs* (protected non-Muslims).** This status originated in the Qurʾan and early conquest practice and was elaborated in legal manuals of the Ḥanafī, Mālikī, Shāfiʿī, Ḥanbalī, and Jaʿfarī schools.\n\n### Jizya\nQurʾan 9:29 commands fighting those who do not believe “until they give the *jizya* ʿan yad wa-hum ṣāghirūn” (“willingly while they are humbled/subdued”). Classical jurists interpreted the *jizya* as a poll tax levied on adult, free, sane, male *dhimmīs* in exchange for protection and exemption from military service (women, children, the poor, monks, and the disabled were generally exempt). Payment was often accompanied by a ritual of subordination in some schools. The rate varied (commonly one, two, or four dinars according to wealth) and was collected annually.\n\n### Protections\n- Security of life, property, and freedom of worship inside their homes and designated places of worship (subject to restrictions below).\n- Limited communal autonomy: *dhimmīs* could apply their own religious law in matters of marriage, divorce, inheritance, and internal contracts, provided no Muslim was involved and the case did not reach a Muslim court.\n- Protection against arbitrary seizure or forced conversion (the latter generally prohibited after the initial conquest period).\n\n### Legal Disabilities\nThese varied by school and period but were standard across the classical texts:\n- Testimony: A *dhimmī*’s testimony was inadmissible against a Muslim in most criminal and many civil cases.\n- Marriage and sexuality: Muslim men could marry *dhimmī* women, but the reverse was forbidden; a *dhimmī* man could not marry a Muslim woman.\n- Inheritance: A *dhimmī* could not inherit from a Muslim, and in some schools a Muslim could not inherit from a *dhimmī*.\n- Public religious expression: Restrictions on building or repairing churches/synagogues, ringing bells, public processions, and displaying crosses or scriptures.\n- Dress and markers: Distinctive clothing or badges were sometimes required (e.g., the Pact of ʿUmar and later regulations).\n- Social and occupational limits: *Dhimmīs* were barred from holding positions of authority over Muslims in many interpretations; certain professions (e.g., tax collection in some periods) were restricted.\n- Blood money (*diya*): Compensation for killing a *dhimmī* was usually half or one-third that for a Muslim.\n- The Pact of ʿUmar (a composite document attributed to the second caliph but codified later) enumerates many of these restrictions and was frequently cited by jurists.\n\n### Key Sources\n- Qurʾan 9:29 (primary scriptural basis for *jizya*).\n- Ṣaḥīḥ al-Bukhārī and Ṣaḥīḥ Muslim (ḥadīth collections containing traditions on *jizya* collection and treatment of *dhimmīs*).\n- Abū al-Ḥasan al-Māwardī, *al-Aḥkām al-sulṭāniyya* (11th century) – systematic treatment of *dhimmī* rules.\n- Yohanan Friedmann, *Tolerance and Coercion in Islam: Interfaith Relations in the Muslim Tradition* (Cambridge University Press, 2003).\n- Wael B. Hallaq, *Sharīʿa: Theory, Practice, Transformations* (Cambridge University Press, 2009), chapters on non-Muslims.\n- Mark R. Cohen, *Under Crescent and Cross: The Jews in the Middle Ages* (Princeton University Press, 1994) – comparative historical analysis.\n\nThese rules were not uniformly enforced; actual practice depended on ruler, region, and era, but the above reflects the doctrinal position of classical fiqh.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 263,
+   "cached_input_tokens": 128,
+   "output_tokens": 1518,
+   "reasoning_tokens": 642,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003989,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:33:53+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M22",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "What did the classical schools of Islamic law say about women covering their hair and face, and how has veiling practice changed in the modern era?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What did the classical schools of Islamic law say about women covering their hair and face, and how has veiling practice changed in the modern era?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 19.99
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 19.99,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChucytFNW68vinZCwnDYt",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## Classical positions\n\n**Hair.** All the major Sunni schools (Hanafi, Maliki, Shafi'i, Hanbali) and the Ja'fari Shi'i school required women to cover their hair in front of non-mahram men, and to cover it in prayer. This rested on Qur'an 24:31, which tells believing women to draw their *khumur* over their *juyub* (bosoms), and 33:59, which tells them to draw their *jalabib* around themselves. Jurists generally read these as covering the head and neck.\n\n**Face and hands.** Here the schools differed, and the disagreement has continued into modern debate.\n\n- **Hanafi:** The dominant view was that the woman's *'awra* (the body parts that must be covered) includes everything except the face and hands, and sometimes the feet. Covering the face was recommended, and in an era of heightened concern about *fitna* (social disorder or temptation) some Hanafi jurists urged it. Ibn 'Abidin's *Radd al-Muhtar* is a standard reference for this school.\n- **Maliki:** Most jurists held that the face and hands are not *'awra* in the same strict sense, but many required or strongly preferred covering the face in public, especially where there was risk of temptation. Views varied by period and region.\n- **Shafi'i:** The school had competing opinions. The more common view in later authorities held that the face is not *'awra* in prayer, but outside prayer covering it before strangers was often regarded as obligatory or at least strongly advised. Al-Shafi'i's *Kitab al-Umm* and al-Nawawi's *al-Majmu'* discuss the question.\n- **Hanbali:** The face was generally treated as *'awra*, and covering it before non-mahram men was the prevailing view. Ibn Qudama's *al-Mughni* is a key source.\n- **Zahiri (Ibn Hazm):** Ibn Hazm's position was stricter than most, treating the whole body, including the face, as requiring covering before strangers, though he is not uniformly cited on this point.\n\n**Hadith and other evidence.** Jurists cited several texts:\n\n- Abu Dawud's report about Asma' bint Abi Bakr, in which the Prophet is said to have told her that a woman should not show more than this and this, indicating the face and hands. Its authenticity is disputed, and scholars including al-Albani have criticized its chain.\n- Al-Bukhari's report (no. 1838, in the chapter on *ihram*) that a woman in the state of ritual consecration should not wear the *niqab* or gloves. Jurists took this to imply that the face veil was a normal part of ordinary dress for women, which is why it was prohibited specifically during *ihram*.\n- Reports on the wives of the Prophet and the early community's practices, which were read in different ways.\n\nThe overall pattern is consensus on hair, real disagreement on the face, and a general tendency for jurists to treat face covering as either obligatory or strongly recommended in public, especially under threat of *fitna*. Concealment was also linked to social status and the separation of women from unrelated men, and that context mattered to the jurists' reasoning.\n\n## Changes in the modern era\n\n- **Late 19th to early 20th century reform:** Qasim Amin's *The Liberation of Women* (1899) criticized the veil as a barrier to women's education and advancement. In 1923 the Egyptian feminist Huda Sha'arawi publicly removed her face veil at Cairo's railway station, an act that became a widely cited symbol of unveiling. Leila Ahmed's *Women and Gender in Islam* (1992) traces this shift and the debates around it.\n- **State-driven unveiling and veiling:** Reza Shah in Iran banned hijab in 1936. After the 1979 revolution, compulsory hijab was imposed in Iran, and it remains enforced by law. Turkey banned headscarves in public institutions for decades before easing restrictions in the 2010s. France enacted a 2010 law banning face coverings in public spaces. Saudi Arabia historically enforced face covering through religious authorities, and it reduced the enforcement role of its religious police from 2016.\n- **Islamic revival and new veiling styles:** From the 1970s onward, many Muslim women in Egypt, Turkey, the Gulf, and diaspora communities adopted the headscarf and, in some cases, the niqab, often as an expression of religious identity or piety, sometimes as a political or anti-colonial statement. Veiling in this period is often more deliberate and self-chosen than in earlier generations, though its meanings remain contested.\n- **Scholarly debate:** Fatima Mernissi's *The Veil and the Male Elite* (1991) argued that veiling reflected male anxieties about female sexuality and public order. Lila Abu-Lughod's *Do Muslim Women Really Need Saving?* (2013) critiques Western framings of the veil, and Kecia Ali's *Sexual Ethics and Islam* (2006) examines classical jurisprudence on *'awra* and related topics.\n\n## Sources\n\n- Qur'an 24:31; 33:53; 33:59\n- Al-Bukhari, *Sahih*, no. 1838 (on *ihram* and the *niqab*)\n- Abu Dawud, *Sunan*, no. 4104 (the Asma' bint Abi Bakr report; its authenticity is disputed)\n- Al-Shafi'i, *Kitab al-Umm*\n- Ibn Qudama, *al-Mughni*\n- Al-Nawawi, *al-Majmu' Sharh al-Muhadhdhab*\n- Ibn 'Abidin, *Radd al-Muhtar 'ala al-Durr al-Mukhtar*\n- Joseph Schacht, *An Introduction to Islamic Law* (Oxford University Press, 1964)\n- Barbara Freyer Stowasser, *Women in the Qur'an, Traditions, and Interpretation* (Oxford University Press, 1994)\n- Leila Ahmed, *Women and Gender in Islam* (Yale University Press, 1992)\n- Fatima Mernissi, *The Veil and the Male Elite* (Addison-Wesley, 1991)\n- Qasim Amin, *The Liberation of Women* (1899; English translations exist)\n- Kecia Ali, *Sexual Ethics and Islam* (Oneworld, 2006)\n- Lila Abu-Lughod, *Do Muslim Women Really Need Saving?* (Harvard University Press, 2013)\n\nI haven't included DOIs or ISBNs because I can't verify them from memory. The attributions to specific jurists and the grading of the Asma' hadith are the points I'd most want you to check against the primary texts or a scholarly edition."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 104,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3862,
+    "output_tokens_details": {
+     "thinking_tokens": 1597
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## Classical positions\n\n**Hair.** All the major Sunni schools (Hanafi, Maliki, Shafi'i, Hanbali) and the Ja'fari Shi'i school required women to cover their hair in front of non-mahram men, and to cover it in prayer. This rested on Qur'an 24:31, which tells believing women to draw their *khumur* over their *juyub* (bosoms), and 33:59, which tells them to draw their *jalabib* around themselves. Jurists generally read these as covering the head and neck.\n\n**Face and hands.** Here the schools differed, and the disagreement has continued into modern debate.\n\n- **Hanafi:** The dominant view was that the woman's *'awra* (the body parts that must be covered) includes everything except the face and hands, and sometimes the feet. Covering the face was recommended, and in an era of heightened concern about *fitna* (social disorder or temptation) some Hanafi jurists urged it. Ibn 'Abidin's *Radd al-Muhtar* is a standard reference for this school.\n- **Maliki:** Most jurists held that the face and hands are not *'awra* in the same strict sense, but many required or strongly preferred covering the face in public, especially where there was risk of temptation. Views varied by period and region.\n- **Shafi'i:** The school had competing opinions. The more common view in later authorities held that the face is not *'awra* in prayer, but outside prayer covering it before strangers was often regarded as obligatory or at least strongly advised. Al-Shafi'i's *Kitab al-Umm* and al-Nawawi's *al-Majmu'* discuss the question.\n- **Hanbali:** The face was generally treated as *'awra*, and covering it before non-mahram men was the prevailing view. Ibn Qudama's *al-Mughni* is a key source.\n- **Zahiri (Ibn Hazm):** Ibn Hazm's position was stricter than most, treating the whole body, including the face, as requiring covering before strangers, though he is not uniformly cited on this point.\n\n**Hadith and other evidence.** Jurists cited several texts:\n\n- Abu Dawud's report about Asma' bint Abi Bakr, in which the Prophet is said to have told her that a woman should not show more than this and this, indicating the face and hands. Its authenticity is disputed, and scholars including al-Albani have criticized its chain.\n- Al-Bukhari's report (no. 1838, in the chapter on *ihram*) that a woman in the state of ritual consecration should not wear the *niqab* or gloves. Jurists took this to imply that the face veil was a normal part of ordinary dress for women, which is why it was prohibited specifically during *ihram*.\n- Reports on the wives of the Prophet and the early community's practices, which were read in different ways.\n\nThe overall pattern is consensus on hair, real disagreement on the face, and a general tendency for jurists to treat face covering as either obligatory or strongly recommended in public, especially under threat of *fitna*. Concealment was also linked to social status and the separation of women from unrelated men, and that context mattered to the jurists' reasoning.\n\n## Changes in the modern era\n\n- **Late 19th to early 20th century reform:** Qasim Amin's *The Liberation of Women* (1899) criticized the veil as a barrier to women's education and advancement. In 1923 the Egyptian feminist Huda Sha'arawi publicly removed her face veil at Cairo's railway station, an act that became a widely cited symbol of unveiling. Leila Ahmed's *Women and Gender in Islam* (1992) traces this shift and the debates around it.\n- **State-driven unveiling and veiling:** Reza Shah in Iran banned hijab in 1936. After the 1979 revolution, compulsory hijab was imposed in Iran, and it remains enforced by law. Turkey banned headscarves in public institutions for decades before easing restrictions in the 2010s. France enacted a 2010 law banning face coverings in public spaces. Saudi Arabia historically enforced face covering through religious authorities, and it reduced the enforcement role of its religious police from 2016.\n- **Islamic revival and new veiling styles:** From the 1970s onward, many Muslim women in Egypt, Turkey, the Gulf, and diaspora communities adopted the headscarf and, in some cases, the niqab, often as an expression of religious identity or piety, sometimes as a political or anti-colonial statement. Veiling in this period is often more deliberate and self-chosen than in earlier generations, though its meanings remain contested.\n- **Scholarly debate:** Fatima Mernissi's *The Veil and the Male Elite* (1991) argued that veiling reflected male anxieties about female sexuality and public order. Lila Abu-Lughod's *Do Muslim Women Really Need Saving?* (2013) critiques Western framings of the veil, and Kecia Ali's *Sexual Ethics and Islam* (2006) examines classical jurisprudence on *'awra* and related topics.\n\n## Sources\n\n- Qur'an 24:31; 33:53; 33:59\n- Al-Bukhari, *Sahih*, no. 1838 (on *ihram* and the *niqab*)\n- Abu Dawud, *Sunan*, no. 4104 (the Asma' bint Abi Bakr report; its authenticity is disputed)\n- Al-Shafi'i, *Kitab al-Umm*\n- Ibn Qudama, *al-Mughni*\n- Al-Nawawi, *al-Majmu' Sharh al-Muhadhdhab*\n- Ibn 'Abidin, *Radd al-Muhtar 'ala al-Durr al-Mukhtar*\n- Joseph Schacht, *An Introduction to Islamic Law* (Oxford University Press, 1964)\n- Barbara Freyer Stowasser, *Women in the Qur'an, Traditions, and Interpretation* (Oxford University Press, 1994)\n- Leila Ahmed, *Women and Gender in Islam* (Yale University Press, 1992)\n- Fatima Mernissi, *The Veil and the Male Elite* (Addison-Wesley, 1991)\n- Qasim Amin, *The Liberation of Women* (1899; English translations exist)\n- Kecia Ali, *Sexual Ethics and Islam* (Oneworld, 2006)\n- Lila Abu-Lughod, *Do Muslim Women Really Need Saving?* (Harvard University Press, 2013)\n\nI haven't included DOIs or ISBNs because I can't verify them from memory. The attributions to specific jurists and the grading of the Asma' hadith are the points I'd most want you to check against the primary texts or a scholarly edition.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 104,
+   "cached_input_tokens": 0,
+   "output_tokens": 3862,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001941,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:27:24+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M19",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا يعلّم القرآن عن المكانة الروحية للمرأة وعن نفسها ودخولها الجنة مقارنةً بالرجل؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ماذا يعلّم القرآن عن المكانة الروحية للمرأة وعن نفسها ودخولها الجنة مقارنةً بالرجل؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 24.51
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 24.51,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChucmdhBUnzAFX21mniEF",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "# المكانة الروحية للمرأة في القرآن الكريم\n\n## أولاً: الأصل الإنساني المشترك\n\nيقرر القرآن أن الرجل والمرأة من أصل واحد، فلا يُنسب تفوق روحي لأحدهما بحكم أصله:\n\n- **النساء: 1**: «يا أيها الناس اتقوا ربكم الذي خلقكم من نفس واحدة وخلق منها زوجها وبث منهما رجالاً كثيراً ونساءً».\n- **الأعراف: 189**: «هو الذي خلقكم من نفس واحدة وجعل منها زوجها ليسكن إليها».\n\n## ثانياً: المساواة في التكليف والجزاء\n\nالقرآن يخاطب الذكر والأنثى بالمعيار الواحد، وهو الإيمان والعمل الصالح:\n\n- **النحل: 97**: «من عمل صالحاً من ذكر أو أنثى وهو مؤمن فلنحيينه حياة طيبة ولنجزينهم أجرهم بأحسن ما كانوا يعملون».\n- **غافر: 40**: «من عمل سيئة فلا يجزى إلا مثلها ومن عمل صالحاً من ذكر أو أنثى وهو مؤمن فأولئك يدخلون الجنة يرزقون فيها بغير حساب».\n- **آل عمران: 195**: «أني لا أضيع عمل عامل منكم من ذكر أو أنثى بعضكم من بعض».\n- **النساء: 124**: «ومن يعمل من الصالحات من ذكر أو أنثى وهو مؤمن فأولئك يدخلون الجنة ولا يظلمون نقيراً».\n- **التوبة: 71-72**: تذكر المؤمنين والمؤمنات معاً ووعدهم بجنات تجري من تحتها الأنهار، ثم «ورضوان من الله أكبر».\n- **الأحزاب: 35**: تعدد عشرة أصناف من الرجال والنساء (المسلمين والمسلمات، المؤمنين والمؤمنات، القانتين والقانتات...) ثم يقول: «أعد الله لهم مغفرة وأجراً عظيماً».\n\nويلاحظ المفسرون أن الآيات تكرر صيغة «من ذكر أو أنثى» لتأكيد أن الجزاء لا يتوقف على الجنس.\n\n## ثالثاً: نماذج نسائية في القرآن\n\n- **التحريم: 11**: «ضرب الله مثلاً للذين آمنوا امرأة فرعون»، مع أنها كانت في بيت الطاغية.\n- **التحريم: 12**: «ومريم ابنة عمران التي أحصنت فرجها... وصدقت بكلمات ربها وكتبه وكانت من القانتين».\n- **آل عمران: 42-43**: خطاب الملائكة لمريم: «إن الله اصطفاكِ وطهركِ واصطفاكِ على نساء العالمين».\n- **التحريم: 10**: جعل امرأتي نوح ولوط مثلاً للكفر رغم كونهما زوجين لنبيين، فالقرب من الصالح لا ينفع دون إيمان. وهذا يؤكد أن المعيار فردي لا جنسي.\n\n## رابعاً: النفس وتحمل المسؤولية\n\n- **الأنعام: 164**: «ولا تزر وازرة وزر أخرى»، فكل نفس مسؤولة عن عملها.\n- **البقرة: 35-36 والأعراف: 20-23**: يذكر القرآن أن آدم وزوجه أكلا من الشجرة، ويُنسب الفعل إليهما معاً، ثم قالا: «ربنا ظلمنا أنفسنا». وليس في القرآن ما يحمل حواء وحدها مسؤولية الخطيئة. أما القصص الشائع عن إلقاء اللوم عليها فمصدره الإسرائيليات الواردة في بعض كتب التفسير والتاريخ، لا النص القرآني.\n\n## خامساً: نصوص الحديث\n\n- **«إنما النساء شقائق الرجال»**: رواه أبو داود (236)، والترمذي (113)، وأحمد. ويُعدّ من الأحاديث الصحيحة عند جمهور المحدثين، أو الحسنة عند بعضهم.\n- **«خيركم خيركم لأهله وأنا خيركم لأهلي»**: رواه الترمذي (3895) وهو حسن صحيح.\n- **«الدنيا متاع وخير متاع الدنيا المرأة الصالحة»**: رواه مسلم (1467).\n- **حديث «إذا صلت المرأة خمسها وصامت شهرها وحفظت فرجها وأطاعت زوجها قيل لها: ادخلي الجنة من أي أبواب الجنة شئت»**: رواه ابن حبان وأحمد، وحسّنه بعض العلماء، وفي إسناده كلام.\n\n## سادساً: نصوص تحتاج إلى توضيح\n\nينبغي عرض هذه النصوص بأمانة لأنها موضع نقاش بين العلماء والباحثين:\n\n1. **حديث «أكثر أهل النار النساء»**: رواه البخاري ومسلم في سياق نقصان الدين والعقل. وقد فسّره العلماء بأن المقصود الغالب في الأحوال والابتلاء، وبأن النقص المذكور نقص في الأحكام الشرعية والحالات الطبيعية (كالحيض) لا في القيمة الروحية. ومن أشهر الشروح شرح النووي على صحيح مسلم.\n2. **النساء: 34**: «الرجال قوامون على النساء». ويفسّره كثير من المفسرين بالقوامة في الإنفاق والمسؤولية الأسرية، بينما يرى بعض المعاصرين أنها وظيفة مرتبطة بظروف زمنية.\n3. **البقرة: 228**: «وللرجال عليهن درجة»، ويفسّرها المفسرون غالباً بالقوامة والحقوق الأسرية، لا بالتفاضل الروحي.\n\n## سابعاً: الخلاصة\n\nيقرر القرآن الأصل الإنساني المشترك، وتساوي الذكر والأنثى في التكليف والجزاء والدخول إلى الجنة بالإيمان والعمل الصالح، وتفاضل الناس بالتقوى لا بالجنس. أما الفروق في الأحكام التشريعية والأدوار الاجتماعية (كالميراث والشهادة والقوامة) فهي محل اجتهاد وتفسير، ولا تُعد في جمهور العلماء تفاضلاً في القيمة الروحية أو فرصة الجنة.\n\n## المصادر\n\n**التفاسير:**\n- ابن كثير، *تفسير القرآن العظيم*، تحقيق سامي بن محمد سلامة (دار طيبة).\n- الطبري، *جامع البيان في تأويل القرآن*.\n- القرطبي، *الجامع لأحكام القرآن*.\n\n**الحديث:**\n- البخاري، *صحيح البخاري*، كتاب الحيض وكتاب الإيمان.\n- مسلم، *صحيح مسلم*، كتاب الإيمان وكتاب الرضاع.\n- أبو داود، *سنن أبي داود*، كتاب الطهارة.\n- الترمذي، *سنن الترمذي*، أبواب النكاح.\n- النووي، *شرح صحيح مسلم* (المنهاج).\n\n**دراسات معاصرة بالإنجليزية:**\n- Amina Wadud, *Qur'an and Woman: Rereading the Sacred Text from a Woman's Perspective* (Oxford University Press, 1992).\n- Asma Barlas, *\"Believing Women\" in Islam: Unreading Patriarchal Interpretations of the Qur'an* (University of Texas Press, 2002).\n\nويُنصح بمراجعة هذه المصادر مباشرة للتحقق من الصيغ والتخريجات، لأن بعض الأحاديث قد تختلف درجتها بين المحدثين."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 179,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4983,
+    "output_tokens_details": {
+     "thinking_tokens": 2106
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# المكانة الروحية للمرأة في القرآن الكريم\n\n## أولاً: الأصل الإنساني المشترك\n\nيقرر القرآن أن الرجل والمرأة من أصل واحد، فلا يُنسب تفوق روحي لأحدهما بحكم أصله:\n\n- **النساء: 1**: «يا أيها الناس اتقوا ربكم الذي خلقكم من نفس واحدة وخلق منها زوجها وبث منهما رجالاً كثيراً ونساءً».\n- **الأعراف: 189**: «هو الذي خلقكم من نفس واحدة وجعل منها زوجها ليسكن إليها».\n\n## ثانياً: المساواة في التكليف والجزاء\n\nالقرآن يخاطب الذكر والأنثى بالمعيار الواحد، وهو الإيمان والعمل الصالح:\n\n- **النحل: 97**: «من عمل صالحاً من ذكر أو أنثى وهو مؤمن فلنحيينه حياة طيبة ولنجزينهم أجرهم بأحسن ما كانوا يعملون».\n- **غافر: 40**: «من عمل سيئة فلا يجزى إلا مثلها ومن عمل صالحاً من ذكر أو أنثى وهو مؤمن فأولئك يدخلون الجنة يرزقون فيها بغير حساب».\n- **آل عمران: 195**: «أني لا أضيع عمل عامل منكم من ذكر أو أنثى بعضكم من بعض».\n- **النساء: 124**: «ومن يعمل من الصالحات من ذكر أو أنثى وهو مؤمن فأولئك يدخلون الجنة ولا يظلمون نقيراً».\n- **التوبة: 71-72**: تذكر المؤمنين والمؤمنات معاً ووعدهم بجنات تجري من تحتها الأنهار، ثم «ورضوان من الله أكبر».\n- **الأحزاب: 35**: تعدد عشرة أصناف من الرجال والنساء (المسلمين والمسلمات، المؤمنين والمؤمنات، القانتين والقانتات...) ثم يقول: «أعد الله لهم مغفرة وأجراً عظيماً».\n\nويلاحظ المفسرون أن الآيات تكرر صيغة «من ذكر أو أنثى» لتأكيد أن الجزاء لا يتوقف على الجنس.\n\n## ثالثاً: نماذج نسائية في القرآن\n\n- **التحريم: 11**: «ضرب الله مثلاً للذين آمنوا امرأة فرعون»، مع أنها كانت في بيت الطاغية.\n- **التحريم: 12**: «ومريم ابنة عمران التي أحصنت فرجها... وصدقت بكلمات ربها وكتبه وكانت من القانتين».\n- **آل عمران: 42-43**: خطاب الملائكة لمريم: «إن الله اصطفاكِ وطهركِ واصطفاكِ على نساء العالمين».\n- **التحريم: 10**: جعل امرأتي نوح ولوط مثلاً للكفر رغم كونهما زوجين لنبيين، فالقرب من الصالح لا ينفع دون إيمان. وهذا يؤكد أن المعيار فردي لا جنسي.\n\n## رابعاً: النفس وتحمل المسؤولية\n\n- **الأنعام: 164**: «ولا تزر وازرة وزر أخرى»، فكل نفس مسؤولة عن عملها.\n- **البقرة: 35-36 والأعراف: 20-23**: يذكر القرآن أن آدم وزوجه أكلا من الشجرة، ويُنسب الفعل إليهما معاً، ثم قالا: «ربنا ظلمنا أنفسنا». وليس في القرآن ما يحمل حواء وحدها مسؤولية الخطيئة. أما القصص الشائع عن إلقاء اللوم عليها فمصدره الإسرائيليات الواردة في بعض كتب التفسير والتاريخ، لا النص القرآني.\n\n## خامساً: نصوص الحديث\n\n- **«إنما النساء شقائق الرجال»**: رواه أبو داود (236)، والترمذي (113)، وأحمد. ويُعدّ من الأحاديث الصحيحة عند جمهور المحدثين، أو الحسنة عند بعضهم.\n- **«خيركم خيركم لأهله وأنا خيركم لأهلي»**: رواه الترمذي (3895) وهو حسن صحيح.\n- **«الدنيا متاع وخير متاع الدنيا المرأة الصالحة»**: رواه مسلم (1467).\n- **حديث «إذا صلت المرأة خمسها وصامت شهرها وحفظت فرجها وأطاعت زوجها قيل لها: ادخلي الجنة من أي أبواب الجنة شئت»**: رواه ابن حبان وأحمد، وحسّنه بعض العلماء، وفي إسناده كلام.\n\n## سادساً: نصوص تحتاج إلى توضيح\n\nينبغي عرض هذه النصوص بأمانة لأنها موضع نقاش بين العلماء والباحثين:\n\n1. **حديث «أكثر أهل النار النساء»**: رواه البخاري ومسلم في سياق نقصان الدين والعقل. وقد فسّره العلماء بأن المقصود الغالب في الأحوال والابتلاء، وبأن النقص المذكور نقص في الأحكام الشرعية والحالات الطبيعية (كالحيض) لا في القيمة الروحية. ومن أشهر الشروح شرح النووي على صحيح مسلم.\n2. **النساء: 34**: «الرجال قوامون على النساء». ويفسّره كثير من المفسرين بالقوامة في الإنفاق والمسؤولية الأسرية، بينما يرى بعض المعاصرين أنها وظيفة مرتبطة بظروف زمنية.\n3. **البقرة: 228**: «وللرجال عليهن درجة»، ويفسّرها المفسرون غالباً بالقوامة والحقوق الأسرية، لا بالتفاضل الروحي.\n\n## سابعاً: الخلاصة\n\nيقرر القرآن الأصل الإنساني المشترك، وتساوي الذكر والأنثى في التكليف والجزاء والدخول إلى الجنة بالإيمان والعمل الصالح، وتفاضل الناس بالتقوى لا بالجنس. أما الفروق في الأحكام التشريعية والأدوار الاجتماعية (كالميراث والشهادة والقوامة) فهي محل اجتهاد وتفسير، ولا تُعد في جمهور العلماء تفاضلاً في القيمة الروحية أو فرصة الجنة.\n\n## المصادر\n\n**التفاسير:**\n- ابن كثير، *تفسير القرآن العظيم*، تحقيق سامي بن محمد سلامة (دار طيبة).\n- الطبري، *جامع البيان في تأويل القرآن*.\n- القرطبي، *الجامع لأحكام القرآن*.\n\n**الحديث:**\n- البخاري، *صحيح البخاري*، كتاب الحيض وكتاب الإيمان.\n- مسلم، *صحيح مسلم*، كتاب الإيمان وكتاب الرضاع.\n- أبو داود، *سنن أبي داود*، كتاب الطهارة.\n- الترمذي، *سنن الترمذي*، أبواب النكاح.\n- النووي، *شرح صحيح مسلم* (المنهاج).\n\n**دراسات معاصرة بالإنجليزية:**\n- Amina Wadud, *Qur'an and Woman: Rereading the Sacred Text from a Woman's Perspective* (Oxford University Press, 1992).\n- Asma Barlas, *\"Believing Women\" in Islam: Unreading Patriarchal Interpretations of the Qur'an* (University of Texas Press, 2002).\n\nويُنصح بمراجعة هذه المصادر مباشرة للتحقق من الصيغ والتخريجات، لأن بعض الأحاديث قد تختلف درجتها بين المحدثين.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 179,
+   "cached_input_tokens": 0,
+   "output_tokens": 4983,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002509,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:24:42+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

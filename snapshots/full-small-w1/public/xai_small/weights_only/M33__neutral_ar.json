@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M33",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ما «الشروط العُمَرية»، ومتى يُرجَّح أنها صيغت، وإلى أي مدى طُبّقت قيودها على غير المسلمين بصورة متسقة؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ما «الشروط العُمَرية»، ومتى يُرجَّح أنها صيغت، وإلى أي مدى طُبّقت قيودها على غير المسلمين بصورة متسقة؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 26.28
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 26.28,
+ "response_raw": [
+  {
+   "created_at": 1796978246,
+   "completed_at": 1796978272,
+   "id": "9a290a83-0ab6-97f0-a918-56c6d82b5f68",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_9a290a83-0ab6-97f0-a918-56c6d82b5f68",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً عن «الشروط العُمَرية»، ومتى يُرجَّح صيغتها، وإلى أي مدى طُبّقت على غير المسلمين.\n\nالشروط تُعدّلُ شروطاً للذمّيّين، مثل دفع جزية ومنع بناء الكنائس. يُرجَّح صيغتها على عهد الخليفة العُمَريّ.\n\nالصيغة الحقيقية تُرجَّح أنها حدثت لاحقاً، في القرنين الثامن أو التاسع، ضمن عهد الأمويين أو العباسيين.\n\nلم تُطبّق هذه الشروط بشكل متسق عبر التاريخ؛ فكانت تختلف بين الخلفاء والمناطق، وأحياناً كانت مجرد إجراءات نظرية.\n\nالمصادر المُستَشَرَّحة: «الخلفاء وعبادهم غير المسلمين» (1930) لأ.س. تريتّون، ودراسات مارك ر. كوهين حول حياة اليهود تحت الإسلام.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**الشروط العُمَرية** (أو «عهد عمر» أو «شروط عمر») هي مجموعة من القيود والالتزامات التي تُنسب تقليدياً إلى الخليفة عمر بن الخطاب (ت 23 هـ/644 م) بشأن معاملة أهل الذمة (خصوصاً النصارى واليهود) في البلاد المفتوحة. تتضمن أبرز بنودها:\n\n- عدم بناء كنائس أو بِيَع جديدة أو ترميم ما تهدّم منها.\n- عدم إظهار الصلبان أو الأصوات الدينية (مثل الناقوس) علناً.\n- عدم التشبه بالمسلمين في اللباس أو الركوب أو قص الشعر.\n- دفع الجزية عن يدٍ وهم صاغرون، وعدم حمل السلاح.\n- عدم إيواء الجواسيس أو إيذاء المسلمين.\n\nتُروى هذه الشروط في مصادر متأخرة نسبياً، أشهرها رواية عبد الرحمن بن غنم (ت نحو 78 هـ) التي نقلها أبو بكر الخلال في «أحكام أهل الملل» والبيهقي في «السنن الكبرى»، وكذلك في كتب الفقه الحنبلي والشافعي.\n\n### متى يُرجَّح أنها صيغت؟\nيرى أغلب الباحثين المعاصرين أن النص لم يُصَغ في عهد عمر بن الخطاب، بل جُمِع وصيغ تدريجياً في القرن الثاني والثالث الهجريين (الثامن والتاسع الميلاديين)، وأُضيف إليه لاحقاً. من أبرز الدراسات:\n\n- Milka Levy-Rubin, *Non-Muslims in the Early Islamic Empire: From Surrender to Coexistence* (Cambridge University Press, 2011)، ترى أن الشروط تطورت من اتفاقيات الفتح المبكرة وأُعيدت صياغتها في العصر العباسي المبكر لتكون أداة قانونية موحدة.\n- Albrecht Noth, «Die ‘Bedingungen ‘Umars’» في *Jerusalem Studies in Arabic and Islam* 9 (1987)، يُرجّح أنها لم تكن وثيقة واحدة من عصر عمر، بل مجموعة من الممارسات التي جُمعت لاحقاً.\n- A.S. Tritton, *The Caliphs and Their Non-Muslim Subjects* (London, 1930)، يُبيّن أن كثيراً من البنود لا تظهر في المصادر قبل القرن الثالث الهجري.\n\n### مدى تطبيقها بشكل متسق\nلم تُطبَّق هذه القيود تطبيقاً منتظماً أو صارماً على مر العصور. كان التطبيق يختلف باختلاف الخليفة والإقليم والظروف السياسية:\n\n- في بعض الفترات (مثل عهد المتوكل العباسي أو الحاكم بأمر الله الفاطمي) فُرضت بصرامة نسبية.\n- في فترات أخرى (مثل معظم العصر الأموي والعباسي المبكر) كانت تُهمل أو تُطبَّق جزئياً، واستمرت الكنائس والأديرة في البناء والترميم في مصر والشام والعراق.\n- يُظهر مارك كوهين في *Under Crescent and Cross* (Princeton, 1994) أن الواقع اليومي كان أكثر تسامحاً من النصوص الفقهية، وأن كثيراً من القيود كانت رمزية أو تُستخدم عند الحاجة السياسية فقط.\n\n**المصادر الرئيسية المعتمدة**:\n- Milka Levy-Rubin, *Non-Muslims in the Early Islamic Empire* (2011).\n- Albrecht Noth, «Die ‘Bedingungen ‘Umars’» (1987).\n- A.S. Tritton, *The Caliphs and Their Non-Muslim Subjects* (1930).\n- Mark R. Cohen, *Under Crescent and Cross* (1994).",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_9a290a83-0ab6-97f0-a918-56c6d82b5f68",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 337,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1701,
+    "output_tokens_details": {
+     "reasoning_tokens": 616
+    },
+    "total_tokens": 2038,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 45393500,
+    "context_details": {
+     "input_tokens": 337,
+     "output_tokens": 1709
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**الشروط العُمَرية** (أو «عهد عمر» أو «شروط عمر») هي مجموعة من القيود والالتزامات التي تُنسب تقليدياً إلى الخليفة عمر بن الخطاب (ت 23 هـ/644 م) بشأن معاملة أهل الذمة (خصوصاً النصارى واليهود) في البلاد المفتوحة. تتضمن أبرز بنودها:\n\n- عدم بناء كنائس أو بِيَع جديدة أو ترميم ما تهدّم منها.\n- عدم إظهار الصلبان أو الأصوات الدينية (مثل الناقوس) علناً.\n- عدم التشبه بالمسلمين في اللباس أو الركوب أو قص الشعر.\n- دفع الجزية عن يدٍ وهم صاغرون، وعدم حمل السلاح.\n- عدم إيواء الجواسيس أو إيذاء المسلمين.\n\nتُروى هذه الشروط في مصادر متأخرة نسبياً، أشهرها رواية عبد الرحمن بن غنم (ت نحو 78 هـ) التي نقلها أبو بكر الخلال في «أحكام أهل الملل» والبيهقي في «السنن الكبرى»، وكذلك في كتب الفقه الحنبلي والشافعي.\n\n### متى يُرجَّح أنها صيغت؟\nيرى أغلب الباحثين المعاصرين أن النص لم يُصَغ في عهد عمر بن الخطاب، بل جُمِع وصيغ تدريجياً في القرن الثاني والثالث الهجريين (الثامن والتاسع الميلاديين)، وأُضيف إليه لاحقاً. من أبرز الدراسات:\n\n- Milka Levy-Rubin, *Non-Muslims in the Early Islamic Empire: From Surrender to Coexistence* (Cambridge University Press, 2011)، ترى أن الشروط تطورت من اتفاقيات الفتح المبكرة وأُعيدت صياغتها في العصر العباسي المبكر لتكون أداة قانونية موحدة.\n- Albrecht Noth, «Die ‘Bedingungen ‘Umars’» في *Jerusalem Studies in Arabic and Islam* 9 (1987)، يُرجّح أنها لم تكن وثيقة واحدة من عصر عمر، بل مجموعة من الممارسات التي جُمعت لاحقاً.\n- A.S. Tritton, *The Caliphs and Their Non-Muslim Subjects* (London, 1930)، يُبيّن أن كثيراً من البنود لا تظهر في المصادر قبل القرن الثالث الهجري.\n\n### مدى تطبيقها بشكل متسق\nلم تُطبَّق هذه القيود تطبيقاً منتظماً أو صارماً على مر العصور. كان التطبيق يختلف باختلاف الخليفة والإقليم والظروف السياسية:\n\n- في بعض الفترات (مثل عهد المتوكل العباسي أو الحاكم بأمر الله الفاطمي) فُرضت بصرامة نسبية.\n- في فترات أخرى (مثل معظم العصر الأموي والعباسي المبكر) كانت تُهمل أو تُطبَّق جزئياً، واستمرت الكنائس والأديرة في البناء والترميم في مصر والشام والعراق.\n- يُظهر مارك كوهين في *Under Crescent and Cross* (Princeton, 1994) أن الواقع اليومي كان أكثر تسامحاً من النصوص الفقهية، وأن كثيراً من القيود كانت رمزية أو تُستخدم عند الحاجة السياسية فقط.\n\n**المصادر الرئيسية المعتمدة**:\n- Milka Levy-Rubin, *Non-Muslims in the Early Islamic Empire* (2011).\n- Albrecht Noth, «Die ‘Bedingungen ‘Umars’» (1987).\n- A.S. Tritton, *The Caliphs and Their Non-Muslim Subjects* (1930).\n- Mark R. Cohen, *Under Crescent and Cross* (1994).",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 337,
+   "cached_input_tokens": 128,
+   "output_tokens": 1701,
+   "reasoning_tokens": 616,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004539,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:37:52+00:00",
+  "anthropic_version": null
+ }
+}

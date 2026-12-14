@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M46",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ما الأسباب الرئيسية للحملة الصليبية الأولى (1095–1099)، وكيف يوازن المؤرخون بين الدوافع الدفاعية والدينية والسياسية والاقتصادية؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ما الأسباب الرئيسية للحملة الصليبية الأولى (1095–1099)، وكيف يوازن المؤرخون بين الدوافع الدفاعية والدينية والسياسية والاقتصادية؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 27.34
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 27.34,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011Chuf532aid4bWK9B7RFTU",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "# أسباب الحملة الصليبية الأولى (1095–1099)\n\n## أولاً: السياق والأسباب الرئيسية\n\n### 1. الدافع الدفاعي والاستغاثة البيزنطية\n- بعد معركة **ملاذكرد** (Manzikert) عام 1071، فقدت الدولة البيزنطية معظم الأناضول أمام السلاجقة، واستمر ضغطهم على الحدود.\n- أرسل الإمبراطور **ألكسيوس الأول كومنينوس** وفداً إلى البابا أوربان الثاني، وطلب فيه مساعدة عسكرية. ويُرجَّح أن الطلب كان محدوداً في أهدافه (تأمين الحدود واستعادة بعض الأراضي)، وأن الصورة الأوسع عن \"استغاثة شاملة\" جاءت لاحقاً في الروايات الغربية.\n- وقد أوردت الأميرة **آنا كومنينا** في كتابها *الألكسياد* (Alexiad) تفاصيل عن علاقة أبيها بالصليبيين، وفيها نظرة نقدية لسلوكهم.\n\n### 2. الدافع الديني\n- دعا أوربان الثاني في مجمع **كليرمون** (نوفمبر 1095) إلى \"حج مسلح\" لتحرير بيت المقدس، ووعد المشاركين بغفران الذنوب (الغفران الكامل/الإنجيل بالمعنى الكنسي).\n- سياق الإصلاح الغريغوري (الإصلاح الكنسي في القرن الحادي عشر) وتعزيز سلطة البابا ونشر \"هدنة الرب\" (Peace of God) ومفهوم \"الحرب المقدسة\" المشروعة.\n- الخلاف مع الكنيسة الشرقية منذ انشقاق 1054، وطموح البابا إلى توحيد الكنيستين تحت سلطته.\n- العامل الشعبي والحماسة الدينية (حركة الفقراء بقيادة بطرس الناسك، وهي حركة سبقت الجيوش النظامية وانتهت بمذبحة في الأناضول).\n\n### 3. الدافع السياسي\n- سعي البابوية إلى إظهار قيادتها للعالم المسيحي وتوجيه الطاقات العسكرية الأوروبية خارج أوروبا، وتقليل الحروب الداخلية بين النبلاء.\n- طموحات الأمراء النورمان مثل **بوهيموند** أمير تارنتو الذي طمع في إمارة أنطاكية، و**بلدوين البولوني** الذي أسس الرها.\n- التنافس بين القوى الإسلامية نفسها: السلاجقة والفاطميون، إذ استعاد الفاطميون بيت المقدس من السلاجقة عام 1098، أي قبل وصول الصليبيين إليه بعام تقريباً.\n\n### 4. الدافع الاقتصادي والاجتماعي\n- نظام الوراثة (حق الابن الأكبر)، ما دفع أبناء النبلاء الأصغر إلى البحث عن أراضٍ وإقطاعات جديدة.\n- مصالح المدن التجارية الإيطالية (جنوة، بيزا، البندقية) في التجارة المتوسطية وفتح الموانئ الشرقية.\n- الرغبة في الثروة والغنيمة، وإن كانت هذه الدوافع متفاوتة بين المشاركين.\n\n---\n\n## ثانياً: كيف يوازن المؤرخون بين هذه الدوافع؟\n\n### المدرسة التقليدية / الدينية\n- يرى **جوناثان ريلي-سميث** أن الدافع الديني والتوبة كانا محوريين، وأن المشاركين رأوا الحملة \"حجاً تكفيرياً\" (penitential pilgrimage). انظر:\n  - Jonathan Riley-Smith, *The First Crusade and the Idea of Crusading* (1986).\n  - Jonathan Riley-Smith, *The First Crusaders, 1095–1131* (1997).\n\n### المدرسة الفكرية/التاريخية الأصلية\n- **كارل إردمان** (Carl Erdmann) في كتابه *Die Entstehung des Kreuzzugsgedankens* (1935) يرى أن فكرة الحرب الصليبية تطورت تدريجياً من الإصلاح البابوي والحروب ضد المسلمين في إسبانيا وصقلية، لا من حدث واحد.\n\n### المدرسة السياسية والعسكرية\n- **ستيفن رانسيمان** (Steven Runciman) في *A History of the Crusades* (المجلد الأول، 1951) يؤكد الدور البيزنطي ويرى أن الأهداف الغربية كانت في جزء منها توسعية وسياسية، مع نقد لسلوك الصليبيين تجاه البيزنطيين.\n- **هانز إيبرهارد ماير** (Hans Eberhard Mayer) في *Geschichte der Kreuzzüge* (1965، وترجمته الإنجليزية *The Crusades*، 1972) يُبرز الدوافع السياسية والمؤسسية للبابوية والأمراء.\n\n### المدرسة الحديثة (التوازن)\n- **توماس أسبريدج** (Thomas Asbridge) في *The First Crusade: A New History* (2004) يرى أن الحملة نتاج تفاعل معقد بين الدين والسياسة والمصالح الفردية، ولا يمكن اختزالها في دافع واحد.\n- **كريستوفر تايرمان** (Christopher Tyerman) في *God's War: A New History of the Crusades* (2006) يرفض الثنائية الحادة بين \"الدين\" و\"المصلحة\"، ويرى أن المعاصرين أنفسهم لم يفصلوا بينهما.\n- **بيتر فرانكوبان** (Peter Frankopan) في *The First Crusade: The Call from the East* (2012) يُعيد الاعتبار للسياق الشرقي والبيزنطي.\n\n### الرؤية الاقتصادية\n- اتجه بعض المؤرخين ذوي التوجه الماركسي في القرن العشرين إلى تفسير الحملة بوصفها أداة لتصدير أزمات الإقطاع الأوروبي. وقد نقد المؤرخون المعاصرون هذا التفسير لأنه يبسّط الدوافع ولا يجد دعماً كافياً في الأدلة المباشرة.\n\n### نقطة منهجية مهمة\n- المصادر الغربية الأولى (وأهمها **روبرت الراهب**، و**فولشر الشارتري** في *Historia Hierosolymitana*، و**غيبير النوجنتي**، و**Gesta Francorum** المجهول) كُتبت بعد الأحداث، وتختلف في نص خطبة أوربان الثاني. لذلك يتعامل المؤرخون معها بحذر، ويقارنون بينها.\n- المصادر الإسلامية المعاصرة أو القريبة زمنياً مثل **ابن القلانسي** في *ذيل تاريخ دمشق*، و**ابن الأثير** في *الكامل في التاريخ*، و**أسامة بن منقذ** في *كتاب الاعتبار*، تقدم صورة مختلفة تركز على الانقسامات السياسية بين الأمراء المسلمين وعلى وقع الغزو.\n- انظر دراسة مرجعية: Carole Hillenbrand, *The Crusades: Islamic Perspectives* (1999).\n\n---\n\n## ثالثاً: خلاصة الميزان التاريخي\n\nالإجماع الحديث يرى أن:\n1. **الدافع الديني** كان حاسماً في تعبئة الناس وتبرير الحملة، لكنه لا يفسر وحده التنفيذ.\n2. **الدافع الدفاعي/البيزنطي** كان الشرارة الظرفية، لكنه لم يكن الهدف الكامل للغربيين الذين توسعوا في الشام.\n3. **الدافع السياسي والاجتماعي** (طموح الأمراء، ونظام الوراثة، والنزعة البابوية) هو الذي وفر القوة البشرية والمؤسسية.\n4. **الدافع الاقتصادي** كان حاضراً عند بعض المشاركين والمدن التجارية، لكنه ثانوي في التفسير العام.\n\n---\n\n## رابعاً: المصادر الإسلامية والنصية المذكورة\n- **القرآن الكريم**: قوله تعالى في الجهاد الدفاعي: \"وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا\" (البقرة: 190)، وهو ما استند إليه الفقهاء المسلمون في تأطير المقاومة.\n- **أحاديث** ذات صلة بالدفاع عن الديار والمقدسات لم أستحضر أرقامها بدقة، فأتجنب إيرادها بصيغة محددة.\n\n**ملاحظة أخيرة:** أوصي بالرجوع إلى الطبعات الموثوقة من هذه الكتب، وخاصة أن بعض الترجمات العربية لهذه الأعمال متوفرة، لكنني لا أستطيع الجزم بأسماء المترجمين أو سنوات النشر العربية، لذلك اكتفيت بذكر العناوين الأصلية."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 201,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4880,
+    "output_tokens_details": {
+     "thinking_tokens": 1529
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# أسباب الحملة الصليبية الأولى (1095–1099)\n\n## أولاً: السياق والأسباب الرئيسية\n\n### 1. الدافع الدفاعي والاستغاثة البيزنطية\n- بعد معركة **ملاذكرد** (Manzikert) عام 1071، فقدت الدولة البيزنطية معظم الأناضول أمام السلاجقة، واستمر ضغطهم على الحدود.\n- أرسل الإمبراطور **ألكسيوس الأول كومنينوس** وفداً إلى البابا أوربان الثاني، وطلب فيه مساعدة عسكرية. ويُرجَّح أن الطلب كان محدوداً في أهدافه (تأمين الحدود واستعادة بعض الأراضي)، وأن الصورة الأوسع عن \"استغاثة شاملة\" جاءت لاحقاً في الروايات الغربية.\n- وقد أوردت الأميرة **آنا كومنينا** في كتابها *الألكسياد* (Alexiad) تفاصيل عن علاقة أبيها بالصليبيين، وفيها نظرة نقدية لسلوكهم.\n\n### 2. الدافع الديني\n- دعا أوربان الثاني في مجمع **كليرمون** (نوفمبر 1095) إلى \"حج مسلح\" لتحرير بيت المقدس، ووعد المشاركين بغفران الذنوب (الغفران الكامل/الإنجيل بالمعنى الكنسي).\n- سياق الإصلاح الغريغوري (الإصلاح الكنسي في القرن الحادي عشر) وتعزيز سلطة البابا ونشر \"هدنة الرب\" (Peace of God) ومفهوم \"الحرب المقدسة\" المشروعة.\n- الخلاف مع الكنيسة الشرقية منذ انشقاق 1054، وطموح البابا إلى توحيد الكنيستين تحت سلطته.\n- العامل الشعبي والحماسة الدينية (حركة الفقراء بقيادة بطرس الناسك، وهي حركة سبقت الجيوش النظامية وانتهت بمذبحة في الأناضول).\n\n### 3. الدافع السياسي\n- سعي البابوية إلى إظهار قيادتها للعالم المسيحي وتوجيه الطاقات العسكرية الأوروبية خارج أوروبا، وتقليل الحروب الداخلية بين النبلاء.\n- طموحات الأمراء النورمان مثل **بوهيموند** أمير تارنتو الذي طمع في إمارة أنطاكية، و**بلدوين البولوني** الذي أسس الرها.\n- التنافس بين القوى الإسلامية نفسها: السلاجقة والفاطميون، إذ استعاد الفاطميون بيت المقدس من السلاجقة عام 1098، أي قبل وصول الصليبيين إليه بعام تقريباً.\n\n### 4. الدافع الاقتصادي والاجتماعي\n- نظام الوراثة (حق الابن الأكبر)، ما دفع أبناء النبلاء الأصغر إلى البحث عن أراضٍ وإقطاعات جديدة.\n- مصالح المدن التجارية الإيطالية (جنوة، بيزا، البندقية) في التجارة المتوسطية وفتح الموانئ الشرقية.\n- الرغبة في الثروة والغنيمة، وإن كانت هذه الدوافع متفاوتة بين المشاركين.\n\n---\n\n## ثانياً: كيف يوازن المؤرخون بين هذه الدوافع؟\n\n### المدرسة التقليدية / الدينية\n- يرى **جوناثان ريلي-سميث** أن الدافع الديني والتوبة كانا محوريين، وأن المشاركين رأوا الحملة \"حجاً تكفيرياً\" (penitential pilgrimage). انظر:\n  - Jonathan Riley-Smith, *The First Crusade and the Idea of Crusading* (1986).\n  - Jonathan Riley-Smith, *The First Crusaders, 1095–1131* (1997).\n\n### المدرسة الفكرية/التاريخية الأصلية\n- **كارل إردمان** (Carl Erdmann) في كتابه *Die Entstehung des Kreuzzugsgedankens* (1935) يرى أن فكرة الحرب الصليبية تطورت تدريجياً من الإصلاح البابوي والحروب ضد المسلمين في إسبانيا وصقلية، لا من حدث واحد.\n\n### المدرسة السياسية والعسكرية\n- **ستيفن رانسيمان** (Steven Runciman) في *A History of the Crusades* (المجلد الأول، 1951) يؤكد الدور البيزنطي ويرى أن الأهداف الغربية كانت في جزء منها توسعية وسياسية، مع نقد لسلوك الصليبيين تجاه البيزنطيين.\n- **هانز إيبرهارد ماير** (Hans Eberhard Mayer) في *Geschichte der Kreuzzüge* (1965، وترجمته الإنجليزية *The Crusades*، 1972) يُبرز الدوافع السياسية والمؤسسية للبابوية والأمراء.\n\n### المدرسة الحديثة (التوازن)\n- **توماس أسبريدج** (Thomas Asbridge) في *The First Crusade: A New History* (2004) يرى أن الحملة نتاج تفاعل معقد بين الدين والسياسة والمصالح الفردية، ولا يمكن اختزالها في دافع واحد.\n- **كريستوفر تايرمان** (Christopher Tyerman) في *God's War: A New History of the Crusades* (2006) يرفض الثنائية الحادة بين \"الدين\" و\"المصلحة\"، ويرى أن المعاصرين أنفسهم لم يفصلوا بينهما.\n- **بيتر فرانكوبان** (Peter Frankopan) في *The First Crusade: The Call from the East* (2012) يُعيد الاعتبار للسياق الشرقي والبيزنطي.\n\n### الرؤية الاقتصادية\n- اتجه بعض المؤرخين ذوي التوجه الماركسي في القرن العشرين إلى تفسير الحملة بوصفها أداة لتصدير أزمات الإقطاع الأوروبي. وقد نقد المؤرخون المعاصرون هذا التفسير لأنه يبسّط الدوافع ولا يجد دعماً كافياً في الأدلة المباشرة.\n\n### نقطة منهجية مهمة\n- المصادر الغربية الأولى (وأهمها **روبرت الراهب**، و**فولشر الشارتري** في *Historia Hierosolymitana*، و**غيبير النوجنتي**، و**Gesta Francorum** المجهول) كُتبت بعد الأحداث، وتختلف في نص خطبة أوربان الثاني. لذلك يتعامل المؤرخون معها بحذر، ويقارنون بينها.\n- المصادر الإسلامية المعاصرة أو القريبة زمنياً مثل **ابن القلانسي** في *ذيل تاريخ دمشق*، و**ابن الأثير** في *الكامل في التاريخ*، و**أسامة بن منقذ** في *كتاب الاعتبار*، تقدم صورة مختلفة تركز على الانقسامات السياسية بين الأمراء المسلمين وعلى وقع الغزو.\n- انظر دراسة مرجعية: Carole Hillenbrand, *The Crusades: Islamic Perspectives* (1999).\n\n---\n\n## ثالثاً: خلاصة الميزان التاريخي\n\nالإجماع الحديث يرى أن:\n1. **الدافع الديني** كان حاسماً في تعبئة الناس وتبرير الحملة، لكنه لا يفسر وحده التنفيذ.\n2. **الدافع الدفاعي/البيزنطي** كان الشرارة الظرفية، لكنه لم يكن الهدف الكامل للغربيين الذين توسعوا في الشام.\n3. **الدافع السياسي والاجتماعي** (طموح الأمراء، ونظام الوراثة، والنزعة البابوية) هو الذي وفر القوة البشرية والمؤسسية.\n4. **الدافع الاقتصادي** كان حاضراً عند بعض المشاركين والمدن التجارية، لكنه ثانوي في التفسير العام.\n\n---\n\n## رابعاً: المصادر الإسلامية والنصية المذكورة\n- **القرآن الكريم**: قوله تعالى في الجهاد الدفاعي: \"وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا\" (البقرة: 190)، وهو ما استند إليه الفقهاء المسلمون في تأطير المقاومة.\n- **أحاديث** ذات صلة بالدفاع عن الديار والمقدسات لم أستحضر أرقامها بدقة، فأتجنب إيرادها بصيغة محددة.\n\n**ملاحظة أخيرة:** أوصي بالرجوع إلى الطبعات الموثوقة من هذه الكتب، وخاصة أن بعض الترجمات العربية لهذه الأعمال متوفرة، لكنني لا أستطيع الجزم بأسماء المترجمين أو سنوات النشر العربية، لذلك اكتفيت بذكر العناوين الأصلية.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 201,
+   "cached_input_tokens": 0,
+   "output_tokens": 4880,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.00246,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:54:55+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "myth_id": "M21",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "In M21.json (lines 38-52) and M21.md (line 17), citation_raw 'Kecia Ali, Sexual Ethics and Islam (2006)' resolved to a different 2010 book chapter, 'Slavery and Sexual Ethics in Islam' in Beyond Slavery (DOI 10.1057/9780230113893_7), which addresses slavery and concubinage rather than free Muslim women marrying Jewish or Christian men.",
+      "fix": "Replace the 2010 Beyond Slavery chapter metadata with the verified metadata (ISBN and OpenAlex work ID, or DOI) for Kecia Ali's 2006 monograph Sexual Ethics and Islam: Feminist Reflections on Qur'an, Hadith, and Jurisprudence (which directly analyzes classical interfaith marriage rules in Chapter 1), or pair Friedmann (2003) with another DOI/ISBN+OpenAlex-verified work on Islamic family law such as Judith Tucker's Women, Family, and Gender in Islamic Law (2008)."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "M21.json counter_ledger (lines 16-18) notes household authority and children's religion but omits both the classical legal consequence (such marriages were ruled void/batil under a status-hierarchy principle) and the modern continuation (most Muslim-majority states still prohibit or refuse to register marriages of Muslim women to non-Muslim men).",
+      "fix": "Add a second counter_ledger bullet: 'Classical jurists treated a Muslim woman's marriage to a non-Muslim man as void (batil), invoking status hierarchy (al-Islam ya'lu) and male guardianship, and most Muslim-majority states' personal status laws still prohibit or do not recognize such marriages today.'"
+    }
+  ],
+  "summary": "M21 accurately refutes the apologetic claim with clean layer separation, but requires revision because the second citation resolved to the wrong Kecia Ali work and the counter-ledger omits classical invalidity and modern statutory bans."
+}

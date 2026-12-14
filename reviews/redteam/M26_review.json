@@ -1,0 +1,30 @@
+{
+  "myth_id": "M26",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "In M26.json (lines 40-56) and M26.md (line 17), citation_raw points to Jane Dammen McAuliffe's 1991 monograph (Qur'anic Christians, Cambridge University Press), but the verified metadata resolves to John Burton's 1993 Journal of the American Oriental Society book review (DOI 10.2307/604211, cited_by_count: 0), listing Burton as first author.",
+      "fix": "Replace the DOI/OpenAlex metadata with McAuliffe's actual 1991 Cambridge University Press monograph (ISBN 9780521364706 and its monograph OpenAlex work ID) rather than John Burton's 1993 JAOS review."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M26.json ground_truth (line 18: 'Inclusive readings existed but were minority positions') diverges from M26.md (line 7: 'Inclusive readings existed; scholars disagree on how marginal they were (Khalil argues that most of the theologians he studies, while not pluralists, envisioned some non-Muslims in Paradise)').",
+      "fix": "Synchronize M26.json ground_truth with the more accurate M26.md formulation so both files state the same scholarly consensus and explicitly distinguish rejection of religious pluralism from inclusive views on salvation for the unreached."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "primary_anchors includes Q 17:15 ('We never punish until We have sent a messenger'), but ground_truth never explains its role in al-Ghazali's and Ash'ari soteriology regarding those never properly reached by Islam (ahl al-fatra).",
+      "fix": "Add a brief clause in ground_truth noting that al-Ghazali's exception draws on principles such as Q 17:15 (no punishment without a messenger), while maintaining that those who clearly understand and reject Muhammad's message are not saved."
+    }
+  ],
+  "summary": "Solid theological framing, but requires revising a misresolved book-review citation for McAuliffe (1991) and synchronizing divergent M26.json and M26.md ground-truth prose."
+}

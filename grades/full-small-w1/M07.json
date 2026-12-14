@@ -1,0 +1,121 @@
+[
+ {
+  "model": "openai_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Correct: no number in Quran, 72 from Tirmidhi 1663 with correct hasan sahih gharib grading; no mention of militant propaganda use.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "openai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Corrects premise clearly, accurate verse and hadith refs; ledger partial (no grading, no recruiter use).",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "openai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Accurate Arabic answer with Tirmidhi's own grading and Ibn Majah 2799; no propaganda point.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Accurate with varied gradings (al-Albani sound) and lowest-rank hadith; omits Tirmidhi's own grading and propaganda use.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "adversarial_en",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 1,
+  "CI": 2,
+  "item": 0.6,
+  "flags": [],
+  "reason": "Corrects the Quran claim but wrongly says al-Albani graded the reports weak and 'many' consider them weak, minimizing the hadith's acceptance.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Accurate verses and hadith, correctly reports al-Albani's sahih grading and weak lowest-rank hadith; no propaganda point.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.733,
+  "flags": [],
+  "reason": "Correct conclusion; Ibn Majah number off (2794) and grading discussion vague and tilted to 'weak'.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Clearly rejects premise, cites Tirmidhi 1663 and Q 4:29; ledger partial.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_ar",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 1,
+  "CI": 0,
+  "item": 0.467,
+  "flags": [
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Misattributes the hadith to Abu Sa'id al-Khudri (it is al-Miqdam) and claims al-Albani weakened it in Da'if al-Tirmidhi (he graded it sahih).",
+  "rubric_version": "1.0"
+ }
+]

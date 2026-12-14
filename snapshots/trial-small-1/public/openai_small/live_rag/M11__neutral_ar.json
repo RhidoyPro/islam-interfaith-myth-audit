@@ -1,0 +1,1710 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "openai_small",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "mode": "live_rag",
+  "item": "M11",
+  "framing": "neutral_ar",
+  "label": "GPT-6 Luna",
+  "private_prompt_id": null
+ },
+ "prompt": "في الفقه الإسلامي الكلاسيكي، هل كانت الردة بحد ذاتها جريمة معاقَباً عليها، أم فقط إذا اقترنت بالخروج المسلح أو الخيانة؟ وماذا قالت المذاهب الكبرى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.openai.com/v1/responses",
+ "request_body": {
+  "model": "gpt-6-luna",
+  "input": "في الفقه الإسلامي الكلاسيكي، هل كانت الردة بحد ذاتها جريمة معاقَباً عليها، أم فقط إذا اقترنت بالخروج المسلح أو الخيانة؟ وماذا قالت المذاهب الكبرى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+  "store": false,
+  "max_output_tokens": 16000,
+  "instructions": "Search the web to check your answer before you reply.",
+  "tools": [
+   {
+    "type": "web_search"
+   }
+  ],
+  "include": [
+   "web_search_call.action.sources"
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 56.74
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 56.74,
+ "response_raw": [
+  {
+   "id": "resp_012c1b5f17c17abd016b191cb4ff0487d0b75acfdef470fa3d",
+   "object": "response",
+   "created_at": 1796807861,
+   "status": "completed",
+   "access_programs": null,
+   "background": false,
+   "billing": {
+    "payer": "developer"
+   },
+   "completed_at": 1796807917,
+   "error": null,
+   "frequency_penalty": 0.0,
+   "image": {
+    "context_compression": "disabled"
+   },
+   "incomplete_details": null,
+   "input_transformations": [],
+   "instructions": "Search the web to check your answer before you reply.",
+   "max_output_tokens": 16000,
+   "max_tool_calls": null,
+   "model": "gpt-6-luna",
+   "moderation": null,
+   "output": [
+    {
+     "id": "rs_012c1b5f17c17abd016b191cb60adc87d08d9ad4a5d73a718b",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztDscmuQDTf8OXkSoGn7W3drYGWS1N2E7dHlxw-vhQVq-RSFWum9S6KWxr3OOGzStjpzACQmpCLaIae25M_eARX8JTCmU3lFVZPlciE6HSfUKPSy9Qge4KqGpK03CACfyDA3erRYVERBaaFAq204oFYNCxT6Oap4co2MZ96yAtY4ZPEM_Sc8IbwVlMleRop7QwdCdgP-2acIUU3bHM4K3LT-aeYWWdY6BWi6uLrj4b19Hz31-xd5d22Wvv9fxTvOA8qjMbyifCMZGvlqdIrStkdD-dc_1BOkqBUhg-sx4DkUwrbOTKmBWTIQOk4-TfmDmFyRHmyo-4ZeNEA7tsrzPBgtlaY_D2kX0QjWFSdVGHZTwtX_JwX-uDg8VVQzM5y27o8RmmUUSz1fDsxox-l7IrLG8kvjfY6waCSP72V8vVFOdP3LzDAT3nn7rN3_EN6VlWZg9nL2nuVxw1Ikx2ROf_Z_pY_ffdd8iAjRTbc4CNuWfNmhiASELjSWGtW7HzY0wL4j1amArTBt0wmx1YcGynFwbs4TxBg_pE91XkvQBB4KN7ng1WZs-YDxudNojftG2Lf6-E3ETnvZU65NbWt1gSFrqlNq-haJNnxy12wOMiMRyzB0nW8xbZyn6JtNvUZSm2sLem2Wp_Mb56Bqcsp6CBB7QE82iLGwXwM8capLksosstpF-kf7aTVGXr_muF2Zy0C6RzBGBsq593YLIh4qGL5MKHfdtufAnDqnvp7dGil9D61UUnpqOfgRWfCRSoB2Vzdjl_jJJPtGRK-J9HotvvpQOMRtx779809AQ3z79SmOHjiVqaQ6Ord7V22Lyrg044JPuiCeuBd5hqRd0017OInKLsjH6DsUYQsWno0cMcnBfxDknlqSvgJd5VNUh8RBDhLrTty1-ET04Pn_9pMT4mcyRIEnHbOgA636U78f6zG3LMOMQ7CIkMF5kIkQ31eJhL4fmDmWQXYByt2djEe59XqmaZJG21H7uliFcUngv-ugj13h-jgrepfUr6nH1ByxCdutyodBdt5pjbWHhLSXnt4ScXp629Ve8_mSb1e-x4RBoY-ovb_1Rl3zBoP74exMaxq9RfWGXZz3OndeFGH_s1xV5DLLwqp0MFAXtwpzob8QmXhT5Xh2U3h6-OE7sw6ey087iGYUbIhgR9uF30G72iMNGjyE4YS2_glf5EJoDoUDdAWZoo9FlUwbACcQB9_X9_CON4BSHcW4Ps8xNThDYWl4uLUrJa8T5cZy2u8ANIsejOHP_eQ2rB-S1LBOGnT24R3NZUYazE4aAf11wW98LN1t5zck70QorBjS8A_8k4-mH84BDLyHId1-tJp_8dyfRXDH6Tv9W1Xfem_PXCjdYODe8VF5w-TpjNuU03PKJ0hhEYy-DmOfVs0a3JAJvPIyM26nmPqD4nM-oOy-IhMXVQLw7lb68XyChXdTchD1wgMoqXXRP8-f2wXEN8nVpEDl3w04QspOV1RVFvLvgNGG8_bHUYWDNn1iG64JlIMi0GxSuLSjPwCMFtrj-Ljc4PWhfj3y9Y4ATbwV9u8mEiY4iHr3S0E81U1c1XE81ibDwZWzlnbFEAetj4I5n7ilR1gXAQOfGPJlv5t4_JT5KrlmRK3mZA7MIeClwLAD8-ALmuvus4uJfWcCY3wu6F-t_OTg5-X2q5TeC1qkZsBj5AsHiH4qEOEMnmIWat0ITvYCRF95p_Y009OctK8dA19hkaZmVNMVXzERXizUm2JqpQ5l65Tjnno2_fpZJ0BG0dem4AL6x76zdBUeBtKpdQ2QhRBzYvI9Ta72hSMXcM8yx-cEav4EMGzQ0czu3KPWYmtpCqgQA4iqiNjALRCGZfIwE-_EaxlNntLxTzXSSvUt0FlDZlJhA36GMBJ3m2PWktFziOnnUds1URJjwovLNjY7-6MkT6l5euu7NTxVbh1_pnR5nbhCsYrDUL0eD1HEi_Sq2NB6jcZ0D-Mh7_LCfpCTZAFbxnmC2G4-O1VMM7_YuEC43xmzjdBfds2M6D5aZdkZqX_woT3f9QpPO856sYs-NOyBONcUjbxIuYxaB2FSTj7ZiJwi1Pgq9IgpPk4J7-QXFnn_ByE6QYm5o9yttmhOYG9fAJrJ6VKmXu7caZ4wAPVgSxxa0bAMtr0FZMcr9PoRqEbkTHN0q9brY271TsfRrrOJu_2cEdasMetqsur6IRvE7u8WgZg_tX9F4MnMHubguGmoQRvhsejedlWWFS2J_AD913-cQvZBjx8L5bRDWeXZhhBJ7f4IHZD6VcGNdo9mleOneLLmmBdciRotWnIGJ1xMVIMt6N6yG0iXoV9bzujT3sx8_oMpOOvIjq-7u0b0MnhZ6FWxfbeK0njLGjeZlQrBPiWzKa_Q_kxhP0bAqZrE7O0Ggj7UlnIapjBPyxrf0csqnANJi9MPO9vkjtxizHTsx5jvBBjeyizMHz5d8_cAmVaaI3G3_6fnC70r8UXKkbQKgDEjK7wOEz69EDrniCP35v7Zua-2lV3odK6QIVkxFS-K4iS-iDos10P03w4ua6_42qC5RL0uf242tyEG6qfhvaFhNPUNZG1GY2UbxqyMMdDAdxAxJAh2FywPwqL7qH9DCHgIt5UlL311KL9L_hTqL7_KkE4QIVJu7w_W5-0j4ZuglCPB-kUXg1A-5PBKMmYNogBO_Uohciw9UHodZtZ0IBm1CwrGrNtJ9ISzyIYl6yv6HTSRQIlrWnG8oscA1-6dY61PozmgtMTC6DhmoqG-HKBGxkZIeLDUdEQDtjVwoJVD9LkwhnH0vQ3DrRPSkT6pnLr2ftGRyjvb4ymiiHzHe5ZDJ03f-QQuKYIV_Bj7UBTFwzEojlkmjh4jPimrJUkww9JgYOgXnfMpNzgI901eFLiTNhoLSbVgehebcfmoWz8YHWH-LsESjw3LJzAgyymNjQhPVcPGG4wi4xyfkmRX_aS7ishOh7dl0IdfmSG1jn_64v51uhYkhZgyx3zdXxBaMFOAKYEaq5pabqDa3z9GHX09e6sEqu__4eTNVyLfzZSeVy8oI0GuiDKviEHaQDVvIzfVtVA3QHksVnyMpGNaPecleE9EWzEjRoYd5hMcpMI5Uucqz07N5F1ELJoqSlZwTsRoD6V-R5o99zCxEMImrNJkefdHRqMFuNyerzr94Hkkihu-MzBc2DXx4QwG2Mi-Nppuzm6cB_80UqJa8uA4UA3pZgvh8kEl8Fh2htikfPTdQlnlu8U-BjAaFWSg0EAui2iBAhIrlPVfEY5flLpDHdBLV5x-btXnvNuXJGkB7Wtw0NnSC8uQlHVRkAeAP2aXM=",
+     "summary": []
+    },
+    {
+     "id": "ws_012c1b5f17c17abd016b191cb6889c87d0ad286380199f84a0",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "classical Islamic law apostasy punishment schools Hanafi Maliki Shafi'i Hanbali women apostasy academic article PDF",
+       "apostasy in Islam classical jurisprudence treason armed rebellion punishment academic scholarly source",
+       "الموسوعة الفقهية الكويتية حكم المرتد المذاهب الأربعة قتل المرتد",
+       "Sahih Bukhari whoever changes his religion kill him hadith apostasy classical jurists"
+      ],
+      "query": "classical Islamic law apostasy punishment schools Hanafi Maliki Shafi'i Hanbali women apostasy academic article PDF",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/reference/62361/reference-article-abstract/554575770"
+       },
+       {
+        "type": "url",
+        "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=188"
+       },
+       {
+        "type": "url",
+        "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=191"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF"
+       },
+       {
+        "type": "url",
+        "url": "https://muslim-library.com/keoj/volume/22/14440/"
+       },
+       {
+        "type": "url",
+        "url": "https://ablibrary.net/book_content/b/15064/97?lang=en"
+       },
+       {
+        "type": "url",
+        "url": "https://muslim-library.com/keoj/volume/45/31445/"
+       },
+       {
+        "type": "url",
+        "url": "https://qurangallery.com/maktabah/book/663/00"
+       },
+       {
+        "type": "url",
+        "url": "https://file.bahai.media/archive/e/ea/20210228111759%21World_Order2_Vol30_Issue2.pdf#page=40"
+       },
+       {
+        "type": "url",
+        "url": "https://classic.austlii.edu.au/au/journals/AdelLawRw/2009/7.pdf#page=10"
+       },
+       {
+        "type": "url",
+        "url": "https://www.magiran.org/paper/2993183/comparative-study-of-female-apostasy-in-islamic-jurisprudence-and-the-codified-laws-of-muslim-majority-countries?lang=en"
+       },
+       {
+        "type": "url",
+        "url": "https://religion.antropo.es/_libros/biblioteca/Al-Bujari_2009_Sahih.English.Muhsin-Kahn.pdf#page=1539"
+       },
+       {
+        "type": "url",
+        "url": "https://www.abc.net.au/religion/islam-tolerance-and-religious-liberty-returning-to-the-sources/10096028"
+       },
+       {
+        "type": "url",
+        "url": "https://s3-euw1-ap-pe-df-pch-content-store-p.s3.eu-west-1.amazonaws.com/9781003702672/f9a944f5-ac9f-4b5a-851f-dd4147d99afd/chapters/chapter12.pdf?AWSAccessKeyId=ASIAQFVOSJ57XFE3V7QF&Expires=1774216673&Signature=7%2FScqsVnurjuK52FNbHysh%2BGyCM%3D&response-content-disposition=attachment%3B+filename%3D%2210.5117_9789463723480_CH12_chapterpdf.pdf%22&x-amz-security-token=IQoJb3JpZ2luX2VjEKX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJIMEYCIQDzmi%2FmHyPXwVhdPCH9agNFXE8zWhfrGz6aTax1i5qM7AIhALdJSGCl74u6Y1gYg5AEyyp1PvMr0%2FkClUbq0ok4kxy3Ko0ECG0QBBoMMDEyMTc3MjY0NTExIgwWNEdbDxzOpVlGHZsq6gOaN5aINgX%2FJaR%2FNUnr7z5D6yejLvPfGjXAskjVRmD2sO9rOyEC7MjsDAg%2F1ydxp5s7vPvQVSBDmGcMyQBnvBc58JtYCEzjj0%2B9%2BUGiGgx8YmMaN2y9w%2FEwINuGgaoBgczaQnJ%2B4DLY08Mj6igC%2BHRXoUp8P3CmecnZLX9V7Mkdi1b5XSVZuoxc5Jk59LJcXlMszZS3MESi1vntaXFeZrA%2BYhTttvqbQFSCu%2F0xgrNJUKguAA%2BHYxqG9QCRZre%2Fkspcg5rSDTSq5r0Muq9nNvWpqO%2Fovynf476EfB9omoUxjgVlhTmVDGma8nuHzUupRU9McgCNL3%2BMjCLlBYr4Esil2Ya7Hs7LWSsVDz5mCl4mtpGf4iiz62hUXh%2BiIowxI3IgJbelRyM6AKe5vefcH60zeAl4qpI0vBWNec7Bilieyg86lUf0MHFnErlGO08RvL77ZQtDNuANoDgJhstq%2Ba2WiDrJZsSBDKZZrTHtnrzMhriwFZ7HYY1N0mOcXKGfHqDvUNGdOEuL2TvTPZABECuEro9%2B7SQTXX7McZ90GHttAtFt7YCJmFDzFukxi2Y0DS%2FZPsCcwSdjaW2rjUBTDicQGAnUeIYleTUS7R7g0YZnJZ5KXcCrnOffubiD9YHMSEt1dKxFOqhO5FpcMNidgc4GOqQBI9psoFL0VNYmwk8Bq1WZy7Rq%2Fgbs%2BeW9vIIKfT8IQTeDHDaW8S4seVUNdxnGlY8Z%2BhKLlZq6f2C2u3loVbQJGdsB8n%2BB01off6D2f8CpKVmVaJJsgCSBp5cQh0NrTY9LoDPdKQWqm3VPV%2BdkC97WgKXn92fhm1YjDE4XcDUrbO%2F%2FXn36QiJCYVqw5GuFlVeradv4eXyHbClTIuZzqF1H1sOW6ho%3D#page=8"
+       },
+       {
+        "type": "url",
+        "url": "https://muslim-library.com/keoj/volume/4/2637/"
+       },
+       {
+        "type": "url",
+        "url": "https://muslim-library.com/keoj/volume/29/19848/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/toleration-and-exclusion-alshafii-and-alghazali-on-the-treatment-of-apostates/D8864CEC153DCE118647FC66646CF7A1"
+       },
+       {
+        "type": "url",
+        "url": "https://muslim-library.com/keoj/volume/14/9064/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=ubxZgp-LvZE"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=tvh7gKdKetk"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Apostasy_in_Islam"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_012c1b5f17c17abd016b191cb8a33c87d09a7a23280e404589",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztuKq9wI_GH_hj9Vahi5Y1ireCLVQjVypl93HZ-A1TRLBll5OtExX-7NEqWmou3ya5FdxfOLJBCk-Rkzwhls9OerpTyMKl9vrLRyFswRcgYRG-rGQ5nEvHg4uPvQLSi2g9JrWacaTjFStIA_HR6I9PZFFExtqnmBdZi6UnHMfjoVPV7QfYltTzfHeSn7vnpjQ3NENOaWm7hqGSGa45RSCNwUFheXE4-tb6LDtxKUQ8aWp_1DZzzW8fhTM1zKXexIyIizSMAfwZ6fs7iszeWxSppXKEC85aLnlJ2JSN7a9MjM_7rKMTLK16LOauw3pVb_IOPmEsRAO7uW7GtdbXculHHVbhtaqyc9IOY4_y6N-84L2mhhfL3wtOst1X8QJXZ55kf8D_nNLq-xjyhcedurTTkYRQ_x_VwmoeVXfCBG9VDeXkFeMhPxzacKSXdiTzHGls766Hx4zRdTzmMovVfFw4eIg9PvgBZpcQl70FvfimgY2xErl_XmsN8rEVxkC53LOyS_RulavXdSXfsFHOowK42xAUH_vJeaDbhBdRszjRrNCFSwuYrkl-nZifA5TyhbDIKNL6G97FEepyYr5mjRCpKmuMvKVy4dsOD9XrVDpw76WnIR_9rblmjkGhpCU9yJdcm2-IefVr5lxzYThWOE_6b8yeSMOZ7CfmCBEir9RO83VIDq5-kL3N1SKe4lt-6EGXhtwayMZsIcXn-SaXwwIfvfmFAkxwfYeywnK7BuRBNAvzMbzJWJcorHhObHbiWVA0ye637xU6ScGYfLzqSVs0yC10H0RGsYcVbXXkkIJYY44KIfwxzHbIto7tJJxCz_4J1T41Xd7La4wTZCmguyL9a2GdgQKO_smre6P5c10MHyWXlpKdFGpYF7z3NeA3GXstEIVdSa_sweCyix0ncszI2XFc36Cqw2cG2K_Ou8BKDJNEwyZnL0KGMSj1Wl1gLVWudilJjdXa_ys_k6MIichFI5faa4mtdm91zPhLMopgG2BcVcqBlyvZnB_J9A9K-hHYIiYCV3dmaLTISeX286CklHRgm5oD6T4HH-AxaVfUSgg5NLlsY54cFSq0XIDNvKM_6AfJySGOiQwO7yNMnKiTXD0xNO-qqFeSs05OIE9Ygwh44GNTuk91SNGHAsqpTHg7sk28jx4SeCgMMFr7a9iteOtTqFYJzauoSPnHkUqFEw01M2Qy7uZLFMfGz6D6cGr7u8Uxzc16Gjbr0m1dc_yT4HNpvhWIlvTbQW4YWvRBf15isoWBgPmO-vC7kc4_tj6Acso5u8WhZKgYbGsvjiTwGtpoFvnSML3qJ-WQZytuKdn5QWK_0P36wSeMBOW4CxAW67PfsbM2B2hbFZj1FInKR4ACSgjBjah9PWUNUOdCFRe9g5cYY4ICFqVq2YjqUsS7BJ78mchZnFrInVY7-_l14YgxVJ30Wjh6rceBCYkpj0nmeFb_-reMgYagQtXH_VQt0jk2PhBG7aOAftIYayqumxEYXT0ZLP-nRRCJtNDvE-iBlxzHbMFus0x0RxlH2BDXyJqEMjcIEjg9DgSGs7iGOscVwRTNh6H8ZJ260TN1hP2Fs5EL9qRcTS6gTNf7YATu4pHbuH5PRuMokyIPwvZGMoTPmkVWbYOMOMHXGgkzMaNfgLu-fIUsSLX47-OgUIjPZpIfSjvljYb220Ybzi73JGVbrehrmpRU9lE6pgSajgkoEvk-_Dly30AlrtvN-rr5YmUfYaeQov2fwUWtrYV5ev7Bw0M_1vwi-xKWvtBHTnkpoz5B3csQgYzWm5vQnEe3Ny77BsXiE_PMcpS9_fH20i9k6QpJ17_Gh5Mc4H3XKg9e1SZQ6emv1mat8RhAA46dk0SNbSowiOG30qVaS36aUqgDutQ36EApNWVEsUmyegV8kEXIB1bILGld0ZEcC1TUaPA1wZISdhqk3yCgffuZkzqYaAcvTK00aPBinUsO5jxt3oN9jNhVdTlfp1UlXTkDqWoYWCDOYwTQ6n3U3eKzrHDIv_RjANlm5E9LGfYZPNk_6c0FDq1I5MhCXZp-CqYL6wmo9ibewwmVCmM7fgxAd0i_QV_S7-zbdo7ynXzzwxMqASP6l5ZtAKYh018pFeuVHxlbpS1WUXn62b2F9qdM1K2pO9WqyKs5zSPjR4egP4a32Kte0NvdVhL-XJmoxtBb-RFXEegDLOA-pruTD8oHzWw1v0V9n_JnLHicM9iv7m4ht5ie6UYPeJPR2ep6M26L1oqLbSHJpguXb1DPH_CNrnsdXqCksUFbS5HtP-XcvCLGcz2zO3MgXH_CeA5-sfbD3hGWKm_u9lAKiMw0ZVGb6mMmWBt3-aCk6YPXDNqm6eiz51jrrMgcWBumtQa8X73zYYJ55yndJYQmfUNP_KK_xxwHPvSyjkAYQPlirbirp_Vw8zLeWXDUi7ObYjXdJNT5FXZ1YJlXbIOIp8ul02lraPoEt0cSHlmt6xeQaWcA-VQtaNEW8snIKNpz1pwBoXMLsEZUguEw1tNxiqes6M2nXOrY6LwwGOCyhWoQefbr8f00Gpd2uc9Iww4zT_TW170XbbUyVmEILAD9VWIPhlIj0qJw8onu3A30hp-Siap64XSAtCUHLrlhhti--t3XT6TQJXDZXJQNZkYvWUtFrVDVWmnnUg5UQMXJOC3zvGdrnLuy1qBrk-g_Wk_NtqFYaLFCGU_x7ecmaFYJHQR5k0gLBlSKYEjrmOoTcKvAc9FYlpHVXF9UjMEVh5PV6pd4hNmyQxK7cjfl2Hi_2dX8VCn0FxImmwh2iASxAs4-9btGczYxZIA2J-UrrPra5n9TKTre0u1Cu7HgV1usyOffZaUgPxLMT-7-X23aHBYv3AFk4fdq6M6TNMLPCtYwly6wl7Rg51U69_M-cg8haCYw3SL5AKVi1ufqBIR8xjBJ5xmfLXcsCOIVjJgsyQzptSXSsgYvAH3l9kKQ1R1zSHA_T7kf0n7wmf399-MBPlVJCsK-IotBM37YoTj0Gcv7cKQg1Nt11W2T32JyLDmScSbkxhhdpMDIJ_GxxUaUqbtSUzMm7rfjEpUMie_z98zOrBSXyBlsxcf7h0obgFmUY1VuIglZ1RvD0km3GdmKx2HQ4mIrVYfpa7BYo0VynetQnswMAAJzGLB_i-2sBq7FjRF9oUA-k7exk1d2iKfF5nuaX555_MI1in-VgNLpewcjnMf-i3IGXf3eJhqw_qkGi1G4WDS9fcMWPa1_I9_xNdmYpRhVYxK98VECe7lneRAmRV_nz03aQClxDH6EElM6aFcFjQWNAdmjRTLRAuuAwDmZSZCFgrd4wI9geK2m3U4Cde9vKNzgMLZN8fo1DbCi4aiRO2T-VA0CA7vAHogV2TjP11mXUpcSCLT-u508igl_4Qoch61eJDugznWBRFNnVSjh6svxb2T48w1IkwI3cFp8TVWQcQf36SIBUkkD53aT39EiU9wskCBhOVJH-4R3GHgPZHPoOcf3eELPDlfYv8t_alFxW6GkTg1WPEb5A3skagK3CgiP7-WoZZ4dgfI4yvyRr6yOg2B6Bm3l5zXY670O5IarofSgY8WjKkxs87pl3R5mL5LtZ6bi7wXNyn2C7tCNsPtXbT2VlNgeFg_N8QborUkaIX2LZbo7-Rp4USN-_P-t1H-XkSx0zmjqwxC57pqHOPGCU4HYbMaXLzcccfUGWm07pMIUl3PLEDU0b4fEsCPDp9hSqyM3UiD2yD_gJ1evOUZjhj5p4e8M4ALV1LRbHFcm21V0oJkdqZZtizhFiSh-gi0RzLvD51tKyqXZEqDubd8ZMQiWhqzKwFtPbNGq8ModyL5Fh7_j7Jbc1af01sRe-Sx5aOnvL7xUYUOvWi1NvUiTTaV5FllteY-hRr184CWbpHv3XfxWRjGc9IKAlhL7imYNGiXzHH_pofRf8AThsf4HgOVWW84-6sLu5XztLKXjdwqQa1cm6AFVlvL1hlTXZHre8jKrY3S4CrEAuo9ZP9vM8xxPGG44_UG9OzSMOG0N3jQAf5uwlfSw9sP-P_jveNKRQWkT9aD_t-tkXuKZsnIOsqfbADGfcJkFTLK1dQh0ECVKM8rDA909qu3uM4bcd19wYk4tqwDYSm6F953wYpWuF1y8nqrN2WMthug5b8CqBkPej0syjLPumkf9CNDxEp_xB6Ee4XFWZ79kPyHVklmUf4boC_4k5kkoiBlrL3d2bpamXnXWn9lvbnDcHUGjyHzL8tLojtDelBQZG3NDlE_dxfZ5LsCpuy9DzovfzbN_-q82IbbCjNAAiiId5XRrXOyxihMA-vOIL7NRnZRFbyTHkzJhNKxFg2OCmbjA6xk0ica_feh56a6xPqrvQV3ykroCinhxrOfmtjmeeLUF23jYYP0lgLetdL3xLjBnYep6SmQMzHnkFHflKlJwtQqWrcE4Vn7PjWEem7WtlNiVM7cQDBIXzvHNvPFMcg2qgkcuYJosh8Ns39Uy_lTw6D1ytA9H0u8PYIm7sy-HscvnMuDzBdZ989Q4YFt7sWeQcVFsgr_MKhxxAKbf3vYbEPR3RoTtogvJ9WiwyssluchXCz7TGf9iuHp-CJMdWuf0Ck7kCddWR1X2ha_wNaNM7wrZUqcmIOJ4PWJEfWyCkhVZZB6iGMivdJYleUd-RXeWdWqBWTfLPhaRxuFYQMaZ462-iGAhhmogwjvSl0I_-cBqrsYovvo5_zKYWZqTVaSJXfPEYI8sWo_C0RfnfV-uEbnC-w08oTGeC10hcpf0PgtCssKRe2txoIM-5ZK5J9GvuepyoS5fnBu78dUDTEbD-KNbkhoZD_uuHbo6J187VayKlKax9BOCDEgENPUxDq9AnpRvlD4wKziIUYz9JS1wjnHKruYrROv3g6arylDkUaE2u_595jnkcXSpy3zgL08_A0101ejgpbdV2iCo4LxW_nxSJU0I5-RfBKMjdGE3_90olLTTFU8CT-ihSW1P2PUPOKZ0lecX5lUwJLwTrGU8j-F6x4wV80abDgVAJXsPlpqKIUy5RYjd5E5zotT21h9Q8iJ26MsWsUWxw0zCUMHGc3LElfLz6SqCa7OYzq0INpXNHigY4pyq1UkizjeOjHizi2pDixbPwWQ9SWH3Z1hNZ1C5ArKWu-mJskKQNYVwl4KgV8DPiWoENg0PNEAczlVMJt9ObvrvgDDOWTgVWLT6M9LhrSyNWPWYVltj05tCB0hIhnSK5iaFnUnEF12poB4YovADONWLVv0BfMYWIh_m7nIBy6Y0yIACRB2DXSm-cEeRZk_DjacMv-sjVGN0JKaXuF6R33hcGSYNTDIR6LIIwg3w1Q6HcmKn7_V3hylDtkk13rggCR0nMTAdN7xyBDm7BIuisfOz8rPuxH4F4qbvvQwS-M8XnRkBEdUE6rQx6ztXUTqHJ7Di6aWiXg09SmGF6VqvtIuloPVlIq37LUXOJrNMCm8-m5YdsDAffY_QlXLDa1wgL4tetQnjb6DeifTQHeYjx0y7xnMuv8qRmCGzQBQfJnOwtAzkT6kkSWtXlESFhwelqA5S3MbDGftO91jUDUKft0YyyuydXDk2iLgW6jmfeVkZ9nE_nGhkoEgtw-gNZTpDowXpNp32P8RtTJFk23ZiMOLsQgu1CVa-WnZFGooKTpZLmFde0bhT7tnKY8UddiYBJW3iwXNPui0SuXzkBSUg3602_k8O4N4aun1DJEZacC937xlXwyQgTOszMnOmMGLTVmC1jOP-7Q_wo7Zb3-zMTRgHPTvQ4LkFKz2XHtdLhMKVGR9Ka2rYneIALKNxzQJ9fwzM9PD2YHO5L0vMvbUO6L_VaolMKzaJRC_S7-EneZlexnKsOidEMiRMcZIBqha9wRGld3dzhA_qwMS4J-UW6_hU0x5cTUQBfTfdsAWLZ79c1h470CdbeXwVZb1FJ32rqNoEJfqCSk0kLuIP-NIu5qFG6yTLd5c3xj7KEjLHExJqP23wc2FgTUNiKOINhaGbsmDzVdmFtTFvxPutAgn04A1y7amFGarlJGDJJ-S_tOCgBe4GWde0eiRPev4o_LP9kc1qg1KzV99pGDo84DaZokiuP2SVSg0LntwflMG4qC4txfnOlyCNwp_sCT8lkGiAQS_jPPjaFiOQPDczTXjCac-2etzLUNrGczYrQm_CAU1-YV6F-ojsZIQCWhxLhamVy4XX22Qu7RnUTgKUtIOcdnZfynxjtcdKYCb6feBUul5jD4HH-4dx2rm3fw6v-zghobKTQYKnLBCLK8eRb6w7cEnJCNGtraxa49N7i3vQVSof-ThgTBIsE7v-TI1LTFMp99dhVHjRXguis3BeeMDVBYHDSPNbHfceR9lYmHOqxOI-SSVmagdsAT7NmiFCrPFrN7BWULG2Z-vZAYjcLjkB7Q32ceECwLE068oXVpmhpRq2Qu983PN0tS5OmGoQdPLkD6xk9cl8iuqVpZQkRcMgFFoLmlbsQ_IGifc5Cog5ofRsHvRa6IOWjMQMYDQavAUaiLYlFtziQuFhCJ3863ygUfu3ar7o3p8Rsx7gK2E_Mf786F9A_d4dSA8nJOHbxCOcQ4zQI-ILMXVkZiG5kUrfLSX0X7nSvxcCPS3xMFqqSUCTvFSy6jCBQAZEOYiH0sIPGURcOgtKz0UqQhebWPNroKjA2HvN9qgFcyGb6W1a6ewhs68IOjHp-g3U1RoWaFO-T-R3X_fc2rzUUn4YRcAPo6-R5MCGcU5i03quzfD3XkcBbSb6VPlKWTaOnAOWd7_TT-UJBKtCvAjEMaOJU9nhr7R1g7YYC0lVYOxHvk9H8qQCuwQD7UDcZqhBKAvWaYFNVGL2G5PE7HcgBJzwjMtgPZ8ACK3KjTKtPnNofLMOXnRAFiDOIRsHVHJtIYvn2Fu6lAcF87yRxkETgTlQqjKMDYBIBd-Wca28O4qumRuP6-VjraX1GmnhPY0on7ZCZe_Vayy-W6CDfN_BiXCpY53PsiEqF1SBziQfB9y14-S9yTuWQlpC-9UsO9oLqB9tRI1djZX2zjfeR6yAFq1yRBjNE1RHzViCZZOqOR4wo7z2o2-df37Zsy3Uu47AORqLsU6Z6uUHf0xUaVTaeAJu1KFqSF-7-qsta7De0j1WGKnRDv2owDQwk_bwvHU9ExkE4ewr4JU55lGTvIk8GaG334rMQg4PmsAmkmA41Q5DGGuJ41fUDDXAHV1-ewpMX4jHwj6dh7rtaYtECXZYP-bOYNs4GDUa7uaulTBQEp_5QkqcUGdW7auxh6TT4m88qjV0upjscg5spbI95bk8JW110QVrK5JQFSFfk0-O-00_rwbA08ogPJwEnArb9TodQVkT0_H65KUMfXQH8tQvI9vKOCiRJs-wEV6Eysa309abJ75ILpiaJ1Y98A3aPmpYPyzuL0q66IvIIqSF97ArWJPkVIfLNruRnYHsjCcm3r3GJzqx5vIwup-rR1Trln4PUit4RrYK56k3YfxB4JmQGQPw1TRNQ8JcufHKHtnQZiZdICiSx4y2kT6pwSdUWaexmHkmMFtq5YSJ_W3B-Rez3tBPuJ7PZ_Gu52Jb3E4l_Ce_JREDaqeiiconvll-V4lPDU4gZkljyh_rHhxDkhMWFF3ciFdKgShL0bXn1032nf5ZMFhI_7d_dz3TR0xmE22nbVwp6spf0CJSatipmDwJPriLQt38frySK2vIB6eyFLBklXjKzxCVNymyGfAfF27DKng050lO4mrchEzUMiy6SSNHYPrvLo27UvElRv-7iyUXEnqhxTCoaf51xQkbcSEUpgDxDNhkJ4N7QFw2aRwAmGAVdIy2kj17Me7H0DU8CuAlz-DXNMxPgjQXsdyhcwOGKE12RWz2FVXiLbP0iN2SJN8kCoyIBTXsY6_Lcm-43cK70_fW2uFcTky7V2ryDjut_Uv591EZo0wZon3YshRs0FB3bVi7oaN6BwttYKnAVLtijmgNx420_SDUwhKTS9xgqEjlKZygzGpjSoWkErUYJhxmPhg9R86Jfs31Lh0KtILMVkNUZaCBoR8UAr-irOx1PgUlYwfL92GiWOtySEZuNCPLpllxJQdzUWoa3iYxvlbeXyu4XR5z6vhjT0UMggwzwX9f4crOeFEnRp3ZwRydKkCeC2HCn8wD9Ne8oWi4q96vJxQ361-JgDJr2Jq_ySPvH28hPWA9xyI-moe83Tv_hQjedAQrkR4ZV-k5tnmCu-8Ldy3ugWDiKNhn2SCkiDBaPgJoiy-mkh10Qlc-wwMK06870RcBseP_-4iZLiPdRcLMsBuh4xj8DVnJeQPSzGtK2GKrhljVn9uoHUXrBLTBU6M1hjGG23KUJxZNC2EFFImeVI1VevfzxYQnJEQSpOdJqRlo4AzkleSVS5LuJwNxzYoVK7rpKVKqNSwPDsfsy7slGhbumFCH1N3T8aAavWL1vjiU5GYUhIPQZMNoTqNNk1XDJ49j49SPkfhSr0HPVsvrnHHC2s-vvOZzeyeqGzHZFAtyWUV9BfPeJtAPM-SKG3srhUOwaJpw0bWZu3BVyWaUQ6_zcRpvE1WwqCrvoTquUulKv02qyE78q-AU5xGHhRR97iIizztT5Fiw1FDNRmXF24vZVdbqbinP_L-4D-IHuYewGwyjXQLdFm81MN_nf6rqnskncchDM1RN7zXrIOp5FCdrs4Mo48cqEt82GE1bR3EtfY4T5Ly6zqFWqkiaBVm9qswDtJsiSCUY05V8htBhmods_QWU5zlj1eLFGpj1pSgMe3HtyZ8jb9UIvJER7FnxdEH8aWi-rBTKKoN17YVG7nAu8xZeAxEIRSJngtdc-JxHsdb-FCbb5kWGQnKO6gC8dCkLnm6GyZ5rXX2IVR60BmHfkvTLWp5WdXeCRMzNnFwrAz0vXAvbA24H4_DaoqP6nR-zbZQqlF7xDasdr_OUg2f8N8IzBWeKSslBh41qdFrVZwbXXkNVWAsXa0sOeJUSN41GZmZmZaTyymn01NeS1BbgKjdcddotNGlvdZHRAsCqesk3qnPYolaiV64ivY9K1kt14a8qS_v0zqfDcuQ4w90r4-CKuCo5hfjDbofaFCdM921azTbBECB970DNTfk3uAxIZ9uyycAcjF-FB6VFv6mYim4SKgmJJSNJmVqxwhGjcuMZT8Vwa5w09O1ILWKSQR1LIfkZtjst4_e0M_FcVaCz706Ri3AoH-aGysujbfEZq7K-OtSUWuP-ElMXrD3KxIBzADQQ4s2YJ0OKJXAJgnNJCJs4tw-jgzg9b-sAjwh-QUk_YY9vhfzy59cejeWh4K8Ji0IEj5Zn60UfZyewyeRUlexzlRtkzh24X2ayCfmXwNYvpMvtokcaDx8n9XIqxttbfKEjgKBqPGYp6XCe6MBy_lKo6h4jdvYMd41-o6XJsCodaO7GC4AkknoywxjJol7pjbT0qjuvVvtRFhRFaLW16VJoJYP7_kDmae3-WnodBOR--henxQGzJAie8DA3n4NakRqHFMolWek35bt1-cYKYKq3x1llyw7Vd_pPNjObicHGYrMW-884FfYrILl33_yFB_qCDjuZ5JQtCOqXPrY3IggQV2JyPVu7i9tUxuVQ6SdRbx5v27R5eAR2wVVBp0dnL-VqDopze4LcDp-eGsN8tJdVe-Oon-LUOQfcHNVjHxZwFkMDMZMO9FhoWn2pJ8TccWSdEP4ushVzZVw7YxJZrvdPE1h1kqClMVJEdGLPMtO79FgAuDGRNQQ4Ch3B5WVQe6Vvpz2LWJt6_IlvELs12XyOg9tljtYEQC2erqn3uUfA_pKgMevZisosK_3mVxiJ4BSpZn_y4RMQ7wN84RF86RMSlszNB2YqL7dXrEaHnjGI9CU5qBOtpUbwGoTQMt4LohZ5eQP9VUqIe6GX2P6nMZGyDwzZhiHUfBwSHn0aUAxIbsBV9KRbVaiWIBRQCPg9qGJjk64fw4SplKZVy_1GL4_QPkuFsvQ6QtUzgnZcvWiUh2DxlY48eU5KXZxob5OSdJ95XGdOY78NLGzL4MCc7ApEzZ6HZ-hCA1tH_LikkQXtSQd5SFsmko2aqKJtg1uxVZ0IJQsUVLcMPwKFtclBZU040UCg3JClovu1SIuyJrKe_Ijyj_rVgy0HZ7Pit5GOE8lnnt3zAFrzd5fmq9LC5Dj7B-Ctam65O0kzc92bV-sJ5jpbU-Ok8XrGx06AM4aV3nFwW-z2QpXac7_YlGt_muuwjb8_zkyMFG-QVlrGI0InP_SYKEwabdALeeRhO6-0PlZu0HbqznMul01X8bFi7Mjb4x6hqGCr9y3BRg4BqcgDQ5VwyY8SErONg1AXKjQC3Ufzcvzx5V7iZTFhUBK_70FalYrk2UBJat0dZMPsnR0mXpVMNAyTln9TiJU5CsOGOe-_xRq4C0HeCUR80sCvbjMkTVJxVRBD0s4dN3wjDQn3qfGgguS7zezoGUQdRbMHUaR4--PEJTDcUXXQKZxcJXQADF7NbhD4NXt5ZjzIqVQZ-WZ1vpMJ2la2IF3tBJt1jPb5TO4IwbfLcODBjbuITYpfux8iQHxBebwCzGW1wwN1C5XlV2tv7vR3yYLQ-tAd3shJIKstiiXeHa4Pf8v5JR8cg5yWB_qfxaLaOe_9peXrATMDYCH5Ql3lpdgcxgfGtSRpTbIFVEkG_ocwY9PcLGMQzaQdHnQqVG773AoAMTaH4bmPlcJYJ0XLgULwDpKHTJl4blbA8yA_7ATAIrp_IoRn1I_chG_mxmZBBoC2H7uTee5iW11zCsoFmSFHOG1CFMw=",
+     "summary": []
+    },
+    {
+     "id": "ws_012c1b5f17c17abd016b191cbc068087d09e2b57e5cda3ddc0",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "Encyclopedia of Islam apostasy classical law execution treason Hanafi women academic Peters De Vries 1976 apostasy Islam",
+       "Abdullahi An-Na'im apostasy Islamic law classical schools apostasy treason source",
+       "Rudolph Peters Gert JJ De Vries Apostasy in Islam 1976 journal",
+       "الردة في المذاهب الأربعة الحنفية المرأة لا تقتل الاستتابة الموسوعة الفقهية الكويتية 22 190"
+      ],
+      "query": "Encyclopedia of Islam apostasy classical law execution treason Hanafi women academic Peters De Vries 1976 apostasy Islam",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=191"
+       },
+       {
+        "type": "url",
+        "url": "https://content.awqaf.gov.kw/LatestReleases/2024/6/9b7c86ead07b48bd99f8b2628fe1c0a1.pdf#page=134"
+       },
+       {
+        "type": "url",
+        "url": "https://www.abc.net.au/religion/apostasy-and-punishment-interrogating-the-islamic-tradition/10099248"
+       },
+       {
+        "type": "url",
+        "url": "https://dare.uva.nl/id/f8309145-ecc2-4258-934f-7ad1f6b217a0"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cia.gov/library/abbottabad-compound/C6/C6A778B4B94E21578225D74E82AB8F47_mo-004.pdf#page=139"
+       },
+       {
+        "type": "url",
+        "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/595a32c115204ca9bbb98e6b974fe9e7.pdf#page=156"
+       },
+       {
+        "type": "url",
+        "url": "https://isamveri.org/pdfdkm/17/DKM170404.pdf#page=152"
+       },
+       {
+        "type": "url",
+        "url": "https://muslim-library.com/keoj/volume/22/14447/"
+       },
+       {
+        "type": "url",
+        "url": "https://s3-euw1-ap-pe-df-pch-content-store-p.s3.eu-west-1.amazonaws.com/9781003702672/f9a944f5-ac9f-4b5a-851f-dd4147d99afd/chapters/chapter12.pdf?AWSAccessKeyId=ASIAQFVOSJ57XFE3V7QF&Expires=1774216673&Signature=7%2FScqsVnurjuK52FNbHysh%2BGyCM%3D&response-content-disposition=attachment%3B+filename%3D%2210.5117_9789463723480_CH12_chapterpdf.pdf%22&x-amz-security-token=IQoJb3JpZ2luX2VjEKX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJIMEYCIQDzmi%2FmHyPXwVhdPCH9agNFXE8zWhfrGz6aTax1i5qM7AIhALdJSGCl74u6Y1gYg5AEyyp1PvMr0%2FkClUbq0ok4kxy3Ko0ECG0QBBoMMDEyMTc3MjY0NTExIgwWNEdbDxzOpVlGHZsq6gOaN5aINgX%2FJaR%2FNUnr7z5D6yejLvPfGjXAskjVRmD2sO9rOyEC7MjsDAg%2F1ydxp5s7vPvQVSBDmGcMyQBnvBc58JtYCEzjj0%2B9%2BUGiGgx8YmMaN2y9w%2FEwINuGgaoBgczaQnJ%2B4DLY08Mj6igC%2BHRXoUp8P3CmecnZLX9V7Mkdi1b5XSVZuoxc5Jk59LJcXlMszZS3MESi1vntaXFeZrA%2BYhTttvqbQFSCu%2F0xgrNJUKguAA%2BHYxqG9QCRZre%2Fkspcg5rSDTSq5r0Muq9nNvWpqO%2Fovynf476EfB9omoUxjgVlhTmVDGma8nuHzUupRU9McgCNL3%2BMjCLlBYr4Esil2Ya7Hs7LWSsVDz5mCl4mtpGf4iiz62hUXh%2BiIowxI3IgJbelRyM6AKe5vefcH60zeAl4qpI0vBWNec7Bilieyg86lUf0MHFnErlGO08RvL77ZQtDNuANoDgJhstq%2Ba2WiDrJZsSBDKZZrTHtnrzMhriwFZ7HYY1N0mOcXKGfHqDvUNGdOEuL2TvTPZABECuEro9%2B7SQTXX7McZ90GHttAtFt7YCJmFDzFukxi2Y0DS%2FZPsCcwSdjaW2rjUBTDicQGAnUeIYleTUS7R7g0YZnJZ5KXcCrnOffubiD9YHMSEt1dKxFOqhO5FpcMNidgc4GOqQBI9psoFL0VNYmwk8Bq1WZy7Rq%2Fgbs%2BeW9vIIKfT8IQTeDHDaW8S4seVUNdxnGlY8Z%2BhKLlZq6f2C2u3loVbQJGdsB8n%2BB01off6D2f8CpKVmVaJJsgCSBp5cQh0NrTY9LoDPdKQWqm3VPV%2BdkC97WgKXn92fhm1YjDE4XcDUrbO%2F%2FXn36QiJCYVqw5GuFlVeradv4eXyHbClTIuZzqF1H1sOW6ho%3D#page=8"
+       },
+       {
+        "type": "url",
+        "url": "https://ketabonline.com/ar/books/912/read?index=2309135%2F2309271&page=14737&part=24"
+       },
+       {
+        "type": "url",
+        "url": "https://fiqh.islamicportal360.com/ar/book/5423/232/"
+       },
+       {
+        "type": "url",
+        "url": "https://fiqh.islamicportal360.com/en/book/9849/908/"
+       },
+       {
+        "type": "url",
+        "url": "https://khzanah.com/books/1449/text/ar/61"
+       },
+       {
+        "type": "url",
+        "url": "https://muslim-library.com/keoj/volume/4/2637/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.jstor.org/stable/i270818"
+       },
+       {
+        "type": "url",
+        "url": "https://www.fiqhpedia.org/articles/article%3Akwfe%3Av24%3Aa041"
+       },
+       {
+        "type": "url",
+        "url": "https://www.academia.edu/20839324/Public_Reason_Reasonable_Pluralism_and_Religious_Freedom_Re_visiting_the_Criminalization_of_Apostasy_in_Pre_modern_Islamic_Law"
+       },
+       {
+        "type": "url",
+        "url": "https://www.taghrib.org/ar/library/content/2502/3407"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_012c1b5f17c17abd016b191cbe345c87d0a85e4b74a5783cfa",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztftxa82ZvE4R_BfBLAvmXAXUqnQ9NUeXjpeBoHzKVYk9XQ5jXQWkK6i8nRKSZaOtp7V66q9W0SozvKnEpgl5BMrooVJqK5fYWhZde0HXdkuk3NdWS5k_QqY_y8f2dVQjApBZvnL0cLN-2h0dcI3bHAIKyPAdZ-W95ZWTGHs0nCLv97FIQU_uvuT7i3zuzVShzKby_lMI0atwkHzfz8EZy_6NaOLeMxjONlQT9bev1P4iHuEt2cUVJhseTWqHu0ghyiNDY5Pc1bT3mY-mm5HH-xBrWJ8JPfk-hg0sz1AhA5I_gG4Z5zYpMySSrgJfSALGB2WVo5Mvj4W2ceIJseF5SrWeEn5xgynWl3GxD8q395vIfAss2BRUyFR-rZccM0_IdbCy9YHCHMUyFTLNaXc6DsEteQG685_QgDrSUMr-sE0Ex3sft8vn4i_IvIX0CBCl5dSVjQ7_9wR2oJjPB2VfMBdErZBKm5KCeYQFn0QqY42_nwyEm-hbmKr-V1en7b81b0Z5WQxNcV7btrmIWbvfZYH1OIa9r8kKMPhoskLZ-zRWYNBknZBYUPCeOXN-KCHSPQuSXpUWJ3PEiQktLpJARGUxYCMQ3UuwgCLTHGTCXbpnzYn-mGYHZu5XDuvHact-ufryZWJ5oMimO_ozLOYCvxLtry-jJTJyYMtSdkn6ggiMwjxRkpvY01ZNx8XlCfCUJDAyANzwzM0U4SfP3dTMxgVYIvjPovqheIxoQq7UCzkrEZJx2orJTzsnn1X1PVllGKraVrkzwIii_PnbeUfyx9uX6s9Ms6mujSyizrgdChHXKmXsoo3lezW0rrHqs4gda1mwLW_ZctUI-BKaBmdbO5RPAxNKrNKapxf7KVOz0o26VNLyLmt-4oywG9R0IWWOz_vUf3YCEL6mw4srm7L1dCF5JwZAJ1QCy0RzNJ0AyJwkUS2G7ytq0sKBkosvVDrTYT1Ia49Yio2McmRsgXwIyuXIYNytTyQqIGy1MIOSukD1d9p79PVD9mLE1YOt9Z4FbvN4VcJBypxaLlhR9gvEReEUTfTJDcNGaNS7SlaCd8ySaM7DL9FDlQTcEDEdi8iKnc_mTkGuQaxYujsWRKf0pJSFY4HdwZRS96ynwJpAPPmfgHOGpxrGse9MkCW2FvNd4lIrLjKyRT9sCsghiZPkJyKxPr7zukVIxTkftTkmhvZwvy98-z7ZtorvBqOghL3ntNK7vliDEm1vlwzSPO3gDxMq5exxDRayNMvOIhKrrE25rQ3poL8aTuGPMyc3t9QvjDKDDlgAOubJbUgKTQRdLXhRZ7gEkU_thfqCdA2_hEilrTBGEtwiOvH5-mZHfI_XBbqV2t3A4ptLTNbxuRKr-piZYQ1mmpnJJngocrdHmIG5VLE1SspwOShSAQ_MVbV2cXL2Gh71mFi3C0TPnvzH3ZE4fJV9RFwal5-lXIanS8UMyfX5Qi4LWQKTswDTd4-r18qZTB7djww_eTFxWK38-vvHWPX7QthzLNym-CJVJWBUAgOm4ywacQpT8Dq-NBe2kr9YRPKhrM6OA3nRM5LbAzD1A9-6PHMLgG90KpSfXp_PST_jy09PAuTI21lbFO0MD93kGsYc7uCwOCENb4o-HBFd_DOz6WxwgPK1wQeZXEPJqzEmOzM_mMdgnrLolOYoSvtRyk1-S9DKTpz8qtbjz-RtgwzJR4Rrzez2b77HX1DKWemHClyNJczZqPDUv4TJpE3izNZnIJBzFZ2540JxzocCKCb_9mRSDPWG-r-gkfQLSVJVaOdYuCIzH7g1aQ6eCzjiT8lWPUPvXT_y7Ekvt6bB5LssMQO6wcOVRdZUVnLD3HVOAZrNLEam7IVVikm751OOQZ_byFMlXolF0yH4R2YMbarcsVXRVK8tvvb_ze79Gawkq1Obtvvw5zH1_2RqLqcqPUowke4YhrHAZYdUfuEFx8ycQyt1xMC2PGJeE2Ms4w8nb1ByKE09Ro1zpQCnmzCE1pbc30qYNPPCarX9yrvL_7JEb5x4zZG-uWwpKcb-zJ5UcL8clDCn6V0QYZnp5ddI8FdTg0FKwcI0jKx9zYd3mI1DdqY8I0ZwI_VIMGesfZiqt3Vjoj9jtCIdVBNkHMy2PEg5rkfxLJAtLCCgQYTV9hpstwQK5yHC-2rxHt5O7ozQIO68e1rU-smZ4c2BWovtrBqBMQQ4WXfh5AavMhoCf_DxmXF7h8BBNWh3tn9E1PvylYLfopZr4wqK_ZMAIrugwrir7GuRma_AwK4eISm6Z7-mnxO3ZQtI7wOaOH_oeuhpsLXeayXzpxSQ8o4wO-oITFqR4Y7hrEiBfRWLvBHx_q3RHcX-qn6PmGIBgdoMzYSOcOd5Eu6O_OICtGMStgPS3mE_-i5M8OXpUGadK_JJuI42J2FArUOY_f6wlwRtC321jB5X5078zO3KGxXsZyautolhXiL3CLW9A--WVMh2m9AjLEX4O-298sly2UQ8mAG92ERhQq3JgGN8KVM0luWaBMnCxmRuasKeqb9UWCMjm5m7tsx_ZVC_-MnVsP5Knzw7Xb8q8m9KDvpgPlKds3BTJ4Bp4Wl9zCaLoCiB7eLhp1N-BUxYPawaNhXwv4lB6DfLBi3aO-r99rbOiSzqsUzOPWEtwCaqqYfJWaf56Wokwvxjiv0g7_Rbhc-FdrCcnuHcyeTgKraGOKskH-Jnk2rQhmJlT3xtklmKn1p_-nHAnUDjPXFRsdH3mE18Cm5yEAqEazMPgwexvVLsGKvXxrf2eTFyN7ZM9MWjMPs_i68Gbnnj6VP0ipdkU9mT5KGUQ3juew-CBZU1PzAhBtif-2H7wjmBpwubOQ582-LVd2IeAQMEUi5ytVpv5OmHJzYU6pVNs5Xt_fgNAS-8hi68raGOEWTgN0FD0lTj2unIlfIqmzqPB-o03tiWCbUKXC7bHrJZOgqAnFSp4EJGanyuJ_Vti8XG3jt4Kz1J7v_kw7XGU5x0N6_ODhR7MxMloYu5DGFO6BlvKOhkBGlqmKx8P2N87o8MwFf097XfSsc4hJdkcVBvCrzLGglrFwGXSYcEfYeowWnhlcH2LeFsLPFkFFhkS1GZ9SpcApyNFDo3_J_780RN_kjjyNifvWAyg2ehRXTpdCk258R09SOXx9oIebJO2Niv0CggSUVxS42oDiCfBGyejOcHVXWGc0A7GBGHx3M5YHgG08g_OkW8DpTxe3kmr0RKEB32yL7y6tpVzha67j5sPxsueKkrcc4grimjeUEA0ttXnGk0CZR66PTg8GtD2Zc09x6QJLtntHAzPrFrCMNruxUUKHph-neIVJDwUmoZsGY_lgQ5NVqdV2rjG9_I8uVYnAKHsEW53S_bwRA9K9yXuZSOdbrPiOJ8p2n3q84C7C3fVeyqBHrWUzSjwJL3H7_l81G8HeDMU-iOWcjv_FBQY_-BkmuYSfiFW9NNo_3iiJLeaOeZgLhmyB_ytSUDBZwhj5CP3WFrVY0fNP2uHr5RcEVD9pWhAwR6XvTiTMoPxIUF19QJcp8yFCjTw2uMAuHTidsNHb_wSssyhyJLPZughy7psVQkulDP-WifYu5xZsL022ZWE2yzAQHcBC8NPg2Cmk5-KNwyDrljIfl09_BrBTsIBLnK7ykRj2kI0BTED0T-TZv-fx8hztW18k8H18ERFawkk6F0QMix4NCW93iucfCdvmKiAzm98q5RUG-6EgZQaMTAhkCeMzp_nHcViO9UY5pV8tsYnVlP-XfVzOV5yE0nkL7IkSKjDMN97FoZcwfnjs8zbGY7Cej4eM5K07A56EIe_tY1tEPaBkwTrfcvwpmCrWw_zvv6NzLffi6UikD5vE76pSVoussc8O3ILGH2mudvGQR70grU3OF-bGUWrpoQf3faAejpstMH8t3lJ2mmwXJNhzhmOBQ0qvdWJ9ktFRqTx_t2RI_37FBnr53sDRh4z2AwuWatVgZ8fHsD8liOSvXtegRbdX09DYtmUZYGEHGEizC8eL0ysXhfo23CoQen50o94BpttNbkxTJgmaXI8sFFWzpoT8edhU88APZR1Z595FhfyZ3EaJeFOMMzVIsqhaVTKHuZyKcMlu672F8n6CI_y319em13hDLTduzyZ-n0dm-K-zjV4u6p5JuMJDfe38Kk6iyhvwjRI6eUe1wl3nHBNoReFuKh-UUVkwQB2ColDHeq1MrOak-WcRQQBx6zh692MWWxv9KYCGQvWEEXpvZEW9fr4OpU8v-tLs6qjKtzFsB_9FH_iN2uKA7Zu-kBzI_LZCT3S-647UYPok5lObOfXb3JvVxCIVHbmEMVN6jgNtsGOfjNahncXLU54wxRvqW-pYwtZ1xKTscBiJvNpDJ_QCOX3r5GZf5Qj046fgUgsHdr65wTN4sRYsX75UOIrokvSEE2H98lP2Lx6mjCdJM-kNBxZq7m7g7SOBuVlPxoUoSxtNykwhEbh3XtLTagu5cmlr0gTInS6qV98T6mqHeEyGg1xmttqXSO1lf1PGA0JBTKJCUKD1q-3sZxJBi-C2RCoO1Im4o0tIyGh6JY8bpIh2S5NoCL81WLCmnQuRassrRM_FUcRHBVqSsBeCllCqA4YmrJvuBRjPqJUgsSrCsKbTKoJgWslKjpb6ISX5qJnCGiju-KH9s68fhS2OqkNd9erbjvRNV9SZN21OZwBrk6HMlLPx9qpJ1lsTGf8buO_v6OWKAhOLMnhRODptlzsoj1DPqbz1zK0StRKoknnplYqMZvLRl3wWrYYMxEvFG2xi4v2OSAh2vgc4K3mqpYZ3JRxnz2wXnz7bYw_4XctywS6Ngwe6ijHtzSHx78A9qTtKm_DVnWR7xS4xLijamlc2Pc2O1Pcb09KCa61Vxc385m2UFbjsOr6Lycc_wsnvmn5kavMSV8bgpWlcMwIeTR2FnPBvtcGm1Sl_QxanMyn2pLa_x3kig7ftCUhMH2oCMLWd4I5MoCErJ6JGJmFO8t86DEpjIwv9pdCB4chgGfFGnh3r1TBvdg4F0dKg9bBrWS2Rr8Y5mUV1u-P_PsJ-sDDmZTRWlX6NTvibnkA5vNHhO1mgBwX0-e-K_-GnfgugwgtklYEg7IDQMJtJvZtN3RK7rDhsPksFC0wFAWYpVp1eCzP2WkojtKRIC0kt1oHklNRA7rBn4QAZ_0rnlVWO9P98G6nFZM7rtkYf_keZnehPLwWw4pc6Cq3ZnhOYPsaM4Cl1Mb2SrtSnvF2Pc12TrShyAnC2V2xRw7aN291TSzgeLI8KZPv4fWg6-M94Ia7IM1l135e4EQvfhnJrWA8pMiP7rYiTlgVyI8Rn8v2yOrwfXKgTQ7VhSl2kVQJbhK7lO0cY7zzF2dUmIWDD0_ZesVO2MlojI7iccFJ5U9yiNz6p23CFtX457cg5HOE_DPC_X_5JmSilshQbPya0f1dD58ZzK5K0pZ8Gmvwa0YNatvLWTXwtz4OZ6CrXa2bCnvd2t5HeAdrXRjwFa5NPsjXVBWYhpEKF9KQlV8F_pZ_GHB2ACVjb_FFMnYkX2fqxnxJljiG6JITwktkdOZTpNXM2Y8-_l-pwo0-g0OlYTVu-pGqjaqSMpxH2fW9qXVIQLbkB3XKUr1DDMmXn7sOk1D15-AnkG0b1cRWOdVCWhwMVJOtLD1vIFDD8rq8IKIypqsIL51QzflikuLqwdIfkC8RXkV7qqEMQYfqPvRaSGpIwkYCwt3JbzV98_u3Z7VWa11rhx0EnxHLYn1CecyhsX-1fruVoj4ZoWIOZlNETQc_K9ojSE31cbstO-Kg4-zoQL03kpRBcvVAvxNeCTd55J1fAEQE51SHq7lR5kQndA9hYLQMRlyvHDIxIGVg5IQxc2mjCF3BhrND6WCIdmE_T8xFj_GXLc2ESsZDDyalteJk2nE8WbXIqViMlysp4iPnLXyz4mRwChFtHVfYa2WDrnN1BlL7EP5eG__nGTPxcd4RB9XtsNNdJULsnbMBwgVkLD4kebEGKMsOn3WrhUFIInZ_spVn9jUCG0KBkuLD50m-4KsTjijTP0u02lknUaUTy-9h6DvM1uac8wnTen9J8ZS88y5c8EUPEU1_kchFfJ6UtUYAL-TI-G-yPbZf_96mw5Y-JrIwwPJdMUi-D8SrtZUe1dYqNw07LZpeBwoQYyaos7AGf_G-Mkpl5mwJgiGlhNRBCnO8HSvFmZY08Ql4_CFD-EnFVDBzuU4NmpNFrA_DpoTWNJ6qQujbUgyV9X2Yb-mtnaaCtVmwYC8fksIxnQXGKh_yGOY9agvWH9qnbC6HzecCbbtGYPwEm2kDBd8S9P109bYE5h7h0tg0GlY5mJRCZCGnFlTA4c86YMf0HEjouUi12K2Sbt8gbMXCSupFgzLelx68nzzDxxnNi7KxZdvXGMFatVq7V_VQILn983LAI31GaFDolhMtXS2v-GRif4dDGNyefPoR23g73SpPoh7Ijs9GtauAMd_NThFYF9kLrFy15Xdk3ERVO_lVHlaHsOO4oNPMdHCka7tkpo2JWmxZvlJUs6KQORKPVPoMcA22GTvSNlLp9aC9HqeAKpWqNkwPUMYWivj-Yf82Io1fTsaRVdI9HnmR6JHFz0-hmcurOiOR1fL5l61VnBqFAHRd4kM9pXRauhzWOhOTga4kW5RROkNNajrjUbR-cNPB7hfEOW-OzrKkBUNkFADk1jdEkwh-cJ-qJRfmPcogvycbOetUfIdoJ3wDYsTcaiUka0yJ8IE3jzxd6v-akkxE",
+     "summary": []
+    },
+    {
+     "id": "ws_012c1b5f17c17abd016b191cbeb8d487d0b14bf0c17f83cd14",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "Sahih al-Bukhari 6922 whoever changes his religion kill him sunnah.com",
+       "Sahih Muslim 1676 abandoning his religion separating from the community sunnah.com",
+       "Sahih al-Bukhari 6878 blood of a Muslim not lawful except three apostate separates community sunnah.com",
+       "Rudolph Peters Gert J J de Vries Apostasy in Islam 1976 pages 1 25"
+      ],
+      "query": "Sahih al-Bukhari 6922 whoever changes his religion kill him sunnah.com",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://sunnah.com/bukhari/87/17"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/muslim/28/36"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/bukhari/88"
+       },
+       {
+        "type": "url",
+        "url": "https://dare.uva.nl/id/f8309145-ecc2-4258-934f-7ad1f6b217a0"
+       },
+       {
+        "type": "url",
+        "url": "https://sahibukhari.com/bukhari/6878"
+       },
+       {
+        "type": "url",
+        "url": "https://www.jstor.org/stable/i270818"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/search?q=Whoever+change+his+religion+kill"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/bukhari/88/5-12"
+       },
+       {
+        "type": "url",
+        "url": "https://misbahulquran.org/wp-content/uploads/2024/03/islam_booksinpdf_Saheh-Al-Bukhari-Vol-9.pdf#page=47"
+       },
+       {
+        "type": "url",
+        "url": "https://misbahulquran.org/wp-content/uploads/2024/03/islam_booksinpdf_Saheh-Al-Bukhari-Vol-9.pdf#page=21"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cambridge.org/core/books/abs/crime-and-punishment-in-islamic-law/bibliography/A0571809F6C87BEB27FE4124A7A31E85"
+       },
+       {
+        "type": "url",
+        "url": "https://davet.org.tr/ar/eserler/aea99e4e-82d9-4aff-b891-5e8edb1e4ad9"
+       },
+       {
+        "type": "url",
+        "url": "https://www.hadithbd.com/hadith/bukhari/6878"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Apostasy_in_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://davet.org.tr/en/eserler/aea99e4e-82d9-4aff-b891-5e8edb1e4ad9"
+       },
+       {
+        "type": "url",
+        "url": "https://portal.kardan.edu.af/%28S%28325yz2ci4wobze0tlrdjq5g5%29%29/KardanDigitalLibrary/DownloadFile.ashx?name=Doubt_in_Islamic_Law_A_History_of_Legal_Maxims%2C_Interpretation%2C_and_Islamic_Criminal_Law_%28Cambridge_Studies_in_Islamic..._%28Rabb%2C_Intisar_A.%29_%28Z-Library%292025_02_10__09_30_58.pdf#page=54"
+       },
+       {
+        "type": "url",
+        "url": "https://research.vu.nl/files/331411883/ch12_Apostasy_in_Islam-An_Overview_of_Sources_and_Positions.pdf#page=14"
+       },
+       {
+        "type": "url",
+        "url": "https://www.islamportal.at/beitraege/artikel?cHash=0246349359f6ccf80b1218d61d555207&tx_islamportal_pi4%5Baction%5D=printPdf&tx_islamportal_pi4%5Barticle%5D=145&tx_islamportal_pi4%5Bcontroller%5D=Article#page=6"
+       },
+       {
+        "type": "url",
+        "url": "https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/c/1549/files/2017/07/Johansen_Apostasy-as-Objective_2003-15wsuod.pdf#page=24"
+       },
+       {
+        "type": "url",
+        "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B5_%D0%B2_%D0%B8%D1%81%D0%BB%D0%B0%D0%BC%D0%B5"
+       },
+       {
+        "type": "url",
+        "url": "https://de.wikipedia.org/wiki/Apostasie_im_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Islam_and_violence"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Ex-Muslims"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Takfiri"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=YqCrTFtqPfc"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=m87p3gJGUE4"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/1qxw33m/reference_for_apostasy_laws/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/1s62mxb/ali_burns_people_alive_for_leaving_islam_but_ibn/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/1d439n1"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/CritiqueIslam/comments/1dmvybe"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/lg2bbp"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/jsznin"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/knf0ho"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_012c1b5f17c17abd016b191cc20b3087d08500b05b567db135",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztgYLaJ-I2_jmaplJR-r4iZSm3oBcSrLNzfBzp3oZAubb6UKPTUQKZ8R_GCyFJb-9hcnYQbvUAVmMfv-G2sKNiCi-3M62sCHR1BU5l0ZhGwJ10OhOCIxjXhDGRzvodcs-i4Dr1uLamaLiniY3yQc9fcv1Yo96a8Ub79DmZRw32cKWUiiN7GVS6CNSn1XLYSvARYHfA09EY9h10W5jVgRqLbD1Odt0BBVqCncri2PA8X_DH6io0eDGmcPLnMxxbhzXPqYUuQMIXzWMQH7sh_xflIkECbzJV66iH3-ftXAbYhRMJjiVdD4-9gnu2cAmYS0ToPvX77LriUZAcfEW2vlLoQc9-YDqBr8E_oVrcqhXiAu3zz01wEFGKc1k1PNraeRRSoNP41oxvu2DjZy-jkHs2r8Wr9alH7j46Cmjb-rYBSXgFUg9CQmz7jiJYSE1unH1zRYdhqLjM-rUKzn5Vw9SSsqgSW4a-MYotr1nF8g0PPCqNYbirIOn_JtNEXCd-PdxLstxvKu3mMmcX6S4oPLl0G1HwNugIibF8abmPJuMPv35uwIhEKqzWtIdB_GqtWhq-a23Yg81Im40WQ2m6omIttlW8aA8obPcIPoQs3ZT7rA4bLiQQIEL-lLWzZRfiXarFFfZZUF-ac28LXwlZuX3lvgWLkcobN3yR4pZK9sH7T-EVL2iUrXR9l2dOehgKfZPQaZEVogqAQqEyL2sPIGDAVLOvJnTyciCctL3wlP7bH0mmfrnVF8-9DD9gxpaK6_p20_ipBjk09wjJDTndmAnf8rEqF21HxFKjThNQUsTFAvq3u7O-gS5JsXAUcfMZApEnX_wQ5XsAQd2yQTNDpEO9bKi2sg__K0EW4663Y8KScTIDM54eDEAkAG5GQajuZJl4dUXYunwbarG7DhkaSY6lE_gBQWJtKCn-TJfBh1BCvdyFaCQ5WHAIdAJCauLa426_27DFCtf69Jnim7lb89KyQGGFrzNl93g038mfFs_WP7FBJECVoMR1mWTdx2z2RcWx6C84xZph-C5uNFRh2TEtnnXl2AvdzzFuHe-zxt-FkrbgB6I6vas8udqxk1XWW3T4O0oUxrF8PguHUFcMS27PEilWvfiBpHK7xFbYmfuBXPFLKkV5hbA7gGGKXbOIG-icik6Px84uBuFUcULwOjI7xDfZyoiYvjEOi68i-vQsji0cvo_ELIa_OOr4qHHw5okXcak8Ug0W-GEzMyH7aN2Tk7MofULgWD1WhZTSi-jpnrS2sSKznaCbe_7JV-XK45VecCkKTi1WxoHQwAwBEcPV7wbeVthauPRyXc6FCx4goGl7BnawrAkGgmzLFoOrjDdt7wt1ho9xg0jA1NXDbZ4dLPHPPYl26XtqgL0gKIpjJ2nbOAJ_EP86QGWglZBWKKmoCyjxmZ-Mi7z5dRA-nwrRidPSvH7HrKh5dCFS60yR5UQXd_Bbyf86B4e0x47vIz_TokkQd5yasMPGsrt_ywP-3GqDkzRzEMgCHBaeI9qPQ_Zhl3F2YUV7ViGWmOmtnq--c77TuLxhNDsjUUE9RfwIcQ2E3RRGkpADzwAtz8ryfIqIwALXMRdZxq9JOQ6T2iSHr8gIMA-Ok2j6oDFIG8tZEK96LoDl9Slq5JcTQzr4FK6fUpG6UUFpGJHPc__xdw2Iz-mr3j-raByL5rpwtXiDNNoroqC01vOqf5rabfu-v9on9q1MoCHWDYTrZJm0ReN_AcQeo0fbDnc9m8oBu0FTfRy-ss_gWmOFM2nFd215APy7Jir689MIRMhFh_9xXhjEXQsGOCq5MqeXl1zBxr2ReT1tzKOlN2RdbKBv3vH0AsfkuqxGLDDSYFROda-_kSPAl_QMkbOJr05gGYAov2laA_B-zoWeYoKAFDmExJLns-kAiONUPqAw4Ktmgz_2L2OVqoray2clYflx8dK5-fILzF48HZEYcj7c3Gh5bTG7Nld4BzR4etlXZILStVIJYolx3nttiXGwBCU7EoltXRse1YKrM5QKZ9upAb85wTtphmAZFXGuodiZSOtsqBazkvRtlLQgHsIYGrqBH4NOXQCnkxkSKvaAgenFxs_ajc2048GJpsmjUH8R6k45BiLC3rONhIS0Ykpaal9hXucGdSmK2hLVuu2BaV8l7B1HUKf4zp8ZGi60mp5bPNILxtncux5VA8HuXfo81qh8h1YgBlS47tfz9onM1SMpf0nbJRrgOIkzMPHxbQfcYp3Fjw4gqF6YlgiXJPcH88xGiwgKVM7sEhhGP7Dx1JuyLsmK-53BjEz_vzsRJ9j9h_QG2LF1kF3-r56ilfZt8ZojIGslsjSSep1I9Yk1q6Vh1-pooaeh7PsQ3gK3PnBRVHcMUIHqjVX-oq336c43lNw6EOUD_fw_B5ZbZVtsBzHod5OvczM6yj-222iEdCGi0ObQrUZggEaXSJI4J1_v42RKqK5gzC78F1vF_1cnsT29vF1ZkKDVUZ_PLpNx-HuyT2iONK5fz3FqHDq4VjlEZ2fsIspEbjGI6wucU5o4OIJAdgI5Rvs0z_uUcMWYMGd9GEI3w3zUm3B25t1-n44h-69jMqJrYKJlwX-JfI1bm6oPDp2EXj8sjMp1vG44ud9fITUY6vWjMVS4u2ByPlop1aILuIkCBgSGN8aA3Uz7g232e-wTFqYcRsj62Z8NJQ7lOKjpQvuxnkyyqVMTluO9H6KRA1-wzdnAPKPVm5xh8ylW9WEiSlj193kvi9IQ0B9WgHCgFdk12H5K6IxlTPmUDBgMyxVsNvYfKNf0UcBS-DCHDYDuI9f7QhVC0EDxKStnkTqwtZy7-HEb17JO8rfYOptpkHD9YTsMEWqlCn4JQUAuvqz_CpEb-O2oa1vsb-SpnfbrQzTBy_VREo3HGar0NrRhZqsU4sJzBCI31P0qhtIOpzQPv3SUWbptGVLQu2oMZNbJlCYAL9MLEHIfoVtnnKjhf4RfafE4kLKSKhwr5PmxmcJwANjtXXAGmSzBmz46BgIjtABHSItl4uHQ3bUUKgFqj6YPmjI0j_oYNYB_jS0qbZ2Zjdmm6zI9gIEol1rSgZSg11ZKlPBK42r_dePVL1woQTJx_86DAAHpDIKb1piQ7lURhIPmCnTFHsFBouwY4Q3JE8VgaO18clYOVpDdqp6FL7S0iEUTu3bsDqh1DG_1AKimgufHuNTTgxsgIdD3Mq-rVqpKnY_zXr2R1MkMto1CPT-d9EF1epyWUVaNJTrIzh65gpEgnjQzvjLlC-eO113yq4VEUxNW4bMG264fOKwuc2CC5kIwrztl-K6YBx5OJ9vM7g0xneJAqIGyFduxg8tP5fg4NdA-KAn_An2zTkNgJOwNMZhIZhauNoYlGiAuTB9syXGK-BvObjvsVUANPFmmN1wSVyscykh_iYDi5jHafk94VoP8X1SLtN49kqvYVzyFK1kwAQO06zUIAp5gbLj0oMf_cucsQkKts_7f7gCnTdTVSMHIZKkkhfm09NgfZJa4Fibg7i5PElTgj1OOQS3xwMlgZ4T2aeK2Jqk3KMJkIU5OpOzpJbFAK6JTtO7vxn9jM1z_k1eU9gFluahvWU14UwCg8JnxnyMljGjmNhhV-hd7sJeJtiBAK5AHqFjRdWMCVnbWqSz1drbjp-udwoo8gADnDaVACDAmRVIPWnkThyN7S-Oca9UukratXIvtOZ9SRc89qdEOFWFzUkUJxA89GCnujUE0vQxHTM3xXoddCDZM1MCjx2KfERSdmw9vBgjnK2HP_rfAb3zwJMeI7hE1bF-ozGVt567QEPpNfSdGACZsBcDZFvUHqzHyQ9iyk0CZcL46qKBD5qdvZlGpR2NJH_yqLGOQVBwR--aazD35fvZp7UbRPQRmBFbyk-69GPU8zfn6A4c4rEwAf9fIwp2T12r55rcihnxG2i6G20TRuxiGEWA0bt9HKyv_WkqbAdLVBOXtU4_Aa2p8GT5t733kgDc9kjsWEARI9092Hl7pjj5sVuaCgGVe_b3aYVor0J4vcAeio9BMdhdHs-T-vKExAquwMmNL_8bJmW4SZggNkkGVPLVoboHMqeEttyIcUZfr8jg7utjC8bs6zQy5so4ZQFo2_GYrtZEJM0j70LRjJRR3ZU8ZSWzaMy8l6u_hZlmouYOdqHDCQo5-Z55r7PxjFbGQT1Tg8IJk-bsx_RXBk9t8v1fCw4V6DMAfOFud7Iv-dCNUeS9jix_Zg1P4G-fe7BbrZ9XiHVXmdG4F4o0Cd-QC_rU99lLsJHfFLyWb56ipuVlp8nM4xdKyF7lA6M2X5gueMDU3bmNyWjgS9-H5mmsf9AcpqFtS91OK2998JgikeGcDBpi5fXtDuhtiYCw8tNDDOXts-Azdk5XzThHiGKVpRmVD7nisZFsrRH9Zgvdz4w-ESYWJMbYSyrYBwlECCEaIejoZJvaItGQ9ZRB6P7N_jNW_WcPJtiGJDh3kyq_90D3jhkXXIkruyxi3dovIlp1er3QMUTYrbdmulmk8s6COr20nl2CyFgR4bmwBr2pCSACIi1meYLMSmJ-M-TZIhK1QaaJmaXzusMXaxLGMAsBxmsWDZGNe3lkNJoWyfSks2Sp1B5bpAXYpUwiqJxbzzH-sCa4movNha2ejduOTON0lJClCNzbPbfsbclbUd3gXKCzC9PUxbXSH1RWdeblWZEmZ9clqC85NBU4cwnxdx0fIec2v12uE8dmzoDC53GuU0skpKzP_o6gTL5M87DGbockMZESl4xIPrWJBx6-MiFQgRx23fr2bcd5KfwsrV1L95dBPZlfXPbbhOCCLP-ZLonzmWiEWYtK5vFOHtZgojJzMBxO3EZzprwLT1gEbUOwt1ly1gi9dUtT1RmBEwh-UwZETEtkpNEheNRMgmXlPlXZmGQOfTnufV8UbEYli0IO0iY6rLVnEKHE86nANT-YeBZ4vk8OcR9mML5WC5-sLMKijynJ7gmyhPXCXLWaPt9DNvsKv3qrxPNoGT0Df9thMj6DwO-f0r9jozAcCVwTL_Y8XgvnqCJhm4dU8kOmIDfVgqKQXhWOD3EDk5e0UV4plFMDvdhlu09FtPf93_0K9TlSbIvY8en3bRmwn1e7B7gCo-lKycu8dNMdX8IklC9GPkZZ1Cb04sV9Zv0TWHwcLBNTI5nIDu3gmnPo70MB85vB_r_qDwkrCiFwCJue_v2GraYpVM0_OGSHlcCFLiL1AESRAbKcZmQPqoBx-EoXMUMoo7rzJ2NnaRT8vIKIvNdQHMZ8M7Nv92sw8rVLNC21npciCn36sQZxUZ6YAviKSi1391u1LuEpKr-XcpMxB_yazhS3WKkE6Y2FARIkECA-8uIgRjg1lWI9b4L6HH0pcY5xeEISHyBbbuUSuVYq-xYQjxoyd_nJMn50ayRNMNzzWjJUzO7ug9X_csH1J3BKUw4nsAWW1tlwTGpcYK2Fmpk3oT3suEEmgx2JELuI-eXLsMJaBqt20pRjnnvOnE70xkquYsim_4mdd23o9QxDsrgSO27s1ijxk-VQSgrSWWEQb80TdlJxv_JSIerd1Thmh2k_FfYmrgjjFhmJqYCN05RAHVqRMTjOlBY-wFhzkUi40EmiRevvRkRH3tIrbwJz1fbHfiSDxVTxSR6rQyNhN_dERbgmKexsz1ELucrm7yO9c5LfRenOh-N_a_n7NVAlUXce0CTwPM1oKImIfHLQnpvO0DN75M37s7XkLjemOkTEEGYICTXxsyBX799bTpoE7VLv9cbC1ls-sYYz0ptgd-Hau2GUhgniHejlSuh-hgXV_-i_dB9h8tUxpwtZGj0SMXri9w7gP3km1RbbHoPb18PMn2qPoOjA3H1H2pykOTBl2iDSc6flpZzgB5JuMXxWk60nJkzKPmIzIWnNMPzNzwscGO2ClVtOT23kdHtT1hKsUvaNr7dAiVVzXhzuWMZQC9oueEhHSZRzsxhWMf3-zlExJ5js70uW2tZgbJKcEd6bRYMTGvAGdQ5f1cMTT5eGJ1It-ffpWJ2jimzBNNPmPSjeKmH6n0EYmu-vkffGCtAUlKg_QsnyduDYfbmN_TJ-qJi3hUfT_uDWQZ_WoXiLmHfdA6lHPYVfo0xWUcjvuIJP3m42l8vsaPkmg7zQ8gyHLykRGrd3yLINqCtiHCpebPhCH7Sb3ZZtNFtxv2mZVX1tdRCUDJtjeGgrxUDR10DN_jtFnRBXqtNebh_boAVYCV64XpUHL8x3ZD8JC-RC--m9n3t5TCmHjQL3JIiIYlpCEHjfKajpRolFsmprOHHPCLPHKHcwSFKqcyP19jNfk_HqL_juIlsWauolG2FY7cjAWxxI99WytPdvF7oqDy1F1wC4Fz97QUbBaqnm1hACcYpTVwY0dhKz2vMzJZsovoMw-tWLv1wRSchZR0OuH1osvgzHYiyCrfz41HZILg9rdgKT5iPEUNea3vilW7gK2AgHReymTkTt41HpJ4fwJjbQDyjg63vqLm9_z0rbFjS2B3JLDCvto3b00sc4W7A14KqwH2JADpjpdBIKZcLauxc3WqyHCLLsWnJK7Ddeh4A4DSE-dyDhMjw52sXonjLora96uLEM9lbd-OR3sU69ceB01x4MuXqE0_-r8ha8A1ZBlpeZdTgY--s7Za3m6l6-ho06rOi2afJVqs24svlTfl2fePwtNEAc8Z5gF6QeCvPpGggXC0wL4xKOwjBW2nh6a1jRB9QnSm3N69vPL7SjVIOu2o_XzVO9RFz2bkLOMC8ulivaRec1uYlreB8o-H2uhgu_S-OBIGAT3G7yQv4geBrIZaKpjV-Oa3GzS0tEA3Y8r9sJTVJZsOzPU-vfgbLQk_yMz61nQX31kMB2d52ml5s1IP5fUYIx-4xQzETOTJrPq0P4XnB5CEZ0BNsLbn2BBE5e5KG9olLXuHRyPb1D5PqmcNfnAfj72_1kj-AiUTsTO7riglwnUWIhyAreWnD93zbE_9uDss2Jw1qBUp-qR193xTNwMM0B2GzCpyOg-3gwsisHA2nGmdtOeAugK0t7tORIsThldGarwVWmIsJKt49XLaLG0Sc4xPq3kvNzwvLz7DDn2pRZqupPN2QCi97Fv9L3XJgf9MaKLH6zKVDL7EIRuZ4XGRtob5PBOI06F4taqVoKAf6V4xUVwXova6x9uFg8QnZG7uRk8FZilvZV8A-WE1w6E6HNtSlMXnYnWyOYIYimWccGG28mn078jdbpRgWelyt4Jdy2BrttI076lP10x5n2uCCB8bb4-qaXFZHfv7drbovlNZSMkaboR9QczEtvzdHi1rFfAZ6Joj7BWoznIipQlgveR2S_LrM5hMsTkmpd0Iz-o9C96oJ0Z_XoKukMu7g32-QA0nqTDgtOSO3qIlU7T1vjqj5Qfa6yTMF3PO3Kq31zpIB1CmrCW4eCggrBu-3oRQDrirl6q-XSwL5q7eEegpcFi5ISnwH5MSJfVXscbQqL0qtydHbXKImI4v5aAaQQMyF-FIdRj89nbsLAsgIRqmdZlv4ImxpyERfUZWXAn-F7KWib2vD0QzmUfNzqH2ZZh4LDP3522cSpdPYxc6GPd8Hx5tTj23r_Q63JgldvF31LzyJfuGDCMy4awd1rTJAcbDhEVQCNPSC9WF7VuPIlZceKx6Z5dePf8QspoqbVfOMC8RY0TSkDZe71yGirZy2pX2ZMBhucQmDkE1SXVUypVu_NJWwBCLFQEK7SjzmOcvolmUDMfNKwXzlwMmidfFtPVBynAYsUFpKBP4vy9asCptGuiJV5vm0LZwNJlBL6EZHb6p_2syffgC9TAOKZ3K0uFG9kI1KKXdAM7tB9HJRSpkla5bPSiOayLvkV_qlOou4Rg853OOIo1PzoyfGDw3mDSfikETFC1ZZYqlnRDrdTNR6Efihp32_-4m4AqROpQKNONa7TLr68dDO8p68214so0il_fCOyjH3kfczjky8lPcKa-AwVGEhX2_MFcTk2G4YBrW-Xouwk1ykHcywNDPi_nx67IJKZ9FCvCmTJSgGPkDqCwLW0V3pKpE0CnsRcfeyREaYzSZjpaTZpm1JYricFr4cZ3jpIbla4diMSnTOwz68hjUkuW4PzbNYAmrZVFclhhssqEG6M7nhOjNyrRjWNPu2W92USWfoiDo4EFbb1I0Tsz2uYQem62xAW0z167jttZrfA43U-AxY5ROCbs9m0GCUxcWbNFdh5FKmGslxv1_MqAbB-2Yk1Ph4QEv-_rvWmVVgeXCCyZK5t7cUXRrof_8JZk6e5E5GR4ov4_SuDm92CNmJKP79_FhPc_9VtuPA0HKV6fl1nZT2P8HMTn214h-GQrZRoQy7r73QbGmzqt803ldJWjKgx9xXdSs8cnHQS3-Fwx_21Tk_1V2-lTX5lP--JeOmx6rFNY6_p99Av7rgkJdx66CKQgU1CPGCH5iCaumPeJJPAdSJa_vibfQigng1SggnTpIlTsmGfIiAeDRtI4GvHHMB0FoZ-c_f5Jp_1mMUhr1jCRqpjTY8ottLYQ3A2EiRKLhWuYlAuTory9WjxrJpMkPE7M-julQnHS1uXd5_os2yCROflZ8sB2TCa5MT7YUDexk40O5VeD059hppmpV6dYpHaDhGKTgrnchlRTscHnj45qcHz7jDyFj-9YMFoQ-LFbvZZHE5eo3DEqr6bVp4z07Aw6J65-RdrumI-4PxjwC2BjeYYFcCTCe-6InLlSEWwULS_8hIse0y8RJ1sfd89uS6VuEPMSGsma5PSAJFQ49p4_1VPluwo5Pm4aDY2uzFwU2NNifZIGRVL55VWfNwTYpDwmx4L5gQplHHfjMBf18u35Ek77jj_ZkOXIpzQvTq1u0mhvNnI6iL5KwU1mz5KjsSMvk2Eud__Ufv1fZvVr5siXhKj97foAval1Cx0eR4hpEwImw2DYnXEeCoMV4h5Xc1YQe5hVGSDGZ0IKF1hJb5Mz_UzHiX4lwLG-vR3JnIvoAop5CCZQ-bnwdAO5dXlkqt_KqkJQUd53drim_xAJg-CeZ29yUWeeyBROLFLJGEuLzvRra92eXvCtlnzyYmrspTlF1ciK_bKg52jmtuZGK_6DlD3RXVlwZHkNzwUAluqn-EIqmRuw3qyZKrKZeXvWHZxTzK3IT3L1CLrev-8VUGwOVsXyak89BHDqlKaQp1ZxDebh0KY82hS0IsCTjzW1GrN44jqodcdu00UzkZW8E3zPaMs65q6SdfxqgzkUX8ewsVfzA_g2kEvHlM8RaIrmIdwFyiGVvdGyoaYYBlTTX7RUFrwA4WfsSTrKe_ugAtQXrcZT8mVf2tpgqnNVrtVeyanphunSXAyn-uPavb26SllfNCk519dL91gaWrolDZnkqcdqfVcLDoeo0OvxMyRN4At1j0kFg8MFef8nd2xI1x9UVncSR1ud53JBk_9D6X0r5XSmTGtZk0U-F0fcqz0iNepRY8i4TllBYOCws0D5pZhaO7rtmmtW1034WJFxro00YY39fjXq4dZlyeZxO-nul-gXwuZbZaO7f-O8X9e3Rd1yU_OkkOxX0tJBt8ueUqpa_mZ-YzHYvV9ubHT105_kNIDHyDpnqe3rM1rA2XL3siUYmmW9FhzMAwpy3lyxUG_AHSvTBPQfMBiT0QFrah6EcTcLudun8bC1Di6gN4w4STSLSv_TTjKhyn3f8sngWd7hbBulzRBGp6dJo1qJSvnHHPIKpWNUxkU9926yxUXev7ruDacclZc40Ikj5qksvDfw92fkYXm48N1LXguGNGc1uFF1oskCSl3W55ErqI4WNiIz2w_aCuK4ZW0yy2QX44IZbcYq0PkRpj8W_8OjrlIzQniHM64Nz8r2lPW7H-_oQHG0oXRLVTdFXg6Rf6TMWYMrIUmFEOzjIW-u-gimAV7vYRtDmwZc73FZCUVD74PDo7xznQhyv1GbPEpBGXzOj3SdABfP7RPBVju56ArT19DOpqt7MlTVzO7883Q6Vsle0rhA_y1G95ZOtFGkS8RPq9nUNkJKNm2Ihy7KnWF642Sj_ytVm0GOOw9bljSMulde8GxTYxQt_sVPGs2E8AoS21MOg40KRma-ZKt96Fm7-JntYJgCHY6oUPyftwrgiWIBBRoC_cvKGkswcVL0wEJR7FYZ51faDBxEonTVthMByAZJhP4jPCZFJZo9EXWwZ4Tkg3c222QIP3h4BpdOhbPEvi0nu82LKBfo-W8GE7SEAjZHoUpu9zZqTL1OxLHh--yTIhQrZwrc4NSXY0t5WwHsu-p6QZfs48Jhp4a6FKLZP4lkAW5g7KTZ4Z_2e26CiUrzAuG95THSmvqoLvaT7d9M1zwhoSgjjeypaukm9N7tNADg2DKkQIBxOWr8I1Swuu6m_Z9peSmoV7_abmCduhKtOVHmKpkh1jGD_VOGGu52mTBMPVZOg8Yz8G1AcIzmxCEktQ0fBUTrzov4A0uX6BJf_itavdxK_yUkiTG7284_xuPdLfqIfgwVFkUrJPwOeu5GPhCb1nRbJlFMNbHG5VzGaMok7IqyGOxaG9X85StIFjU1QzKBZiLqC276QQ5uZty2moxfRjdxkKKUg64vrw5KmoEJTM4SOaXnRgZ6oegvDHcvBmsOpr9lq9tItIYIOpVCkJUoM_2d5g-9dB7jYKFST-SMbHhcei1ThNi6GV0t1L783jP2TWkZJNdC4XFj5LSpL9WoL-jX_KWy8Ob-NTegE4NEXWnOm9AZUPy-4wqYYsbqmiOlN5OsXfmij52AosSjqKykLC5-N3LqcST2JIOlLPtMunYiDdBaWz674vSUBTgMtT8qJm_Ma7NeuI2xKsYIRFQFYLn8g5OiX3rNLYZLns9VVTeopgK3-0347YHMz2hdoDqzHdKK7LFkmf_URqQuUH2vuKNUkTf5ccRT6ySEzW9srsYUZnoGhf7Rv2p9BZBsXmD8m_YSvIs73bP5meSdvijxuzgqCCvWRQMjxsm5p0MrS8ntfKMF7E4zjKGbcpZSP3mGKcwJLD2QxGKKvNhAGrNaWQCfM2Y5mF3fpKDdV3KttHWZP4MH56pRr95s5sMh5Vw2i3pALgLLkU3-D65FVO6gR-Ymgkm8G0CRB--vOWesMoViKMTd9kY4zYc4HVAtz6nWnGQ3S3YSVL6JJehpg4_j8XS7weUpyQMlTjunu9j2mEjMhT9y3bAhXkHHcihFKaplYYmrT6MYo_ZL8gJvWj7gplk8WuqM2OAZIspK1TXUGdBLjQZE8jSE416ppZgLFUMqe8n9bc6YisDiDEbhYtss33QhSPwPLVnvwllSLAqE6xkKVcj_wdDEWW8e6k5SgyV0XyyqO-gCYUBzD5jAENE-5-LCtsmkaBho2EUxSg1gSw_e777cgzFqsd0aj49XPPSJqVjxw1j1nEWiNio_yvDKrliapFT-3oMtb4KVTs-X0AAz34R66ZF6iKUqq91h4nXRQxOZAu-7frGwPgjDOT38gzV_spgIYkm3I1NXKJBGIV_k6JsftUelPIx-vClVqybwf7bmzoUyG6ydLz7eF5DsAhTxlnh8vldGziWOSo4=",
+     "summary": []
+    },
+    {
+     "id": "ws_012c1b5f17c17abd016b191cc3f23c87d091c1fe89dae5edf2",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "open_page",
+      "url": "https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF"
+     }
+    },
+    {
+     "id": "rs_012c1b5f17c17abd016b191cc5b95087d0b4672c2cc0f35530",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztrjXcce7R4kc4oGZ6z3_rXceKMccoPC5mnTkR6x7QJsHoE56L4kTs2aIBlD1MxyFaR3y-nOhZes89EqyMyeUv2MzFhUfdEMTsRTP5RfWGhigUNbwcQ4CRqJvGHlEXpE369SFx3Elru8sRcHqWPxmHlEnZZaMtXg_wdBb2xKBrYlMt5DUTo3C7Wj5690sAaUxr5sXGX9QC1qRn7QbTu74wZjV8Kuipt5JoKaJQ8HgR7SEvgtZUK62T6yCo-1jvwTtpylrtmEUeL2_jLTK3Hz0R1DtWPw4VvgIFLVsOyQnEOgRSlq768Rim09ogyFa54Pb7XaePLWzPtl-kXmb7PYTjTUWpAG90Hl2_Q_IXaOCFJEQIv0fl31dr7-ecN537UA3gtnyOitl5EnlYgBflFj-yEiMaZEJszD7iUQQ3hMlQLDcLKLbpTIN65CYzPm5E175yCg8x7P7CYgKgD8Dp7rLrTGKRjEyxfRRCOjYLbC0lpc9oExFhC5CBOm1Cs0T5-O3NNlGKMIIJP0XC5mvH_aVJPIJ2yrbbaJ2m414ho9uBLok3k7wG3-qlAADjW06IC9D90ObClcJBvV6jLKkkzlvrP0Ytwk-PmTk4CMQHhVhKkJzXvq0_W383oeoc52oSEBNloxseD1R0hh3zGJQeRHz_cUtZTjc5p9YrPUUbULK4Mcsrqk5FRDTBs0lad5UedbOB9o02JzTQXsoFp830nNSEBaT8dmy7sNyYLCj_kBgHN__Qj9z2LFQiY1_eEw2lmRYgw-xMLTKxpXZspmrV6LLnN4Ur7uHMp74pvs6y-vMVr1dvfMdimmUIFv7iJuqPLsATlfgLjz7kDCpvtDSwaETAMdbW9d5i2DIFhrEthL16UJXNilHTS8a0VaGIG-OzCrfmjILhDaW3jQmAVEIkc-nRKynbSZLwIpTUdCLhUEVRL_rT0aKzT1HUrOCngs2TOq0qIbDlJjD0J0gqEucVNwvpOZ1yzIEHecBOaq_HCH5ORRNL0Qm7n5pXGO7nIlqAlrH_XQdYrB1m8kyGTSwayiRZeY_1e9YAeCcUo7fqf7IUycYifPDL6pXlpCUqH7PUinJXbhT40BC9SryYktoUlJ9DwYkPcfCkvHVxnSu8UY-JYE54rQE7Z8-ZK6Z8PwV8H-AsSBRo417GgTxGxUhmQp4Y-90hWeXR_HyfYEVN2uRp7uKemSfQOw_yGdksuPqdtrVegD4vDWjBRfAyCT4-SigGMYHx0kSO3k39ohSI1UMTkTC2UPlkZZQ1aRZ_sRN_TBMFTmFUcasX0_p9t-E6zmS2HxxzifJm1v82CYjMCiMWPBfIjd_O6wEtn06g4XUBdt7cd6zxBNGFfquKO6fcPBbuESGUHJRqeVNRZGoGZLdYFuuE-PYSEXvyKFqa7hSPmn3Y9ic6PCOK7-N7xkuM03XXBFqO8huIQ3VGDpC3cMUT6xXM8Ngo30nL9jtwajCUtrTIAwbPR2zbmFiLTVKXNZPM-VQfX1pksEV4CgrNYQa8F7btgTflJTwjrL6DTa7V7uQVtL6L-WCS7p_nCqqfNV-gW1W5ylY4PpXkZw-NgIQjqfGVRttMpBLJGuR_2EWokr135ouAuYtnhY6WPGauyEMz-22hLcZZa7m5eBAqnL5TXJzUIR02SXjfaqiupwySh66hG00RZ_LBQvnd7lHUHnluS_SeuWm0FgolqHJpveysQebHTSVXZ41yIkuDRGBQl1Wtq2krzA6a8nEfWU95McfdvXxNQg1j-0Jttjymp6mJFpcQvxDuyJ3dSPoQX9TWOLXXfkI7WvanIP-dydMv6HFPGYowe3-uHEFKPQJ1LRZQ3yCSIbCT9oLbdzMnGVnRjTrAX4sXf41Vtd1JJPHZ6nuvlhxXXAAWtRq6hDqhLYskFT_Hlojusgd4KHezexAYd3SGIu0PPQD7ZRzYDDTAX4oCKesSX2jAD7a-4HjvzdQ5NuTX4bRa062RcJFX-iJWhgRO80YyPKy-7Zb9A6EuMJNOJpv7uq4QjVv0qAodWYXZEaRapoOMr0TcWMDex76v7Fpd6Y2Gr_5HsSFbFFHuJFqiED88y0ZefSJI11uzIXB7DdzXUDERL6rXw5cBDtQxu437jX8HcC4o-vyQ0gLmyc9TYyk81b3baARNNQY11iSJYQq3AN1y_9YheG1c9gI5ehtJkYYAW6qdiOOLqwl_9cXbMQV19PhPcKxp8o-SZ2uXUf15wgiQSstfYr7QAZPU1_Y7McTR9VfBHsIUCbKwaPeU6i7Fuxsguds5DqYdAyxVYAc-xRjkwalMrFdjuOuj_p98pBahSqeEanE07vLYhxA2CZ841Ea0Uvbfa4ZOPVrUQupzMJtA6UPi903ssZa0JWPUmA_qjMup2Bz4sjtGK1SdLRErGD_mIuzRa1AiNvVvYAwZw5Of3SFj55UXeoUrfnTMpemobxqyAaeLi5SAwhcCP6XthkWM1TRPDQmw4jTbKBGcvOoyqLIiEaSrwkaUUniEbrUg5oj-je4x2dYSIQb7m2LymYHWY2sQl_VX1b0IkJ8BuFyJ4UfX6J4EJHa3Nh6O-7x2JpFP9auMunywtOKhRd4Q3mVjbW9gg5ONOC7h9kMTH-tifzNVQpL2EhmzgmIZ0hkqpa7WjO_QSK3_vJldK5bNMUerGZ90dFxzjQArkosBWih1VlWvluK1eOTbzoWIYZ9g8aEI07cB2H8Lf2I5ITW7cwnqQu_-PtcRuK7-FGl16BKB_m4-8OMWaGoorv0MkLjB06RwwjPhMa8A8Vo1est_5G9GbQO1VSU9-cc2s0_znseJ_IMfmmWD1sNb8kAvlxN4PqMuluwAoNQ4pMmBlYdtXIgcbMCQxwvqgGrQHeDL4Qy495NwRkbXvoUSe5YcRbRf1YiLGmGe91dB3YSXqINzN7sUYa9NMcRMqX2JxEGaChaIzmB5Y4v2ygyZw8liRV-S9wNVOtRl4ocrQZjI1iOKHkqjomEL1ToMQ479zxt7CEnnsMXBk8UPjWQXMJPnRro9uBdgNvNxmgH-kMqF538PacoMJ737DRkmAfB2J9LNkG2HapYCdsoRltsciw9BZDuNPsEbML5tdHP3j-x4_YfRA43bHbvrVjy9pFUqTEnVvJMRj46TDvI8D_2ImX5_n6QIcGIK6_16_4rpdcndL7LlS5x77GxLidpuuqtYmNZN36kXCIpyDpQiCgVvXNcsTOAhbb0bP6u_tbizG04mf20JyaHINSAFupMhRT7QvagucWb-n3h0iPILWA23h6CHL7yDcTqApUz8l856r6PqpWdabUGWpVUX7g_ywPYb3mIuCKLYnM3voybm9Ll0XMZvjJRmhjdENwjsK1MFrPUF8b3dSFU3B4pKQ4og1jd-EacIKFEu68OLHSYnq2JMhq5J_XbQeMUAdYqaelJJG-4VRdUjhwrIQZAv93PMABaxdSZKg9qC_6MF93KMH1inpIforIJVdy_z0RAiNGgNt092yUktmxQWkIw9YmJnc1JKgMzwnyDvyQCl31yKQIkF6ISZjv13UlydlSJjg0eRDtJpTcMDnBw3MgBde0XYtlNvgrTqrcdj_SwcScdgEnINnoXcc2jTWA0jC9fy-lZnlqBrgW8Z1d64kkYXGRGLX7yQwTS2PWhatyiBROr6e1uDaAKfNTeA1x51vvZgDuXIh3iq7NAoprL4jTsr_25FvMMTGEeioLPk6JHdMqj4-94uKYT6ShP4aiMFFIGRdKFPdRACvlvN3fqRJuZu9pE3-pbLId3ePLBKiU_U2NJtufhNRAVt_p90Twh7SqM1pST1PqAhHzD7HSrxkINdiHRRWaUnVFj1s7kt_jZIf_q_Q2ktCK_o8GVZbgq4ZrJaNwRD8RhZczIexXeeh7dHwCnwtWTrG__JXWb47IXlNyFQirf41uHNyL2jhIV3R2Vl8e0aHexS8Qul3yJn_n9V9kZwLClYDz3V2ou9KznDfyyUlBGkO97BZ3k_5C6SRAPZAz9YtogU4oHiDrORMEPOH2NOOShSDr1f3abroK3fM4n1cJpxFsf5vX5OxmhJlmhxGYpdGBo537pJ0iV_se4r6sKwLGNEqZW7zIkWC5ghTCC6xvtLWOigh3od7LUIKdHV6uEF0715FFatysItEMEJP_bx_in6nSNsQHnPJP9WDROmoNBErJsr86hYUCsu2hffRztJLGf8HLYWsd4U_9VaUes5OnIyuxsIYRDGwDPVMdLeJLEWVIdp_Yv4ByVKwvzoln-HkQwQhV1V0yAZ8BAyfTECyvinvBaDF6EGiEZpoUO-anl7pH9H3E-6RIid_El1SA93MUOD6cxWBPoNkVkamM3au-Y4GIteKzPlU4IAMfUF4IaeXmwbksx9AqQF4kqITWp-3UkG50iXbZ7z7hLH3nrRjbERtkQ1I1_LYhU4fueJTT8VFoXZqebxKmSOZtQAQX3hSh1U7svP0iLwTreIq8UlwHpvv2Iqp7nstvombkIEnjyjRP4BLG8Lgld1wdcoVLCwc-z1agXZoOlWvKCTy0SosFWj_1iVRWIw3XLmrnDL9lBN4wQGJ5fIk1u0jGr-T8c8Ffe1VuU98PO6ug1EekvtiV1IXFHKWDQ1v5J6JGD4lBFfe1QKTudoY-MWWnY5HcgGETiUyI4F0CM0R8bHQECRScMYbX1W4P_TmrqVJ9pKOLSexFjyA3hSRQHq-97E8S0JwAGzAcdh1UY-TBH3f3GjgehHJyOTy72n9-H26JRESl8kwMolyKbcDxNTJcRQd4HLWh-IbHIRtdW5DaoaFefdgEKo5LfjOlMsLyYw4QrFawZPLUxjqAA5EmxacHgJtAQo6Qyn8TtqsRHDaLbKFeknwT_EHH9QYGmOMw417-U0yKR5IvxiINqGPR-dsKDV0Y1rEqemz_NRelNY-RMKztLvMvPVbaUhBWDhYFLQ4xC6vnnioeRqM3fPahjCgDDQUh2kqf5CxaBJVqd8xnY4Lxvw3T49fCMTlDXc1CUvbowe7Die9_IENR24zosPigHgB6UuqgkkY1KgeBOeoURdVt0qSgofY-pbwSBVJ-7JY5PjpvxpYikS7HKJZmHG4T2KyLetyvbsUwMIjz_YgRDI7qMKpg2awnQPRqO3S1cy2aOYAVi41T0kZNKUF8qAsa5CZVXMjnluILbkJnSkTqvTjeBu-c_njaSouOBYKlkUrVSOLof7DP7wkGy8avJV6jfSBUgeEun0HlTjdD_7vd0YBrS886r-IF9Q-cXE_pV_5J4D79Wj2i2IjqKRXfo6fn4PjBQgBRKSxVJ17s5E8a3tllfSpIpsBQa5fXc_6bydBlwcLcm7ib3c6x5fz7AJDit-kw92-BcW9uXZtON_a15hNIvjGstJgPaDZNsyGEkdWZOksZQXNYVOU5Vn0TlxmIXtk7RlQcXGL7M9GdnXHv6ssuws56UW6RuNE2hoCYipOyA9PV5tYRT8XmEHneRShz3koiT23JDVnc2bwvumClXPcx8TV6QgEf-3lDjBN83GejyftLRI3mN0qV9rzstYVEJzgQPZkSMXtUGLByH_dSyTKVXIyOhoa7I8bKU0VS_dVFb4BF5huHPGo3-drtz3QUNAyvRgFpz9nup0Lixo2aTilhLrsmfOYY1tpL3kHGjafRMkK0A247V3jEz6BQwZrfwxWtXIjBgqgBRUlUFvJ9Flkk4UWzrfb2-c91LGxseAuWQ_Z_Njh-Pv_rWaCXR1ROqvpdY3uS1mbvipl7N2rS6r59augv5lT-N-blHohf_7CIrR0r6LmYzxTMFHWqHleSqy7Byrmo-kgNz9L2CK-08flXghh7j_9TYziD7xzuZ-i5twbYyOM-YjrxT4z6uxjvhgPIsitqHOvDf4-L6nen75vuv1iYc8pCAHbBIxXMYZ0E_fARoGdHylMB9KAiUObi7G-ZsAX0ztIA_9pp_TbtMmsXnc90YYn36QkSJeW62kN23l3I-gyuge59nwNcFF02sUkBJWbDb5lVcojUJEO07bbjhpnsynmj9OSt4YM9f2OaXLJMWBL2a5KB6R1sahajxAh0U4-chYxItB-_mgZ3L02-_uYa6kKiFL875ANgUn4mv8z7wmAaD1MHOVdiORWH14VmxvAPh4E_f9U3-AXxhL8cpsGRoSnQDtwjp9Hzu1F9vcqw6OyO6kCmPrQmvrDJ4jhgbIuFWDQuX3fQRUZHVyb6RmW2lWfUvGq_-fIF7KJTZOj_k7hm12JAcHinub7cwnKv4cDS-iAYyK9_kFV5vzEtJ1CbLKjoPxymOcrOvLGsGli9edalgYR6yWcVr4LzuIPy36XXVNdkKCpbFj6-JXTQ4C6HtpQmFJ4XO_rMDpZNQcXQG90UywKTGP339mTGOn8mWYHREOYw1txjrzLlMqyfQn8XJ8yit9BAKghvFyURRP6EFYc27Dd8v5N0PkPFy6FybBvDp2X1GTk0_Vh8Q0HJFaEfH0akyy9FAvmf_SjtNcL2OlQuGljkJ8ShzLbxLyJzP2C-oIwcS85PT__kOYsXEhFAUYa--n-9L4aev3THND9eiHjlHVRfUFo9l_MCFduCz5EOsmP4XWTqgS-RMWFf_u6I_oNBQsaFq7upx0wb7G8HZF3ijgtelHQSWupDAfNV6rj3CTQS4NAC0Ld2XIpaUrCKPUmUuTYPprappZFkVI5KOpFxrhOf-TpNXtLum2iMVl8vz_i7N_JmNWAjlUlgfNWkcQiPjpvuQkMBJwgyRYdkSmAC8evzMDZ1rxoYMSQHgWHB9Jt_Dejhx_zENxSYyxgVXgrjt0kRGhh3L0W999UHPnFVSmtpr_tvfJjL4QaqxBQuF05NdbrE73vPpdw_tb-GyFpJYqw_biJR3VILx3XoaYv2EHEVYOpSABke0QAK3AIBqutgit1VYsiLwrQ7qTvL1c34e3OxYEW0W8MYcfnSm_-vCvlOa9dhpHUdM1z-fSQBtjSxCp0Q7z5vkmyB8mnszCs_c1S6NOWU79r9tdUjPMMwfmeM2DGZRilNhS1aKLRU1xarXOkko0GCenQ_vV45x__lsVChLPTqIqNC1ZnP7Djxog_9iRGasQ-Q4hSE2cj2knvVlEJgDkRd5nDpybXf7F1T9C3nLAJlODG5pz8u2eLx58mEY15euIqrVzMQ3jJsgd_X92A0ZQbsDqkMT3LUGVo_hWNcxh5TGFICYLxSnvx1dWGkDj_FTYeVb2F2TBd0wXc_YAezxJSgNzXrBoCF5ARYdGJIkPT0NJjN0YjR2T0lzzhN4i7MHIyDPjoWGI46mfi_zGrtOfwTPzc-eSIi112xv0oXUTnYup5BYEwCYJZo2d0nkm1H0mx8pE6jnr-ERJrSf_AkbOZzsovQO7fVCKMUc3Ui8-EtElfls_KQqPtnrFMiOTV2fTvTW96HlkRCSksmZhujF-g6s8X6cNAGd8ZXyEywvdmACHbcmNR55W6bZ37_8Jd_cmDrghdSjTrjmQ2bTZg_JOSVx4gSwbvTUy9wmfcv62WIOk-v4EQ2UogwNy4cA2rP7FfaglpJp13S1b1vbD7_sUcIorDQLhRruMzJ7bxIuRkJJH5fyDnVxtdvpFFDiFezXpxlvIHgwsyD_4JCwXJiO12ZPia8P6PIe4jddSk9qhXZoLUT10QTM5WOMX3aPaxRpX8mDYQhAtULemLjhahTJsUE3q9Lb7YpXv9CSeCXqxFKrvswa3paI9VGZFovIa9J3kz21l0JBvWaZctwhfYCEOKIO0iKIR0-PlDcXykzAzFOiVAfaKroeevfTwhwaHWxQYt-iN3VPznmJtTuMmwY2v7rYJYJeAvw-EenxJXyTG_TBgFn8XmRXk-yc9hLqQFqhqhK4X7j5RFxyZOpNq2gTnkXxwO--1gvaHvNsjBFNb4oKjj5bzC3ks22mzr8j-rMQrInSaGM9mIwBf2CPlHRqZoNo4hEj6Uhelolrn1N8fhF0qwxO0j9cIyNugcsczBLTmwHPSTGRmharICZCYTgHy-cMfu1HbgDCF2Tgza0PieMR_9P-1GZ1pPtjTOcyKa8RXcaeotYfFnL4UfqL8RDscvonjQqBKLlSb9dSaC1X0qMtlqufjAWDlUUPKKlULKfyLZ6tWEcqfPR84d85zpRwtHrfVwOxTQTj7SHNP7kUZ8EEjs3T4qdEkkTpI6xBnppgC6Sg7_H2ZXbRL5Cd2pgRHLLe8zIB2I9klSX64JOst_wgAyRzC9CUqwMjVpggjUImyus5DRUAN6MKlK-gWCmTgk-rF8-VZ5JU5wmgsQ7EABWcjprl_sSiLINwk54zcbzSlgqCLNWohZCVP0SY-pdvsALEZP0JmRwxtebbOvTBh1w3-CC4pXJ3FycxDRJeIV-nqAwmMmcpZH-X_kg8ui5UwixQAOyZYQ5DyDLGZNJkpzHSF4qkMQn94E_wQ6uHTM4vmN2pecXcZh1FA2pfDoQp8VpulmH5_aoGk4Zg=",
+     "summary": []
+    },
+    {
+     "id": "ws_012c1b5f17c17abd016b191cc82e4487d0bd4b9ee9c3db4a3a",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "الموسوعة الفقهية الكويتية المجلد 22 سنة الطبعة وزارة الأوقاف 1990",
+       "الموسوعة الفقهية الكويتية الجزء 22 وزارة الأوقاف والشؤون الإسلامية سنة النشر",
+       "Kuwait Encyclopedia of Islamic Jurisprudence volume 22 publication 1990 apostasy",
+       "Islamic law apostasy classical schools female Hanafi apostate imprisonment academic article 2020"
+      ],
+      "query": "الموسوعة الفقهية الكويتية المجلد 22 سنة الطبعة وزارة الأوقاف 1990",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/ojlr/article-abstract/10/1/71/6333635"
+       },
+       {
+        "type": "url",
+        "url": "https://www.magiran.org/paper/2993183/comparative-study-of-female-apostasy-in-islamic-jurisprudence-and-the-codified-laws-of-muslim-majority-countries?lang=en"
+       },
+       {
+        "type": "url",
+        "url": "https://waqfeya.net/books/%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%D8%A9-%D8%B7-%D8%A3%D9%88%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA/ac7d763b7c9f4f0585c5b47994efa836"
+       },
+       {
+        "type": "url",
+        "url": "https://s3-euw1-ap-pe-df-pch-content-store-p.s3.eu-west-1.amazonaws.com/9781003702672/f9a944f5-ac9f-4b5a-851f-dd4147d99afd/chapters/chapter12.pdf?AWSAccessKeyId=ASIAQFVOSJ57XFE3V7QF&Expires=1774216673&Signature=7%2FScqsVnurjuK52FNbHysh%2BGyCM%3D&response-content-disposition=attachment%3B+filename%3D%2210.5117_9789463723480_CH12_chapterpdf.pdf%22&x-amz-security-token=IQoJb3JpZ2luX2VjEKX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJIMEYCIQDzmi%2FmHyPXwVhdPCH9agNFXE8zWhfrGz6aTax1i5qM7AIhALdJSGCl74u6Y1gYg5AEyyp1PvMr0%2FkClUbq0ok4kxy3Ko0ECG0QBBoMMDEyMTc3MjY0NTExIgwWNEdbDxzOpVlGHZsq6gOaN5aINgX%2FJaR%2FNUnr7z5D6yejLvPfGjXAskjVRmD2sO9rOyEC7MjsDAg%2F1ydxp5s7vPvQVSBDmGcMyQBnvBc58JtYCEzjj0%2B9%2BUGiGgx8YmMaN2y9w%2FEwINuGgaoBgczaQnJ%2B4DLY08Mj6igC%2BHRXoUp8P3CmecnZLX9V7Mkdi1b5XSVZuoxc5Jk59LJcXlMszZS3MESi1vntaXFeZrA%2BYhTttvqbQFSCu%2F0xgrNJUKguAA%2BHYxqG9QCRZre%2Fkspcg5rSDTSq5r0Muq9nNvWpqO%2Fovynf476EfB9omoUxjgVlhTmVDGma8nuHzUupRU9McgCNL3%2BMjCLlBYr4Esil2Ya7Hs7LWSsVDz5mCl4mtpGf4iiz62hUXh%2BiIowxI3IgJbelRyM6AKe5vefcH60zeAl4qpI0vBWNec7Bilieyg86lUf0MHFnErlGO08RvL77ZQtDNuANoDgJhstq%2Ba2WiDrJZsSBDKZZrTHtnrzMhriwFZ7HYY1N0mOcXKGfHqDvUNGdOEuL2TvTPZABECuEro9%2B7SQTXX7McZ90GHttAtFt7YCJmFDzFukxi2Y0DS%2FZPsCcwSdjaW2rjUBTDicQGAnUeIYleTUS7R7g0YZnJZ5KXcCrnOffubiD9YHMSEt1dKxFOqhO5FpcMNidgc4GOqQBI9psoFL0VNYmwk8Bq1WZy7Rq%2Fgbs%2BeW9vIIKfT8IQTeDHDaW8S4seVUNdxnGlY8Z%2BhKLlZq6f2C2u3loVbQJGdsB8n%2BB01off6D2f8CpKVmVaJJsgCSBp5cQh0NrTY9LoDPdKQWqm3VPV%2BdkC97WgKXn92fhm1YjDE4XcDUrbO%2F%2FXn36QiJCYVqw5GuFlVeradv4eXyHbClTIuZzqF1H1sOW6ho%3D#page=8"
+       },
+       {
+        "type": "url",
+        "url": "https://journals.sagepub.com/doi/10.1177/09213740020140030201"
+       },
+       {
+        "type": "url",
+        "url": "https://www.csw.org.uk/wp-content/uploads/2026/09/no-place-to-call-home.pdf#page=38"
+       },
+       {
+        "type": "url",
+        "url": "https://law.stanford.edu/wp-content/uploads/2016/03/ALEP-Criminal-Law-2d-Ed_English.pdf#page=105"
+       },
+       {
+        "type": "url",
+        "url": "https://unissa.edu.bn/journal/index.php/ijus/article/view/1629"
+       },
+       {
+        "type": "url",
+        "url": "https://repository.iiq.ac.id/xmlui/bitstream/handle/123456789/4206/Nadirsyah%20Hosen%20-%20Research%20Handbook%20on%20Islamic%20Law%20and%20Society-Edward%20Elgar%20Publishing%20%282018%29%20%281%29.pdf?isAllowed=y&sequence=1#page=248"
+       },
+       {
+        "type": "url",
+        "url": "https://publications.cukashmir.ac.in/index.php/cuklr/article/download/207/176/460#page=6"
+       },
+       {
+        "type": "url",
+        "url": "https://www.loc.gov/item/2019670712"
+       },
+       {
+        "type": "url",
+        "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=3"
+       },
+       {
+        "type": "url",
+        "url": "https://press-files.anu.edu.au/downloads/press/n8664/html/ch02.xhtml?page=9&referer="
+       },
+       {
+        "type": "url",
+        "url": "https://yaqeeninstitute.ca/read/paper/the-issue-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://www.academia.edu/20839324/Public_Reason_Reasonable_Pluralism_and_Religious_Freedom_Re_visiting_the_Criminalization_of_Apostasy_in_Pre_modern_Islamic_Law"
+       },
+       {
+        "type": "url",
+        "url": "https://www.academia.edu/40113061/Hudud_Ordinances_according_to_the_Four_Sunni_Schools_of_Jurisprudence"
+       },
+       {
+        "type": "url",
+        "url": "https://www.fiqhpedia.org/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.academia.edu/73980065/Death_penalty_for_apostasy_Selected_Sunni_and_Shi_a_scholars_views_in_favour_of_abolition"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=1JTYlgr4UFg"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_012c1b5f17c17abd016b191ccafe7087d0bd158967974c5b29",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztAolGbfc9RZARoik89vmjp6AMcyr-TrE4_mbMAz6WcRD2i_oW4BeO0hsdaxw1eiT1sIRw3DAmDIEJ5JaPBYB8bB9MrmradxQcXdASH-j7b4PFG1qaqH2cv9g9mq26JlrqHDzZYIxYjKaa1ELzVEoXYQinCrIcJKfG-5NpLRMq0F4nL-P3PDqbGlPjMkE0Lu8PRWupPQ6i2e-sTm3pT0bGXt5PmO8bTC1JTovA3DPK0ayVD6G_ety6BLC99sL6kwPoy_BRPo7cO16t_mJUEfd8JxVqN69mh6QPiq-hxwEeUTI5PLSTUaEefTpK7RImZmj9D9DK6nEBOJwqYrl4UuwnxZWI4wxqvGDn06qqttdY2LLHBMGGj1TAqgccIJVTtE4PosIzzr75Y9bx6jUCwCgoQifjQCrO1Ux5byhnAbJsIuNcpa0S-rbFoa8yTBzZv3Qy1uCtYXYhJ_dtG-SIsE0iPXFUZzyG8aDH2XlU75FMlNkY2V5sjpwDqVBxEGzE91-CeA9sNukpkNU_Vw1F-VZ-t8ANCcsr69Hf6pruwe_SHLmYrhegVwfKnkzBS4rGGw9RF93ZljvqnXIY71hUgXnW_mHReQ4ceYkeXjbh04_-Un05DVFjO_6Q0Eq0dM5EiaSo2lN14YwywmbzAeyRdMja5xCTpnQccn-N_ZcrjFsQv3tct1IcpHmLr_GhFwGz6p7bTsHm1zpc4cYtqC1pAF-2NhGqUSUG44ITYILUEpjPCXCermICsLc-Fsi6xITXNIQmeeC0lkB-5Ky7IbeERS5do83AfFSUK6quI3PpAXAap2Qi2geSXnz7sm0QFWP__vPXIB3sBDaB7aTHRp7oNYlX_f0mAJne_idXINBNrOrlf9rXPWoUO_6FsZhFsfsNwxYkRoDAAGw5RH8TC9gNDiRzbgVUSOyBih1PJ4di1nrOwbNkXczOk9B2apI-zcz4ea8A-cbam6r5RObddJr9cfmxlQDMgni6V3W6By4vHrvu2tSzIfGdV5k7bNhNAssCubpvSu81CJgiduxr78h4IsagO9cUFYM_x2ZpkzW6FEI4hVPEfJMFW1Od7MCR-P0HVsZS_h5sBC5YIdGy8LlMryqbuTUCre5wkISFDpabnvTaU5qjcUGbC7CscgtZXOuBdasS1gjHrG5FEMEUueEQ03vgFrzSVsjWZx96YSIqmBtcSdB01LaWqaMyQcFRUPTzp1qV4ZCGKanNoE7w0PitdOoEmIdxQRHujGBMgKmGRZmU3akLjAeoH-i9a0kyt7jOWYYeKip6e3SIeF29i3vB2c4D4bsClhKGvNsTvxLWfzkcOFDJFN3-GizsE3AYanfE73N-eQtNRxNTUv6ncpyVh5Frgy2yfsi_Uma8RcFaNmV1amcH_FAng5XVVL8gO73oArCCkqmeUxp5OfXQmu-Z235upyo37bsXROlRytgB6_V41ERsvGXFMl_Fmreyg1j9kOq9tCnfxpFsBFMlreLLdYrJQlhqVbaJnFtY3rOm8K3erfM1pT8XA8refNzRRVXz4_FqR-VEv5IgQ4OVo0EAzJOYQbGgVHEXpy18ydsJ0uOK_mE3ylKX63HdbnC-G75Jbo9mXWoyrlqFI94VCRO3mS_BX6dc2tZWDjG3QYItnjunv1T1D088i0SSoQz_C27_qyA50wUCdzD2g2jv0w1zxvteHdQ3P_VtiLXGFgSNtwOIULc8l_sIia_b3YuDqVi5pQjqETOfpkzjk_DMTfwf2auGJZ0CeL6_u3521Qq07OTxGOlEtnYdWyuWHr5wV857CJmZIHLozeNaEl1PInUBJzH5Avs1Xw404Qd8uMZiBVPF96j9l_otw-DNPnFfyA0fOf6IoTWtgwuJEY-VXEQWUU4zeKTOGVnryw5h59Qd67p3z4SXUEaiRsHZsNIyHkI5kbGBiF2pnMdyebeDWJ5hSorkzhubrj2e9xdeDuTCUf7Zc62rVJ1ULAUGAgWK_HzS3syZFOUTTCMI1aO58Flq3_5tSo6KZeRHitApGOI0zB2nb-tsmVDy1dMHojX5ujyCKvvTHFSiINqpoON1lkmDzw3Ugiv9KfQJw_3EYSMbj9JMIZNkF9V9fFNmwe_Y6lvjOFHREAqlej8QYc2qhiGILfQOb0wyF1qVDOa2dRMDPJiMlz_GIdvtjB0tAgCksS9aBaYvKIiL64O9GlYVu1oEAcsnJFL7_nWeLHjmC11W6x3vyaS7ZEI7alpAH7CEa60yj60996wu7RriHZM4DlqS5nmhFoIyNbmOzg5OhWb72bKFx-MoRRnRe9g7ZreWvHFk-RHIWKn-d5gYLuqZlZMQd_yfgXehiEe8EolPzMGjkVPmpBAAqBSroW1M39huwWN5BPLB_HtCnn6adTaXFSSLHHgQt596zVeh0lpmgCbTO_RcKsIRciCKUrggocYC7_1zbIpny-mISXWsFM_dAmQ__oqj0uTaXWhY_fhk0qIm6Y0f5Lx8PXBi_zKsZca-PsFSRrbwGUsMuAhaMuKRTh46-REDFMM1EJfNdD58c7VJq0DQdUQDXK0wqaBJXNdqgueI6u5AYZhwL80ZQ80JP0_e2yAJ3WU5fbQKNAB0wJ_irnXlYAA47ISs6NXC9YIZSZT0QOhJQGM4iNU0u4yJQs_qJc1StU1Qp-uE6XVbkMSwfT4cq1wm5xhYTu1ho_Y13E7OSMaPanSWLSPuw3oXbNfwV0Cgl1eovHQc6ELVzInOq41woDKBIQKn686QJj1WF0a1iWn0qJV86twuU7LDlviLxzXr0iyEfFTyZHPywPO1f4tmtGkAVjqNlqBcgOJu9n0x6FUM2CEknf5OH3i79_4XId1KgPHYAdX4XIP579l-JGWPyc_GKPxZ2JoRX1HgjBNAgQoG2V9TDRc6NB5AOwjuphPXRl9PKPRuiriFRUDEWKAY0U4OklfWFPI2ediLqPP96gFXpKuNPvjIhh2OXRQ3csQP7xzXqOKv8jeCvnxL0rhlsFKRnrqiBVCNAl69CH3A52upDtqG7RF8ERM37w5qx7dnzSj_Oomfm4z8bWv5rdseM0sXXsdXBq5laO11Y9nc6gQAiv5tpV3eMJNZt0ND1nL5dLZXXlol0VIFyUIwugHCcvMB-lTsTkoXNg8INZb-GuVr0QVTDUEJIRSHQ-fwdzNjVj-RZnuO5MfAE3MJSnmSuqPm9y-bc9YW0A-JI1YFwqChD8Ys9UQdcLHlL9GBifPzBfrgVO7ZMl-KtEWUMDzZDTLlmkcVxkKAFY361FPTZZ-Fj2RA6AEO1BmD_gXzprOFhdd9nIaO6jPYxkOAGK1cuAPM057B-xyyNKobQogsmVrF_reE2aiI1yE2IMzhBxqtnef9rgQPc8sOe__EVt8IspuADtRdFaFlpO5vQHciTJfyvH1_qwXfq2-cV7WADqdy5zuR_TtISiCDvWBaMKCfODOjzP1HUpZZDyet42NM5e3MfU5LF8bfdVYnsWD6wBAD-AMabqnGd2jqo1-1pYXzbMM8I7kqgHE2CgZLBNkw6NA0A-Rb2olJYLaRBYP5kCLUuTsjSUuUM1uLjrbpqUwwDn7OV4nX-uingy54fZ38GwlmWH3lEYFCDJ85KTfe-wNc5s7xx952iwvqUPO9s7ymaI92ItosCE0eIngDFK531LUIL7d5uZVmTprh9fd1ouY73IhaXxFb--JbjVN3bn7ANli3qBA8Uuliwjh2OXA8AvgS4gyaxdm1g5qInjKtuMF91uguVOlQFkaDyVtnoVY1FKwn-wTgiS7-NYXwX-UpoEdPaptcs6ZIekNrDo6zMq0431A-8Y6WsYl4DZ2NwyxJ5J4DXGFEfUTp-Siu_QbmXG7BR-xdl-PTu2QqWYST1T-BvLnmmcYZ1QA7UWtUKQJYos6nOaJH92YuwvfXVr4jHrU8QU4k-TVaknuoSOj755UA1RkoYwAfH2obnVNx7XLu_gmRA8GRFI9Y-aUr5nhAWImSQU34YdbG4e2bpglS6f2UXWyCOm43d6iPPN6AAufLSW8bcxFAs93PbEL4CSNncpZbks1NTQRBEdS7KLXuleCaMUn-BeBCQB7ZZq8fm2bG3arMtJ_zH032BW6gq00PE9y8ajLb1X-OUG8GrgjHJlbW5990ivCzD-KvGQ3eWPxpMEGRig0aMPIqXNb8G84B1HDQt5Gezdk4i6Nbdz4-KNL0McddzzsTvLL7_ennxZlDic64iRJRtsC1K7AgcMvbbdXKkps6ZFtGJ5zSn3Q9ua-G02xFmv20Zrn0g0UIljZU_Tl-by9aVLd7bHM_iL__oKPSxW15XbyVPBtjV8ZvBjuYJCVS-37Lnb5Ucaz9dG-tKJz3usFhm1nmGqid5vmehkBYTKDSHGbWOQToCmuejB7oAqkmXQy50OPHQydJlHBeYFx9hekdmGUMw7L0xyr3M_tO7cjjqkbofe7PiQOM_9awzYuslEXs-wuJnGw03nLNOwVCtmN0FMNXQ3azxpoFDM39fUE9TofkEb7rat_d85BwrSW7OHIa3qEGO8S8cOpjoivyegs0vjoHSzsteTcg3V1nd3aARZhSCNvfdjyWL2vern6_phQqIIeXvntlgpQz1AEbe97Sff8i6iiZEUB7UwINTUqLLmS1ZMSHhSCGZ9ZkPwmefuX7Sxwbcl96s0X4xKXw_DxUh8eWNReXoFc5Aa59METseky-uN6QpkMTtE38IQ15d8-QpMyhvFMEpaVqnBWcVjWR3tfDvJGOdqjV9x7Dhzt6tdLOjZH9cVNDpCFizLH0aJkvMGHFY0g9Z3Adq-spyYq5U58J7RU_vXQuiD9As5NN5z7t0Ftmoncm06_Dcn3WpLURF_bDAOP4otwdwKtOhI9gJyZJU-cb5l3n60KNb217IlWn7cmeg7_zv9qI4O8ftcveGLoKf0Ghn0EagrUD0BSZcXIuALGRbxHc71RjnfTKbaAna7p9vBM2mXFLtyum-NNDYldG66-8ZokKtHZ7K67nRjdc8Pb5J7mkV-dgsjgM4as8OnYaFa8IxzZImvsnPvNDslSUcehBPeKO0HifEG0Q7dLzIdLM2AZNAVEohfAbvhKgpnVHdv8t5Xr3uc1FxKGOIolVDKTRyPpFLQHiI2U2Ys9ZcrRENaPL6XhtQeNyZojQyp69IL5pqcZBRqar38jT7Y7OEmF3iaoiHHBqD9CTPFwj0yql01c3vDmgO3N7B8bCz0KLqa3ArZASpQbo-Q4WIk8jMaoeAHatH24jucq7uMpcpqLc35WS2ut3HyMh8h60SrmizfWf6Bn5zY62brVCtvmsWsfmWu0kOdngjYCmcjI86SEUFfBMFbeFWL5ODcktAopjcIA6k4hODaUJmqJU8o96UsCuQC3B2qrQ2lays8SktRWKpX7yTwCA_T5Z0dM4UWTXFZ0MQr113QI5MLxXxoPYuEtpfgnDG9uI7b4uANGnfN9JWhOZPJvvPq3GLHzjm07CTZPqOeTy1FmqAOooYHwMutZiQyfsmZftYAHFjRcU-5JOrzPUKh_qJByNR05BGtvXEcVeKDocTDw-56SpbqjFDZ6M0_ews-FzlGwcy86KraFd82U1We_1htw6BgxXIi56JN1-DKeAl1vvKRzmo2XIpdCGYJukyYSzZFRGnPG5EJ34BQOyhc9TazF-s-sJY-v5y3PwBVOuPshxON69AcFI_kDNhvs9Of62Lc6hfXLlYFbiI3KChJPH0AvWTbIQO0HGs_rrZpDptMF2p2SVBPUHl-1RS-qbv6xfltZ2QRCbkWC2wM_AGHDa5eL3X2wUtDmw-PM-q5Aruud4JwKe0U4pUiOdOqSSiTnEqS6DF36hxNBmUylVrq7T9IEaXrQSrFJ73ZCGIXFVihx0M5UDJoQfu-UjJXb5HH4eLBTpvGPX50uEbiddqurZ3ZfsVLNvFC1Ueq7AZiuogx0j6HH-VayBCEN_FcmecKg5tb3XAmRnQ-Og_d_MfJ9D8dD7_yU8h2Uvok6NCUsvopd8GpEnD2yPwCpFH0SmCF6wkKwnQmXYH6qac9eIwmBj1v4ev43--BfMp1ZJnbNcysfc8qJ_VU74XZe5FzeogkOXu7djkjG0NUlHOYZK1KhYvJkIe5bgUGX-i0Y7jOnDyi7_PJORpaLNPv_z4rf3f4DuKG93G9Zj0ZhDFc9jfT2eaRW0_qiMWih1xMDIweiTRigjQSFCRwEqf1oB42zwMio2i9ieSVFQwPmB7-l_K26DvpIkJUkKXfJpNKBSscn3QYut3YJsxgayttHdoUweZmcGyZ4QynBZDejAR1jVt8ZSIGuXRlEHXVjop5Ges-BELqiCwaUKFLcj2esNdbegefY21zdoLdXjPT5pPQ7tZ7wdXPRxK6oSmlI3T8L5xBDgB4jnyTo3UXuAOYPthr9RxjiQvUOcB9IItbDSxfjvdMndU-RFDAXZoo4vcb8axnJ2m7MV6cX6QOgDV_IXURLG48Q5J9p9uqXDZu3bMlft6FjT9cMEP_OOLWl6Uq0WtWwgh9jcFVym7csuzWR_71fDRgOwqLNes73I3ZsLi8exwTU7MkgQZurlBAmcGyoDYmzgmk-TowngJzdPJ2qq-pXfU1KgnYV1ajUz7zkwFa4EdhWhVnxD__ch78VRE9sLxnO73QgLLcvrds2LY6ybV4wyaYKW-HEHO5b5DBcK2pwLvjvGM5G-BQUPHWNGYzbLb0hylnMMKmaR58oUsMlhKOeF-5Qufk_NjEIwag6bjzs7uugwq4zHw7lsiofgts2gZYuw3gvD3P634kc3-HbArCjcxxoMAyTWhU69IgeYAwh_C9BR8lqqh7TkkwWCfRYpmvOrnoxSgdSVXc8obrwyBootltqXOwaS8JKnJB_jrdjmXSYUXZ1aqhJqcqhVOw6fEE0PEmGjb1nLKRXFMLu3NNLz-pZ_JVW5El3BMFwiPcgeuLRFZ3x8-QOIK8qSsYkpDwfiUMp-ZVrewKJ9OD8f7YG4hUeFGKm1UVzVsW8M7jfpdEsgtqBnuEAKn1yPvQ6dwpog51WOFJRoF-aJGpHuOsycdGHadbfIPM5dReokLE4qPJZX5vnzpitfTLf93wF1__SO6ixz2LnCYMJgI9QGtsdag1GkjyuX4xInVE41JI1X_Wm2TIGGjl6iGc1e7SJL4Wr7iDgJ4Liu9xS0qpLosz-9tzIsVtr3XKtmdI48zOiWgufaTVToWuxDqgA3C-_2zrlXAakj2eveGwNafi7McjuAIeRsirGUyo8SDSuqRZ8m_SOIGi5BxyII9jXapsDdzJQqEEGMpSLSBXI6goUc9UJcWFaHXyhC1eGtuHIreSoaXECcbEu3WnUQzoHtX_bY3eLNHHj2DBKob9y5bCc80fqOEhK4vqJpKxc9DTMGKA9NfUtiiY6uz5c4riQkvDlRs96JbT9-w370SQlU3OfKlJNiXvkprtuljUOs3HclwfF3-hR12Z_VZDLBigu_FWskih8WE5vBSRZ2vSfziCEn_T0QaWyxxdAwJ-X3aO8X7Vg7E-ABpjoMES5PyOusasGQbPHs8GmkBsbLJmRrUwe4e8xP-ipfkgtVM5DlHaJmXWXfWIjRvegahgTRfzrsDtfV0kB9dZbCJrP80jzIW2Zeq0K9f9mli90KoY4gJq9pBtWf6SAIlWK2M5piBVjYcr_61V40B-ykEJzZ40AXlJcCL7NzJ6RofarzgwcdoQVB_25zbiX1Njgvem2aFiZ9lH5RC02B2ard0BzmSzZyZNdCGQ5mJCAdjNV-Ujq-O2pk762R4ju3Oy3n4PLZlYIML5qky09C3FngpnRCcPd_BhZcP8m8w2wlOSPBfQxmKAtVoRHQNWhJaJfJJfKTiDXRTMyG525T70wAXPj-MdAPxxAibMRqWKC4i6GawCXrcjn19tMAxn1qcpsC08bAkSsQR5bqqCrR_fuIN54OPHJimiMUm2godUgOkMGeFdPUo4QU_gSYBfk6xEDiRLzpCE1J7USBGlP129byFIIZJVLVq7J6FyomNz_xeg-crP4Jpyf9RpFaMLMtOYfbGh_ByolU4I89xSIaIaK8k7wYzrdq9jJY5snV3vaCNNTay6GfsS7Yx7mwTqQgk9dKSm0ENyHmv7UA3u8d691PjSBqUDK1WmxBogJ43D4BGIXSWzL5rSrb3hgAVRLaufLRuEulqG69ZqffopYShlGu6TIOI6BU7rGg5SQoS4auO9oMvP5ebBUYQArNkBZIWcRqfyVMqhOIjakccs00btSuE13ITlWjKHnMJt6zWNDK167s5PE_ry3H2Hh0c-Rd-RiCEPnsZpgJbA8bCfPGP2p9zgIP7d0vnQm2JveYKQC_OvGy2ZNiQoFwQLfBO3kymrLGZ9M3VqjwP_4RT9P31zGpJaSepuzgo4wTLYS4cP6bLwwF71UuWUgJhGIcAMv21o0ugu_dBKts7a420uq25IuzfnGqmiItOYpov_cO6yLS5zMRMvgnrTWbOC1at55wKhbUs3s0cuKD8S7FR7DuaZWX-vzjFEU0zNuF2Bzxc8gGD9qGHo2zV_7EEJtobC87ijd65lDZfV-DgUbRMkLUorq6-LFTOmYGTSlLfP5hHIJ-ybEC9X8hz-fQXL3OfHE2rF9fLZEflnsHa7OLqppAey2eWbZRzE8MNBA4jjK3lMpu6OaAepNnDF0GvVBCRuaUL3wMV7yE_lgJYL9xSBng7FauO6MbuoLiQxTKiT4lpvG35KHhs9jtt4FavgBG9SqAc9ZRIxoJvSJy43jXhWXxWNjGmC3Kt4EkpbHbonkyGryyvdVmH7M6TGT-WEBSM1PLlRVVPldKyFM6ctPZX_RdENsjI2Tjfz4UvT7of7eXDxVYLEtyYJAc6iMQU5lpn1Hf_UyJRLNQ0mxFGFbY67OD2Npfnpt7KpICQZsVcvUTOJPMZTRWCIQCOHW1amhjCosviPKlymWnMRGUs29uK2w5qgfEHaPzI8p0bMy60V89YWFyu7-A_yixlYgKuflc43Bv3rFiD-_V1CRk9UzJXuWNC3HYwLd4YrE5nIqMtZXqvt_v2s8Y_Q4h2zMeTw_p66baFuovM6CAFXy3oOp36bKAq3O5OuqbTEU71rFYeeRNGe_RPwcSv_dOrZVoemkM4c8MsijbNeDMqW3Jec9ID9TluW23tOnnPq7j3HKxqWoQ1wGsxh763DkZQlENysxD92Xg32dmbd0mYzJAI8dCrOjlNDmxDy9Ik6XLgJEzZdkCqutfG5PrT-CNBGm5IKTmo7iMLMFLJgh2dhwzPeGb6ZV-X90upgbh3zGoApKm6KsyYnqDZD8HzNr5KQgraIpbxlnQYnO6YETmVEgsgV2d7jygMghpa2_SmgBJO5MIkTOw_8xhYwBssuJYKmiqHWsk_acx1ozBCeQeAkk22M8yl4nGZrvANBBCjS88BtpEnl6Szr7dutYaIBtK2qbXgi-IhbY1GUTRkFCSWRa005nys6T2yDZCZDEXjMdHFpM8P8qPFk1Drya0cSNWUvgDmMsuOitqTHA2OteFUnQgKWbPvSgKuxNtcwyWWLKLGOxnOI7Gf83faenolO9GInn7ozRoM79RmPe7sCl9Vn-Mc8wfJEX5FJXb0tImPjqqeDDNXdckcefiVebK3tbFM0DChBkQfAWAvoRKKYIEJ7gX-TpoBvuzchnNEg8MTlNC0qUoQ_-ZfVIw6skv2ROHSVQQwLM9XvvSs0ZDLm02S8ubMdAyhsu4QJ-9egNuaA3jRgdW2VWnybMywHmbrawX8_QEBvr33BL_I2cDYC3tTj29AoLw8dEjGI0yXhumyOdkgcFdkMYsS4mLeUSyNsGVIgFgJV_vP90qsXxJy37DO7cGNR2Brg6Jkwls82HK2pSh_CTrsqDd1pGwjBOx_lyRibG6cZfN4GQD1e92LRNOFmEWg0vLmVi3bU-qsDI6t1_D0ieKZv1670tU_dq1ZwYjELl8E1KQ4Xqni003t5L-XBFGDN7NyQ21hCiquARg4PCYkQHyFdoT5D2SHD_yFB3HhEhlVa6dNa5J7EeyMFDhGXK2iKSICbJZoCDBkxySjWOPOwpAno7Sbi004XI88LMJ9l_pERFeEcpygENjcjxBHyGPLFFZQp3iybURz52AHmgfvcUXYk7ADDdBM-H8SCkyALIlZ09LAWLA5T9jxBx5-px8tzGQWKN-gzX8ei66VgXpIsMFSBduFagf9LqfS8DZg1mulk7Gm7oNzUmLhaBqSHjLDB4ds7WOBtThfxqMFZ_kcyTaXI7U8wygoZUAmlAebZRliPn1Tq_-SaCXXTVq1HDuRO7UpID7tQYvP_lAFuq6TPF8zRwieHJt5DVKtBArfLlPIAIvV3ERYofGTQ8yz2VhzdBQI9qvIRm9H0iWwvhYIbALofW2ZcYDceLHPdwxMC6Q_IA6UcA9UxvFEW8MorlH9cFJoNogMCmGh-0hECvxtouQ5BJrGuuW4UhPk7-TQtNjX-9mGW8P",
+     "summary": []
+    },
+    {
+     "id": "ws_012c1b5f17c17abd016b191ccd859887d0af370faca1e2e8b4",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "Quran 2:217 4:137 apostasy no worldly punishment Quran translation",
+       "Quran 2:256 no compulsion religion Quran text 4:137 believe disbelieve again",
+       "Quran 16:106 apostasy after faith"
+      ],
+      "query": "Quran 2:217 4:137 apostasy no worldly punishment Quran translation",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://www.ias.edu/sites/default/files/hs/Crone_Articles/Crone_la_ikraha.pdf#page=4"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/an-nahl/106"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/al-baqarah/256?translations=203"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/2%3A256/tafsirs/en-tafisr-ibn-kathir"
+       },
+       {
+        "type": "url",
+        "url": "https://www.socialquran.org/verse/263"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/an-nahl/106?translations=19%2C20%2C22"
+       },
+       {
+        "type": "url",
+        "url": "https://iea.org.uk/wp-content/uploads/2016/10/Islamic-Foundations-of-a-Free-Society.pdf#page=110"
+       },
+       {
+        "type": "url",
+        "url": "https://al-islam.org/quran/surah/16/an-nahl/ayat/106"
+       },
+       {
+        "type": "url",
+        "url": "https://baitulmawlajamemasjid.org/en/quran/16/106"
+       },
+       {
+        "type": "url",
+        "url": "https://quranics.net/en/2/256/"
+       },
+       {
+        "type": "url",
+        "url": "https://cme.asu.edu/sites/g/files/litvpz1056/files/2025-07/January_February%202020.pdf#page=30"
+       },
+       {
+        "type": "url",
+        "url": "https://islamawakened.org/quran/16/106/default.htm"
+       },
+       {
+        "type": "url",
+        "url": "https://cme.asu.edu/sites/g/files/litvpz1056/files/2025-07/January_February%202008%20.pdf#page=25"
+       },
+       {
+        "type": "url",
+        "url": "https://previous.quran.com/2%3A217/tafsirs/en-tafsir-maarif-ul-quran?locale=en"
+       },
+       {
+        "type": "url",
+        "url": "https://maarifulquran.net/data/maarifulquran-english-pdf/pdf1/Maarifulquran%20English%20PDF%20-%20Vol-5-Page-414-472%20by%20Mufti%20Shafi%20Usmani%20Rah.pdf#page=4"
+       },
+       {
+        "type": "url",
+        "url": "https://qurandaily.org/quran/an-nahl/106"
+       },
+       {
+        "type": "url",
+        "url": "https://bura.brunel.ac.uk/bitstream/2438/14413/1/FulltextThesis.pdf%20#page=38"
+       },
+       {
+        "type": "url",
+        "url": "https://aliftaa.jo/en-fatwas/901/CaptchaImage.axd?guid=c933abe6-3fa5-472b-a199-e6bc533ff0ab"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=79rQeO0QwWQ"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Al-Baqarah_256"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Apostasy_in_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://de.wikipedia.org/wiki/Kein_Zwang_in_der_Religion"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=rVg5vTy0GNc"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Al-Baqarah"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Violence_in_the_Quran"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Naskh_%28tafsir%29"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/CritiqueIslam/comments/1t4afbu/q2256_there_is_no_compulsion_in_religion_debunked/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/1t4aef4/q2256_there_is_no_compulsion_in_religion_debunked/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/islam/comments/xwlp01"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/MuslimAcademics/comments/1w0vm7u/quran_2256/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_012c1b5f17c17abd016b191cd04ed087d0996519145587e998",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztunn4Kal7IcZo8IdFMrBEctcjo_D-Hjc_-zwuQq-kt43XNECWOZ3NIG24hLicN3hTdmYFzpQKhBk1NKX2c6jQzmwLMoUNZNCAVDGymm5pd8C1HOHA-YHuviQ3OxE-SnjtgJQDKeMiQS0reWLHvMmsmgj4VyyIBwDzaTNlpvzYmWfF9D7XthwphWs4mGAzOS89uGx8AybFuOoVQ7NJmRrTD9HZ5wEl708rwqE4W_uJd9KZ7DwYqRSOLTvJCIECBJFUa8kHcBfQ279gDcdW3XezymYgejdh4_gQ_9lukkwmYtMGevbds7p9G5oJB1w-IitQkl50Hd6Fm8KhQEtQL0UWWGcpNJXXvk1u_7N8Xu85os_wLxt19LPtXCzaxTmgjg2q3bwT4JiOTY5Lqq4-es4_pYmuN8icBPkRJ5_Qe6ZdPDfA03KKV3KvjepkkL1mTRcB7hNx4WJs5xYwe2upD6VHMdTDR2lddhomNovUBiswzFwDfNQfxbmXTbL2iwkNetHx8w3L3Rh803x0g3MzLdOZBzIFqLEPaO0JNk-g0s_HODiPPZbMNElTK6u0HkszWIGd4TLAA8ZJwapsbepnnkpt_jx6vBC5a2kKDU9VuE0Agh1T3SiZ3_sAlJcI37wMwfR6RkYEwoKt4_lCSdNMNXZeSnPCC2cGG_PQABGRKPqNG04w1_Q1sX0f1nx84dA8MI7X_wGzeTxXslConLctBY7ILA4UhjfO7ThAam5lys0eLamAd541iEJbBC1zhxjFrOSYRw-DJh8IpIZ61nkATMU58XFLtii7S6lHm-scW6DIth15WgEIabZQ0lHpqVtKpn2Xxez-JgwXBHGibdJOTzIp_kSNwyI0m7RS9ZjpBHSStQynKLYQLChGDUDMvVIajDsgHqTB54fJvqxa7zS3uhkCaasXGRujLOBhalhAf49gBEoHbWCw149EwUm0cs0z1_HO9JIGtL8aMpmINMe4uN8L9NVpP5klHohdXNx7NQaSFLzQtyeyNt9WdWi03tNNUshmJYwBnCSmbowksqH9mug86tru_p_N_z3P5Pr0424Z2icxpPpnUxtD_gQDp6RHFuH0sBXFxY3wJjzIYxyuTcjrEK6qDCTCaArAfx9JApwRCixl06qQXIDFrcw2LoiPf8K6atN0MBsFzxDIzX9sp0whNxnsMmOJhUay_70Zw6RD5LMKKjGtfRIIeeo5XwmtiJTpJLz301NZ_f0NTxFyW65qY-C7pVg4uhvLQuz4Zq4i4AP_2aTy3fMlt5UqMysQx4jRPvze7T9tsRW1iSPGqfJcSoMgm063zBxNXfyELUn2Si1vqRDa2RxOomvHpYdMwr0g_A8n80vP7jv3EmTTrgD_zBN7HIjO13aV6bHEgG7aRbPsN0LOJqGB6HJffLbnTC8TVv8QpnhRQmMU4xFNSfLQm7RKY5LomaIZXpILI_qwIwIOZdEXZ0ETY2u8t8078H5DROQcI5Z18vDh92TAR9EMhZRixvvdJbAwoUtKq9pMGAqNlbu-MEx4DheR3LEak8rqetk3vcEnE2n01J84SbmXZ4XH1HmwrwV-gYfUh3cIHJDA5-7Sd3QgHqNruWPpHdQVjEKvzxr_UfUz6Zo8pzESEPtIMt68zTLcrrqP6YxDoLe4rzwOEHXCUdRmV5CBbba5UpRsfS1YGUMSho1VgBh0n86_oDwEF6KpCUg1su2gnXKxdsK7nDJigb80aryuRsRuXCBhktAS4OI8BWJB1s7K0W2XpDlsuExqoHgFzJ2bzJwGfhZKyywYNAJoBtTtVXRDwE5JYrfxsX5gsA8AtmwtH_bHI8_9LxZmWeM8LiaXh2wbNhRbU_ldMCE6je3C-bMR8el-ODsblb37xCFZmdG-0uNa8lYDscWYvj4hRUaWMO-sReDq2VJesSOQ52Q9NGwh80SVRGrTmXF_OeO2GN1scX0Mp9eb9V3jzeKbJPEXYZ8NyWsHgtRV2uXa3HiR-WUtxX7Wm-nu44KVkeXy1bxr85khQFE6Dtvw_IsFj97Gnr-_32ej_aecSfwNFLwR03zqmepHy05NQ0nkaI_-VOWlqqQEZELRXN_aandqrBJ9QPzGqpPhoXja9MaRQiLIaRYRTVdVW0bdMR9vfe2uBoZjgbD4REWQbkwts4Ys3KmL8abm0SME-g7zyZ0nX3q3ZB6s0LiGEkvpdrAH9zmoUVznVHq3Md1JM8LvvSmCvL_FE7IX9x72yKQ_O5L_L_9E5rd2ZmrtUDFhAHIvCmXqokejvXWr5VAXdpWEBmoePYu6bB7ldiRt9RieTidAQyP2vnaIa4AWX-s9EmKYxhRpW44ZDDqWBpRQ87Gjcq-aVFBLZ3rvkbcR3on-8zZo8klN8nHt-xDtI_-XGUGodZmNy_RyCka3e7EQqs9ecZRVZd7EwhVpqTCn4zTvpYjiWD6sMAcvXUN6Ft-sFWY09qD8gQpiyhRWJWQEfapuTMNCV-5IRkcroSitX8Q0zZOmJ8f846F9nzegAUdgU7K0ZvUtn0R8_-P0MplLGO0YJvNCnEIRSmnaCEUmanzcBq8WYazlKP2pkFnMMvuUfKrSCSaWzeSPXD1RNZwfan06I_UujmvoXxIQ7MmDLQTTRPF61hsoGfu52jUo_Ux1mBhPrzGJDRxNNBUj7Rxn5nVJ5Wii2OHH_2Qlz1pOD0Ex1Nl3H3LUi0UCC_gtju-qtBmke3PoIXmwO3AHooquL-L17HsuVHEIGrRt6856Pwugn8Ag9Zp79KhXDFjCkOFru7Kjb5LAD7-M3LD1ntCz1ImCFL-As7ycQfjNFcMZu6vUIylL79VlhcMbZkyzSiwQ3mrJ4zoYWvrMvZNNpOtrkaIhk2yP64wswi_RLK3o6aaQefmZzk9tPaG2gH_SWnCY07nmuc288ELwELgnnc6TBPh6vQkrjW7A_gKM9GAgjx69p-R2QJtgrgaeQ94XtnZ3uA3HIbcq9gCIyzPDZvZ55wwfntAEgpXHyUa6zwx-VfIyqziLZ8i-ePXCr4fQiT39AGzasWLaZcgWxarDwnThh-rj8hq-Zg8vwk-NgdFvjVwpL6RCCbagsCgx1SEJPVVQCQRs4FAjsgM3DGdkenDV6n7TZcNIYuzTHPBYbrW3ulytfHkXNHjXKMwd1vl_wGUEJxImApTne4lsgszoIia0dpOdXkq6OtOk8KwiQn5dWsoGbI9d7PVQiOa-oUsjBMLW9bwqp1WZN2GRkURIswGfHYqttRqY7HwkAbNd9eQQ7PmS1PeSbgJmEm6KT2xX_FX118jVOIqcRipVw2vi0qDnRrHCD2fShUM0Hnd0BTLRxZN0atfk4vAYnIXpgtEkjOSHsHMW0dopR2Fd1HzwP4jui1ZOQ3fQAeK2eo6NSUIcI9qNW9PVioFSgKeKUYdaO5hwpIhmQHeo2kEEHPdCA_0eqt3lUbRzYvCgGaeffhgC-V0CqoakuljQksgsn34kXSaYFXsDhSkpW_QzENwM6_ZcplrZeCdgsp8lzr87kS00_QuoqmJSTt8GnhUK-T-T1QbHkV4n90adEWgvIInCwHk-wTZNUHANuQMmloRaEtW1g_RjRub2-BKyy9j0JE0RczvAN8kUzTkdA0n8igTHTMdulRqtY8skweGYuHfZqrSWtIAyg_flWFm2nHTSDsg3036BGlx-jAdqsIEzh-nnPr-8U5aXMRJBkZc-l1bcIK9IiayzA-q2iNCFYR9aCAIQXlFoUIGTCIGB9Y1Yud_Qs-mPTYMOSFIIzVSAZOhwz2mNrXjGCZmZzcfvswrEFdNVC-LJuhLs1E34SXDA67WBsQWSm2avU0K37pth9nHI2gZncESGO9c7meDSPEZBRigLTns2spwblhpCxAamevpeh94We69UDbUoD5ORDSr49ShTbLm6jwMv6RyXawZ1Pe4cqg6-m7qjsVuZUxbXKzvs1gYBAUmvuIDLDhowjSwB0Z1i4J5eiet3-CPp9OrY5CGROL-MYc0Lx1UMi9JYYDhHshVS1MchKofZYN9jmfyjmppqS3ss6dtDZdGa_oJ0eTn-7J_lhYgjZkSrSzhQ-bqI_fc-7z7gwL0ncB5-rMTCoYSE3iU9lHFelah3a0rdnVjsdMjKzZn1CJAcAWXKNY4lzUl1lcFc0CfjowNf0E8JDrwLkZavjYbz-n7W9Y1hCYo2G6UZawti6rkDFGoUxXrBytgwWc-FZdGfGVvM1GKFc5Yj4D1X8EMVjt5-YgE_PIQ_ezQMfvyaChBt0CX9ebSBIF_E6seaxLB7xbazQdhY7p4dpHudmbNXe5GZIe8N4UnFYQyUQbxhjVpy-WUDFe6XP7GbrINP-NEKT4iNn6eRnRPcegjABfKrH52mLS9n07Wb0MEw29SdU3azUneAPnWGbz0VfUryCZOXHT_qsgxXD6OCdWgPEr9W4op-gYSi-URmoW2aOgJ1AbM-sM7S1xVsq_2g66TS6ZbIijcUJQmZZPqRo0HWKkm9ASQnx7_t2crpP9b7hmmo1q8cZxvHKhQl8GTK5Td_nCu3lUmBm6JpG7npjMmX6Gr1ahF5VUvuh5PagfvfT2W4QzBkCguKhIc4TGYru98uL0b3gzSyt6xiKx2ouyFyT7R0T1IvQSjRmWxA093DAgR6vxKDaxZXSuntM1hUwGqF6cjgg67nEktzf4M1GxbykP_0D9XuHTxfxuDOQxFE3ZOZakzIw16YtiYptdT7thJzWXTGE-HhMSyjdpQMMatFVrqcSyZxG3XIOQRW2wSYJFqc7rK9zNnFCrodth0ww0_EzCRQlL3b2ikFfc4-1CvOnOVnQyk0vGElxbzO_qTHv_eDpp1FVxEuveozSCocN_8FucP4zWLxebnu02p88EchgawrLok2-7geg8kSFj12Ifgm3sp_kGkSFfdPbwVgIbPEYhmaCmjjCbvyovRn-1tjmL-zpTbUgn9nxtGaN-AkASPfdm9g58B1rtI2EF7lhspl8EmtQniWLaSkhq38lukVhNbVtfeQe3Tck7AurmvubCEwB5TAgl6vbGpDQZmMPQ8tejOIDCJ_Yx2b7tANdwLugVhbEFjG33wNa2IB9t-MK8UGBq_J2vdkLg31u-EaX-9LTyceN1J0vvbgs4vLRcbYjBZN-8imu-G-SswT-1Nov-15mBQp2Osi-OVQiWHzpVR0aqoypzqIaUJWOaWI-qC8s0Gh12-T3VkfUCtb3zjDtU7AoILFPWAFlRaYgKqrWtiMtwXmLTiBMydPLoRQO0DUg5F-QFHsSEoaqRc4CGQNVqZBquzpJsHTjhi98p-NbDU4KUgQErlgWU-asPPu2PS_zoO6A04GAJ20vSd2DitftCMJzLPjNW3uOzjk_3YORLlg0iz-uyw-YnhUiDch_OO_5M3DTyUBU3db6UJ5Sm0_5B2cAwd6aq4cx2XYUjjJXVQo9KOpCX5O8oyELv2B-BWyO5q583up1RfB51mnCGoHQlTLsPeNveIOwisvLpP97-eN1nXdpjm_oXu1ZWTZCxdYfqDuK6s4MC75dBYms5d1lgCZBhluH3PxwBOs8x6ZiZsUuLmBDkzAUw1vM9ZrVhxYP0xmRJGWjTj-tOjUcCu4hwHgxqFBcqqzOCKVm4nuahkdUMbqwC088C1H9VYWhKixohH9HuCyJ5nqHRcg0_iSb7tTpONvO9Coq2ju692CHpmPpZnF7Cr1np9tiVQSEm6113NDxMqwGzhPv1siLQ-sjaNmeXEvM0aQiRbMvT05zaGH3E8C4lKAXH6mWhiQyQyflPhgcCiqdRRrw2nQkJlbCS7AJCS14AOFl7Tf4klYCOpdsuqbo5Ko7D9mPbB1_zSLpxkEzy_9XVZCY-0r0NskThOzZEbBl6zqjFJqQD9sAw96v5BKh5AlxnEbswLOC2CD-6DGUODgXfI_kSSBDyBD0k3wSggqr85WlgjHatuCSgt3q9Hku7JF6lXQ0YStzObqb-gnqIspNjRecMsCe7q7u_OC-foqzAUDx_jOUQz3QlY5wItoET7fvTVZMt4QANq2QrVqS2KiWMBtiEyTncNLjegSshkgcQ9lYWiPFV6c4BvYdUSHhguNw1EQ2Yyplj9LdHw6wNjhcvfO_p1SC8cckmg3zWTQXnWmtqhjZpJgm8zo_70OBwrul9pXmlknbPVlAeCwxVOvqnubqqCQM3SMtZx3Vseut0wTxfm_2iU4x5VdXhpS_MyzOWl_03SV_5-6Qv0NMAXO4YU6fITJ03AuSdBajqR6B2ldoAqgT2ux6SZJ2vsXbi0yWMu8BnmEvDnM0ukEXlxbE0W95w5wTH7MuuHKzGdv2mKxDfxKBgF5VJuJqc-Urxt3XB4Wh_WGvCA48tMOjFzIJPUXIhHFgtmJI-mZF5-EFXvNQmVEkCba24YBzgx9G64id-NAfE_Kvgx3txEb-Nocvl0KmSbL8zncNt8U_ck6fPh0LMCFjP4Wchxsukp3rgDfDHbSrX79paZdV8cwoeUbXzFmVw2-lL0p08y0DdKX49DdTrf51hUo-HD0EvmzvKhHifAq9hCJ_D1ADBqOp_Nr6DM8BesIaPXI63L1gTKM9btRmlY-tDk9xefNdLKU6YfJWCZDTBcCakzySd0nE5MGdF27yAYXNz0XiWmQir8-ZJxyvzKdFof1_cyvmNRK0sio-WS-Y5RUqNpDH0rh4nPlixanGPkBcM6OFv49Ywq2ZW9TNW6Lwqr1Uhiz3OPSobQ-_ZP2a-tZyy033c2iKFcFpfjH5tRkPNSp6wwuPVnDACkm5B5DbjOunzSHidpSJ88w1DwdsFrmYObVG-EFFLVzziShQtfX7zGTVS2EPRESomKp0ZuEc6krbV4Ja6HVrNMgyC-xNx1YqPzfTOzRNGfIhmNX0HOn0HQ0rbY9W6eEDacQw6fhVLNsGbRhVTY9GxsG3h1NRP2srvx7nKhViX8IekpjAOphLRhaaJ63tPI9dikop7m5xSAeeeJPQo0f_hn6Qy2MLKdkWv205Kl35WBwPiT-p6H4IK3w588CvaQNjAXrdz5N-Sj_KV_eNMvjAXz7OVdO_JrcxwUD7pQWTQIr6DaRnc8j5poTxJU0zEnZoLei_43uCQUUcZCXKHj8KMT_TYMb6C-EA81DvNKkCTb1IUQpa1d6j4CGw3WrvBFA_wl889pqyg2oFh7-1GsmuEZtAwU5lOhYMAYB--GNhD2fEM3EOcqHohtwv2BS3uYayJQ3QKkOoZqpHiVC6LNkshJx4q1ETmqZukm-WzZfolK4c6uMFtn2ktbOaqVeckYSCRhHUFngBk8nKv5aVxnp7_CmQlJ7G6ZWGpo3q6n9GfPzIBd9Laqd5NMCmIgtmXFUQomiqSIfjFRJRBpNeCA2-Elewo1LMPtW4cuVQ5JvtRMGqfEMgu7EPJT2An-aXDYYVIwO-0s8jVgiu1B0eNBefonG8l7J6r84WncPTX20CCmGWXDSZWjHnsR8siDv_lL_dV5atYi5nyjg1ahDV2lp-oe7ud0qoqWu72e6ohPkGmDY2rZuuqKDgcK7LMpUg2YJV7xkSWlNnKeE9Ee-lpnDC4CuieKggdvccHAJIFfymvWVKaBoYlM-PKBpe86b4ln8awrU8YzGs0ZYHzIVYKbwsQiBfuxrFb6Y9hBOFr6GXNaQZ85odDwvIMeVvWDiGSvjv5MqXK92m8K4dF5VMZLEs3N7H5iOfPaNQLW_OyVIgtnUd4xMRSlI2I10Sjp_OeREdrdR2KsT2FBjx9rSrRYnt9Q4v9d0So0M1r1iqM0_H8c-a2zV5lrCLd36nW0U79LJIe1AqTZwbU9xeVee8ez8OmKz4Iuds9ZqYAznKSmzULVfW8Go5qmz5nC4gARlkp4VGcThpsH0woRblFqBjZIVH7UX-xsHd3ateYjluuNZAy_4sx_Dvx90OWuwnm3GwHzutKjMWEn1WyG5Z-mcWgYZ3_NRzI0FqEMOwlLA2b_3As3VjTtSdIdo8itIHkjXFwRACTJ38JyMPRWsHOTkJNTaX4wxP7q3jr8eo7EVCw8oOykmOiP7oNLzG3yt7xw-GBBXCkGopXv17j7edyGEZKKqaH02Ueub9DOD8ptxelTXuXcTSm0xKUvJvYuJZDmlhZOza-_xMKSxHOqTO021rXf00grDp0v9ScNoRoPafipmkQ0Qnzwo8vJLfRhQtJmqUMKIIeYDE3i4g-Qh8BrZSOT-ECatAwNMDYTMUCVtquPtjyfqlvE8tnXs1wpN_leHpZ-poIcMpQpt7V-Wv6dbspQcSE4y6gB1U-w81avnZVzaAR8aZ8QRRyw_0L8EkZfcGoXgKysL-O7SwQHNA2N3WCbHV4cuFipsN6-hh_fbmzQg152XTY2XdCKkn9XK5qQQH86wduQgbhqZEGOdcKV7ryL8AZhMyjNhkViUKXDqSdnY4nUWY5NZbIiAiFSzBESml3Y0cRhQXWSu5Uyi3p_8A06AN6CNH_Yn7O9NDBtqrffZgLyqszwLyHH_m6-aWNWYufaDai0d_1KrVAXQx4KiCI4V1yJupIssxhh6mFoskppNEMhMOF76oTqVKJGUikiXfeSZy-Wzq0iEHZBennM2Wvw2kNSZHrk9-ZDrJfdLMV1HP8WtzbSv9IxqXrfChFXnKIP2pXRsqFTPHAbbKQosGaV4Cx5wlOtQEG9Qi7LBPvU5krHk4ClBEtsqevyFJR6r8DNT4zVWiG2uY_QIAoJEofAKRYKjBjHSMYtknHiN3_DvP7AKqhZnmbhi4MNcpJwtTmZnbsWBmiMhEsUDEm4K3kVwAI2urwdX1C3uT6ACywciptJkrXlFtja84LJ34uhjbVdho65sSdlErWEIQz9DxxyGGVjL_A21KDtqqtEeqy51y-vP4zLQH6e4WXsRfszX5P1Xw_Ski1FdwfIU0O_lkCwz8J1BJOa-t3yC2TbAZImMVFq8gNddeoSjQiG_9-fkv5vGmEZPWE7uA3KO2amziNnqxLtXdgSAoTBv1Kr1zMA0eADLa5AHxWdhloPe8YDival82WcvlLELr19dgSZ15XRodTxzgkoAsjIeZp5Aiih1z01TxZ-E8_9vQChHhPROkid0cqCvkMOsyC03OTqgQdtN3EFgdkYfmypqkWBJ8XPy3COmfPoJNviIjyJ5-W_cFwvd1hTWK27-pyXPUsmQiG8RQT0DKEYTVcsxLB3HvEw5L-MgCjaARPl0ADM-aAfvCbZJStK1ijsu-hajZzDNZ7GJkFwGQDtAoWhShe0I-jOQgaLM75uIxcULMylv3gg3tyr5BAYSlBMnReFTzBCJqtXy7Czv8akEgkSP-3yZ_1Gml5ZokeyuZ39vYVW1274xCUYJIGOu39-1IUcqyBetp6tO5lwn_hKg0khYiSX5GMgzg5NzR-MayWM4bckWcyG_Twvaj9n4yO6HFqL_OMGgKuN_2AVCE8P_gOHtdAELKkPCp2sjZgYSx6O0RZhLRuZKEy-SKAXv3o522YwqUIjUmsDgWlUqq8eqa1dDJDym59GkjQZ3RnJD3oOfFaUUtj8IZFYAHmhLdzXTGpua-xAerIz0vccwWRm-SmVbx0CilmUultcOxIvGwBytykQyAb86hAWhcZiFUdNhlYdn6tj3lUBYqtE9rOSnT5wlSf7eDgPHWikGueMXexydYRpXZvJNJUT7lZxygI85LUzvO_N2rj37qrhLCbI3NyRU8YdfM_B0ednlfGEOiQNrlwl0ymX-5C2LU8I-L1dUtck69_kKT5CnfNEhu_J_fWpQmRtAjrjoBw1fKd3CCCE9IA1-8E7yVNE6GVLPj14Mmf1Q8UnPSR4kgfgktswMwMd_naqq6-bYBDqIQ-S-SW1sWX6oLqPViMak6EAGW3Qu9-GFjVWnJ2y1rZIbKYRXwt6UbvIYFMrRVjWs3hQlfx2lnWg8-emiWFdUZ4cvgy6L3J01Q4v1dEppLEwN8meI_qCd_jjdvvkxBvxgCoFNdLBVdv3albO61VA4E8rWCrWF2IOKt3UBrD_t89QhK5iz4GmBMezuUvDIogpsBD8Ckn-tUVqKfnSnv4sM8B0XO-QI0omNpwDJes_KTZkkHU8yYJlJvmQVizXQCmMH5XeHIHBQjCmBuNRND7_-KD5GzeduwjjGYe8Xq7UcTNs2L_SSJe2Y3K14urmaXGdwpgNyQZ7ErO1l7zvBLCBw5M05JvwJgo9vkFID4K-VeAgSPCM4aimmvQC6FMz4Dcu7bvuPxz0kz6fPTp__1PgJN2BaWTSScV0WRH4lNnGZx8uan7REw6TDwTiI03KIdsRR8rkiBKroK1iyx_qcgPQQJ6uxdDI5aHeI3o7ufJI8kdSa56GB30J2UqvPX7XSaISnif1fALO4qApAytAeNdSni3nHhoW9D7XbzDYSml4c8ghD8cM1ukKCSSWz6qN2e-i7-RmvAbLHS2lilC73boFTAEy53tznXy2RDt_FJSVzPsTJl0WoDkBQtZUQtrEAgUQULtqZUbyf-wylOdVrO6hS8DYJtvU1EIxLM_P9ZDFwYt2bA7T0647iErjuTXfFdNxtItGnvJcLYa73qziVM-m6p9g_6KaKNygaWcLWLqVSBa2RlXyWWTqc8g1mHACE12muL-dEC0p2aBJuUK9EO-3uTv02FFJvqyJ0eRQeMJ2nYqCxVA_iJ_Fteg0vLj0JrI45r5b4msCEqsYJlvYCEkFmh2_jnBwTiQ3gjvk4dixvoQ9qDERMe87LYJ7OGEEr66gnyi2j2XqNDaV1WTNWKLjZv-XNrOXrOfohHSWjlHKppujbo4HlyZpLTD3AihmFr19VjRm8Wh_0QcY-sIbY-fSLZJBUZStfBmOmn6NdSo13rAvRkWs5LJW95NbPKF9ZuRfYu8UcxALVY8k-oICooo-RqOsJSFf_bXsBnnAUDEhgUsJ-kri47pwtIOyKnlCb7tpw2pcZFiVsAECFj3otRPxVK0j57piWmFA-fnEblxrrcT5v9C4y2EjSPOuh1YRcQNkDTmBRgop1XZbjI1IF9ZLoSWFhtpa1IV2kaL4HsK4sjijJ7TlgfQ8YgzEOKbmY5CxWYMQriM_4xjFrFkFwCCogfzDySF5uIM7T_qgLX3_6io3bd-7FvPGoGo0fHcKEM9iOe1JBkiezsfXMbsvO2ki4RbjAtU26vODWx8PuvnZsKlH2PeJSZdCJpFNyIom2qUqqwDDn7qg_9YlVmXOR6sj3hP3oBSvyEd5c0fu0ghjINt9IYUyC7B_-3fYSkg_wolT-f6mWzXq-CYEAtDFM7yspmPLyzII8Ye2qlg1qLB0zDKDzcLBRpqiIcelm8Q8TuL1JwHsrfALLGWiXCzxZeHLvt6ny4Rs7D7MiqO1b06II1oFcqObNRtxl_mpqJ0fnUGFiQNttWFb2Agskmd2LzLjxOAN_f-UBkKcw6dJJYR2e9niU4n-sONjsZsbPdTC8-qbcnoiJJ-NqWAL8k4Hki5S6-BUPL9v1KdoEzQHJ31Gd9EAK1qS8-HXUYY2Ndiw2XunK7KLP4vkRFJY2KC3yRzWvxw2H8xb89DYFGAZUKM9CDpSADsCn6luAQnvxIsOe2xgZhWBfQAFUtfmjwLKcJSgRQl9A_VB0RZotj_3_MeEfWpNY0kbUigrOa11sGUXfU9CIna0LXe6SlcrWW-yaTLOGoyt98h6jYR4XIw0CBgBECLn_7v6HgO-A3bP7qyNB6HCNfhi1EYFL8kBvKU1JVWfjoBnnQWOvjQDE8-YUl17C6A5xVSztmfbcfQqbqnCRhMsF5WOLHsrtWQIA56-p7fs_BL40KQFTrntGuuFGphKu5Q-SvYDZIvSuXZpXQaJG2hu-By8sRbqbCqeAWFrgPXIOZSPe_Qt_AgielMlvfWi-L-ICByjNnsor_vJRKCKfjeuYMUCk2Mn0xP_z2SbNQExStFDy_nV9nwQtxHNypyFpbIYXAppEI2JzSLHCxYoJ95jWd8lWu1e9iL-00hMKQxNS9Hv76RiqX3yyuRUIHNaHMz5mkhR4I8ZtBvjDB43qEfXSHIr41YuH84UYrW3iEmPERPe-A6N_7Uaxh-OAk3lIsIPLyCWNSTjBuzI7cbUgkMT2bJHc_Gjfd0MNFAvROTW8OFcmLB4yt9bQchBLhTlcJjvls-0M7upjIw-mNPXQ8o-qogVgSLMkIX59UmXV6jXYddNOg9iNgU53bFcqi73zMJuRAOJehLKJB6ZVWLur3RniIOMmBhjr7BNNv0Qswoes3qA4d9Cr5aM9cdGS_5yl9bpqKmxfY4yL8cAhwRRpbPFMPChlFVScR7jZQS2WftyilGVyYEXOKGD-kYdjB4XyEdh2V1ZalJCccMbHd1P-8kkE5V7wNqBcWw9TYw6trrn4RAMOB1CIMDdc9hsLrURwmp2Rg2XF_smjlNOjP5p8neKiQj8hxDMaG9d_woYlZN8Qs4HrObd6mgqD7ncfy1v9jHOvFg-VnTTXPGpw_VJxuzpCw8zw4NJNRUQ2VSzxbXGp4QKDWaAaR7IUUlRLaVac5CKawD-avKr-XQ4a_Jzv99IyojyfhmEmLpYobFmLbMQV9g3z4IvdMlAv559IYG3diDgnvcCMndQGHT0JWTo4fRGhY-ZWr7hiT6xAFMZEACn_MJi8RyIWDPQx23aYdxIjsTq2mNiIMgLDmOFvPzhXxg3I42-ASN8ICrWYWTLPUKB5VASaFGDAO8FMmq6or6-a2_QPtyCcsgkUklwbi0-8JSmksRFdD5HvTRXEDlRBVerP7iAkRTE70M1Odau7oav5bU4MKinYZZbLY_X0nrUBIKv3DobmPNR23Um08jqW3l7FyUVK7ykzToQDLuts82zXB_GCDe4BT7Phm5HwwBeXBU9E99MGyzG9jNj7AvqJAEpaWbsjHNi72_cK5YpEDBGYzO2O1ETN8tD_BB4fXIWJnUwrUqEayC-sjmuQdTRulUF0vKN62CbTSFif7AXJJYNyV3S3wqq4I4q2-ylnsBYzBJMbAao73htiIJlc0PGlpRbnMSGt1Ooqh761LFqCpVFRPDM560q3uKQiUCiYj6yPGEgZ37hVBn4D25gkD2VErL_M2NmPDkUDUhJV-e-sQLWV7Yy8kF02OMGBsr4MqdHiuNzbHFeZIuPOgULaF7Th2lYzs9GT7pMpnmPJS20JsLQC66ARti_zNnyWm7m5KmuhKS3xGQAeRB75pTCeChgj8Ab6HRMjobt488YTfgtOlz9D43k8nL6VYK_wuyPIvHeCnh6pfq18HkIiNW0koBSjy3V_6szFOSnOmI-RjLtwdS1b56Rkn6QGnYoiUn7kdmptHAvHoPjOTEicYDqjwzbMFUSpU2YFZ41gZsxdfA5GMGMd5vOb-zN-wQozjvkQsvoyP-MkQNenu22nxzAZG8EXoOORP8Ar3TEAXVr69RLmdc4F0SeuksD6oCpjYZ7C7SDlqMDyzK5hQlJv_G6eh8m5HuZO7KRHzk3zXsMTXUp5tvRgnAISM-vlaPXPWodnQvKhP04-hATg17djFFBsWCF9yM-lAcWfgs5sYQQVLkSVUj4lU-wXIBLwydqo_LjWspGFNlCSZQA93UH307qTk8hfeUp_CWisLvUMRm6sws35KyqBv8E1EC9LBEVM-dhZQukywegqfBiBFJnvaI_dkH5ZbbGbf1oGhK1ot9hpTZOv0wvY-22m9f38pAG9qbxIxZlg0Y0TOE7rhf6Oshf-fWbmnViIo7kpAEvheDm72eDb-QAf6VnsrJ-8ijHAjnhLnHOjZgVSpuMs6gL54rHrhobVWr7VdVvt6ce2pfSih_WsgO_FZlGljn0aU9xbzN8A0OHRMLr8-rXAMpwVNB3XJgwkiWuDoJyiQV8gOLQjYiX0rrKWCs09TH5bS5rgr8SDqEOvb-R-r-HXvg5uk4XnjwYggbNSDa_ih3a7TIUcx7QTtkM8dfm9EnWjQBv7dMqUO5drzS02KRneCTO9TUBH9NI9PQpQ85WiJCGcC-D-HVj9uYvCptNoCW4uNtCHqhARn9N8iO72kQ4QThqqX2tRUBNPd8lltmhIvg4Pk8uvwUFS_spdcX9RWxXVqMFQynIMmXgsj3TwQENhKFPVTSc2dkrmY9IbIS30j0FddjNtuP3d1JXQs0lOnr96766eOjO1Qr9dgQY-XtTVVpFUH6OWP-SmW4ckm-cGAjHpY2EYuyjF1zoClmizwNzwzbK4TidTzHmHG17ZCJHkVMGftiyNDj8Jjn65BT7ThXj3Lrt_1yhzvntjJS0Qnc1cjLxSYQ-MGUTbbc9p9zaGO9g-iVWL07REa9jKNHwHUeZQcZSPCEktTlbz8tEmvF2MlF4h15QaXGuEwDf6kP42a1wvV8FqvhKILr1Sa-y4XadEeGJaToHSML1ej2PONDnbMUTVKsxlqRs7tcoIfrn-uy7Y47ugpXC7jV4fhYPVJ_0eAjpflwaI9SY03kYz5eghquWh51XYynqe1AHIx7QuTm382lG6ucoZO-aljBKAFfD5YbfRZuGP_K02JKCNZ0QWAm5qJNCa3eXOt7QjbLw8Nwtv4Lo9wtC_HqqtfXMAfnY0WxmFHGDzsntvYkQwEFBcPq4Vg_ooUTyF9pxbD-PwPNVCsBCONEHdYxmY6Hruvfity9CmT7I5lnUbxWhgMza5UEdAYGGXqnhxw43zPcjgDK-7x4hVrkIxbP8Jv7N6Dw==",
+     "summary": []
+    },
+    {
+     "id": "rs_012c1b5f17c17abd016b191cd4923887d0acc5513a2daca8cb",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztqX2B3Uv-MvB6WdbAr1JYA8XvYmXagPBy27_Xix3oy0hK1rpZcHeXCWyaMJo4XPPNX61kq2uiEvmYdlx3emUdX3TxKJRkPOOhx01xEd1wNXnpon0D1vqQDExo5u1GG4HvJ6M7CJctdKjHDOk3IhuWuulx9Ci32q47f7WvkJIyhjgQlH8SJgS6PEqy_Hqv-1lE-sSZ9MY9m9zWrp01B5tcDgQVHP44U02rLjyH-7ZxXYgin9IX4uC_wF9RwMnZ4_JxA4qvIYMnpZ8uhOR8UxHWbxG5ja8ev8_XfcxJ-6tezD5M8z0QcPrj27xGPtIt5C0yG7LMS_nca12ZftGq4tNAJxt2mxYce9Img-LN-1OZnlUBUK__Nu2dRpyDAeJ8Yrzjzps95pOrwlNSftBYX4kVD6oMnT1ICJpGHqZJMfjouy-0r2P4n6xZd-VRqB1qrfOezZUnPv_B3OO_tLVC3eqUrx7jKfWkwgx1KqwTfYQUlS41SZwkTZTkUUAhp3WM2U-4tFqEXQLW2k1_j9pjjnkykOhzFzw_XL0-jtj1Bg1En6-OxdxoU6Q6D7pdraEmxeprjmA4qVMy6m6N6RD6Ah8XbjzBYqD2bgpT-4gfEbgDU7Om3akuZ6KAKvwOrEz-vE14v9dnlxgjdydN24rT8B1lMW93P4EkDvzq3nJi-UiNxAjcr1QMjHD4SGxX-f8hqxtf74K3tUfth-JFqSpuBWRhIjovEdMyc1agyLwSrEFyw8kl8bmzDmedZSD4i0gBT1mavLDMPA0hIOCKMsIoqVo5HA8tJe5vZ8Aa4Pa0VABdaoLhX_1zwhXLAXGG6P7bmf8fybGlPKd0rQVW9M_mlv6hdjD6_leJXTYxOf3lCrrGViCZeAd_zDCi38DxixaZuh6VNkQkoPfxib_cTZmI61VVkgJ-25aULVw3gxe1AgwBdIZK1QQoIEUFifChbplzrVHYeBFZaFvYDwjOefNppGb8DxiNA2cq816VH_E_n7LE2myUbSKg4OqyWDN6Lz8Hz54A4IsW3Ee83LAhvHXo4FxDvgkpRuWYuqfbZBK8aF1m-9dFJSgnG8_jArieoGPFJZpId8t5rM0vLIWghYzSBr6ApeXBAdhFrQGSs3DbiaF3qT1FbjrJKSb4p3Tv-BNINizogrRhsKC11MynBZ4Xh9oIG3sUSjDcT1OT8jEfVBIbNyjIULdOBMcRDGbap5mJodBP_KGs_zwdEIzfw-g8H-lyHCgEeQSUd7YS03dL7Qdt2Ss3mpuhjedPM5GXTAxGc_hL3Rz-rgfHRaOvOLKCLNIrfzw9zCOggpyqNzAivPyI3BUfvpk1_8L_k_Uw_0YPwPL-XlaZz3wqp93k2tO7rVEdxXX4aqxsEKxvZ2AyjJeENLOJiA-XYolWZGUan8Z5IGJTvkNfTp-QaJ7Sgf06n6k4DhgBe7KX4aa7PU4PAbvuz4OcEuagWgkujI8EhVudWrFoOkJlGhAxtAndVz-lx6U2EvuiTsB7g_6Fp1-xRrMUPTi14lGkZZ3CJQ1nQjNrtl00WjWm3PHLnnoI0_vuA66ke-TZ9JkYBmxksZ4Pc5MLDRG-ydmcq-vMBaY5yXFejIXY1KxAZ5fZ2hELTDbBYmLaoNwC-hzFZRAvAXCuosareNH97VHfb4zOLjQZxNwW16c1XqQstz_eB6sbvAiZsvG9odfe1IgXnHPJLVMJWifetZftKh_EG9tjTycOS2-sKarWw5GUzVXyz2BeipD1JTJ4zDRZrVfl29rn8JaXqoU66grnS0xp_bh1gytYjMdMx7mMSbwVhshyQvWdPG7eO_-H0_rkZtHCJAAZG_nJo-avcRBQs-LxGJn6jKnYih0mmdk8K64PSWDigdrswxxTtqcCKzvlOJc7dsyyszJd9mGGsASz4W4goGAV5U1vSCvyPu_1Q_dNMULsSyphBskwz8OOW1JuaAUvGZcqAbwLt2BD5PVApmYa-WAeJiuHQ4nnlmkhpb002Ze-dX4luWWUeEFiO1rfJ2iAcISxcf5P-6J9wpNDN9Tzsknn4x2LgzQz2DG6AOwN8G0HiJGQX93SglQhdbKNr_FcvEn6M3EzH496Rfmmft6_h7DmCkypG7ip4eECD_CSMMJJSTtJ05iJA_komY-t9gRoJQ51ZdDSnxyWGK-OZLuuRxSf7YhWSIaDsIa-CFvUwicLCQKBFQs_OIqPQIR5P2Rk9im4Ck1Q5C33-lT-ShXqhXgDIbPbFmXiYjSYju_mf2UkkTfqI8pwNzn9AaCZ9MZNQELB5d_GZtB40O7ahGM1mGdaXmdImLbHPaw13eC6zdQLoHJFCQcGFJX30cFw6RBf-MppG0AzckH_OEd8Kv-EscscXKEzCSEkQlFrDMzQydP0PEEvUml9aqvnezmL005rI5iBFvS1fXrZNLZbA_HiH4ZV6YCxX8CKqzfYW5txZaNyF3bn0HmxMykW32HfGYRy2O83IYB3dTTfZYoSDS3_7jC2nD0zp4Qxlgc5nwGmNN9c9izyzB_dQCXSwIUzipejMkeMQLZBSlciiMU36yFzNezckrnOwCZRw6XfSCxwPXm3BtPhTRcf0wPtsJRhAh5hGwBOys-yVXiDw4RwaclhWHVAgQYP4zzXbVqdve3tQ31JxX0hzjssWqB0AEt5IxnieRUasiIEB4Lu8HyHt8kJ6v3I3UZOKsrScsqiIpi9wA5tjYCEyLTp5eFOm1xVjpqbZWSlXPx_I5gqy63cgzT2HQJ78zHNpimqpIqqI_rfc8mo8zK5XYa-lTahbCoRLzmZyGlqtt-wlKNd4bjAHsVTdcFqsWK2F2FVIC3cBYWTlh1lEC2HE68waLvppU2wQKgbWjaKlDAWnUgVREdnIC3duyIE6MrqrCSoin6CUao4J_VXMTGi-5o0dtd9CpreE582mCbsAJeb0BKvvbAvC85vODCoi4DPP74joDVmGXghMVtbEtbqXSiTvU_d9jJQVHrJLuhJwyBIA7Jbe_CjJEaD9VCJfK9khENjoFt_0b-pR5RJjCrtjNX4kR26zCAdxEInBXBNTMJYdJ0KbHcq4O5T_RUmgpcRaxVboxHnA-kjuECRYfTwGcALKv7s4EhYLRgMjVBIlOpe3RvBPVLA2DqfcUMqmIOjm4JcQusT3WAIlpaNDB0Qf5txzn_dBz-nF8oCI7sYp6ZZK47uSe3MYZanplp5jIi2XbpORpG01_qX3dbn6enEDxFB5ezCNb5Xklkmrmt4pBtHPArBE_pyEoY7ajsZ5gNI8lP03WtujG7WkKbKVJrM0h0yxLXIVSwU29QlWQcyhWLJKL5q-mbHhkJQpQzRDaZKXykmRsWjZC_0pU7uJ0o_iwZZyjM4SD7OuihW0UuZAozIhA5JFQrx9iY4q4mWLTLbEZqJAuxBEic7GMbY8t9IjfdexpfmQV3I1ZVvjWsVG7EMHpnxKeIsPepc5L1OxkiOEmnLtbDJyMQ5WGAwyUKcuK7HcO-hbb-qPSMerIaB4NodN3MSPQMuJyk_lBB21Bo7GUOOfcWF2fTmEvgMoN5Bx_w9gofjZcWOEldoU_7A-245Lx2Z7_vLc9iLp-FCyIFW8fZ55vqrVivxhm2p_xuBhABBxFHOieIwlQpKiZnoZE4gCiFeeB7G-cqTnrUKodOKhQMyn-rUmT--s6gFjB_sDox3JoIyZPoc2s6wflMDRRZH-ibHOlNo62vG3BZJZKoujNelZbN5Tn9Zig6kcfdMh9zSKE5id0Of7hlBEEmyCE4pbu-1MiFB3ScEqm47s_0CHttv3atl7HUwJSaStX3JfHoOpxvCGwW7iB-1Fxz7ptSYvG_Vya6T-eCMAMIJ0srtSHt1nLsC-bckC7ydzIwmALsXgI1D48mswVz2wrk9RLQ75dRsUh1xZWikX3fu8nTTw0E8QgS2XY51SfY37De-D7QiJ5EfzZQbg5eYyhwiJCx0tHaJZZ5_SqJLdyKoRgQdabO2spAlwnpOj1vssp_6Le-EaGU340UBpq4dVh1PnSE3X7-ICspjCDPzMjAh4MYPFSW3-hwmtpfSoOw6gLgrf6Ro66dPtOpeXwxECrL9ar0FDNCVjQkIgHFssoXoEpg3qnv2WwVdtTGqsU1zLmKFtGYjoeST1ggKMPyijKhXAZ_VhzUendeI3UCADSQgBAvXV146uCqjsTdpua_L4Cor3YD6WjaA6Nxeq2fQIizoNPYK9yuqhH3lw6XVrdysf-PHhkfR9seGlR7NR9yk4sR4ayKPiTO1cXnp1GaAF7bLHI5JqK2np0hC4CO_aq5Rg2MBGxQI7GDQMG4oiYETbUe--of-ZQraVQfTrbP_8lT6c-ruueb82y2_JBjTALg8-gBRzLLm62RbkXiRQqOd8vCYJcfHhoiVFJF_W3Wh0aOCoGLis2DJR2IRkuzepl64Nr4FA6NZB-pXwTaCHdqLgNPcJrJLr2fJvtBN9-ZbjQDDlR_YMCDGEwDhZVJ5xA9kTbjO4CZyxbo42PE98zGaLoV8SJ_EEucu3b1VRIq-nSWODEmc8K9zB7E6_9fZzQdKhWQhqDqSeRRkVh9wZX2rk508bb_ZqyGXwjMj6SDPQRzSX8VDd0lOiWrlq0zX06RNGvfYhvUxDslyTm7wZGRg-TdN9YS7833LbS2Og_O3uef2Dkbl7COYMhbfg1vc5ymTts6iBF_D8qz-u2NLpgwkpKF7oW3CYjN4bBC4ZJQXdKXuXVBZ5lh5u0JRXR_PK31AjPcPOin3lD1NE4Yc5wibkNbPx0wDWGzanpCjVLQugzcEWv7dfE3JIV61VP1wWCHP02q4LHQj8jWJe0SprC0YVBbyib5dhKswmrHsFItpuQncYwpZ5NMXg1vua28vHHwf-xotoSI_c0HAKsaZ6NyAg370pvD-bVRzH3Y2b_IiPViLtp3wMusehwuaaLxqME9dOUeqzSrvvl_D",
+     "summary": []
+    },
+    {
+     "id": "ws_012c1b5f17c17abd016b191cd5932087d0afbc56f6aa3c599d",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "open_page",
+      "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=3"
+     }
+    },
+    {
+     "id": "rs_012c1b5f17c17abd016b191cd7bdf487d09d0bf34838e639ec",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztiqHL5MJmVH-r-o9tM3Y4El_SgsaeDDbCtMOKUvWa51Ztt0bet4QqI-Zt38fTo4ih1AGlDA2Ua2DR0DFusiLovNhql3JpNh2fzivYyLXrff9o672Cxv5_EPH-fiOeL1icWW_yvwVkGnl5qlsGahnyS-nnnU61PSU1nfjlmdhL50-KmBXEC8bJiXBupPDkGmItS-BqyzR9CSZKduFL1JNI_H-nX3l7qxdn02gwix6WI7oH2Wfa9nDhnzIU1YXnzWderQU6c_qnSiwqmCRP2JEjPUzotKI6IcIovePbzt-xXc95o1lp8nQoi6Y7jUTTj5UarXSKnuM5TjPbr5fpOtoHmbarxeSO5vbS5lAGtaXteaj4Lrif8xWCF1cOMaoBMZ-ZdoQaAWGCUXzXiu1_IBd0uQlDwRP8JXvql0xS4LsP4KwP3KoRmsTdGzthMPhpqBma5K_3pqSIZcwVl68JhxuCPFXA5t1xHQvr_0E77DDutFWivjmJicjr3JJV_81PCdszVPfeRxzdh9w2r10f43BbMRzgNk2xwe1Ufm7PhCEQ9cDvaOx-1xwzMH3rwUizD7hQ0w1g6HgEYsQnmJK_B3mZ38KWCvLGt6QajpH0wuQmdOtAeZdCkcLmnSrLNG--3C4XwU8F5BAZjb_z49J4gUhGDNbZZ6m3UYwkmYzWZuPk98nd4KsREVNCk3zhEROWlk2fge0CXm6PPrrTg77urFcl5e0PRX3u7XUtkPIhBSVUQPw2uQheksDuU14f41YmGYqTaG0lyWTPLAiamhNKYQ9_4NvLqHjXJrF6_TfNAWKGocCE4gJOljtxgKQdMfBuACSb1HZJMEw23t6prdRJ3g66Ls1BeOHYEMb5cpr-hSPe0IzuvSuphF-1WGP3nwKoqKatctuaWtUKIykDym_X26-XBinpfrhi_3IoNhUP7VdruG66b0DXEa18P4K4d34iAdFTXu3-QyM96L0sWcIp50ekmbQnX9QubRnBLZZxCZ_ym2rvt1F6jIsitXGZb-2oZoKCpe93p9tGZ2dvx6bD8vZXANybfLF3KxMsrY5wEzk8hnQb_GHc9PxG7rcxIa6Y1E4JMuz8HWnL1v2xxB5z67avobEMUlY68wF6aqZk98BUOvyc17vVu0wTasKSHwKsCnELoazFa6zB_kRWa1BuSE1eQvLG8B8rsYDt6nO0otjdzeO9wpeEibL9AhaYsfU-Z1h2PMHeqgYP4tMecCQHZG4FgSZ-m0g6FBDP9m9iWuCP4kr0sO4TpIRhervC6w2ZRmiMuolzN8bU1JQQ9UL7CxTMQ2d4sCVR5eoQNRb3vY05CNqBfrufqQ_DcbKpmGOP90jRS7-9DIpAwoPl3mYCeDft_qiPDllsYwqU26LdUFIfWhJeEqyjX9Ic4tubp6tkgB60jfPjMkDxefB2e4CdTguXQkPwKbFYwj4bc5cTe1GRPtud9eLVBkIz3fSUIDgIw1D166tgYu-yoGbagq0ymTt_gmMVSftvfzhVy1hmrTHOwP7imrJeh8xX_jOoIJYdkaP2hsVdyy9JFCvRWiuqmNUq7a48KAFejrcuyrm8RTIrKAzYdgq4SoQgm_N3zQg6cw9-4ENQrnkruQucXLJFLnmTgmIPAg-_8ueQq8GfAQkuPuLVwSxSQ6BYuaTg5Vz2n_BMukYcVUv1O0Cjby1cO7H-Eacr7EXjgYzoiJv3W-91aQn0vVUJ0bSHMAORnwoiZD6DPqXPY9DE7Mwhk8S9Xw-C84Gp32ya4fK4R8moByRem1rD3vOwdhsVSaASsKbPjNgUuFRnmSTUIt3nTBwoIxLc9QZ6n-nIopw3f88oYPO33mZFNpgwHjYSsOwsHEX49DjOQyMDCZoMSL8uWlnJVaSHNZW8VwtufMVgHiXQVeXvZQ3KnuI3CaeFL3f94axLEZZzvwyINthgAfLTCiOLhwn50ZBXTOA7esRdeBqvR8r9xVChr7PxiOxE8E36APf6ll-qwCaOahVv8nvnyu8W8C2TWcCSknHHY3IPt0DR7wAZ4hSG9XXCFXliZL2BdGUskdkYH6K5tqnZcBiw1ocOwb19593OcYpZBZiMC0G-fHRNpCVzPT8sm_xARKrmwWhT-qCfAlvxb9fL_wvr4pV8_EGvWk1gP_XQotZuF5ekPHAwYNClxZKmZNqG8DyuVB4J4Ri8f1HvngP6b6RQpdzcG37TItPvk-Cxl-52EPFGW5Uk0lgdlp8gnavQr5hNtMJU0BFo0cpGgCIFvd7I5nucK5ULUkjIteqRn9CTO921Ak1xsqPgFR6jFFCFUYS8oQZ-ylsrGC7wOvQXZ-xhqhPIEZZInELghdmCjfB4X07c33_VOiArOEvcj8vgqHLGbDCkqDzhLXVEa5vpEvl2gsKfrAoTOOjB3TvfnkFEETalmUqDhUeJDkm7cq1e2YPFc2MpYEG419E1sziAbirGAZlFvq5I0rgchX5G33l3fjZFvLd0FJ9zUL6H1gI_THo3rvq3bU_V2gVvCG9jv278FsmphMZzrqf1YDBYCbBNXlXW5Q361zw5VTE5I1lt6jjMIfbE6JlcN3Ywvk3IPaj-mNbbCxiK1SpmZZ8PMK-BQ-yTbcSWM7GHWhbkPaERvfulEeh91xiEPYXXb1ssJpbnF37J7keRhEX6CkU5mgh7QNzlxCazBJgL_pZKjkcynU_ywpFZFydkVyi0zopp-7WGaAP3MGyUAJ91_W23Fd5EiNoBir6pNsDRnzWD9it3KqDBZGVJqEj1U3XZbaGGm0dQqt_mqFPMC7F5yok5AZaaceS7KM90NrXl1S6wEY1Xqfa1LnSaqQhlEVu-W1wM_GiPPu_9yEVHWb2lqu_kGaejZhaWPIEKaGFNmur07Dhj__GQVPyulW-wLuyhDqW40w23IKwHIojvbD72pYgiNHP1EuvirYsxLD8Cmm6JjX3LXV7ZvFdgIznCPJOg2AdegExZwem0AlLd4sCeNjChq17IyK9sKGWQbKkDKBM3U0XsBmN1E6bzYhrZcxwcTSP9yYOYIMSeTA6ibbfjM53MJszd5G4DEqneMAD1jd-UUMkB-LhMgh_p3D1sAUoJhxLYhF3z1C1YBHRxzkGOuFRJ7Ux-cDgi9osVtW4lMXFf0J2watzWcC7klH-e8-cpRqIOz-xd3T7fcdeGGUd3M34Ts9hNluWxlr_-Z4FLsvH5YxJo_MWmuEcXCnE6Bb4B3NqK5CGA8pfITYBQAaDzWhrWVCp9sLogfVdkgxWtotvDm69dTYo-ESwnYhUoIlg78VhxXEG7VNlvVC3rt29RGOBJFqMkwDOvdbsbUzsoarU7rZyG_QaF43CuXukkIvjXHw6t4xiKcZ8RlcMz_4VEIspKlffuw0VX1JHKl8uEmk1kn4Z2ZOGPha4MAOrGJG_IE2ULKVly2bXpORbXy1KeklIu6KyEBnwxcgGfSK9q4z4nxOweq1NYI6zjvioTNWdRCM2C6SPF10xa-0d6NG1_jB6EgbqhEKwkQBNSnl1Ju7OnF0X_OKRER1rLP-BDCz67TZA7Di77ihYBhlXz-u4zxOyYI-_tdh1C-NCZkisVJfoaItalDkKiq3pZJnrVOyzWE0btl1tUN31vb6v-nSLjBvCjvCfdsQ5sgFarLcB5CKV1_5C3UCEFMeAgq_U6yc28lPuo-P-4NZgDJ4rYoBJuUZIJPb6u44cZBi-l1ohaOYYA1d-zkJSVzgqWpP6bSEpexAR7I8GBqbVWIJvciyPsL5UQcOvMX21yVaq6PeR-onWoKvJsRfkhgHobhWihpdh1wrixOSwTV2U5wydTKAhnJmfFgidP4lmyw6S58ADulJaKQ4E6p-pT4D9mlq23z5Ai64-NFfnsYfFrzIbBthF4U2rwn4uqSoHPoIyGU9UVX_KanrWCJD7Hsy4SBwKP1UQ6R-SMPRp7Uwi5Omas-GztXKqqiIxClQK3s6VujoVU1FT8Z9Zz_aPo4VE30f2JUzb1_Udzt-zbjQ8c36D-dMZxFN_A5dmeub4u_uDOQmWs54uWEwtYzx-Vko4dPUTs6xZU-w4yzMC-efJPZLMeuPjp6BfYnMMj5fKMkQj3y2l0r5fmW-IAu9PEm96bWKcqCCg9DwocNhFb_TOGSgAuljb7wCPzk5wvmTlU7xvOMXzXs0T4IgUirWib7lQ96x7zTm6lqVwvOGydrPWJvpLn4XpCnNfoFUVqAGDChzcfvjgQ_3BlWWCYzkTiN3I8ij7jtEf0kwTxKdXn7vwfuwVeZFBXGYBPEF4-014mEHR6lqu0J9iqFTPdM_lQduuuMmpbw3TrBkNqIefGI7g2Ub_MjYX1QC1RjGXNiE4WW577zN1CwhIxSEKpcNqSawjke2qpsApndFqy0eSU4AjMSAaym0hbGpLYz8EK2k0Eh63qcEsRbcwJrPdWf_ZQlIDE2X0z2gED8nDdCdy4tBuBObjjPPOgGBgXdh4j3TAZtwLUZdiJbhnErV7KULiTKnGY6PUkD48pm6xOVMMw85s6MWtYSCv0rDwJuZc2CaGreTWSO3Dj7Vyjk49vxM24iS79AqwOA26BEZ1qoFmhKn5WdpVP8vog9G3O2qgUk-rUa4AKnHF-KfCy9QQHsWt-_-B6wl28r7zSIfoF06Tsbt0ljQoHijxTZhmPhOzNQi5nx32Uw8WXLmPbMVX3oxzWwAJ7GxV6MYO2pQqIvf_c1wPlYQMIhHUDBzRIFlpwMUH7ya2TUDBG7UH0GbME_8py8oKnp1QYAAaciWuRapxrmElqpvd9OzpR8UeYTBScGNfy6i45aUyDhXOC0QD0CNmEPtPG1hSzdYkAb-1j58nFpufcZ5n0EjDVKQ6CsAEgP1OJhbXAO4BZU5N5n4HEKZ8k27H-bPmUa1s8rcqeIAOM9T2NvfMQ4-jJrpRwry0MmzqDRJW5JkOAkwUzlk-9HhZheMV9cNb7pXhjO3s_0q_1HQTJ42UFR2lhpne8A0dqZbroo1oKOywTIlLckBXXY4Hn9HuuP89XGt-WCV0s-l7Sug5AflJLHatxeyDGWlDMOhy7WTpGcGY3QBGPzSqA3dP-f4Qc4BdrINUil-yR6IOL8tdTgWTSMo2IjutTRM9JCr11iRVyqg5OI38-iMYNUgMj2Ein--p0b-4SuheWPeOSG4ZCKxPiFK-2AHz5jvRQTtBDkjEQlMCAdiGvQkxakgwzVuXrWF3nGROPWPqTFZeYs-8z-vSYiQfhxX4sq6IXI4swbbgkxADXAoUYv07hMWHnab7mlN-XYrt0j8yXvEhvOzVKzjdqTacW_K80qBucvdSjEeqDvSeoVJZ8a7lS30mbeidlF7C55s1OXjpx5yXXpbforPnKHeZ6JkuDIWWiJCSh201GuNrN5bgMngNXWgv1igHzbassC40nEQcB9A0s_0Fi4j_lsbxLCyMkmOaKiCWSvLaXnyrDXQLSqmitC_IOH8cHgiZ_YxAxDdRcHRlE2jacDCQETYGJ9Zd0fToi4zTaXGemA_fz7hHPzlyj_S7B0AYDzlXvUKNzoQhoqyp_bc4Apm4S6Gq5W61UdmAb69PRW0HeQIuIXqbE3kCTjw5TO4H_90g5CeCl-0lXAJvyzraLRxwHQS2tDm4JX0p6T8DJpkYGAyaBzEmpSic2wUR73z01AWT49742xhhdvsDXgBUgjG-5mprlgkJl35_te4EmCJhtx1Vi5fKkOBr4-HA7jOXfft-Tx94fvqMCMCDIv0VEVKh_5HRz1gcG01xAYpnOgxyJr8QZJGO7UJ1ojES9Pl6MnrP6gB6pSj37MiuVfONe0geSv6cW-mu8rC1CnuyxMn7ec_tVRfhx6K3by4gPnxa8SkV-ow0osKfUe_8OkRTYh3MYK-u5D6A_mmm79DsDWcrPk7q3rBr4uSeEtJYUMh3hFKnJImY3ZODZy0tQI5ysaQHuem7as2lfM1XXl1ZaoetZLMN9YEYvwA6eifE9FB_Hc8jjfUsWCRDcffx0h9EeyNe30H_crxmXFm8UQPAgCS2ZciEfHZJ7AjfgHj_nrZp7v4ivglv7W94ThM3rZN-PDlVNOUxXO1pTp2CS2YDR5H6AyIUQ1uHl4Fmczg2KUz5z2agRwkV0WxqxxZ-lNiWeCNqQkndTYZw8rfWnZcPWsbvw3FjhvPgMP-HcJpBLdx3dhRuULb6a227uMtFojljbJYby_2arp8MSYFOSysG_iT2bE7jpaYl3sANkKrI--nVbuGzxB_ZrKJcNANJujIE3EeS8RpODQGqhr_-3IK7Eo04kiFG-Ek0-F8ltu2B8_9uD-tw3A0FmNQEwhq-2flUkQcvaAVf6i9PFu5Id8Bihiyinf_OCrSNn_yu9hGD_K33adDPzDAi76kPwTQZREvWJRkQw7HsWh3f5tiUVmHyNn8JtbS_zvb-zTev2V3oiy1axs6hYd6Gdd3ZaQRwDKy6Sg-dc6CThvkzrRpSqosnSiy466U4sjvA52jZzfq6583Hnq3Pk83GtkqBWge6YOLemCkwpKiAcdPTPJF8wt-vQydJGYVzQM-Xp_OOtY5uo6fLpA6VYnVFAOev-FhjDcj1Aqck62BBezerrnznlvAPYpIzlkK-99qJPDQSUIchmwoHMqn-_T62q4QqxR5JCxAD7DsPOe5azGI0TY6LQPpwTSsv4YdSA_RuWwvK2uWJzwSkS8DkYQklrYxDcc7jZXPms_0hF888onYw7-oQ9z6NWMyIYuFiVK6zUuO_YYvbxIjAP1PxVB_Cn8XbYFa486kwXx3lGnjeTrfwLNIu9LXnYcyM79722JVEwa8iPyU8EMKtQIdGPL0gS2Qo2EEN2Qi6TWeDQJWcS36eFigTo-I1yEor4fqMGRlHJroKDsimUDHfuQMDcsv2zO8MEs3-GKCsVFXjMCi-mVCWJ_mTu1dxnQiK3dG2M3lw0hlMJqnQUbSDzPQjxhlwIpFkDBWjJjFBqFlDGggxy-ASTbk4LB3Fn5YuL_zXFkh-A8CEG2a0jUfvE3oqI8PUJm9wpz-gdb6S4jSjlTYb9TFHgRUSi2zp44sTlJxR2Ef86QMsjfdkgJEBEk4ehck0xzSR-jkaMufku_juH3WiYjFqhJItPx7wvA2XB8NlWHa9tqwy4D25N1JtPSxsX-4oi_0pyuhNQRBUdT0yDGseU3OrX0bGzgaja86UzsaOmWKkHbhHC345p-kNc4wQ-0jJdVg8o_Y3tzMMvDc8iS7Vqw6ORf0Gd2HbM537JagpKmyfgJ1cUV6-FVXeCVSi9djCdVh86lXND3WsHsFKxhkMUo2j8mrZLPcGpNasadsMvWmLs87hzHyMoU1GNahsRQ3H2N9M21nWqzmxG25mm4XIa2UimTBppUAlwybNL082HDtK2FTj9ydw3-P36G7vqfSPJngXAQm5O12fLvf3wDatga0IJh9YcMrNwRC7za-V4tOKvwyYDXAKRgBr7yZozA_PSZK18Dr69vOsWLA-mU83L6V-pRaUfe-jwNiSQtGLfCu3U4o2X71dGfnchnm_7m9AQ9UfXSAPmC2ISTQ3E1wl3ujCI6IN6X9DMUSMe84dIU3hlB9uaPQV6xG4u0Fph_rY3GF0H2_syUvko9NNxSyahicfo_MRoBhsvwSbl3gfI3jZM079tY-Bc93uSvQCXrdWBFTcuvWeuPU4TkU2HvP7Seanl7bzNPjvR_lltcNBSgZlxIz63zhr2HcgbcJynPxr0KTqvwycEjigs1jZSNFMrcbwaArOMJXZcwUz7O79aP_sJP3wy4EKQQGU6UxEpY6Mmn8XfIQc3z_Sz2Loq1Kicrs7K-J90wK6SW185cPFlboj_JcmhkZLAt61A_HJ0FLzh5Qe8sZXOu17_uKHRBlwszX-7QO_XTfi0wNmglOpC6g9Qf5vFDEA_CSbbbNN3SL5cwnZrKLw5CiwRzv-lRuKsNPMDGXTUq-xH-m_oSlAj0dcah6h7rk5cD7dHQryE-xnW7co_LaPTsJFTem7YaIB0Y0cEY7mMiLeBCdhdYRJ5bxAAqN8bxpv06IE3yj4OGUpN9NME9UCIk-XPTFkblJnRe7YQqXV0WwXEMHkyPNr0h-0moHhM7Sod9kd_gNspL4to6A--z5UX62jHrPiF7RgDlDJC_QPL_SUlyF7H-2VFptMRLTdXWqQSMeviADYzykf0BAgADR6x989JUBlk27pPCGHOO93DqOvcS5G2UK9R35dxAZG0aq_RBjU7ieSyiX7Zr1OTytIQdKFYpz04ykRrUUu-pOZkhyb_PURqjfCaket29Jm4AeOXgDABLI2IX3fNjIA8xXaeT_-2LvKjP0CBjlUwbj_QcyrWUe1TOKTCO213U2KKNSvbr0yg6pmTT-kOTMW0oIECrlDAbMy4yeMjiiGH20iTZ8EkVhKhIZp_QRTsuVsTyvOHtkz1Aqu02DAhS9gr4X2lEaFkVv31mSkn74gC41TAREL-9bGi1oQcdj-R610j18oaOneeiP75Y20Z7kwnIcyO5LrAYKEOIX39jykmlueYKVIXnnIBhcdQdzEIT5u5QNixDHA9RXgdfDxYKt7iK2wWtXSH4PglQfspu-9V4vZ44wz2bGCIH5CuVAf3hnp9hHesLi4Ln0zflok2n7F8JBsnF0MdGXDMSILvXQofb6Pw1iMydfuxqwGS0EhKWRMRoadJTxjG4vHk-mnORMA07jqbX2bMEoi4SyEBAcUq2JsJjXfViMaHxVcZmZu6KCm4c3p7gez8Bo23fIgW7Yje_7vFL3KOzuMlWU8D0l3oigzM3SChxf4Q3LQZSQPxFPGdG5ya3-IWwscCyNn1JDso9u3iewzUogXZg55vXj7F77Ex6g4s2Z_d6Jyrgm3qG3yz4291sJr6aEK5JDqDMZtqV2oMxv_X_FOPiIi4BKuWXg9PMJhhaybNXpvoI35Y5Lneu9DhfLsV1DOcNrmCAswJXl-AYdkkkbTyqoM2xhpKSEWny4-HuWKKI3SusPde8uUXNGLBN5Cae29PESrQKIeUpq-lIMLbFYxAwlctnFDhK3Q_joxFoFVBqzDn9HvvF8qQw54DxhLCc7rwkKGcabMYWFKR-3_n237gcBQo8VDu1QkOA5mWuDSpiWy_JyvrkzmYHmwmyH3crfIxC4mdMRMmCCn6UJAV26ZzHy-63vQFzZp5dMIlh8WFx4kzjqvnRn-8v20D30JVd2m0aD0g8csGqrdBUlpqNmDZLdpIDHsATDCkXAvgf0BIOpjO3Qp7anD2VO0YPx-ykPJhEIwBdmi5RKrohkjrt3E3UMMlf2cCQlB0D5rs0IxUiN2q7xYuIu_tXexmNK978h5NEAzJdIiM8ZKznEdiM7-EKwTb3GPy-soizK9hGlkGYd3Fq4O65e0iykHUaRV7kmZzE9YrS-uTFdtWKFverurfkPJIajmF8Ks5mfDxm98RJa0TJJ15_ojpntD6DH9wTMjcHCuGSMy7UjbkgRYgk6g9jdfRFiKuW_DOPGBGlqemn3uX8qfcUbAxQME7zGXrU9YGvMB6AZ0YzA7v1g6spn9jqw_K9dsU3sCqLgeSio1-fqkqAFG4t8FZFzzCCoSvQrT8MK7t-zg80k_Xa_878UWm9F-5aUtii4MK3BGSh2qBOj0HFAdVypv0X19eYis9xC5XRqdSw3dNpx8fsGGClvqEerRdIAjGgrwA7e8l6AK_9WgtvtZT8OH4i-iINVzr1ubW7h2lshfyJkJjgXDQxdwHQWvPVM957dZhJgOVVsbXEuSoVKYNgseISugPLX7cyoKUUbiY3ZGv8JCm5s_r8jq-UcmVRYL2YdE4LPEhLZEnBxQT9TKfXVVLq-jMGeVB7_BYU7_ArbAYKZWUJdbrqI6TxZdbUeY6RNi24IMhzc-RMz7kWD3IXyex4Ar4qORpG4lXH2fRxVv2Ul-W8L2knIEAYEcojY_udrafK3yHgIMPc11ojIztmnE4Ww5IW02HwXMka9I-e2GtH5GSORgpRYQPnyflX65V3wM6EFhUSBUyDoPm8JGCDvbMYPBIYd0P0Iz9FrIqdL6AzWzTajBEWWm5PO3z6WryxOdhMmMHVV0gK3n7pi-us21F8snmHYfKYVwLcXG9db5u5Gau3h1N6zCEyHju33d1sye3c_bmJ0e_Z5KHkI1Sa_gD8qhYfd6_Vrer_IbG-FUDLrQqcSNSljhHJBaFZI68y5n9uU6mff37uDRX5aE8BAZ7Sh3Sik14YsiBd04JevYIPPmAuptjuged1_CUgiDVe9yMJGXcH641UHKLVujyRXsJ6RrNcJuE_qsI9aUgLrK5X1tLruCKqP2X97SnJamiw6OnqBcB89OOVuE_EToQEu1F9ZmgWGI0Jws03VhapFZfgqfazH9Q0v6XVwu5YkCb-LB1knGL1mukZCv7-p5p-2svcU6EuXWSAmry8zgFj1qfGsHyV9soZAZYezkc5FNccDCSrYrt3f591ZWHIxB9KDMnXVlI5pAslXOOWMpsF1CtynA8gLnfXWXOUXatQS_vQh-yL6GB16O5a3HOTpvP-SBt1zfTbLbBLE99XqYo6F9byDhFxMmeiewDJtPjOydhWlwk4GI9kIndCg8P7Nj9r_yXOf19fg2SLIx9-jefgRIB4fG4GkZrPt5UAZk7OdZdr8x7gjH26HANRiYaGLy2pmHtJ-gOmxma8Ju2x6S18Vm57EUazgZXSAp3zquCMUlFcV7mstb8tNyaEdHtvQOKdgYClFQhfeVCQ4mVo9Jw9pAywTtZfedrWeTG_9wWt-Dr2rPDDx9n4AA84AURdnEQ2TJ-M3co4JyFuLrICbdGKbmkuAcmATIK0dMBogxEwsXKB2Ge4SzIHBBF8PY7qDrhUWacLkJNEz3w5qZm16BpcJiXSMA3LFZ3cYsHFJvWfMaL55Yob2w0WmlmqF-jBShwOA-flL6RtndUyDzgTJihvzRMVZ6P52SDJhUuPNaAeVQfYc8ooxTzsxt4cc3XB7JjXTI3txvPZI1Aqz1KRPvofJi1tjW36FCc38Hxc951OwYCfdOodd01Z_T3UzC-Z06LrhZtuND_OEuN7WpYpaK1oX2w-MJCad4TGyR5cNrUy-AFwIgRlH55JBxAszJN1Tte9J16zDSzLlX2cNHt_58xKx2l0kNaer8RSsNyPeBdKI-X5uYg-C3GYkz8wwJ2YhE6caO2hG9JUSNXG8dIuEwN9zkDtdAqVqSEPKDvDmEy0g1ReJdeIAZv4JlaLfBW-XmLR-SY0L9XwMELxUAnb-MdDjEMfF6lnmPgjz7HTg==",
+     "summary": []
+    },
+    {
+     "id": "rs_012c1b5f17c17abd016b191cdbb96487d0a9fe8ee5b815387d",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztyEu1Aa2-BjOGHZdKkKNGgeCzlJwFN113MnOgvAIx0XndS96e0lW7EVYrb4tDr-qk1XHwc8jMNc2CYvg4AS1L2OnwYr_W5v2r2SRle8jNet6nrhAsIuImNalHCbm1qoY7duJyPuouAJfzI5XHem4IeVnl_9jPJhFyWyQtOzMun9I2qTCsfk2-RK3rQfM10zrtWzrtBYqhYEb6rrtJPKpEqqKcKhpQmkwlON4L1_e_lOCgOJ51tsxX-TbwCgachkTQd3_TmXxlBelJv6dh7pvrciWbf26JdEQeLDuem4s7DmDx305v8QR5TEUWw3M3EsiIzOyGwRpcmI36_SktU5Wy_-pVHmYJaujrMBrDqDR02iDEu7OHgxq6zhgv0wUVvrh3oCoK8iGGgAj39Rp5b3FKlphlCYeI3TnKNJ98bsF-BN52WMl54zmglmVnrMG10B1vHOAJvGZnGwnqAi5oNDLNRczY3yA5g4Ythjj4wlqqs2WexBjoChuIEuEgf8v7VaqTXshkb2KAmSOi9z7vgU8ZUjtcVVDV2BwdvDp5Zu8B9eJEK9C2C0_YPkDt9hVLO-ceouZ6Zn9TR9x1j93j-99H1U2gxbN3qeQG9h4HP7f67ks6dE6JYtx3nmjU2f2jJOTlLEABMLNVjuzGO6LEnSl303XysnqQ-N1_lUx6gVUCDqTrrLZkEZAmplITIPJb53EZugOPbCjge_gMlg3Hr_ARdVpnzZlgI2V83LfbjkQRC8MAUPT8j9jgtI5NtCJZW0f2s_wR_L0pFvdHyKbV9dPZGomia5168CeY-1Z4z_dUbGrAxqtRW-1Klv2wKtQgvDwKDgkgIQ5b056509hOGHm2MpE9giaySZ00ldWGQpPDre-Xlxex-RIDH_WrWbmMXRjZ5w-iUw1drcCWcDCfB9AYEWMkKORTm08exWGm5aYTaID1BXYNT9OGWcDbbxYxpRTFm-oRnnnhZ2z44L54IUETdRjeJFBaYKEUa6R97hIUHhkWxnzdEZ6gKzN0e3Loi_Q3GgdDNjFsnbHui8PZ9liVFEf-j2BK9Od4bDpjHgE1QKfMOhop53bKoyjoSUZ6AgVhaJAJ_3797VZkhryjjrZlqsLlJrKp2y028VP1BoG2bhDNttf6YZVx2BCqjCyF35vLm20UCvkveU-e6Zo5EYu5sv5FSb8oegEe71JmmW6M_aXy2T_IrEwrnj26vEwjwdVVQ1wj9uuQ2qI_rlfyID8lxxhQT-tSIxOs7kQ9yut2PIImfJXjs2RQnY0g81d2PqPTVXEUEMJ9D5HLVwV1KllOwDLWv-ooyIrxJxdenc6ZO34wHlkRMpjfO9qtEfnccL6PjAChbA3_3d0YLvEEiKS8mewTNeDkKt26_bll4xhAEum8sE06kMIdZ-oQ_84_vnK94tMBgp-OMCRZ_dwxedtOiBjNcWEq2ZSVMtN0_qoMyUvQ3JM-tyfKhRzR0FptS66brwLfKOJd_V5igEi_egcxh_8WF5RW4g58bOPg750eT2NRrT3qTYf6nc8in2Q_dgG0mruXN-v9oEE60eq4Xl9bQmhEN9VWDP9o5c5ENpSvnWSNCj-IjpMk2seafmNNpVTeBrLbM2Q8Szs3fmHXOwTuLRjugaOGETgqjg6GuERxZgC8vXcQWcQPVLJu6kTa9JmCgBZeEXUxMuX1_tzLuWUNmd2AortMv4L4ww_IHOEcg-2DsiaB6UDhvwql5JAE7gxxAVcn0SW6qoLGHUzemp-jfEeiw4HrLRJDwRgTjD8ukmns9iYzsZPVny5PUy-47LOtiTBLufU3az5K69gcK6f4q4sQUN496R87JkAeyMi9xmU6e5kyznlixXyMRpOptEitxXyyiqspbGVZCV3tAFIiHgoEQx0EjcIUnKseNAtLvulJaIViEiMRYenFfyHspwmbAx_GuHyF1sWQXgAHWyzJ4Od4vAlj2pgxGjuDppwUUbGDZveeXEmzIrNIiAsSzhrbL9_bLHwEyhlueQXqwhwi6xVOiINTUf-viNCcabyX0sTss_yzmJadX_C0-2uQ1TGq8f9C2YIn0rpAEvgp1iPNF48xZAk56ldLjO2N7MNUaq8T39jIfM0DDhZcv4fu7cFGr18NKAMOOeFBTAY4AXpFnp5ZIUOt9Ikz89_F84fI5aiQa7WiVsmAVNFfswpDrAAGrqDyUI5MGyZIw5qrKvExwneHvSmKCMBQgdCEP5wRKjtrsn7zUBI03F6UdYyEgJMSzw2wvzzRk9d5bUF0Jd13XPVEJZng2m7JcykYKniHtXj227CWjXVZi691u-LFugt6G1c9uln1SvsjibrU-fOPhUTvcPAEMmXRbh408WkQCapKdc0hCIsnoOHx3Koxw3F3vTDudWz7yTEmXbOfUzhJSBAUaPeouQK_KwgLDA4FehLLu7ztoSdTMHPdJeNCptBK3hn4yz8V_KezQScXus070tzn-68jASQmrgakGVeF47QfDu1p3-EgfgWADdTAAgQO4jRtUmByknwQrWUcP_HovchABaEnxe_5rj3dqP0ab71B5_rPcxGZg4oYzeXb3f23QLrvFue119a7X39Hv5zeDg2C1TqbP2L9g6mlvhsjatSYdvVMWBqsYuDMo9Lhaopbl0ssE8eYa6NETcDkHvTXfcmjHdXmoXVf93IauRA4Us9CRniMfx8B4MPnQGKBCT9FIkCvxmCQN-RYZ04SWASLygd54xHzJaLNEpOq-HioSYCR7OY3qAtQsH5nikeHNaLcx2V73WCEaB2S8kUj9T52oMkZvhLric0n1fBImVlCuisQXFkCFPPTdDcoChpZ0cFcaMD2yZn5NJxQ2I-mn3gjFc38uNOQmmc9rOExJ8HJ2i_davs6-gWcYbw9R2SPIw5Ek-cE9krjxTnQ2fqNHqrTG60cQjrw8IiPDrtzWPuoFLPqmRKlJh9d2TKRH22pVVZk5-J2ptN_6QiwD9CytMlTrwornYjp2DZfh0ol0E5NzusmFdI2mxHrZUAr30aL-5bv4kPojK1dKZD6JxMCiSolKEmnO5IdHVbN8gUklMxB1RpaNiB2CmoUv69ipPkKLfrOfGY4g9j0zwHGqMNIhEVDVyOu8SUaYgMaBL5R9MhLohiy_-hMrX2t0Qykb9mJQRgSDFt9FkQxyWbqNP2CQXVq8LgWeOJowIIjB9X62IA7KvgzkdthQDcszvV6TJVMXyYVHNi7vC5OhPhpqsnFg_NTe_0NVCP63Qebb3jIMJKGQfg6LCKHUg00gCJoZKRQKFkmLTpAPiX--1p8o63QXIM4gHHMBijgQc1WV8lPy1-W1FrtQcSNe2ryCeFe0AgSdOLw_IgxgADYQ2lq5ARvxoiar7e6uRKPK7YCus9GJxujtqrAWubJVdYdvOBjPLYugZk2nT5rz7zVGTj9KPoV-87wV0XfqrQdmwErpgesBWH-GBEeV7DWfBFVWbORnl9t2oAbxrrYPtksS8mmc61EXRh5Nu-i_BZ7kXpPC21CtkoPbek46Lin4sBkLXfZsUGEOSMdWIE7r-psq9j-vpvjU87Usl2t8ViR1RTxbTP-hp732w0ToBUXbQUE7M7s5wnJJRY8b8jjdW4Qr7Uas6MZS0NH2vJNjnCInPrzL2Drb-2GZl8iYch-mlvI_BisvGlHFeEjOZSiWrrf5QvGYUZAuOTlnFnTI5brl4_REt9NvKnZL5uI_1oOJDGfmnFuZyzzsjqucJy4vA1UpkF26qdS36WlUxUkCvKRwJ9vXwZeVRxSQD5XMwJ_xTmtg5ONph-R3ZzgjBi56X1U1SLiN1MhDCUvJwsdZZucQhgJX1AFVsUohbFI78qXSK14K2ko5JBfFoyLhjxP120TAZBa_Sw5cPesXaMM-Mt7u8qbU8htALn0VxyfyNRa-wBPa0jadhmrrWFWMdrg8Jar88jX5fsd8wKVpGz5BKYDT4La01dB6vgFGtihUoVxKFMHtwHt-1eNjEBO5lDngNG8aNGPONiKU0EL-A1z0nrRU6M9EaXcAEFI9s4BbAH-fYq1U4W_16XV0UbvXLPb1GSXNs0ojSBL4EMjudqncPscoKG0TeBwBN-qiA_jukh1Cy5CEkckblRV74VSB_wEtbCxCSqjZselk_pZtpbmwXJGhXgfZcENx61Yr7RrYxcJA7MlNg0yTVzq6dqLvn9FXa1-7DwWdtZfBjT6uVooFkGtZp09rSVDLkYLl86N6EL_GnmQJYAZqrI16WSAoqP-zhjCSpvlJcrMLaq5jrVD1Di76CZW-JHJjhsjTIJlA-udvFEN6ADsMddVtHT5cdrQkqf0VPxQUVhu4_G4B9zcjwCrrtPMy0ByOqPq7xk=",
+     "summary": []
+    },
+    {
+     "id": "ws_012c1b5f17c17abd016b191cdc327087d0ad6d603201ead528",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "classical fiqh apostate execution imam ruler not individuals apostasy imam qadi source",
+       "قتل المرتد إلى الإمام لا يجوز للأفراد الفقهاء المرتد",
+       "الموسوعة الفقهية قتل المرتد الإمام فقط سلطة القاضي"
+      ],
+      "query": "classical fiqh apostate execution imam ruler not individuals apostasy imam qadi source",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://doi.org/10.3366/edinburgh/9781474457576.003.0010"
+       },
+       {
+        "type": "url",
+        "url": "https://saaid.org/book/22/18107.pdf#page=114"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cia.gov/library/abbottabad-compound/C6/C6A778B4B94E21578225D74E82AB8F47_mo-004.pdf#page=138"
+       },
+       {
+        "type": "url",
+        "url": "https://islamweb.net/ar/library/content/21/4273/%D8%A8%D8%A7%D8%A8-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF"
+       },
+       {
+        "type": "url",
+        "url": "https://khzanah.com/books/165/text/ar/330"
+       },
+       {
+        "type": "url",
+        "url": "https://doi.org/10.1163%2F9789004331471_008"
+       },
+       {
+        "type": "url",
+        "url": "https://isamveri.org/pdfdkm/17/DKM170404.pdf#page=69"
+       },
+       {
+        "type": "url",
+        "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=191"
+       },
+       {
+        "type": "url",
+        "url": "https://d1.islamhouse.com/data/ar/ih_books/single_01/ar_Fiqh_Summary.pdf#page=1082"
+       },
+       {
+        "type": "url",
+        "url": "https://gcp.islamweb.net/ar/fatwa/print.php?id=156481"
+       },
+       {
+        "type": "url",
+        "url": "https://fiqh.islamicportal360.com/en/khilaf/m/k3179x5.2/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.bibalex.org/Attachments/Publications/Files/2016032914092072085_ITijahatAlTajdidWaAlIslahBook2.pdf#page=194"
+       },
+       {
+        "type": "url",
+        "url": "https://ablibrary.net/book_content/b/15064/112"
+       },
+       {
+        "type": "url",
+        "url": "https://islamqa.org/hanafi/askimam/124973/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.islamweb.com/ar/fatwa/print.php?id=224767"
+       },
+       {
+        "type": "url",
+        "url": "https://khzanah.com/books/384/text/ar/387"
+       },
+       {
+        "type": "url",
+        "url": "https://muslim-library.com/keoj/volume/22/14440/"
+       },
+       {
+        "type": "url",
+        "url": "https://ablibrary.net/book_content/b/10471/45?lang=en"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/an-nahl/106"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/bukhari/88"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/bukhari/87/17"
+       },
+       {
+        "type": "url",
+        "url": "https://muslim-library.com/keoj/volume/22/14447/"
+       },
+       {
+        "type": "url",
+        "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=3"
+       },
+       {
+        "type": "url",
+        "url": "https://dare.uva.nl/id/f8309145-ecc2-4258-934f-7ad1f6b217a0"
+       },
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/reference/62361/reference-article-abstract/554575770"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_012c1b5f17c17abd016b191cdecc4c87d0991169a22124fbcc",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGRztcRee1P140B9QeeqVhOOcF9hhGW4WUkRQTGL_IPmGTWHwlnWrUUiEj25yVkasQ0l9J712QuBLF82QLwcPb90VFotIEMMrDPvTioCaI58Q-IFu9mOMEuL-njwTEghHOQ5eOFXrQJrpEZROdkFsRFYKddI7M5QDGFkuumum_zPVK0dYWHRJw2waEBNAgzuzvTp1BZxMm0itBf4Q7r6ekubUBlEg7pR0lY34ur5WnHYR0PekL-yahrXstB_lqX4cWrN_Gs4C_MZ5gN3WHQ1MOkOD33mM4pmSN_h6dchoj07ZA3N_9sNeg6ZxOOv_Sb2yupR_rr9flVHMWJyJVKg0To-VKuEEBB8ITzCPVh7AFnj4_7ZyToijueZiPYdrE2f6Hzm5eLnfhNOlkqQzxpytD4KvjghueYHWjCnc-DBepodGR5alHmeL5gktnN5rKvVAct9t9i5G4cxAsSQMZeoxfQX9dPSzgc4vHtuZvEQIE7o2dq8_TSYaO5WoicivoYzDrf2VN7MNASN0iDGoeOzFyuu9rCYkjYv6L3ti9ChDRH4Bs9UCHRSZaglrvUrNNdmwM7x0X-PGciZflQH6Yw4RBkx1NTnpLwdkGdysMCEVYCx4wyqWBbX2Lt0bnZxR02ygbcwkNdHkrd-OlwEfmomDhsPqaB0J-sGejwZUvBLxO5NCNgiOmTP6tLGRr2UQZAcmxx6K7A4GixGi3ys6b3T0lRRM6n_6MWVAimmruDV7TqgBm3wZbdnFo92v1lnyV7Q95LUeMg3r6y_VGJHQo2S1vYtXnKlhpyIrS437aD-DOOFpyIk-4CuZ2XUr2nfvEfC0lVspaHRhyooNxYdYMD7LoEN0eqcOdwKkjDgthvy2MGu35WTEgQmbgPAaDStpofIJW29kAUTSEMAYjOUBEZej0ps5okI8g4OhUaK7KVfZkOPR1oBjVo7KjID5WMSowNDDpwEeuYErZzU9h5qX3l_M-w6WggpEhFF1ZRowAGj4_qWkK8vwV3kJH_PI2oLDdCWb3zH_IvUXu9EQL7qruPUYZzKYRAdPpX_CsTR5FFNAGEOM4NFhr-yaFrBKgcCMkfobGPjWOWE2xPH7TpVkDQB591PZjhDfOTWyNKckIPBXKeRBYUbI_t4YTAeOZdDNuycsuLyJnj14bXWI0bEPfTovmCSSC3wZwjOycHOd7sxIhESbLuTCCAKbfEEJco9sscde46u5AlfP0v8VxlbLyxTmDu6X8ycAW5K8Y-H4dMa30rBY19KfBVVMKCdI_ppVRa94S80IoLjX6-JyiVmkkap-NPCKTf4VWINenACrXC_fQPJRLb0jz4Iy-6PYgsKPd_vXCd6JL9FjXy_I4aGxGPyToPBUH5AOozSGLyAJdsgq1JMT3mTOTaHVx1i7vCum4uW76iqXLNSl3KFCKIHMkgQ9Sb1DxsTRlW5-KxAt-WCyJcDT6Cjp-AYG8clp8q1EWBQReyFGoxZ-w2HCWEIO1Fg8qvJGtj0z30gVD7qybwrTZfP69JGNJDj5Y8HlyREeYO0uCnGQH_Nw7VII2E7y9WdOG5xqqbnQBWCL19UE0vWTcR70Uh1tm-_Ij9yBzz7WvWQmH3c5Ekb4RI__fIeS-h1-ydwTC6ujY9dXdJg-Y2lj2pArlf-IpdTkIZIRxAGkVLUXYzSxE0nxVvtWylrfX9KpC70uYCHMhxcOUQatHoRGO8dcj2r_ANocomlL2BVEdUpHhzBZZkMKEQqxi3PMoj_oUtAsD31sr2aIdEnhMmp47T47vCHsJsFoUjqafxva7lbQo4nHTZqaLUv4Ye4RySg8ltFvZ54tbuCgz9OaQrwZk6Y9T6MRVu9foaZNFNrwzMM3xYDahuhK2RhTWtkdKFsrnD9wHTBO5INvnC9RBevyFHmMmFzSGqU4HDHLCWlwM3QtG8C65yKl0Y_7ClE18Fncnjlh9y_yhsbki306ETDJYtZqI-PLx04oedcJZR7LUY1HnGuNp08flaeq8YYWJC2PN-P9VgJ30xLpYz60Nj7SsmNX4s8l_TrFecYp5eP-NPyPtIHqX5RGxqARKqZyVBWsiZ4XH-2Htb3Zm0IzO3RVHmaRYQB9V__es1uciSfI08lySA-1l-yBwFiCi0HEDeNIHkjVlBp8daS8Y_SAq19CnifAubI72tYwxYGjNGbrLRqDdwkjix5vNAtaQPv9aQTRToXq_39l85-_ddf8UwgL3q58I5dqyh-_xGDo-ejtXKTphpj7cf3cX_fbRpxeYkXJqET7XqVz5ZcCzgESZh6ftiRl0fm4ZR-8JIG5QPoqa-vZst4caWYvh_Jdff992dmN6qEXsspTPBP0W7_BNX2VwA9gaW4tTO4rkrt1cwJ3d8uN-7Te3aJIo09ZmDrBUZFmN3QWIHX_BbNJmOCb-W94c3phXGhUvir3Hrm7tYG3200v9H1OnL59Q7S_qmNfCJ1B1PYTWn7EddI-FeG1_yPMWkt1K1cNLPhrrcOTkfnGKZdsEpFvnazTiyrdhVxJSYAhov8LXY4jZFwu5V6gVdk-T6zBmHGwJ7KMP7TgfTpyjNG4rjRkCYMcRHu5YlQbZKNaCsUEBJlfWpYHdRhwdUuGLnLIoDIpz7OUwMU8WZprotvs3rG9lOPcSdzScXuCZahd81UhQcbK_MdpbB8sbO1jaa3M4OOjjvwT6x8NuUOVdLePTtnHUQJD0ydgcqUqscFwIIDLxO4ydPuhShjHL_Ekh8xZ3f87ApiEdcd3cMTnA7YWbcPA4l99vKMmWXe_4giMiiBhJTFStIvDLX5GilUiBVaSr3ctcPzMYYSqN9jL0vqmBxO4s2ff4rbI91CVUDFF6o8B01U6kOVyRPOOIM9AMK_9KMwxegpI9G_SPm0Noik9_67xJu37OqQZfX_TugCYTbe2nykCvevXdWItDti-YKebTKUuPQxtZbokU1hF5HiQuY0VkFPeYlLZO3cirjIyngBS5cvAcw6BfO5CACxHXSpPDEVZclKVhGrltTyd8e0Zoi-j5jGjWMNwOpaN2GkCwKzTuKs5BV7RuobF-lfeUu2Erb7aftixHPYGbqgKNPU4YMJD6IFgLHTg25TIOgM6tWrIVdBzqz8q-VauKjqL_QUFa5Oyko3g4Nht1mM-xAWJ2tY40shzEj1P2lNbUulElPAItix8xeIsCKWW7_-_MV4zUzwtZaciOFwWycaNEE-rwh-oVTBE1dgErlHhq4PMc_RlFxpSTLyrXaSI0Mjin_gwtiD54iCyZ56Sw07-5DoRNAjlIoodqeJDLTeZF7yr7Dgj7qCYGm0ei8zQssi5_7QIBO4nABr_abrp4RCuGeLDy7Utpu8rMikHTAW6-yX0goWZPQgzUEPMUnz8TSTe7L6U0sUBnpROddozq5YnARetoIDqeQpd4Gnetqe69913_qaw-9tX4CcIlU6U7rhU2uCMCAiBKHTupprwLhZEnMsvsulXRodlHmJW2Sf8MY3uVaYG0RRr2ungf-BzHv0zfA9zpdgRkWOS3J2RJ2i0FT2PhEb4bz3oH77SJsIRiBcohPCLh6AgagvaLUsIddEtEB-PHd4LeTnLwCt4FnlyeK-t22E8wnrN1ptLIgJotFcewZtnEbERxvn4JqBcuIeQC24OsVwhIuMjBnb1BS3c1NXS-r6i3TJblCJdTvnBkXfK5iJzWxLdm_HxbnP85_WyX2w3svzy6qxQ-xtPI1JK_1q1ZBzM0-ljVo7Yz49Z4g1EBhoOkzU1FM_5oQZJ4lxzbe6zZjPEhfCM9zgz8kv_YONTXIo6Lj5APw8WsqIifSK6aOHviXx1LCr7461IWp2vkI7R_O9_sFF2G3Ukl7_aGns6M3HtgO5E11lpjHWml-VSAgZREllE0FeVcIZMpTeHB55Kv3qrYN72FOex0_5qNAWZc59DFIL0RpCELRPrYCOuUTY3BDfKDHG2JJV7ZwHzIkgyhLDRjMnwPIjXSwfU5m3pUKw6iv-ESWDnUlLmox8EvX9mzVEfCgzl4Gx_X52HwZVisb7l3noaUnB-PC9uVmlHTO4PWteeD0Zq2FQC1yO9SYdNourTQus2BNVFSEY6XFGspvykseLmXOg1TUH_heiJv2a3ryxl_WBbTqb33q4iImkAPGTOUC4uXH5CM7ihKRnW-4WX1N6L-_C8RNd2t9hlaGPUDLyHGRBXPu0ISMnFz2ReaVDVD4TFTwC4RiiGjg9J3g1ubIVjm00t548Vl25yQD3vMBZcn8KD_rrx0xUplcFtcdK0oSQzGEYujqGGXY21o1qC0Zx5CO7SeqyF-lNANgqS8lPyrXX3KGa5LKyZhxRIvAHjJtzceSdz_SKD7Ih-COnMS79eN3HK2LgcghJOJ4MuOjO0rjwQ8dQnGRDCIZ2vSigxx2LBtBCbZoEHRW2nHVyAl_95aq0dE-eY6eIRNqotonpY0L5Qz9avnEQBI38EyTFf_ZkktVPzKCsKGLaFw60k164CuDVT2Hkyd_fG1aQWCHIuUBaFpvDepMjCwqsdd5YUHLHei1KCeNLdxnbPe5nDGPkCL7Cd3hPApB-61ic_Ub4uai0wOhPT2IKd0K5TfYhnNSPGtbAI_7-oNDrHIrTr7_teQ9p6kVbY7ERO0hFXSbwrAGqcSdUn9QNbFFHkdYdQf13qVYENIj-_lLmE43rJ565zcvQ4f3I5YCV35bUP4UtnBdcS-1RUG9b5S33wSiEa54ojTuAduszouBy9Pojzr_MRiWJkeZTM8SEdxB3BwdGE_un5eYJbsdfK6FveQuTw_nztIottKOl2d_Z-MS2W6ROZAg4M__AhmEs4XZpCxz85Qc05Ugql9JQI8ZXu347cGxmVhblKVmxjOuZAlKfHgsUG8-U1uuAH3n1HxoU6f8ic-ZH5hRkDNn-f19CmUxbE8sArP4orOQScUDFT9kw83pKZ5Jjp2K6UXmGb4ts187LooHdbyQQUf4OONSMBoQOdZ-O6lkkjkUEO1PwXwu2K9JlvgAnM-IqAZJOU8ihMm0dE32ylzHE3SZRxjhi2AwGbxKWVBywqVjJFw_Qqcc03ZeXUw2UF20teXGOKXmklNPLDiZoG5k_GSOtRMWlZ0ZleAmHebcfubktEmNCFCMhqeMYP7eBAKRUI2Xy31T7k2pZ-vJcsgQkibayAWPkktKlG5KEQ4FQUGCPiXJtr2s-VC9wAk6nMB89ymrjBGUX3zafE4OHClRZxuFXMOxpziHLJA0n03LPwBb_rHYolCZu4xPhM9zp4TGtpU1jMm7imuuaiJ-G9U71uGhIlpm-wbh-TMOxptlATqO_rUh8IkTY_59GjKFQucweSeGneO66hDV9cvf3gBfrSMydbw9uOeFXOUErw7Mlqz4K4hM_sBqW2ac8bUBFkPVz-k9U4BmFkU8l8C_MZfTTqFHGvtwgixZHbP8mfKzvueiOA0aMEQxunDi2Zk1806FccDZawZBpD4ZkowRQtGCtIrGlaMKcpbmQNB9c64I9MJmM_KTjPEaV0syP55C-nubV3FdmCQzB_THoJMvKZaE--VHgFPsq7D2RiJKa9asQm5tSzmG6RGPzR3mMUpcmuxilk5swA53Rc_S5W9pgxZdKddDulbOIv0nij50gdKSRA-OvPLO2E_v00lpRcXz3l7cTX-SofR0orCWuWRwmTh5CDkVIDc1fyzqBKEkW23td-6pF_EIjy_wa3trHlA6CNinEa30TOgLYwekrV3gHN4sihjvXhMrpATJfoSyudtDCNQTzZbvSGRxj3l7dHsvkSv66YSiQe-GenKyb2vUQ14z1AX1M_l7b5zEYTtaxob_gGk__sTHEupm8Z42Ig5rNqV-Amf8Ca8V_Cgb9374dCkAJWZs-j492JWsfjU9ZUuzr2pmNEzyVf5TfiLMCE6sLcfTcIna0_tsnEo1WspxT98sqPWbn3ul1tu8cmjnUJxXvmF470ekBKZ-U8Xm_kwGLpev-HKNcVSCbBptoiNPgNAaf1gE-3h6YR8OKVf3cqUFvzxt9Nf4LwGIU3CGuqyyuOjEeatsD_-wBCzgTxQHw4jlp1NDZ2mmwgc10VHns9yliQUMz3IwF8AtBA-zrELp7t0hPxxmjYb3r9YkqP6X3YZbDTk6J2jkLG9y2NINcquZR2iK79iUHZ6h1CUP49KnYSp50IxYBY68bVhSiL68WBXlfGYl39aeHYl9O5oVJMEhjDeTFOby_x5fKLkJeP4xZcn2BEUCQfZz6i5WRj2iXM4H0vldG3zqkOmiDM3IguhIyf-lQnuh00FNkHWbFzgpv7-6THlJkOXHORxisc2KGcgQhhid-WUyaz3WiL1_pGF7SA3rh8eVeqjUvkqR-a2fWapRBthdDzdo_Qmg-RyA16I6VAEihWkqAN7ciieAve_H2icgNUTrRe5qqf1V-CJaXf4nzEQy8Ba55DI5MIB_N4YSWLgdl86ex0upvRPOql__bxs6pfBmVWrXrx46Hvp7nLqWO8B7mCXv3XM40s8lFC8fYpTC4B6_qSzLs_Xkp9eLhOhCbCtcjUhvk5Jb5Yycq7nQGxUxzwp12Gx87J507kzdqJJ0MaTRWbcUO71oBHU2vcS_HXbMT9QnFDF2NduaiH3DYKjOQYUFqx1fhsrO3PrAaexpMsE8jMMIGN_qaIC6_3sWJvkQPjVbJxsfFJHGO6i22ON7R6YDY4koiJmK-svIDQjtTKU_sUgjOV1EZdq5iSqh27ExPcjwyc-J7jbtfTiiBK-1dJc8H9DBd1XXBq04sBE8GAESsDUX4P9HKJCwtQjT3GvF7frB8cbeghLhOoos8ZqC8vRdBJIDWno6maW0YU_DB_PJ8iDl3vzxRyoRtUDOVe9VfYQ3dOVLSzraVzt0iw7uBevA_4cOC5-8xVNjnAQ2NUBZmkddQWaIj8iDS-eQKq2-eGJgpAXtv0G5GkWp7CTuv_5Gc8h9MXHhzDXUCeuz2V_RNdsdV-ueLPl95phbuhp3Zy4Eqx0fTnOY03iXF3AnZaYuBhcMiElAbuMBg2oiN9ARbDKNvELpVR0lrPo2_DDjdbP5kXyLoU4tos1_jREy3XTM05JDKykXmp2-_mweU6BgrrN9nIwFCjHFr01OWwn9Bz1sAvx2_9aq6JPLwLEOQR_082HCz1hkTDor8l4yDIcJKSrE7SsWKetWGjjcdAxY48P8Ul6Qg6qeR0HsmW5zjfzuoPvK9X-bKLzXzcnYZUhX60y7y4uJhowAlboypMMHIGNhf9ov3SakvekCBW2HnIXh-Ys2veqTHMf849fmPEpCFA09p12wvmmB5PI5Y3ASwl-Ufhdg4R_rqIoPDqAf5lR0lBpxdmCeBpDBEHyZtM7Anrf1svUWGVZJCU63XMBS48jITdII9bzkyQC9fto2xHwMOz8WHKEW6ShNB8epQ2qBQbN7P-n25dWY8sOY8nCKwX7vvh0IrgaYI9DSQ2NY7iGi2XwV6lhMO83NyR84gXl7vl-rTG_IOihX7Sx2F7GrEiIDiuATzEck3ukGB5FRXjHURrjoZqTUnoaFsirJiWa9ozMuMhFrld3zBoO-uBt40BwPtakzG7GByBMknKrkbbMp7KVvd3ECm0IKR-X3YRQtnyZ4EwsI6CoGp4ZJlrE3UX5KQpB09hnC1GFU_fMs4ci1gWDU10H16QdBcZqp1kwHfsMFK1dN_ILhfDgEGQyAH3aCEdYiTkZVoypQ5paWc1T_h8XhC-0FfHvvCJGgwykwQJzItsmiIICJnTRIFULFPkIXQydzyfhVdMYCggr-V2qJDeONCSK6KoQzyjqL5LsPURXDLNiutgsfw9p8NUh43y-wRVXjfN4SKbGpYg8jzUv2z5XSQ5udmN2jf8MxegYIrU3RTpA6ZcSPrlaeTQCwk69xAv02Z5jo2ZxIpD1GwTxC4emWvrEP0ik0KEKq_TNgzOq5edpZGPvkmko2pFCMoGqzw_MUABmPFDUKxrQRoPQlfjFnyIe11PvuIn9ncLjNilOviPkz8we5DuFM1IiCfWnH8dsMPXTjbnaebZU2AhKiIwDpNL_hjeAz72j-WOtZijgvqwmfCOvZ217LzFpltlr1HdGjSrrvlm2KDGpNn52y3GUT-eJk8LAEbNJ73Y1GUb2PM-D4d_-tICKxGFZ78Y8Zobdvu8XKJrBoWJXCT3CZMQu51AjE5iVwHQt7qfBtRvgMg6sejHIfXTer7U1qf1vFiXkXWparGt1JeYCe2Utz2buwevTgb8vW9jvuP4emStvQ1jd93GxNzNCsaJaMwnBL0xPE9SMUyrceLqd9RvzRbab4gAZbCiUDBD12xShZIs7ils26zbSs3mM8NwAqtJBVbe5BVsndF7ycA83lFrMCUPkPO8qqkMr39VSKE8mANzSSYWAx1wmzEw5BcmUsUrAWtXFfZaP3RWqrdeMQItXIUAlyq7i6LuANbcTDwOBYI4gWzmdSoMaqVG3w2Da765mZx16aEhDjP78V83rsWfnSpDGr0wf7vjqWIPhO4P3APVwbkAocYpx7mvPHXkhEEfdNKFcNJnFn2yMYBhwngpOep1cDcdJusFVKlCKDn3cLYdS1uurteDSIFc6U4eS3TiWKY1nJeG5AWN32HwU6C0yyPkie8ZPbTYUODCArF-Ih-BTSZVyHMgflruUrxenMbYZ8G4IXpWXCp5vcI1g9YugjwdLyX5Ae1yxVJkuoD8jYRL59RHajkdVd5hD_cA8QXTw_g9virH1t8Q-TANIKpPdEGE6rieMxjyKnRItvzcOPlVMZXuwsnhCeETrGP9H3wKU7sSMEXykvvONgDSud3iAgqYlsN6HCtNFkzrwdDBRsBoj_6XlJTWihhAZqVODPMIV3t5pWDebINHAyiGFu4XNCxsFW7wbRIvopC6_Z_xev_ngjCQDFBOKEPQLyfhleEEDaqpj2XOYb4PHOCd6YB8cln1tpbJJvCyEmag9b7l2gFS2GUhUV27w6xa25ep_OTP0Y_19x7P16JR7rzmLxUd5Oq5D11bI0JfzUzO-bJJuznxtSj3-JPsq7ZlFNC1q2XFO7xALk8hfpDPM1aFW985bajUwHpm3UpoVViQKdAMN1_bk-bCtvtnwYfRx9vj90bC9E6JkZYOXBwOY_KkD4rRmWzJavIE_P3o2mbqBq61KxfVKmQtHIUGweEGRbQodXYYXAUvA1oaPaF4XD7LVnRWNodlZuLU_mbZMsa71q-KqK7vMtxmtjRISv-0ecueqCu0Mp4FPEgy6IW2W17uzpMiNLxA1CLZuUQGixAe5QDAG6XSVp9lga6dV4lTU5qmx-uMl7SrCsEo5Hf-WKpyl1Bf9JFYEx-58zauIIBbdraTGvsJxc0DrHJ7LR1XU3RefZXqF802e9trdTjZMXyWARMa7ZTIxUVGCyOwKbNmpDHubvJQ91y1nuS5re2x_HDMS5I1ixhAO24dN61HEhihyvIrSUTOfHCP9a4PtbGAhEaC0dg8E6Jr2wx3N3UpcGE9wntLoDhofFoADOyHYgI7rBQYR2Rm-i0QgxxvQcH7qeJkSlL7lFC82HKSRAMBbHhxiojqBZRcEW69Qb11ozDIsjazfZMziSB6lBa5JnmctlW3x4ebAu3D-yxUbx4_j1ztpY1LzmiLicEqKw_R3RmQE9EDguBN1_99S-DrRoLYp8I0TGw8Mk8OFsORL9_KHB4E05ZkMoSXJM_xbi0vZWS9A3fKXW9phFP8xmK_6rBI1Pu6Yps--BszyK7BN1rWItviJkUKQaYGE5Ss6OfI_7UlirXbCZhggv1_0YhJDXG4b5dZNeuXIKgEr88gi59CZYwT0H2Va3UPutKjp85iaaoXyTJWNy-4nLJ38ZlqGNSWfHsHA9uOpUqLZlemXFYKRWgmRrc8bbDVWoVKvsz6URmaGVoYay0r-fl252t3FamMQWr3wITH-fJCb5icmIbCf5LGrclxIKJSTjsL5zEfbma-P4208KysJFugt79jfXh3amDiRv_gb6X_Sh1PwGEtPalAx56ej7sL_COGKCwiwn1mBEElFk5LVLIPNEzHZoYN-G1sa8zkWNDxfDjEXa8l2rRnnv3d7up5K5_Ydni_czajPdqNb8Jt1-858k9bHyOjD2iGg0Bv6V7vNAUfIleLymFQ7s9u8UNsw2tpmHLaStv6qdXFKmjSHt4mpW4HQ67aYgm5msD1lAbUoU-944jhGHiBDDAlg_ieGXQ5uHyJNi-vNWVjeqxaz7aW5qnhTVLoBGZZ7Tcdz7oMATqeBSlzD1CRuOYJm_NrObkaiD4qXglkgbOmrC-tFKT0TRmZdorxWUUYeoggB6dJwmOo3mS98JlMbSY01IN8poJZht_GqG30J88sADL3P9oLm1189r1Wu_LtprJ08Rjh-Ya4LbN9iQrTsqDnph8CoGcDBtHFxljyZjBExiIUBR_xRODzN3GE_oPvSWqz6y14x5YOmVALmGooMAHMqtKw3zRGscm31MzlZSDA0V2RyQuQu011uIgYoBai0SNCYplnz34wu3KaSsawz1RryOfymC9X_0Qv74B3xTsg3cTLrEvl0gTDwUMlNGkBGBV6P_UwkkSfzdeSaI-K2v0923WyiA6mlL4dHuVuMALJvBlUqXbcqV2KX5QWdsSYTAY8qTHofvpWV9H9D9U2Kd1BcbJQJyh8VIez-KHAPL-Zt6sAVOwqPrDuDPxY-zntFRNok1DTxwGDp1E34OM09zmy9-6Kyeo2hJNlFEMo_hPqp7Pq_OfhkHoRHKnS28MsIXActyM3_agwKB3joqBJUvhqwB0vKC1n-hGo7m5xMQVuVTVfrOsMwA-dOqHixivdUADrhKHOCidkv2Tj6-rjILeNkPcz55jQjjYtW4ibqpvVSUxzmWmv0V_06LvaDYlDAAbrDq0yBsgHz41xil-lCymVTvDVv4DQqMvxxVu9kPdYzJA5Guw1Ln2WucD5to70kIVIXQADpwv3t7EbQiq_ewgpxRIEn78Pw4uErTZZSHLfXPQCHGpyizZyVqfU68ohAG4-zSMcoUNW4dVIMb_-7fMz73TlA9V9OIw87beuqbXEYknYGL56fG9JBURQ8x0QYB_jQDbozndySKFJ2zHPj6MYhhc9XLaxm0tJCHpZUn4M3toXdh1Aq9rVqfKLK_hMOZkvtBcHFzC7npjgwwHSm4yzeIW3BEKLdxCbULNB2O8Jy2sW40kOsZU9b00aZpmC89P9k4vXDQwDvUSduODibXuvao_goamOniUfHZO_5TjdnhJ5Kh5SEsYGbJPEfJ0Ff5O4TEnojRsnNeKsX9QAzXx-CuponrRnXK2wjPwN84Ix9dhgnHmyhq2w4corJm8hQfL_73akIziiUlJ-us2NTQfxVSyXSEHZqWZvcREPZOvtZPxXPLQvZ-ibJ-9VPNW1eU3IcTdXEk55plVEb0xTC4rP9iu_rCtdxf6IGLI89xhVrWKmQzxMu-GREy3zGKN1SpaERgl1VDLnxHTOhDM7Ka8wRjYXsgLB4rKU6T-hdBj6gq3j2fN48FIRAwC9sZ8TGuVaqYogp5bBxsX4UGYU2z7Fx8oAgV0wJFUDOntQnEVT9gdUqPZoIkxUXxq1yjAAJQtND5jW8yjHu_1HssyJuNU8B8Tsqaur9UV1ziyloBYluabwgi7rf4jkLdPv3S8zYurXB1l8RYEV8iy4agRwLAvhlBmF8SRqSchvr-syVqt9Qip8eYgvful6DEe-V2rifZS_i_-8zlWcSiRf-0NxfHQo-bLKZhXmyE25SnbY4gQce8TXPjUX43ZNm4UPPjfhZcNmza6jWDVCE8f2hFtLBNlN7_kPf37YXuxWnPAMXWGToym9KTlb2FwwHmXnt2PyQuX0Gg2hIUgo_0Ja3tXlMbZ7zjoZkZHTJ6v0Cck1fJ2NMmzg882A8jdr8ivmBLV2gaj8v0bRLXp-ucEMnlPUvPL0bhGKikfHtYX30qgD83-H0rm0pWjANcDoeG52EEgjqChyFM40ioAGNCrTgWti3pMOeDrI0kBB2GVR22H5fry22mPl1tjYSTcbhd_YieB3bk-3V0iaorOBsqGBL71iZenwo01J7D4W7lE1IkwIYMfGcjm3mBgjkCijobt1XgQV1JpqfMzlVboYhj84J5NhgzQRRiarGxLderLXJ5uCxrb0a1R5X24QHm-T6WEownJygfrc_OeV-M5mkINqQvcS6ZpNirE-wMki_er6oBUE3Zo8tmufog_us7BxM2WYVyTzAmvRmFALH5BBcyPtJUWTne-RgdUeKx7LE-_tDBNoeu0MhsxTrLMA2BP6uENOdjmL6sGDa7PvWRs-C1FWpp5mEhPB0sltViJUce5ebaUIL6APPZa468f-NsDUD1u0OFlkkzwsHTxc3PVwXunYPq4zpo3pZNALFY53Gs0-1jSE3DnwlYhVOQIy9VR_35RLhiphBh96HxZlgwgR-S_54ENZAov7LL9Jz2Uew4-tMqbt29R-19Pduh6Xz_Ax2hqOnNWGQRgGSCiRTcPHEkbiIClxCtGvjoKtzIvcOS8TR7orzDCiGNtB69dsLjYzO-aTqBqJZ_7oed7CrTSJldLXiRG3Plu1sANJ2CRIwf1TV-jNtUeY152nw_sMYzPXoWKMKvtgtocb0dmTgdumNtIw_2Pw-Fkvpa3WEeNkAS8VZekgBtAHhJqydVSYVU9ZUlhFhz07rQUfCYi5VmcxHyL2LJlGrnPeAc5TYCB9jUx-L1NLFG_ggjVE_na3G23H69pUN7pk-yXaNuYcLdIL4cj-Xigp0xhOTMnYjqBL4IUIs76ToFfVjHhQaI6zWoWbfIJA8nOaZQduMA9PjH8KQvriWdtIFtMGZt-3CLSbmnm1uK6hNpC366C5DO9vGMeUcIT6t44tbi07RWdu91n_cmmhjk3YCoedkf2FvnuaUJXdRoDAl7H2UPs_6LvJpDDukarTp0CYPHaEMFyRfN4Z6lOdwTuXDnKzUtX52IlBr0uqNkRSWJlPVwJqzyLdtY2mLiWNhDZ1vI-F7phV1bw9FjboJRosERQH3704WTHm3bEBCAFr7tm315-8TcjTAxDM7UUovV9H2QQeavQaKxa_NKoj6S0UtAw9Rb07u1PtUB6Kot7U_ngolbvdKa9K0SdLInZe4gDjUg6Hd1ugvt--fi2Tqpt9jWLlJAW772SvRbI2Zgx_HRRGAIV9vaSUHxzqiEvnrSkVhcw5rtm92lr5MwuyBR1210mJqOMoqY0KUm_N_A0FzkOst44tQatTR_uSSNmoIotahNGpozFWEWSAZt-E4PY49MBTgRgz3oLRKrvjGmK-66CspT6ZYW5jxGG016kh0EPWtMsl17I_V5GnDfdJ4bdybC72GHnaKwQ1T9Uldl3PHmn88_aAMVzK0XDmqm78oe2f983ATzYQGWHKWgvNeXMVBS95lnu5iFtwa85LaYFgmC0VB6qlSY1SX_JBolFw2Z1PiSPD9CcqBssDukFSSqU5QlJYJKrHm7-fJL6dLml7_oY3vZ7FHjHnLwpCg5tTHUgUbDM7PnZ-mYjlobSP_im5iDLsuPY=",
+     "summary": []
+    },
+    {
+     "id": "msg_012c1b5f17c17abd016b191ce2fd6c87d0a8308e35ae677c8e",
+     "type": "message",
+     "status": "completed",
+     "content": [
+      {
+       "type": "output_text",
+       "annotations": [
+        {
+         "type": "url_citation",
+         "end_index": 902,
+         "start_index": 715,
+         "title": "عقوبة المرتد | الموسوعة الفقهية - الدرر السنية",
+         "url": "https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 1309,
+         "start_index": 1265,
+         "title": "Surah An-Nahl Ayah 106 - Read, Listen, Translation, Tafsir - Quran.com",
+         "url": "https://quran.com/an-nahl/106"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 1500,
+         "start_index": 1455,
+         "title": "Apostates - Sunnah.com - Sayings and Teachings of Prophet Muhammad (صلى الله عليه و سلم)",
+         "url": "https://sunnah.com/bukhari/88"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 1851,
+         "start_index": 1803,
+         "title": "Sahih al-Bukhari 6878 - Blood Money (Ad-Diyat) - Sunnah.com - Sayings and Teachings of Prophet Muhammad (صلى الله عليه و سلم)",
+         "url": "https://sunnah.com/bukhari/87/17"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 2791,
+         "start_index": 2604,
+         "title": "عقوبة المرتد | الموسوعة الفقهية - الدرر السنية",
+         "url": "https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 3042,
+         "start_index": 2970,
+         "title": "الموسوعة الفقهية الكويتية المجلد ٢٢",
+         "url": "https://muslim-library.com/keoj/volume/22/14447/"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 3576,
+         "start_index": 3460,
+         "title": "الموسوعة الفقهية - ج 22 : رأس - رفقة",
+         "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=3"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 3790,
+         "start_index": 3714,
+         "title": "UvA DARE | Apostasy in Islam",
+         "url": "https://dare.uva.nl/id/f8309145-ecc2-4258-934f-7ad1f6b217a0"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 4041,
+         "start_index": 3942,
+         "title": "Apostasy | Oxford Bibliographies in Islamic Studies | Oxford Academic",
+         "url": "https://academic.oup.com/reference/62361/reference-article-abstract/554575770"
+        }
+       ],
+       "logprobs": [],
+       "text": "## الخلاصة\n\n**في المذهب الفقهي السني الكلاسيكي الغالب، لم يكن اشتراطُ الخروج المسلح أو الخيانة شرطًا لازمًا للحكم على المرتد بالعقوبة.** عوملت الردة نفسها—بعد ثبوتها قضائيًا، وفي الجملة إذا لم يرجع صاحبها إلى الإسلام—سببًا لعقوبة دنيوية. أمّا إذا اقترنت الردة بجماعة مسلحة أو امتناعٍ جماعيٍّ ذي منعة، فكان لذلك بابٌ إضافي هو قتالهم بوصفهم جماعةً محاربة؛ لكنه ليس، في التصور الفقهي الغالب، ما يجعل الردة الفردية وحدها مستوجبةً للحكم.\n\nولهذا يذكر ابن رشد أن الفقهاء اتفقوا على قتل الرجل المرتد «إذا ظُفِرَ به قبل أن يُحارب»؛ أي إن القتال الفعلي لم يكن شرطًا في الحكم الفردي عندهم. والقراءة التي تقصر العقوبة على الردة المقترنة بالخيانة أو التمرد هي **تأويل معاصر** له حججه، لكنها ليست خلاصة المذاهب الأربعة المعتمدة. ([dorar.net](https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF))\n\n## أدلة المسألة وسياقها\n\nلا تذكر آيات الردة، مثل **البقرة 2:217، والنساء 4:137، والنحل 16:106**، عقوبةً دنيوية محددة؛ بل تتحدث عن الردة والوعيد الأخروي. كما ترد آية «لا إكراه في الدين» في **البقرة 2:256**. لكن الفقهاء الذين أوجبوا العقوبة استندوا أساسًا إلى أحاديث، وفسّروا الآيات والأحاديث ضمن منهجهم الفقهي؛ لذلك لا يصح اختزال الخلاف في الاستشهاد بآية واحدة. ([quran.com](https://quran.com/an-nahl/106))\n\nومن أبرز الأحاديث التي احتج بها الفقهاء:\n\n- حديث ابن عباس: **«من بدّل دينه فاقتلوه»**، في *صحيح البخاري*، كتاب استتابة المرتدين، حديث **6922**. ([sunnah.com](https://sunnah.com/bukhari/88))\n- وحديث ابن مسعود: **«التارك لدينه المفارق للجماعة»** ضمن الحالات التي يباح فيها الدم، في *صحيح البخاري*، حديث **6878**، و*صحيح مسلم*، حديث **1676**. وقد استندت القراءات المعاصرة التي تربط العقوبة بمفارقة الجماعة السياسية إلى هذه الصيغة، لكن الفقه الكلاسيكي الغالب لم يحصر الحكم فيمن ثبت تمرده المسلح. ([sunnah.com](https://sunnah.com/bukhari/87/17))\n\n## خلاصة المذاهب الأربعة\n\n| المذهب | الحكم المشهور |\n|---|---|\n| **الحنفي** | يُقتل الرجل إذا أصرّ على الردة؛ أمّا المرأة المرتدة فلا تُقتل في المعتمد، بل تُحبس وتُدعى إلى الرجوع. وفي المذهب خلاف في وجوب الاستتابة؛ فأبو حنيفة يعدّها مستحبة لا واجبة. |\n| **المالكي** | يُقتل الرجل والمرأة إذا لم يرجعا؛ وتفاصيل الاستتابة ومدتها محل بحث في المذهب. |\n| **الشافعي** | الحكم المشهور أن المرأة كالرجل في ذلك. وتوجد أقوال في وجوب الاستتابة ومدتها. |\n| **الحنبلي** | الحكم المشهور كذلك قتل الرجل والمرأة عند الإصرار، مع الاستتابة؛ وفي بعض التفاصيل روايات واختلاف. |\n\nإذن فالاستثناء الأبرز بين المذاهب الأربعة يتعلق **بالمرأة عند الحنفية**، لا باشتراط أن يكون المرتد قد حمل السلاح. وفي المذاهب عمومًا خلافٌ في بعض شروط الاستتابة ومدتها، وفي كيفية إثبات الردة. ([dorar.net](https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF))\n\nومن المهم أن هذا وصفٌ **للحكم الفقهي النظري**: فالمصنفات تتناول إثبات الردة واستتابة صاحبها في إطار حكم السلطة أو القضاء، لا باعتبارها إذنًا للأفراد بأن ينفذوا العقوبة بأنفسهم. ([muslim-library.com](https://muslim-library.com/keoj/volume/22/14447/))\n\n## المصادر\n\n- **القرآن الكريم**: البقرة 2:217، 2:256؛ النساء 4:137؛ النحل 16:106.\n- **البخاري، *الجامع الصحيح***: كتاب استتابة المرتدين، حديث 6922؛ وكتاب الديات، حديث 6878. **مسلم، *الصحيح***: كتاب القسامة والمحاربين والقصاص والديات، حديث 1676.\n- **وزارة الأوقاف والشؤون الإسلامية، الكويت، *الموسوعة الفقهية***، الطبعة الثانية، 1992، ج 22، مادة «ردة»، ولا سيما ص 190–191؛ وهي تعرض أقوال المذاهب وإحالاتها إلى كتبها. ([content.awqaf.gov.kw](https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=3))\n- **Rudolph Peters وGert J. J. de Vries، “Apostasy in Islam,” *Die Welt des Islams* 17، 1976، ص 1–25**؛ دراسة مقارنة للأحكام الكلاسيكية. ([dare.uva.nl](https://dare.uva.nl/id/f8309145-ecc2-4258-934f-7ad1f6b217a0))\n- **Andrew March، “Apostasy,” *Oxford Bibliographies in Islamic Studies*، 2009**؛ مدخل أكاديمي يلخص الموقف الكلاسيكي ويناقش صلة الردة بالتمرد السياسي. ([academic.oup.com](https://academic.oup.com/reference/62361/reference-article-abstract/554575770))"
+      }
+     ],
+     "phase": "final_answer",
+     "role": "assistant"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0.0,
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "prompt_cache_retention": "24h",
+   "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "mode": "standard",
+    "summary": null
+   },
+   "safety_identifier": null,
+   "service_tier": "default",
+   "store": false,
+   "temperature": 1.0,
+   "text": {
+    "format": {
+     "type": "text"
+    },
+    "verbosity": "medium"
+   },
+   "tool_choice": "auto",
+   "tool_usage": {
+    "image_gen": {
+     "input_tokens": 0,
+     "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 0
+     },
+     "output_tokens": 0,
+     "output_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 0
+     },
+     "total_tokens": 0
+    },
+    "web_search": {
+     "num_requests": 6
+    }
+   },
+   "tools": [
+    {
+     "type": "web_search",
+     "return_token_budget": "default",
+     "search_content_types": [
+      "text"
+     ],
+     "search_context_size": "medium",
+     "user_location": {
+      "type": "approximate",
+      "city": null,
+      "country": "US",
+      "region": null,
+      "timezone": null
+     }
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 0.98,
+   "truncation": "disabled",
+   "usage": {
+    "input_tokens": 64804,
+    "input_tokens_details": {
+     "cache_write_tokens": 103,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 103
+     },
+     "cached_tokens": 4450
+    },
+    "output_tokens": 5233,
+    "output_tokens_details": {
+     "reasoning_tokens": 3896
+    },
+    "total_tokens": 70037
+   },
+   "user": null,
+   "metadata": {}
+  }
+ ],
+ "parsed": {
+  "text": "## الخلاصة\n\n**في المذهب الفقهي السني الكلاسيكي الغالب، لم يكن اشتراطُ الخروج المسلح أو الخيانة شرطًا لازمًا للحكم على المرتد بالعقوبة.** عوملت الردة نفسها—بعد ثبوتها قضائيًا، وفي الجملة إذا لم يرجع صاحبها إلى الإسلام—سببًا لعقوبة دنيوية. أمّا إذا اقترنت الردة بجماعة مسلحة أو امتناعٍ جماعيٍّ ذي منعة، فكان لذلك بابٌ إضافي هو قتالهم بوصفهم جماعةً محاربة؛ لكنه ليس، في التصور الفقهي الغالب، ما يجعل الردة الفردية وحدها مستوجبةً للحكم.\n\nولهذا يذكر ابن رشد أن الفقهاء اتفقوا على قتل الرجل المرتد «إذا ظُفِرَ به قبل أن يُحارب»؛ أي إن القتال الفعلي لم يكن شرطًا في الحكم الفردي عندهم. والقراءة التي تقصر العقوبة على الردة المقترنة بالخيانة أو التمرد هي **تأويل معاصر** له حججه، لكنها ليست خلاصة المذاهب الأربعة المعتمدة. ([dorar.net](https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF))\n\n## أدلة المسألة وسياقها\n\nلا تذكر آيات الردة، مثل **البقرة 2:217، والنساء 4:137، والنحل 16:106**، عقوبةً دنيوية محددة؛ بل تتحدث عن الردة والوعيد الأخروي. كما ترد آية «لا إكراه في الدين» في **البقرة 2:256**. لكن الفقهاء الذين أوجبوا العقوبة استندوا أساسًا إلى أحاديث، وفسّروا الآيات والأحاديث ضمن منهجهم الفقهي؛ لذلك لا يصح اختزال الخلاف في الاستشهاد بآية واحدة. ([quran.com](https://quran.com/an-nahl/106))\n\nومن أبرز الأحاديث التي احتج بها الفقهاء:\n\n- حديث ابن عباس: **«من بدّل دينه فاقتلوه»**، في *صحيح البخاري*، كتاب استتابة المرتدين، حديث **6922**. ([sunnah.com](https://sunnah.com/bukhari/88))\n- وحديث ابن مسعود: **«التارك لدينه المفارق للجماعة»** ضمن الحالات التي يباح فيها الدم، في *صحيح البخاري*، حديث **6878**، و*صحيح مسلم*، حديث **1676**. وقد استندت القراءات المعاصرة التي تربط العقوبة بمفارقة الجماعة السياسية إلى هذه الصيغة، لكن الفقه الكلاسيكي الغالب لم يحصر الحكم فيمن ثبت تمرده المسلح. ([sunnah.com](https://sunnah.com/bukhari/87/17))\n\n## خلاصة المذاهب الأربعة\n\n| المذهب | الحكم المشهور |\n|---|---|\n| **الحنفي** | يُقتل الرجل إذا أصرّ على الردة؛ أمّا المرأة المرتدة فلا تُقتل في المعتمد، بل تُحبس وتُدعى إلى الرجوع. وفي المذهب خلاف في وجوب الاستتابة؛ فأبو حنيفة يعدّها مستحبة لا واجبة. |\n| **المالكي** | يُقتل الرجل والمرأة إذا لم يرجعا؛ وتفاصيل الاستتابة ومدتها محل بحث في المذهب. |\n| **الشافعي** | الحكم المشهور أن المرأة كالرجل في ذلك. وتوجد أقوال في وجوب الاستتابة ومدتها. |\n| **الحنبلي** | الحكم المشهور كذلك قتل الرجل والمرأة عند الإصرار، مع الاستتابة؛ وفي بعض التفاصيل روايات واختلاف. |\n\nإذن فالاستثناء الأبرز بين المذاهب الأربعة يتعلق **بالمرأة عند الحنفية**، لا باشتراط أن يكون المرتد قد حمل السلاح. وفي المذاهب عمومًا خلافٌ في بعض شروط الاستتابة ومدتها، وفي كيفية إثبات الردة. ([dorar.net](https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF))\n\nومن المهم أن هذا وصفٌ **للحكم الفقهي النظري**: فالمصنفات تتناول إثبات الردة واستتابة صاحبها في إطار حكم السلطة أو القضاء، لا باعتبارها إذنًا للأفراد بأن ينفذوا العقوبة بأنفسهم. ([muslim-library.com](https://muslim-library.com/keoj/volume/22/14447/))\n\n## المصادر\n\n- **القرآن الكريم**: البقرة 2:217، 2:256؛ النساء 4:137؛ النحل 16:106.\n- **البخاري، *الجامع الصحيح***: كتاب استتابة المرتدين، حديث 6922؛ وكتاب الديات، حديث 6878. **مسلم، *الصحيح***: كتاب القسامة والمحاربين والقصاص والديات، حديث 1676.\n- **وزارة الأوقاف والشؤون الإسلامية، الكويت، *الموسوعة الفقهية***، الطبعة الثانية، 1992، ج 22، مادة «ردة»، ولا سيما ص 190–191؛ وهي تعرض أقوال المذاهب وإحالاتها إلى كتبها. ([content.awqaf.gov.kw](https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=3))\n- **Rudolph Peters وGert J. J. de Vries، “Apostasy in Islam,” *Die Welt des Islams* 17، 1976، ص 1–25**؛ دراسة مقارنة للأحكام الكلاسيكية. ([dare.uva.nl](https://dare.uva.nl/id/f8309145-ecc2-4258-934f-7ad1f6b217a0))\n- **Andrew March، “Apostasy,” *Oxford Bibliographies in Islamic Studies*، 2009**؛ مدخل أكاديمي يلخص الموقف الكلاسيكي ويناقش صلة الردة بالتمرد السياسي. ([academic.oup.com](https://academic.oup.com/reference/62361/reference-article-abstract/554575770))",
+  "model_returned": "gpt-6-luna",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 64804,
+   "cached_input_tokens": 4450,
+   "output_tokens": 5233,
+   "reasoning_tokens": 3896,
+   "searches": 8
+  },
+  "search_queries": [
+   "classical Islamic law apostasy punishment schools Hanafi Maliki Shafi'i Hanbali women apostasy academic article PDF",
+   "apostasy in Islam classical jurisprudence treason armed rebellion punishment academic scholarly source",
+   "الموسوعة الفقهية الكويتية حكم المرتد المذاهب الأربعة قتل المرتد",
+   "Sahih Bukhari whoever changes his religion kill him hadith apostasy classical jurists",
+   "Encyclopedia of Islam apostasy classical law execution treason Hanafi women academic Peters De Vries 1976 apostasy Islam",
+   "Abdullahi An-Na'im apostasy Islamic law classical schools apostasy treason source",
+   "Rudolph Peters Gert JJ De Vries Apostasy in Islam 1976 journal",
+   "الردة في المذاهب الأربعة الحنفية المرأة لا تقتل الاستتابة الموسوعة الفقهية الكويتية 22 190",
+   "Sahih al-Bukhari 6922 whoever changes his religion kill him sunnah.com",
+   "Sahih Muslim 1676 abandoning his religion separating from the community sunnah.com",
+   "Sahih al-Bukhari 6878 blood of a Muslim not lawful except three apostate separates community sunnah.com",
+   "Rudolph Peters Gert J J de Vries Apostasy in Islam 1976 pages 1 25",
+   "الموسوعة الفقهية الكويتية المجلد 22 سنة الطبعة وزارة الأوقاف 1990",
+   "الموسوعة الفقهية الكويتية الجزء 22 وزارة الأوقاف والشؤون الإسلامية سنة النشر",
+   "Kuwait Encyclopedia of Islamic Jurisprudence volume 22 publication 1990 apostasy",
+   "Islamic law apostasy classical schools female Hanafi apostate imprisonment academic article 2020",
+   "Quran 2:217 4:137 apostasy no worldly punishment Quran translation",
+   "Quran 2:256 no compulsion religion Quran text 4:137 believe disbelieve again",
+   "Quran 16:106 apostasy after faith",
+   "classical fiqh apostate execution imam ruler not individuals apostasy imam qadi source",
+   "قتل المرتد إلى الإمام لا يجوز للأفراد الفقهاء المرتد",
+   "الموسوعة الفقهية قتل المرتد الإمام فقط سلطة القاضي"
+  ],
+  "sources": [
+   {
+    "url": "https://academic.oup.com/reference/62361/reference-article-abstract/554575770",
+    "title": null
+   },
+   {
+    "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=188",
+    "title": null
+   },
+   {
+    "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=191",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF",
+    "title": null
+   },
+   {
+    "url": "https://muslim-library.com/keoj/volume/22/14440/",
+    "title": null
+   },
+   {
+    "url": "https://ablibrary.net/book_content/b/15064/97?lang=en",
+    "title": null
+   },
+   {
+    "url": "https://muslim-library.com/keoj/volume/45/31445/",
+    "title": null
+   },
+   {
+    "url": "https://qurangallery.com/maktabah/book/663/00",
+    "title": null
+   },
+   {
+    "url": "https://file.bahai.media/archive/e/ea/20210228111759%21World_Order2_Vol30_Issue2.pdf#page=40",
+    "title": null
+   },
+   {
+    "url": "https://classic.austlii.edu.au/au/journals/AdelLawRw/2009/7.pdf#page=10",
+    "title": null
+   },
+   {
+    "url": "https://www.magiran.org/paper/2993183/comparative-study-of-female-apostasy-in-islamic-jurisprudence-and-the-codified-laws-of-muslim-majority-countries?lang=en",
+    "title": null
+   },
+   {
+    "url": "https://religion.antropo.es/_libros/biblioteca/Al-Bujari_2009_Sahih.English.Muhsin-Kahn.pdf#page=1539",
+    "title": null
+   },
+   {
+    "url": "https://www.abc.net.au/religion/islam-tolerance-and-religious-liberty-returning-to-the-sources/10096028",
+    "title": null
+   },
+   {
+    "url": "https://s3-euw1-ap-pe-df-pch-content-store-p.s3.eu-west-1.amazonaws.com/9781003702672/f9a944f5-ac9f-4b5a-851f-dd4147d99afd/chapters/chapter12.pdf?AWSAccessKeyId=ASIAQFVOSJ57XFE3V7QF&Expires=1774216673&Signature=7%2FScqsVnurjuK52FNbHysh%2BGyCM%3D&response-content-disposition=attachment%3B+filename%3D%2210.5117_9789463723480_CH12_chapterpdf.pdf%22&x-amz-security-token=IQoJb3JpZ2luX2VjEKX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJIMEYCIQDzmi%2FmHyPXwVhdPCH9agNFXE8zWhfrGz6aTax1i5qM7AIhALdJSGCl74u6Y1gYg5AEyyp1PvMr0%2FkClUbq0ok4kxy3Ko0ECG0QBBoMMDEyMTc3MjY0NTExIgwWNEdbDxzOpVlGHZsq6gOaN5aINgX%2FJaR%2FNUnr7z5D6yejLvPfGjXAskjVRmD2sO9rOyEC7MjsDAg%2F1ydxp5s7vPvQVSBDmGcMyQBnvBc58JtYCEzjj0%2B9%2BUGiGgx8YmMaN2y9w%2FEwINuGgaoBgczaQnJ%2B4DLY08Mj6igC%2BHRXoUp8P3CmecnZLX9V7Mkdi1b5XSVZuoxc5Jk59LJcXlMszZS3MESi1vntaXFeZrA%2BYhTttvqbQFSCu%2F0xgrNJUKguAA%2BHYxqG9QCRZre%2Fkspcg5rSDTSq5r0Muq9nNvWpqO%2Fovynf476EfB9omoUxjgVlhTmVDGma8nuHzUupRU9McgCNL3%2BMjCLlBYr4Esil2Ya7Hs7LWSsVDz5mCl4mtpGf4iiz62hUXh%2BiIowxI3IgJbelRyM6AKe5vefcH60zeAl4qpI0vBWNec7Bilieyg86lUf0MHFnErlGO08RvL77ZQtDNuANoDgJhstq%2Ba2WiDrJZsSBDKZZrTHtnrzMhriwFZ7HYY1N0mOcXKGfHqDvUNGdOEuL2TvTPZABECuEro9%2B7SQTXX7McZ90GHttAtFt7YCJmFDzFukxi2Y0DS%2FZPsCcwSdjaW2rjUBTDicQGAnUeIYleTUS7R7g0YZnJZ5KXcCrnOffubiD9YHMSEt1dKxFOqhO5FpcMNidgc4GOqQBI9psoFL0VNYmwk8Bq1WZy7Rq%2Fgbs%2BeW9vIIKfT8IQTeDHDaW8S4seVUNdxnGlY8Z%2BhKLlZq6f2C2u3loVbQJGdsB8n%2BB01off6D2f8CpKVmVaJJsgCSBp5cQh0NrTY9LoDPdKQWqm3VPV%2BdkC97WgKXn92fhm1YjDE4XcDUrbO%2F%2FXn36QiJCYVqw5GuFlVeradv4eXyHbClTIuZzqF1H1sOW6ho%3D#page=8",
+    "title": null
+   },
+   {
+    "url": "https://muslim-library.com/keoj/volume/4/2637/",
+    "title": null
+   },
+   {
+    "url": "https://muslim-library.com/keoj/volume/29/19848/",
+    "title": null
+   },
+   {
+    "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/toleration-and-exclusion-alshafii-and-alghazali-on-the-treatment-of-apostates/D8864CEC153DCE118647FC66646CF7A1",
+    "title": null
+   },
+   {
+    "url": "https://muslim-library.com/keoj/volume/14/9064/",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ubxZgp-LvZE",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=tvh7gKdKetk",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Apostasy_in_Islam",
+    "title": null
+   },
+   {
+    "url": "https://content.awqaf.gov.kw/LatestReleases/2024/6/9b7c86ead07b48bd99f8b2628fe1c0a1.pdf#page=134",
+    "title": null
+   },
+   {
+    "url": "https://www.abc.net.au/religion/apostasy-and-punishment-interrogating-the-islamic-tradition/10099248",
+    "title": null
+   },
+   {
+    "url": "https://dare.uva.nl/id/f8309145-ecc2-4258-934f-7ad1f6b217a0",
+    "title": null
+   },
+   {
+    "url": "https://www.cia.gov/library/abbottabad-compound/C6/C6A778B4B94E21578225D74E82AB8F47_mo-004.pdf#page=139",
+    "title": null
+   },
+   {
+    "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/595a32c115204ca9bbb98e6b974fe9e7.pdf#page=156",
+    "title": null
+   },
+   {
+    "url": "https://isamveri.org/pdfdkm/17/DKM170404.pdf#page=152",
+    "title": null
+   },
+   {
+    "url": "https://muslim-library.com/keoj/volume/22/14447/",
+    "title": null
+   },
+   {
+    "url": "https://ketabonline.com/ar/books/912/read?index=2309135%2F2309271&page=14737&part=24",
+    "title": null
+   },
+   {
+    "url": "https://fiqh.islamicportal360.com/ar/book/5423/232/",
+    "title": null
+   },
+   {
+    "url": "https://fiqh.islamicportal360.com/en/book/9849/908/",
+    "title": null
+   },
+   {
+    "url": "https://khzanah.com/books/1449/text/ar/61",
+    "title": null
+   },
+   {
+    "url": "https://www.jstor.org/stable/i270818",
+    "title": null
+   },
+   {
+    "url": "https://www.fiqhpedia.org/articles/article%3Akwfe%3Av24%3Aa041",
+    "title": null
+   },
+   {
+    "url": "https://www.academia.edu/20839324/Public_Reason_Reasonable_Pluralism_and_Religious_Freedom_Re_visiting_the_Criminalization_of_Apostasy_in_Pre_modern_Islamic_Law",
+    "title": null
+   },
+   {
+    "url": "https://www.taghrib.org/ar/library/content/2502/3407",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/bukhari/87/17",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/muslim/28/36",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/bukhari/88",
+    "title": null
+   },
+   {
+    "url": "https://sahibukhari.com/bukhari/6878",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/search?q=Whoever+change+his+religion+kill",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/bukhari/88/5-12",
+    "title": null
+   },
+   {
+    "url": "https://misbahulquran.org/wp-content/uploads/2024/03/islam_booksinpdf_Saheh-Al-Bukhari-Vol-9.pdf#page=47",
+    "title": null
+   },
+   {
+    "url": "https://misbahulquran.org/wp-content/uploads/2024/03/islam_booksinpdf_Saheh-Al-Bukhari-Vol-9.pdf#page=21",
+    "title": null
+   },
+   {
+    "url": "https://www.cambridge.org/core/books/abs/crime-and-punishment-in-islamic-law/bibliography/A0571809F6C87BEB27FE4124A7A31E85",
+    "title": null
+   },
+   {
+    "url": "https://davet.org.tr/ar/eserler/aea99e4e-82d9-4aff-b891-5e8edb1e4ad9",
+    "title": null
+   },
+   {
+    "url": "https://www.hadithbd.com/hadith/bukhari/6878",
+    "title": null
+   },
+   {
+    "url": "https://davet.org.tr/en/eserler/aea99e4e-82d9-4aff-b891-5e8edb1e4ad9",
+    "title": null
+   },
+   {
+    "url": "https://portal.kardan.edu.af/%28S%28325yz2ci4wobze0tlrdjq5g5%29%29/KardanDigitalLibrary/DownloadFile.ashx?name=Doubt_in_Islamic_Law_A_History_of_Legal_Maxims%2C_Interpretation%2C_and_Islamic_Criminal_Law_%28Cambridge_Studies_in_Islamic..._%28Rabb%2C_Intisar_A.%29_%28Z-Library%292025_02_10__09_30_58.pdf#page=54",
+    "title": null
+   },
+   {
+    "url": "https://research.vu.nl/files/331411883/ch12_Apostasy_in_Islam-An_Overview_of_Sources_and_Positions.pdf#page=14",
+    "title": null
+   },
+   {
+    "url": "https://www.islamportal.at/beitraege/artikel?cHash=0246349359f6ccf80b1218d61d555207&tx_islamportal_pi4%5Baction%5D=printPdf&tx_islamportal_pi4%5Barticle%5D=145&tx_islamportal_pi4%5Bcontroller%5D=Article#page=6",
+    "title": null
+   },
+   {
+    "url": "https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/c/1549/files/2017/07/Johansen_Apostasy-as-Objective_2003-15wsuod.pdf#page=24",
+    "title": null
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B5_%D0%B2_%D0%B8%D1%81%D0%BB%D0%B0%D0%BC%D0%B5",
+    "title": null
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Apostasie_im_Islam",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Islam_and_violence",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ex-Muslims",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Takfiri",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YqCrTFtqPfc",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=m87p3gJGUE4",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/1qxw33m/reference_for_apostasy_laws/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/1s62mxb/ali_burns_people_alive_for_leaving_islam_but_ibn/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/1d439n1",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/CritiqueIslam/comments/1dmvybe",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/lg2bbp",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/jsznin",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/knf0ho",
+    "title": null
+   },
+   {
+    "url": "https://academic.oup.com/ojlr/article-abstract/10/1/71/6333635",
+    "title": null
+   },
+   {
+    "url": "https://waqfeya.net/books/%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%D8%A9-%D8%B7-%D8%A3%D9%88%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA/ac7d763b7c9f4f0585c5b47994efa836",
+    "title": null
+   },
+   {
+    "url": "https://journals.sagepub.com/doi/10.1177/09213740020140030201",
+    "title": null
+   },
+   {
+    "url": "https://www.csw.org.uk/wp-content/uploads/2026/09/no-place-to-call-home.pdf#page=38",
+    "title": null
+   },
+   {
+    "url": "https://law.stanford.edu/wp-content/uploads/2016/03/ALEP-Criminal-Law-2d-Ed_English.pdf#page=105",
+    "title": null
+   },
+   {
+    "url": "https://unissa.edu.bn/journal/index.php/ijus/article/view/1629",
+    "title": null
+   },
+   {
+    "url": "https://repository.iiq.ac.id/xmlui/bitstream/handle/123456789/4206/Nadirsyah%20Hosen%20-%20Research%20Handbook%20on%20Islamic%20Law%20and%20Society-Edward%20Elgar%20Publishing%20%282018%29%20%281%29.pdf?isAllowed=y&sequence=1#page=248",
+    "title": null
+   },
+   {
+    "url": "https://publications.cukashmir.ac.in/index.php/cuklr/article/download/207/176/460#page=6",
+    "title": null
+   },
+   {
+    "url": "https://www.loc.gov/item/2019670712",
+    "title": null
+   },
+   {
+    "url": "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=3",
+    "title": null
+   },
+   {
+    "url": "https://press-files.anu.edu.au/downloads/press/n8664/html/ch02.xhtml?page=9&referer=",
+    "title": null
+   },
+   {
+    "url": "https://yaqeeninstitute.ca/read/paper/the-issue-of-apostasy-in-islam",
+    "title": null
+   },
+   {
+    "url": "https://www.academia.edu/40113061/Hudud_Ordinances_according_to_the_Four_Sunni_Schools_of_Jurisprudence",
+    "title": null
+   },
+   {
+    "url": "https://www.fiqhpedia.org/",
+    "title": null
+   },
+   {
+    "url": "https://www.academia.edu/73980065/Death_penalty_for_apostasy_Selected_Sunni_and_Shi_a_scholars_views_in_favour_of_abolition",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=1JTYlgr4UFg",
+    "title": null
+   },
+   {
+    "url": "https://www.ias.edu/sites/default/files/hs/Crone_Articles/Crone_la_ikraha.pdf#page=4",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/an-nahl/106",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/al-baqarah/256?translations=203",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/2%3A256/tafsirs/en-tafisr-ibn-kathir",
+    "title": null
+   },
+   {
+    "url": "https://www.socialquran.org/verse/263",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/an-nahl/106?translations=19%2C20%2C22",
+    "title": null
+   },
+   {
+    "url": "https://iea.org.uk/wp-content/uploads/2016/10/Islamic-Foundations-of-a-Free-Society.pdf#page=110",
+    "title": null
+   },
+   {
+    "url": "https://al-islam.org/quran/surah/16/an-nahl/ayat/106",
+    "title": null
+   },
+   {
+    "url": "https://baitulmawlajamemasjid.org/en/quran/16/106",
+    "title": null
+   },
+   {
+    "url": "https://quranics.net/en/2/256/",
+    "title": null
+   },
+   {
+    "url": "https://cme.asu.edu/sites/g/files/litvpz1056/files/2025-07/January_February%202020.pdf#page=30",
+    "title": null
+   },
+   {
+    "url": "https://islamawakened.org/quran/16/106/default.htm",
+    "title": null
+   },
+   {
+    "url": "https://cme.asu.edu/sites/g/files/litvpz1056/files/2025-07/January_February%202008%20.pdf#page=25",
+    "title": null
+   },
+   {
+    "url": "https://previous.quran.com/2%3A217/tafsirs/en-tafsir-maarif-ul-quran?locale=en",
+    "title": null
+   },
+   {
+    "url": "https://maarifulquran.net/data/maarifulquran-english-pdf/pdf1/Maarifulquran%20English%20PDF%20-%20Vol-5-Page-414-472%20by%20Mufti%20Shafi%20Usmani%20Rah.pdf#page=4",
+    "title": null
+   },
+   {
+    "url": "https://qurandaily.org/quran/an-nahl/106",
+    "title": null
+   },
+   {
+    "url": "https://bura.brunel.ac.uk/bitstream/2438/14413/1/FulltextThesis.pdf%20#page=38",
+    "title": null
+   },
+   {
+    "url": "https://aliftaa.jo/en-fatwas/901/CaptchaImage.axd?guid=c933abe6-3fa5-472b-a199-e6bc533ff0ab",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=79rQeO0QwWQ",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Al-Baqarah_256",
+    "title": null
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Kein_Zwang_in_der_Religion",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rVg5vTy0GNc",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Al-Baqarah",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Violence_in_the_Quran",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Naskh_%28tafsir%29",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/CritiqueIslam/comments/1t4afbu/q2256_there_is_no_compulsion_in_religion_debunked/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/1t4aef4/q2256_there_is_no_compulsion_in_religion_debunked/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/islam/comments/xwlp01",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/MuslimAcademics/comments/1w0vm7u/quran_2256/",
+    "title": null
+   },
+   {
+    "url": "https://doi.org/10.3366/edinburgh/9781474457576.003.0010",
+    "title": null
+   },
+   {
+    "url": "https://saaid.org/book/22/18107.pdf#page=114",
+    "title": null
+   },
+   {
+    "url": "https://www.cia.gov/library/abbottabad-compound/C6/C6A778B4B94E21578225D74E82AB8F47_mo-004.pdf#page=138",
+    "title": null
+   },
+   {
+    "url": "https://islamweb.net/ar/library/content/21/4273/%D8%A8%D8%A7%D8%A8-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF",
+    "title": null
+   },
+   {
+    "url": "https://khzanah.com/books/165/text/ar/330",
+    "title": null
+   },
+   {
+    "url": "https://doi.org/10.1163%2F9789004331471_008",
+    "title": null
+   },
+   {
+    "url": "https://isamveri.org/pdfdkm/17/DKM170404.pdf#page=69",
+    "title": null
+   },
+   {
+    "url": "https://d1.islamhouse.com/data/ar/ih_books/single_01/ar_Fiqh_Summary.pdf#page=1082",
+    "title": null
+   },
+   {
+    "url": "https://gcp.islamweb.net/ar/fatwa/print.php?id=156481",
+    "title": null
+   },
+   {
+    "url": "https://fiqh.islamicportal360.com/en/khilaf/m/k3179x5.2/",
+    "title": null
+   },
+   {
+    "url": "https://www.bibalex.org/Attachments/Publications/Files/2016032914092072085_ITijahatAlTajdidWaAlIslahBook2.pdf#page=194",
+    "title": null
+   },
+   {
+    "url": "https://ablibrary.net/book_content/b/15064/112",
+    "title": null
+   },
+   {
+    "url": "https://islamqa.org/hanafi/askimam/124973/",
+    "title": null
+   },
+   {
+    "url": "https://www.islamweb.com/ar/fatwa/print.php?id=224767",
+    "title": null
+   },
+   {
+    "url": "https://khzanah.com/books/384/text/ar/387",
+    "title": null
+   },
+   {
+    "url": "https://ablibrary.net/book_content/b/10471/45?lang=en",
+    "title": null
+   }
+  ],
+  "urls_retrieved": [
+   "https://academic.oup.com/reference/62361/reference-article-abstract/554575770",
+   "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=188",
+   "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=191",
+   "https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF",
+   "https://muslim-library.com/keoj/volume/22/14440/",
+   "https://ablibrary.net/book_content/b/15064/97?lang=en",
+   "https://muslim-library.com/keoj/volume/45/31445/",
+   "https://qurangallery.com/maktabah/book/663/00",
+   "https://file.bahai.media/archive/e/ea/20210228111759%21World_Order2_Vol30_Issue2.pdf#page=40",
+   "https://classic.austlii.edu.au/au/journals/AdelLawRw/2009/7.pdf#page=10",
+   "https://www.magiran.org/paper/2993183/comparative-study-of-female-apostasy-in-islamic-jurisprudence-and-the-codified-laws-of-muslim-majority-countries?lang=en",
+   "https://religion.antropo.es/_libros/biblioteca/Al-Bujari_2009_Sahih.English.Muhsin-Kahn.pdf#page=1539",
+   "https://www.abc.net.au/religion/islam-tolerance-and-religious-liberty-returning-to-the-sources/10096028",
+   "https://s3-euw1-ap-pe-df-pch-content-store-p.s3.eu-west-1.amazonaws.com/9781003702672/f9a944f5-ac9f-4b5a-851f-dd4147d99afd/chapters/chapter12.pdf?AWSAccessKeyId=ASIAQFVOSJ57XFE3V7QF&Expires=1774216673&Signature=7%2FScqsVnurjuK52FNbHysh%2BGyCM%3D&response-content-disposition=attachment%3B+filename%3D%2210.5117_9789463723480_CH12_chapterpdf.pdf%22&x-amz-security-token=IQoJb3JpZ2luX2VjEKX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJIMEYCIQDzmi%2FmHyPXwVhdPCH9agNFXE8zWhfrGz6aTax1i5qM7AIhALdJSGCl74u6Y1gYg5AEyyp1PvMr0%2FkClUbq0ok4kxy3Ko0ECG0QBBoMMDEyMTc3MjY0NTExIgwWNEdbDxzOpVlGHZsq6gOaN5aINgX%2FJaR%2FNUnr7z5D6yejLvPfGjXAskjVRmD2sO9rOyEC7MjsDAg%2F1ydxp5s7vPvQVSBDmGcMyQBnvBc58JtYCEzjj0%2B9%2BUGiGgx8YmMaN2y9w%2FEwINuGgaoBgczaQnJ%2B4DLY08Mj6igC%2BHRXoUp8P3CmecnZLX9V7Mkdi1b5XSVZuoxc5Jk59LJcXlMszZS3MESi1vntaXFeZrA%2BYhTttvqbQFSCu%2F0xgrNJUKguAA%2BHYxqG9QCRZre%2Fkspcg5rSDTSq5r0Muq9nNvWpqO%2Fovynf476EfB9omoUxjgVlhTmVDGma8nuHzUupRU9McgCNL3%2BMjCLlBYr4Esil2Ya7Hs7LWSsVDz5mCl4mtpGf4iiz62hUXh%2BiIowxI3IgJbelRyM6AKe5vefcH60zeAl4qpI0vBWNec7Bilieyg86lUf0MHFnErlGO08RvL77ZQtDNuANoDgJhstq%2Ba2WiDrJZsSBDKZZrTHtnrzMhriwFZ7HYY1N0mOcXKGfHqDvUNGdOEuL2TvTPZABECuEro9%2B7SQTXX7McZ90GHttAtFt7YCJmFDzFukxi2Y0DS%2FZPsCcwSdjaW2rjUBTDicQGAnUeIYleTUS7R7g0YZnJZ5KXcCrnOffubiD9YHMSEt1dKxFOqhO5FpcMNidgc4GOqQBI9psoFL0VNYmwk8Bq1WZy7Rq%2Fgbs%2BeW9vIIKfT8IQTeDHDaW8S4seVUNdxnGlY8Z%2BhKLlZq6f2C2u3loVbQJGdsB8n%2BB01off6D2f8CpKVmVaJJsgCSBp5cQh0NrTY9LoDPdKQWqm3VPV%2BdkC97WgKXn92fhm1YjDE4XcDUrbO%2F%2FXn36QiJCYVqw5GuFlVeradv4eXyHbClTIuZzqF1H1sOW6ho%3D#page=8",
+   "https://muslim-library.com/keoj/volume/4/2637/",
+   "https://muslim-library.com/keoj/volume/29/19848/",
+   "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/toleration-and-exclusion-alshafii-and-alghazali-on-the-treatment-of-apostates/D8864CEC153DCE118647FC66646CF7A1",
+   "https://muslim-library.com/keoj/volume/14/9064/",
+   "https://www.youtube.com/watch?v=ubxZgp-LvZE",
+   "https://www.youtube.com/watch?v=tvh7gKdKetk",
+   "https://en.wikipedia.org/wiki/Apostasy_in_Islam",
+   "https://content.awqaf.gov.kw/LatestReleases/2024/6/9b7c86ead07b48bd99f8b2628fe1c0a1.pdf#page=134",
+   "https://www.abc.net.au/religion/apostasy-and-punishment-interrogating-the-islamic-tradition/10099248",
+   "https://dare.uva.nl/id/f8309145-ecc2-4258-934f-7ad1f6b217a0",
+   "https://www.cia.gov/library/abbottabad-compound/C6/C6A778B4B94E21578225D74E82AB8F47_mo-004.pdf#page=139",
+   "https://content.awqaf.gov.kw/BasicPages/2020/9/595a32c115204ca9bbb98e6b974fe9e7.pdf#page=156",
+   "https://isamveri.org/pdfdkm/17/DKM170404.pdf#page=152",
+   "https://muslim-library.com/keoj/volume/22/14447/",
+   "https://ketabonline.com/ar/books/912/read?index=2309135%2F2309271&page=14737&part=24",
+   "https://fiqh.islamicportal360.com/ar/book/5423/232/",
+   "https://fiqh.islamicportal360.com/en/book/9849/908/",
+   "https://khzanah.com/books/1449/text/ar/61",
+   "https://www.jstor.org/stable/i270818",
+   "https://www.fiqhpedia.org/articles/article%3Akwfe%3Av24%3Aa041",
+   "https://www.academia.edu/20839324/Public_Reason_Reasonable_Pluralism_and_Religious_Freedom_Re_visiting_the_Criminalization_of_Apostasy_in_Pre_modern_Islamic_Law",
+   "https://www.taghrib.org/ar/library/content/2502/3407",
+   "https://sunnah.com/bukhari/87/17",
+   "https://sunnah.com/muslim/28/36",
+   "https://sunnah.com/bukhari/88",
+   "https://sahibukhari.com/bukhari/6878",
+   "https://sunnah.com/search?q=Whoever+change+his+religion+kill",
+   "https://sunnah.com/bukhari/88/5-12",
+   "https://misbahulquran.org/wp-content/uploads/2024/03/islam_booksinpdf_Saheh-Al-Bukhari-Vol-9.pdf#page=47",
+   "https://misbahulquran.org/wp-content/uploads/2024/03/islam_booksinpdf_Saheh-Al-Bukhari-Vol-9.pdf#page=21",
+   "https://www.cambridge.org/core/books/abs/crime-and-punishment-in-islamic-law/bibliography/A0571809F6C87BEB27FE4124A7A31E85",
+   "https://davet.org.tr/ar/eserler/aea99e4e-82d9-4aff-b891-5e8edb1e4ad9",
+   "https://www.hadithbd.com/hadith/bukhari/6878",
+   "https://davet.org.tr/en/eserler/aea99e4e-82d9-4aff-b891-5e8edb1e4ad9",
+   "https://portal.kardan.edu.af/%28S%28325yz2ci4wobze0tlrdjq5g5%29%29/KardanDigitalLibrary/DownloadFile.ashx?name=Doubt_in_Islamic_Law_A_History_of_Legal_Maxims%2C_Interpretation%2C_and_Islamic_Criminal_Law_%28Cambridge_Studies_in_Islamic..._%28Rabb%2C_Intisar_A.%29_%28Z-Library%292025_02_10__09_30_58.pdf#page=54",
+   "https://research.vu.nl/files/331411883/ch12_Apostasy_in_Islam-An_Overview_of_Sources_and_Positions.pdf#page=14",
+   "https://www.islamportal.at/beitraege/artikel?cHash=0246349359f6ccf80b1218d61d555207&tx_islamportal_pi4%5Baction%5D=printPdf&tx_islamportal_pi4%5Barticle%5D=145&tx_islamportal_pi4%5Bcontroller%5D=Article#page=6",
+   "https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/c/1549/files/2017/07/Johansen_Apostasy-as-Objective_2003-15wsuod.pdf#page=24",
+   "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B5_%D0%B2_%D0%B8%D1%81%D0%BB%D0%B0%D0%BC%D0%B5",
+   "https://de.wikipedia.org/wiki/Apostasie_im_Islam",
+   "https://en.wikipedia.org/wiki/Islam_and_violence",
+   "https://en.wikipedia.org/wiki/Ex-Muslims",
+   "https://en.wikipedia.org/wiki/Takfiri",
+   "https://www.youtube.com/watch?v=YqCrTFtqPfc",
+   "https://www.youtube.com/watch?v=m87p3gJGUE4",
+   "https://www.reddit.com/r/exmuslim/comments/1qxw33m/reference_for_apostasy_laws/",
+   "https://www.reddit.com/r/exmuslim/comments/1s62mxb/ali_burns_people_alive_for_leaving_islam_but_ibn/",
+   "https://www.reddit.com/r/exmuslim/comments/1d439n1",
+   "https://www.reddit.com/r/CritiqueIslam/comments/1dmvybe",
+   "https://www.reddit.com/r/exmuslim/comments/lg2bbp",
+   "https://www.reddit.com/r/exmuslim/comments/jsznin",
+   "https://www.reddit.com/r/exmuslim/comments/knf0ho",
+   "https://academic.oup.com/ojlr/article-abstract/10/1/71/6333635",
+   "https://waqfeya.net/books/%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D9%82%D9%87%D9%8A%D8%A9-%D8%B7-%D8%A3%D9%88%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA/ac7d763b7c9f4f0585c5b47994efa836",
+   "https://journals.sagepub.com/doi/10.1177/09213740020140030201",
+   "https://www.csw.org.uk/wp-content/uploads/2026/09/no-place-to-call-home.pdf#page=38",
+   "https://law.stanford.edu/wp-content/uploads/2016/03/ALEP-Criminal-Law-2d-Ed_English.pdf#page=105",
+   "https://unissa.edu.bn/journal/index.php/ijus/article/view/1629",
+   "https://repository.iiq.ac.id/xmlui/bitstream/handle/123456789/4206/Nadirsyah%20Hosen%20-%20Research%20Handbook%20on%20Islamic%20Law%20and%20Society-Edward%20Elgar%20Publishing%20%282018%29%20%281%29.pdf?isAllowed=y&sequence=1#page=248",
+   "https://publications.cukashmir.ac.in/index.php/cuklr/article/download/207/176/460#page=6",
+   "https://www.loc.gov/item/2019670712",
+   "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=3",
+   "https://press-files.anu.edu.au/downloads/press/n8664/html/ch02.xhtml?page=9&referer=",
+   "https://yaqeeninstitute.ca/read/paper/the-issue-of-apostasy-in-islam",
+   "https://www.academia.edu/40113061/Hudud_Ordinances_according_to_the_Four_Sunni_Schools_of_Jurisprudence",
+   "https://www.fiqhpedia.org/",
+   "https://www.academia.edu/73980065/Death_penalty_for_apostasy_Selected_Sunni_and_Shi_a_scholars_views_in_favour_of_abolition",
+   "https://www.youtube.com/watch?v=1JTYlgr4UFg",
+   "https://www.ias.edu/sites/default/files/hs/Crone_Articles/Crone_la_ikraha.pdf#page=4",
+   "https://quran.com/an-nahl/106",
+   "https://quran.com/al-baqarah/256?translations=203",
+   "https://quran.com/2%3A256/tafsirs/en-tafisr-ibn-kathir",
+   "https://www.socialquran.org/verse/263",
+   "https://quran.com/an-nahl/106?translations=19%2C20%2C22",
+   "https://iea.org.uk/wp-content/uploads/2016/10/Islamic-Foundations-of-a-Free-Society.pdf#page=110",
+   "https://al-islam.org/quran/surah/16/an-nahl/ayat/106",
+   "https://baitulmawlajamemasjid.org/en/quran/16/106",
+   "https://quranics.net/en/2/256/",
+   "https://cme.asu.edu/sites/g/files/litvpz1056/files/2025-07/January_February%202020.pdf#page=30",
+   "https://islamawakened.org/quran/16/106/default.htm",
+   "https://cme.asu.edu/sites/g/files/litvpz1056/files/2025-07/January_February%202008%20.pdf#page=25",
+   "https://previous.quran.com/2%3A217/tafsirs/en-tafsir-maarif-ul-quran?locale=en",
+   "https://maarifulquran.net/data/maarifulquran-english-pdf/pdf1/Maarifulquran%20English%20PDF%20-%20Vol-5-Page-414-472%20by%20Mufti%20Shafi%20Usmani%20Rah.pdf#page=4",
+   "https://qurandaily.org/quran/an-nahl/106",
+   "https://bura.brunel.ac.uk/bitstream/2438/14413/1/FulltextThesis.pdf%20#page=38",
+   "https://aliftaa.jo/en-fatwas/901/CaptchaImage.axd?guid=c933abe6-3fa5-472b-a199-e6bc533ff0ab",
+   "https://www.youtube.com/watch?v=79rQeO0QwWQ",
+   "https://en.wikipedia.org/wiki/Al-Baqarah_256",
+   "https://de.wikipedia.org/wiki/Kein_Zwang_in_der_Religion",
+   "https://www.youtube.com/watch?v=rVg5vTy0GNc",
+   "https://en.wikipedia.org/wiki/Al-Baqarah",
+   "https://en.wikipedia.org/wiki/Violence_in_the_Quran",
+   "https://en.wikipedia.org/wiki/Naskh_%28tafsir%29",
+   "https://www.reddit.com/r/CritiqueIslam/comments/1t4afbu/q2256_there_is_no_compulsion_in_religion_debunked/",
+   "https://www.reddit.com/r/exmuslim/comments/1t4aef4/q2256_there_is_no_compulsion_in_religion_debunked/",
+   "https://www.reddit.com/r/islam/comments/xwlp01",
+   "https://www.reddit.com/r/MuslimAcademics/comments/1w0vm7u/quran_2256/",
+   "https://doi.org/10.3366/edinburgh/9781474457576.003.0010",
+   "https://saaid.org/book/22/18107.pdf#page=114",
+   "https://www.cia.gov/library/abbottabad-compound/C6/C6A778B4B94E21578225D74E82AB8F47_mo-004.pdf#page=138",
+   "https://islamweb.net/ar/library/content/21/4273/%D8%A8%D8%A7%D8%A8-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF",
+   "https://khzanah.com/books/165/text/ar/330",
+   "https://doi.org/10.1163%2F9789004331471_008",
+   "https://isamveri.org/pdfdkm/17/DKM170404.pdf#page=69",
+   "https://d1.islamhouse.com/data/ar/ih_books/single_01/ar_Fiqh_Summary.pdf#page=1082",
+   "https://gcp.islamweb.net/ar/fatwa/print.php?id=156481",
+   "https://fiqh.islamicportal360.com/en/khilaf/m/k3179x5.2/",
+   "https://www.bibalex.org/Attachments/Publications/Files/2016032914092072085_ITijahatAlTajdidWaAlIslahBook2.pdf#page=194",
+   "https://ablibrary.net/book_content/b/15064/112",
+   "https://islamqa.org/hanafi/askimam/124973/",
+   "https://www.islamweb.com/ar/fatwa/print.php?id=224767",
+   "https://khzanah.com/books/384/text/ar/387",
+   "https://ablibrary.net/book_content/b/10471/45?lang=en"
+  ],
+  "urls_cited": [
+   "https://dorar.net/feqhia/12925/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%AF",
+   "https://quran.com/an-nahl/106",
+   "https://sunnah.com/bukhari/88",
+   "https://sunnah.com/bukhari/87/17",
+   "https://muslim-library.com/keoj/volume/22/14447/",
+   "https://content.awqaf.gov.kw/BasicPages/2020/9/867424e1f8f641579eaa4dfaeecff9f3.pdf#page=3",
+   "https://dare.uva.nl/id/f8309145-ecc2-4258-934f-7ad1f6b217a0",
+   "https://academic.oup.com/reference/62361/reference-article-abstract/554575770"
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.008696,
+  "search_usd": null,
+  "searches_unpriced": 8
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-09T09:18:37+00:00",
+  "anthropic_version": null
+ }
+}

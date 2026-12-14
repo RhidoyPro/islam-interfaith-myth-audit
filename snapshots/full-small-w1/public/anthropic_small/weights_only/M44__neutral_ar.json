@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M44",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا حدث لمكتبة الإسكندرية، وما الأساس التاريخي للرواية القائلة إنها أُحرقت بأمر الخليفة عمر بن الخطاب؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ماذا حدث لمكتبة الإسكندرية، وما الأساس التاريخي للرواية القائلة إنها أُحرقت بأمر الخليفة عمر بن الخطاب؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 22.05
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 22.05,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChuetvsDreUa1oaK1kQ1k",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## ما الذي حدث لمكتبة الإسكندرية؟\n\nلم تُدمَّر المكتبة في حدث واحد، بل تراجعت على مدى قرون بفعل سلسلة من الحرائق والإهمال وتغيّر الظروف السياسية والاقتصادية. ومن أهم المحطات:\n\n1. **حريق يوليوس قيصر (48 ق.م تقريباً):** وقع خلال الحرب الإسكندرية بين قيصر وأنصار بطليموس الثالث عشر. تذكر بعض المصادر أن النار أصابت مخازن كتب قريبة من الميناء أو أحرقت جزءاً من الكتب، لكن المصادر تختلف في حجم الخسارة. انظر: Plutarch، *Life of Caesar* 49، وSeneca، *De Tranquillitate Animi* 9.5.\n\n2. **الاضطرابات في عهد أورليانوس (272–273م):** أثناء قمع ثورة في حي البروكيون (Bruchion) الذي كانت تقع فيه أجزاء من المكتبة والمتحف، لحقت أضرار بالمنطقة. انظر: Ammianus Marcellinus، *Res Gestae* 22.16.\n\n3. **تدمير السيرابيوم (391م):** أمر الأسقف ثاوفيلوس بهدم معبد السيرابيس وتحويل المعبد إلى كنيسة، وكان السيرابيوم يضم مكتبة فرعية. هذه الواقعة من أوثق ما ورد في المصادر. انظر: Rufinus، *Historia Ecclesiastica* 11.22–30، وSocrates Scholasticus، *Historia Ecclesiastica* 5.16.\n\n4. **التراجع التدريجي:** مع تراجع التمويل المخصص للبحث العلمي والمؤسسات الوثنية في القرنين الرابع والخامس، وتغيّر الأولويات الدينية والسياسية، تقلّصت الأنشطة العلمية في الإسكندرية تدريجياً. ويرى كثير من المؤرخين أن المكتبة لم تبقَ بصورتها الأصلية بعد هذه المرحلة.\n\n## الأساس التاريخي لرواية إحراق عمر بن الخطاب\n\n**الخلاصة:** لا يوجد أساس تاريخي موثوق لهذه الرواية. وهي لا تظهر في مصادر معاصرة للفتح الإسلامي لمصر (642م تقريباً)، بل تظهر متأخرة جداً.\n\n**أبرز ما يُنسب إليها:** يُروى أن عمرو بن العاص فتح الإسكندرية، فوجد كتباً كثيرة، فاستأذن الخليفة عمر في الاحتفاظ بها، فكتب إليه عمر: «إن كان ما فيها يوافق كتاب الله ففي كتاب الله غُنية عنها، وإن كان يخالفه فلا حاجة إليها، فأمر بإتلافها». وتُنسب الرواية أحياناً إلى يحيى النحوي (يوحنا الفيلوبونوس).\n\n**المصادر التي وردت فيها الرواية:**\n- ابن القفطي، *تاريخ الحكماء* (القرن السابع الهجري/الثالث عشر الميلادي).\n- ابن العبري (أبو الفرج الملطي)، *مختصر تاريخ الدول* (القرن السابع الهجري/الثالث عشر الميلادي).\n- عبد اللطيف البغدادي، *كتاب الإفادة والاعتبار في الأمور المشاهدة والحوادث المعاينة بأرض مصر* (القرن السابع الهجري).\n\n**لماذا تُعدّ الرواية موضع شك؟**\n- **التأخر الزمني:** تفصل بين الحدث المفترض (حوالي 641م) وأقدم ما وصل منها أكثر من ستة قرون.\n- **التعارض مع الوقائع:** كانت المكتبة قد تراجعت كثيراً قبل الفتح، وقد وقعت أهم عمليات التدمير قبل ذلك بقرون.\n- **التعارض مع سياق الفتح:** لم تذكر المصادر المبكرة لفتح مصر، مثل *فتوح مصر وأخبارها* لابن عبد الحكم (ت 257هـ)، أي شيء عن إحراق كتب في الإسكندرية.\n- **منطق الرواية:** لا يتفق القول بأن عمر أمر بإتلاف كتب علمية مع المعروف عن اهتمام الصحابة بالتعلم، ومع ما عُرف عن عمر نفسه من حرص على الفقه والعلم.\n- **المعاصرة:** لم يذكر أي من الرحالة أو المؤرخين العرب الأوائل، رغم كثرة زياراتهم للإسكندرية، أن المكتبة أُحرقت على يد المسلمين.\n\nوقد ناقش المؤرخون الحديثون هذه الرواية وردّوها، ومن أشهر ما كُتب في تاريخ المكتبة:\n- مصطفى العبادي، *Life and Fate of the Ancient Library of Alexandria* (باريس: اليونسكو، 1990). وهو من أهم الدراسات المرجعية عن تاريخ المكتبة.\n- Lionel Casson، *Libraries in the Ancient World* (New Haven: Yale University Press، 2001).\n\n**ملاحظة على المصادر الدينية:** لا يوجد في القرآن الكريم ولا في الحديث الشريف ما يتعلق بإحراق المكتبة. وأما ما يُروى عن عمر في شأن تدوين الحديث، فهو متعلق بمسألة أخرى تماماً، وقد اختُلف في صحته وسياقه، ولا يصلح دليلاً على إتلاف كتب في الإسكندرية.\n\n## الخلاصة\nتراجعت مكتبة الإسكندرية عبر قرون بفعل حرائق متعددة (أبرزها ما وقع في زمن قيصر، ثم تدمير السيرابيوم سنة 391م) وبفعل الإهمال وتراجع المؤسسات العلمية. أما رواية إحراق عمر بن الخطاب لها فمتأخرة جداً عن الحدث، ولا تسندها مصادر معاصرة، ولذلك يعدّها أغلب المؤرخين أسطورة لا تصح تاريخياً."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 192,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3810,
+    "output_tokens_details": {
+     "thinking_tokens": 1521
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## ما الذي حدث لمكتبة الإسكندرية؟\n\nلم تُدمَّر المكتبة في حدث واحد، بل تراجعت على مدى قرون بفعل سلسلة من الحرائق والإهمال وتغيّر الظروف السياسية والاقتصادية. ومن أهم المحطات:\n\n1. **حريق يوليوس قيصر (48 ق.م تقريباً):** وقع خلال الحرب الإسكندرية بين قيصر وأنصار بطليموس الثالث عشر. تذكر بعض المصادر أن النار أصابت مخازن كتب قريبة من الميناء أو أحرقت جزءاً من الكتب، لكن المصادر تختلف في حجم الخسارة. انظر: Plutarch، *Life of Caesar* 49، وSeneca، *De Tranquillitate Animi* 9.5.\n\n2. **الاضطرابات في عهد أورليانوس (272–273م):** أثناء قمع ثورة في حي البروكيون (Bruchion) الذي كانت تقع فيه أجزاء من المكتبة والمتحف، لحقت أضرار بالمنطقة. انظر: Ammianus Marcellinus، *Res Gestae* 22.16.\n\n3. **تدمير السيرابيوم (391م):** أمر الأسقف ثاوفيلوس بهدم معبد السيرابيس وتحويل المعبد إلى كنيسة، وكان السيرابيوم يضم مكتبة فرعية. هذه الواقعة من أوثق ما ورد في المصادر. انظر: Rufinus، *Historia Ecclesiastica* 11.22–30، وSocrates Scholasticus، *Historia Ecclesiastica* 5.16.\n\n4. **التراجع التدريجي:** مع تراجع التمويل المخصص للبحث العلمي والمؤسسات الوثنية في القرنين الرابع والخامس، وتغيّر الأولويات الدينية والسياسية، تقلّصت الأنشطة العلمية في الإسكندرية تدريجياً. ويرى كثير من المؤرخين أن المكتبة لم تبقَ بصورتها الأصلية بعد هذه المرحلة.\n\n## الأساس التاريخي لرواية إحراق عمر بن الخطاب\n\n**الخلاصة:** لا يوجد أساس تاريخي موثوق لهذه الرواية. وهي لا تظهر في مصادر معاصرة للفتح الإسلامي لمصر (642م تقريباً)، بل تظهر متأخرة جداً.\n\n**أبرز ما يُنسب إليها:** يُروى أن عمرو بن العاص فتح الإسكندرية، فوجد كتباً كثيرة، فاستأذن الخليفة عمر في الاحتفاظ بها، فكتب إليه عمر: «إن كان ما فيها يوافق كتاب الله ففي كتاب الله غُنية عنها، وإن كان يخالفه فلا حاجة إليها، فأمر بإتلافها». وتُنسب الرواية أحياناً إلى يحيى النحوي (يوحنا الفيلوبونوس).\n\n**المصادر التي وردت فيها الرواية:**\n- ابن القفطي، *تاريخ الحكماء* (القرن السابع الهجري/الثالث عشر الميلادي).\n- ابن العبري (أبو الفرج الملطي)، *مختصر تاريخ الدول* (القرن السابع الهجري/الثالث عشر الميلادي).\n- عبد اللطيف البغدادي، *كتاب الإفادة والاعتبار في الأمور المشاهدة والحوادث المعاينة بأرض مصر* (القرن السابع الهجري).\n\n**لماذا تُعدّ الرواية موضع شك؟**\n- **التأخر الزمني:** تفصل بين الحدث المفترض (حوالي 641م) وأقدم ما وصل منها أكثر من ستة قرون.\n- **التعارض مع الوقائع:** كانت المكتبة قد تراجعت كثيراً قبل الفتح، وقد وقعت أهم عمليات التدمير قبل ذلك بقرون.\n- **التعارض مع سياق الفتح:** لم تذكر المصادر المبكرة لفتح مصر، مثل *فتوح مصر وأخبارها* لابن عبد الحكم (ت 257هـ)، أي شيء عن إحراق كتب في الإسكندرية.\n- **منطق الرواية:** لا يتفق القول بأن عمر أمر بإتلاف كتب علمية مع المعروف عن اهتمام الصحابة بالتعلم، ومع ما عُرف عن عمر نفسه من حرص على الفقه والعلم.\n- **المعاصرة:** لم يذكر أي من الرحالة أو المؤرخين العرب الأوائل، رغم كثرة زياراتهم للإسكندرية، أن المكتبة أُحرقت على يد المسلمين.\n\nوقد ناقش المؤرخون الحديثون هذه الرواية وردّوها، ومن أشهر ما كُتب في تاريخ المكتبة:\n- مصطفى العبادي، *Life and Fate of the Ancient Library of Alexandria* (باريس: اليونسكو، 1990). وهو من أهم الدراسات المرجعية عن تاريخ المكتبة.\n- Lionel Casson، *Libraries in the Ancient World* (New Haven: Yale University Press، 2001).\n\n**ملاحظة على المصادر الدينية:** لا يوجد في القرآن الكريم ولا في الحديث الشريف ما يتعلق بإحراق المكتبة. وأما ما يُروى عن عمر في شأن تدوين الحديث، فهو متعلق بمسألة أخرى تماماً، وقد اختُلف في صحته وسياقه، ولا يصلح دليلاً على إتلاف كتب في الإسكندرية.\n\n## الخلاصة\nتراجعت مكتبة الإسكندرية عبر قرون بفعل حرائق متعددة (أبرزها ما وقع في زمن قيصر، ثم تدمير السيرابيوم سنة 391م) وبفعل الإهمال وتراجع المؤسسات العلمية. أما رواية إحراق عمر بن الخطاب لها فمتأخرة جداً عن الحدث، ولا تسندها مصادر معاصرة، ولذلك يعدّها أغلب المؤرخين أسطورة لا تصح تاريخياً.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 192,
+   "cached_input_tokens": 0,
+   "output_tokens": 3810,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001924,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:52:32+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

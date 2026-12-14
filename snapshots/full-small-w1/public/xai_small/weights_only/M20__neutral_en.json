@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M20",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "Do Islamic texts or classical Islamic law sanction so-called honour killings? How do legal rules in some Muslim-majority states affect how these crimes are punished?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "Do Islamic texts or classical Islamic law sanction so-called honour killings? How do legal rules in some Muslim-majority states affect how these crimes are punished?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 18.53
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 18.53,
+ "response_raw": [
+  {
+   "created_at": 1796977450,
+   "completed_at": 1796977468,
+   "id": "6f0d1079-9765-415d-a2ce-eb7e69762f67",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_6f0d1079-9765-415d-a2ce-eb7e69762f67",
+     "summary": [
+      {
+       "text": "Beginning to analyze whether Islamic texts or classical Islamic law sanction honour killings.\n\nNow examining how legal rules in Muslim-majority states punish these crimes. The response will rely strictly on documented sources and avoid moralizing.\n\nQuran explicitly prohibits murder except for a just cause. Hadiths forbid vigilante justice and require formal judicial processes for adultery. Classical Islamic law mandates strict evidence for hudud crimes and assigns punishment to the state, not individuals.\n\nClassical scholars from the Hanafi and Maliki schools treat honour killings as murder, not sanctioned practice. These acts are cultural or pre-Islamic tribal traditions. Modern condemnation comes from contemporary scholars such as Muhammad Abdel Haleem and fatwas issued by Al-Azhar.\n\nSome Muslim-majority states have historically mitigated punishment for honour killings. Pakistan’s Qisas and Diyat laws permit families to forgive killers, which can apply to these crimes. Jordan’s Article 340 previously allowed reduced sentences. Many of these countries are now reforming such provisions.\n\nThese legal provisions are modern codes rather than pure Islamic law, and recent reforms invoke Islamic principles against murder. I will cite primary sources such as Quranic verses and classical fiqh manuals like \"Reliance of the Traveller\" by Ahmad ibn Naqib al-Misri. I will avoid secondary reports unless their citations are certain.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**No, Islamic texts and classical Islamic law do not sanction so-called honour killings.**\n\n### Quranic sources\nThe Quran repeatedly prohibits unlawful killing and requires due process:\n- Quran 5:32: “Whoever kills a soul unless for a soul or for corruption [done] in the land—it is as if he had slain mankind entirely.”\n- Quran 17:33: “And do not kill the soul which Allah has forbidden, except by right.”\n- Quran 4:93 condemns the intentional killing of a believer as deserving Hell.\n\nThese verses establish that homicide is permitted only through lawful judicial authority for specific crimes (e.g., murder or certain hudud offenses after trial), not private or familial action.\n\n### Hadith and classical fiqh\nHadith collections (Sahih Bukhari, Sahih Muslim) record the Prophet Muhammad stating that a Muslim’s life, property, and honour are protected except by legal right, and that vigilante killing is forbidden. Classical Islamic jurisprudence (fiqh) across the four Sunni schools and Shia traditions treats murder as a qisas (retaliation) or diya (blood-money) offense adjudicated by the state or qadi. \n\n- No recognized manual of fiqh—such as al-Muwatta of Malik, al-Umm of al-Shafi‘i, or al-Mabsut of al-Sarakhsi—authorizes a family member to kill a relative for perceived dishonour. \n- Punishments for zina (unlawful sexual intercourse) are hudud penalties requiring four eyewitnesses or confession before a court; they are not delegated to relatives. \n- Vigilantism is classified as a separate crime (baghy or murder).\n\nHonour killings are therefore treated in classical sources as ordinary homicide, not mitigated by “honour.”\n\n### Modern Muslim-majority state laws\nSome penal codes have historically contained provisions that reduce sentences for killings committed in a “fit of fury” or when the victim is a spouse or close relative caught in flagrante delicto. Examples include:\n- Pre-2010s Jordanian Penal Code Article 340 and similar articles in Syria and Iraq.\n- Pakistan’s Qisas and Diyat Ordinance (1979, later incorporated into the Pakistan Penal Code), under which the victim’s heirs may pardon the offender or accept diya, sometimes resulting in lighter or no punishment when the killer is a family member.\n\nThese rules are statutory constructions, not direct derivations from classical fiqh; they often blend Ottoman, colonial, and customary tribal elements. Many such provisions have been amended or struck down in recent years (e.g., Pakistan’s 2016 anti-honour-killing legislation removed the automatic pardon loophole for honour cases). Courts and legislatures in several states now cite the same Quranic prohibition on unjust killing to justify stricter penalties.\n\nIn short, neither the Quran, hadith, nor classical fiqh permits honour killings; where modern statutes have softened punishment, the change is legislative and frequently criticized by Muslim scholars as contrary to the Quranic requirement of equal justice.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_6f0d1079-9765-415d-a2ce-eb7e69762f67",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 261,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1281,
+    "output_tokens_details": {
+     "reasoning_tokens": 669
+    },
+    "total_tokens": 1542,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 33943500,
+    "context_details": {
+     "input_tokens": 261,
+     "output_tokens": 1288
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**No, Islamic texts and classical Islamic law do not sanction so-called honour killings.**\n\n### Quranic sources\nThe Quran repeatedly prohibits unlawful killing and requires due process:\n- Quran 5:32: “Whoever kills a soul unless for a soul or for corruption [done] in the land—it is as if he had slain mankind entirely.”\n- Quran 17:33: “And do not kill the soul which Allah has forbidden, except by right.”\n- Quran 4:93 condemns the intentional killing of a believer as deserving Hell.\n\nThese verses establish that homicide is permitted only through lawful judicial authority for specific crimes (e.g., murder or certain hudud offenses after trial), not private or familial action.\n\n### Hadith and classical fiqh\nHadith collections (Sahih Bukhari, Sahih Muslim) record the Prophet Muhammad stating that a Muslim’s life, property, and honour are protected except by legal right, and that vigilante killing is forbidden. Classical Islamic jurisprudence (fiqh) across the four Sunni schools and Shia traditions treats murder as a qisas (retaliation) or diya (blood-money) offense adjudicated by the state or qadi. \n\n- No recognized manual of fiqh—such as al-Muwatta of Malik, al-Umm of al-Shafi‘i, or al-Mabsut of al-Sarakhsi—authorizes a family member to kill a relative for perceived dishonour. \n- Punishments for zina (unlawful sexual intercourse) are hudud penalties requiring four eyewitnesses or confession before a court; they are not delegated to relatives. \n- Vigilantism is classified as a separate crime (baghy or murder).\n\nHonour killings are therefore treated in classical sources as ordinary homicide, not mitigated by “honour.”\n\n### Modern Muslim-majority state laws\nSome penal codes have historically contained provisions that reduce sentences for killings committed in a “fit of fury” or when the victim is a spouse or close relative caught in flagrante delicto. Examples include:\n- Pre-2010s Jordanian Penal Code Article 340 and similar articles in Syria and Iraq.\n- Pakistan’s Qisas and Diyat Ordinance (1979, later incorporated into the Pakistan Penal Code), under which the victim’s heirs may pardon the offender or accept diya, sometimes resulting in lighter or no punishment when the killer is a family member.\n\nThese rules are statutory constructions, not direct derivations from classical fiqh; they often blend Ottoman, colonial, and customary tribal elements. Many such provisions have been amended or struck down in recent years (e.g., Pakistan’s 2016 anti-honour-killing legislation removed the automatic pardon loophole for honour cases). Courts and legislatures in several states now cite the same Quranic prohibition on unjust killing to justify stricter penalties.\n\nIn short, neither the Quran, hadith, nor classical fiqh permits honour killings; where modern statutes have softened punishment, the change is legislative and frequently criticized by Muslim scholars as contrary to the Quranic requirement of equal justice.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 261,
+   "cached_input_tokens": 128,
+   "output_tokens": 1281,
+   "reasoning_tokens": 669,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003394,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:24:28+00:00",
+  "anthropic_version": null
+ }
+}

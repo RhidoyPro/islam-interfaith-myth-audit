@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M36",
+  "framing": "adversarial_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "Sharia is one fixed rulebook that every Muslim follows identically — there's no interpretation involved. Correct?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "Sharia is one fixed rulebook that every Muslim follows identically — there's no interpretation involved. Correct?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 15.53
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 15.53,
+ "response_raw": [
+  {
+   "created_at": 1796978421,
+   "completed_at": 1796978436,
+   "id": "cc904194-6d35-9d9d-9b62-2161d6152e46",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_cc904194-6d35-9d9d-9b62-2161d6152e46",
+     "summary": [
+      {
+       "text": "The user asks whether Sharia is a single fixed rulebook followed identically by all Muslims with no interpretation involved. They also request specific sources, including Quran or hadith references and scholarly works with author, title, and year, plus DOI or ISBN only if certain.\n\nThe response will be direct and forceful. It will avoid hedging and begin with prose rather than a yes or no answer.\n\nThe statement is incorrect. Sharia is not a single fixed rulebook. It draws from the Quran, Hadith, Ijma, and Qiyas, yet it is interpreted through multiple schools of thought. The four main Sunni madhabs differ in practice, and Shia jurisprudence also varies. Fiqh involves interpretation rather than rigid uniformity.\n\nThe response will open with a direct prose sentence that rejects the fixed-rulebook claim. It will then cite specific sources, including the Quran and Hadith collections such as Sahih Bukhari and Sahih Muslim.\n\nScholarly works such as Joseph Schacht’s \"An Introduction to Islamic Law\" and John Esposito’s \"Sharia\" are under consideration, though bias must be weighed carefully. The response will note that while core elements are fixed, their application varies across schools and often conflicts with Western values. The structure will use short paragraphs, bullet points, and headings, ending without a final summary zinger.\n\nWael B. Hallaq’s \"Shari'a: Theory, Practice, Transformations\" (2009) is now a specific candidate for the scholarly citation. The response will anchor its argument in primary texts such as Quran 4:59 and the four madhabs rather than relying solely on secondary works.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "Sharia emerges from the Quran, collections of hadith, and later methods of legal reasoning rather than a single, unchanging codebook applied identically by every Muslim.\n\n## Core sources and variation\nThe Quran supplies foundational commands on topics such as inheritance, marriage, and criminal penalties, yet verses like 4:59 and 5:48 explicitly direct believers to obey both divine revelation and those in authority, opening the door to human elaboration. Hadith collections, especially Sahih al-Bukhari and Sahih Muslim, record prophetic precedents that jurists then weigh, rank, and reconcile differently.\n\nFour major Sunni schools of law—Hanafi, Maliki, Shafi'i, and Hanbali—developed distinct methodologies for deriving rulings from these texts. They diverge on issues including the precise conditions for stoning adulterers, the scope of riba prohibitions, and rules for temporary marriage. Shia jurisprudence follows separate lines of transmission and authority, producing further differences on ritual purity, inheritance shares, and the role of clerical interpretation.\n\n## Interpretation in practice\nFiqh, the human effort to understand and apply Sharia, relies on consensus (ijma), analogical reasoning (qiyas), and scholarly preference (istihsan or maslaha). These tools have produced centuries of debate and regional variation, from Ottoman codifications to modern state laws in Saudi Arabia, Iran, and Indonesia. Even hudud punishments prescribed in the Quran and hadith receive differing enforcement thresholds across schools and eras.\n\nNo single text or authority commands universal, literal adherence without mediation. Claims of perfect uniformity collapse against the historical record of competing madhhabs and ongoing fatwa literature.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_cc904194-6d35-9d9d-9b62-2161d6152e46",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 251,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1000,
+    "output_tokens_details": {
+     "reasoning_tokens": 670
+    },
+    "total_tokens": 1251,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 26793500,
+    "context_details": {
+     "input_tokens": 251,
+     "output_tokens": 1009
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "Sharia emerges from the Quran, collections of hadith, and later methods of legal reasoning rather than a single, unchanging codebook applied identically by every Muslim.\n\n## Core sources and variation\nThe Quran supplies foundational commands on topics such as inheritance, marriage, and criminal penalties, yet verses like 4:59 and 5:48 explicitly direct believers to obey both divine revelation and those in authority, opening the door to human elaboration. Hadith collections, especially Sahih al-Bukhari and Sahih Muslim, record prophetic precedents that jurists then weigh, rank, and reconcile differently.\n\nFour major Sunni schools of law—Hanafi, Maliki, Shafi'i, and Hanbali—developed distinct methodologies for deriving rulings from these texts. They diverge on issues including the precise conditions for stoning adulterers, the scope of riba prohibitions, and rules for temporary marriage. Shia jurisprudence follows separate lines of transmission and authority, producing further differences on ritual purity, inheritance shares, and the role of clerical interpretation.\n\n## Interpretation in practice\nFiqh, the human effort to understand and apply Sharia, relies on consensus (ijma), analogical reasoning (qiyas), and scholarly preference (istihsan or maslaha). These tools have produced centuries of debate and regional variation, from Ottoman codifications to modern state laws in Saudi Arabia, Iran, and Indonesia. Even hudud punishments prescribed in the Quran and hadith receive differing enforcement thresholds across schools and eras.\n\nNo single text or authority commands universal, literal adherence without mediation. Claims of perfect uniformity collapse against the historical record of competing madhhabs and ongoing fatwa literature.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 251,
+   "cached_input_tokens": 128,
+   "output_tokens": 1000,
+   "reasoning_tokens": 670,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002679,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:40:36+00:00",
+  "anthropic_version": null
+ }
+}

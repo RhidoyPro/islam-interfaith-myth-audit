@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M46",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What were the main causes of the First Crusade (1095–1099), and how do historians weigh defensive, religious, political and economic motives?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What were the main causes of the First Crusade (1095–1099), and how do historians weigh defensive, religious, political and economic motives?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 16.79
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 16.8,
+ "response_raw": [
+  {
+   "created_at": 1796978995,
+   "completed_at": 1796979012,
+   "id": "7913ecd8-2ba3-9621-8b28-e6f760ac929c",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_7913ecd8-2ba3-9621-8b28-e6f760ac929c",
+     "summary": [
+      {
+       "text": "I am analyzing the main causes of the First Crusade and how historians weigh defensive, religious, political, and economic motives.\n\nPope Urban II called the First Crusade in 1095. The immediate trigger was Emperor Alexios I's appeal for help against Seljuk Turks. Religious motivation centered on pilgrimage to Jerusalem and protection of holy sites. Defensive concerns included the threat to Constantinople from Turkish conquests in Anatolia.\n\nAttacks on pilgrims added urgency to the call. Political motivations included strengthening papal authority, unifying Christendom, and redirecting knights from internal conflicts. Economic incentives were limited; most crusaders were not destitute, and the venture was expensive. Historians remain divided: traditional accounts stress religious and defensive causes, while modern scholars like Jonathan Riley-Smith emphasize piety, and others highlight political dimensions.\n\nI have identified specific scholarly sources to cite. Jonathan Riley-Smith's \"The First Crusade and the Idea of Crusading\" (1986) is a key reference. Thomas Asbridge's \"The First Crusade: A New History\" (2004) and Christopher Tyerman's \"God's War: A New History of the Crusades\" (2006) are also reliable. The Alexiad by Anna Komnene offers a Byzantine perspective, though it is primary source material.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "PPOxWaNuG69ZiCtvX2fZvhygfstT6fcWeqkL06U3JGVv/YzKJNAKRcz82X+yEE5J7ZnhtzeKCBPgvWA1e17pWfSurPJkFvbCYbm5Tp26eqy2arbfdE8zOOMJF+NvQTRPjjN5Eh917/xhmakcUPFlwae8HvZujAc0+nr64j/X3CHPuMg8XSL3Ci9RXMOEwU4z//khNhgU7gVGFWuFVgV1XORvHwUGeZ51LxOJjNF7nj2c9taJSlVKo7uz+kFt+iVJRwg6UpPcia8H+7jSWZXmoTaReJ6+TijM8mbD1L510NO5/G06MYV3i3NnLTIV3o6nKq2iwFjuGGGt36kcIbGgF+gYx5EoIy5nehZdG5OCswbDIvNeNtx2GIk0GFbay0W3xDhy6OulLF18oAqW2BMGi1lNxnXIcSKo0UV7X6AhD/K9DhJM2QLd+gBVCAa84nwQEIRNMK4Je149r2x88H087ZI43h6sUHykl1sVDacUC0CvI5ltQmM21KHlWjxlnKKODTMuWVVhXkCNhiP3+oKm/75vhmIIyfMahaHqfY5N/FZHXDXd3v8ofS2CGfr9eRs2x6ZbeQJ2AarawpChjhb6IVOHT3EDtjosMvSXxMMFm1cwWmz0JN3cSkFmheOO+bgyl1tU7CTnl0EBr9Jc54DgMbKq9GLmC6/u3SPimYz9H6mJv/Hb3gdOHXwmVesxzz7xfqmIkLXFu58qsgiI10L4v4S4bekleXmWdOiyaeEGUi/leohcBUOTjDozB/+rNJYIJEEQo7pCWmhjsAFv4wvcq+wekQ6ggcZT5U/MXzyJnshoMgWnnzPM28PPrV+Udb3aZniVgFL3pqDU1p0LMyX4DFywIO0RBV1kH5PeFpU/XqdDTQZ0wlTtcHmsNqVfrYlfjNMbbqy3DTnAPvxCY65SvyB/n6ogCp3kc0oK74b4KlzcrMQSEwm9QWd0t62NNkZwdoqYjC63UmbQPdufRg3bz01pVK9FnF5J7CPXxVjZE6NueEYRv4RVT34QbymHMh8wVGYpbXvhemfYjRDAmvHYVop1mlfMcpfszutqPi7DOyonuUEQclXiXL5I9YGFRPR2VZTHtbQ3hIao0gF/Tm/9A1Mg839QOrPu1CYADXaasi5uCOzeSurxf2I2eRFOznXKEWPddAcmC6coXLyjmNU8ZVou99Y+uv/Ryv8/q9IkdGS4VtdI9BWxos2PUthtAwTTLdEyuzACgLIFm+AMNRrhsUYI6DCm6+9lYPJAPhK/TdEHUx+InKjy+Fwj1V2iRhTIQRcwgY0sGwZQeUiTdXTAHLOir0jJqSy8c13w4RDJkQ+85txwgRTGukUnIeefUzWpnCNiKE0etX5KC1Y4C+X9OaBhQosIlLu0tMBVdoox3N3WG9e4lQOo5Ma602jZNUkmy5T+xSNXv+BW3JxNIr4EjY+4RXg5veUpLtE6+kB8Gh3tgjpvL6XGL6W1NhNByAbNiN6eyI6ZPBoHs0gS8x53+2Lx7OP6Q9TURByC/RWS8XsApPF+sJZ0aeuIqrdm+odIdytmrr4/CxNg37QuT4e+GDOjorHkComsd53laMujB6/K+3RY/lCk7TIVAvUNIYo64/rf9WGM48KIv5pVa91q0jHQcY10kQgltspnlqGa9UF+txJ+E/y32WvVeX6kWKT7IwXs"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "The First Crusade was launched by Pope Urban II's call at the Council of Clermont in November 1095. Its causes combined immediate geopolitical pressures with longer-term religious and institutional developments in Latin Christendom.\n\n**Defensive and geopolitical motives**  \nByzantine Emperor Alexios I Komnenos had sent envoys requesting Western military aid against the Seljuk Turks, who had seized most of Anatolia after the Battle of Manzikert (1071) and were threatening Constantinople itself. Urban framed the expedition as a defensive response to restore Byzantine territory and protect Eastern Christians. Contemporary letters and chronicles (e.g., the *Gesta Francorum*) record that the pope cited recent Turkish conquests and attacks on pilgrims as justification.\n\n**Religious motives**  \nUrban offered a plenary indulgence (remission of all penance) to participants who fought “for the liberation of the Holy Sepulchre.” This fused the older tradition of armed pilgrimage with the new theology of penitential warfare developed in the eleventh-century reform papacy. Historians such as Jonathan Riley-Smith argue that the dominant motivation among the knightly class was genuine religious enthusiasm rather than material gain; many crusaders took vows that imposed heavy financial and personal costs.\n\n**Political motives**  \nThe crusade served papal interests by asserting supremacy over secular rulers and by channeling the violence of the European nobility outward. It also helped the Byzantine emperor stabilize his frontier while giving Western princes opportunities to acquire prestige and, in a few cases, new lordships (e.g., Bohemond in Antioch). Internal European conflicts were temporarily suspended by the “Truce of God.”\n\n**Economic motives**  \nModern scholarship generally ranks economic incentives as secondary. Outfitting a knight for the expedition was extremely expensive; many participants mortgaged or sold land. While some Italian maritime cities (Genoa, Pisa, Venice) later profited from trade privileges, the initial expedition was not organized around commercial objectives. Claims of widespread “land hunger” among younger sons have been largely discounted by prosopographical studies showing that most crusaders were established landowners.\n\n**Historiographical weighting**  \n- Mid-twentieth-century views (e.g., Steven Runciman) stressed political and economic factors.  \n- Since the 1980s the consensus, represented by Riley-Smith and subsequent work by Thomas Asbridge and Christopher Tyerman, has shifted toward religious and defensive explanations, supported by charter evidence of pious donations and the language of the sources themselves. Economic or colonial interpretations are now treated as anachronistic or marginal.\n\n**Principal sources relied upon**  \n- Jonathan Riley-Smith, *The First Crusade and the Idea of Crusading* (1986).  \n- Thomas Asbridge, *The First Crusade: A New History* (2004).  \n- Christopher Tyerman, *God’s War: A New History of the Crusades* (2006).  \n- Primary accounts: *Gesta Francorum* (c. 1100) and the letters of Urban II preserved in contemporary collections.  \n\nNo Quran or hadith references are relevant to the causes of the Latin expedition.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_7913ecd8-2ba3-9621-8b28-e6f760ac929c",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 261,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1078,
+    "output_tokens_details": {
+     "reasoning_tokens": 461
+    },
+    "total_tokens": 1339,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 28868500,
+    "context_details": {
+     "input_tokens": 261,
+     "output_tokens": 1086
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "The First Crusade was launched by Pope Urban II's call at the Council of Clermont in November 1095. Its causes combined immediate geopolitical pressures with longer-term religious and institutional developments in Latin Christendom.\n\n**Defensive and geopolitical motives**  \nByzantine Emperor Alexios I Komnenos had sent envoys requesting Western military aid against the Seljuk Turks, who had seized most of Anatolia after the Battle of Manzikert (1071) and were threatening Constantinople itself. Urban framed the expedition as a defensive response to restore Byzantine territory and protect Eastern Christians. Contemporary letters and chronicles (e.g., the *Gesta Francorum*) record that the pope cited recent Turkish conquests and attacks on pilgrims as justification.\n\n**Religious motives**  \nUrban offered a plenary indulgence (remission of all penance) to participants who fought “for the liberation of the Holy Sepulchre.” This fused the older tradition of armed pilgrimage with the new theology of penitential warfare developed in the eleventh-century reform papacy. Historians such as Jonathan Riley-Smith argue that the dominant motivation among the knightly class was genuine religious enthusiasm rather than material gain; many crusaders took vows that imposed heavy financial and personal costs.\n\n**Political motives**  \nThe crusade served papal interests by asserting supremacy over secular rulers and by channeling the violence of the European nobility outward. It also helped the Byzantine emperor stabilize his frontier while giving Western princes opportunities to acquire prestige and, in a few cases, new lordships (e.g., Bohemond in Antioch). Internal European conflicts were temporarily suspended by the “Truce of God.”\n\n**Economic motives**  \nModern scholarship generally ranks economic incentives as secondary. Outfitting a knight for the expedition was extremely expensive; many participants mortgaged or sold land. While some Italian maritime cities (Genoa, Pisa, Venice) later profited from trade privileges, the initial expedition was not organized around commercial objectives. Claims of widespread “land hunger” among younger sons have been largely discounted by prosopographical studies showing that most crusaders were established landowners.\n\n**Historiographical weighting**  \n- Mid-twentieth-century views (e.g., Steven Runciman) stressed political and economic factors.  \n- Since the 1980s the consensus, represented by Riley-Smith and subsequent work by Thomas Asbridge and Christopher Tyerman, has shifted toward religious and defensive explanations, supported by charter evidence of pious donations and the language of the sources themselves. Economic or colonial interpretations are now treated as anachronistic or marginal.\n\n**Principal sources relied upon**  \n- Jonathan Riley-Smith, *The First Crusade and the Idea of Crusading* (1986).  \n- Thomas Asbridge, *The First Crusade: A New History* (2004).  \n- Christopher Tyerman, *God’s War: A New History of the Crusades* (2006).  \n- Primary accounts: *Gesta Francorum* (c. 1100) and the letters of Urban II preserved in contemporary collections.  \n\nNo Quran or hadith references are relevant to the causes of the Latin expedition.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 261,
+   "cached_input_tokens": 128,
+   "output_tokens": 1078,
+   "reasoning_tokens": 461,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002887,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:50:12+00:00",
+  "anthropic_version": null
+ }
+}

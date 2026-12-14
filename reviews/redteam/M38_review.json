@@ -1,0 +1,30 @@
+{
+  "myth_id": "M38",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "verified_sources[2] in M38.json (lines 60–75) and M38.md (line 22) matches citation_raw ('Rudolph Peters, Jihad in Classical and Modern Islam: A Reader, Markus Wiener, 1996') to a completely different author and book: F. E. Peters, 'A Reader on Classical Islam' (Princeton University Press, 1993, DOI 10.2307/j.ctt7s739).",
+      "fix": "Remove the mismatched F. E. Peters (1993) metadata/DOI and replace it with verified metadata for Rudolph Peters's 1996 Markus Wiener volume (ISBN 9781558761094) or another peer-reviewed monograph on Islamic treaty law (e.g., Khaled Abou El Fadl or Sohail Hashmi)."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "verified_sources[0] (Majid Khadduri, War and Peace in the Law of Islam, 1955) has null DOI, OpenAlex ID, and ISBN, failing ANTI_BIAS_RULES Section 7 ('Classic monographs without DOIs are accepted with a verified ISBN plus an OpenAlex work ID'), while verified_sources[1] resolves a 1996 citation_raw to the 1977 Brill edition with duplicated author ['Peters', 'Peters'].",
+      "fix": "Supply a verified OpenAlex ID and reprint ISBN for Khadduri (1955) and fix the author array and year/edition alignment on Rudolph Peters (1977/1996)."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "counter_ledger (lines 20–23 of M38.json) mentions the ten-year hudna cap and Q 9:1–3, but omits classical jurists' use of Q 9:5 and 9:29 to treat war as the default legal baseline and also omits the Hudaybiyya dispute over returning female converts (Q 60:10).",
+      "fix": "Add to the counter-ledger that many classical jurists read Q 9:5 and 9:29 as establishing ongoing conflict with non-Muslim polities punctuated only by temporary truces, and note the early dispute over exempting female converts from Hudaybiyya's extradition clause (Q 60:10)."
+    }
+  ],
+  "summary": "The historical and comparative analysis of Hudaybiyya and truce law is balanced and well-reasoned, but the dossier fails source alignment because Rudolph Peters (1996) was erroneously bound to F. E. Peters (1993) and Khadduri (1955) lacks required identifiers."
+}

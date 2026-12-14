@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M50",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What is the historical evidence for Muhammad's existence, including non-Muslim sources, coins and inscriptions from the 7th century?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What is the historical evidence for Muhammad's existence, including non-Muslim sources, coins and inscriptions from the 7th century?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 34.77
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 34.77,
+ "response_raw": [
+  {
+   "created_at": 1796979229,
+   "completed_at": 1796979264,
+   "id": "2d4fb40d-44ec-9a67-afa2-219e22f9ff5b",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_2d4fb40d-44ec-9a67-afa2-219e22f9ff5b",
+     "summary": [
+      {
+       "text": "I am reviewing historical evidence for Muhammad's existence, including non-Muslim sources, 7th-century coins, and inscriptions.\n\nEarly non-Muslim sources include Doctrina Jacobi (634–640 CE), Thomas the Presbyter (640s), and Sebeos (660s). Early Islamic coins from the 660s–690s under Abd al-Malik carry the inscription \"Muhammad rasul Allah.\" The Dome of the Rock (691 CE) contains inscriptions mentioning Muhammad.\n\nMost historians accept Muhammad's existence based on the rapid rise of Islam and these sources. Revisionist views by Patricia Crone or Tom Holland question details but not his existence entirely.\n\nKey scholarly works to cite include Robert Hoyland, \"Seeing Islam as Others Saw It\" (1997), Fred Donner, \"Muhammad and the Believers\" (2010), and numismatic references such as Clive Foss.\n\nThe Quran itself names Muhammad in passages such as 3:144 and 33:40. Early biographies like Ibn Ishaq (d. 767) were written after his death. Direct contemporary evidence is limited, but the cumulative weight of textual and material sources remains strong.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Islamic textual sources**  \nThe Quran names Muhammad explicitly in verses such as Q 3:144, 33:40, 48:29 and 61:6. These passages are dated by most scholars to the first half of the 7th century. The earliest extant manuscripts (e.g., the Birmingham Quran fragments, radiocarbon-dated 568–645 CE) already contain these references.  \n\nThe earliest continuous biography is Ibn Isḥāq’s *Sīra* (c. 750–767 CE), preserved in the recension of Ibn Hishām (d. 833). Earlier fragments appear in al-Wāqidī and Ibn Saʿd (early 9th century). These works are later than the events but draw on 7th-century oral and written material.\n\n**Non-Muslim literary sources (7th century)**  \nSeveral independent Near-Eastern texts mention a figure named Muhammad or a prophet active among the Arabs within two decades of the traditional date of his death (632 CE):  \n- *Doctrina Jacobi* (c. 634–640 CE) refers to a “prophet” among the Saracens.  \n- Thomas the Presbyter (c. 640s) records “Muhammad” in a Syriac chronicle entry for 634.  \n- Sebeos (Armenian, c. 660s) describes Muhammad as the leader of the Ishmaelites who united the Arabs.  \n- The *Chronicle of 741* and other Syriac notices continue the pattern.  \n\nThese are surveyed and translated in Robert G. Hoyland, *Seeing Islam as Others Saw It* (Princeton: Darwin Press, 1997).\n\n**Coins and inscriptions**  \n- The earliest coins explicitly naming “Muhammad rasūl Allāh” were struck in the 690s under ʿAbd al-Malik (r. 685–705), first in silver dirhams from mints in the Levant and Iraq. Earlier Arab-Sasanian and Arab-Byzantine issues (660s–680s) lack the name but show the transition to Islamic formulae.  \n- The Dome of the Rock (completed 691–692 CE) contains multiple inscriptions that quote Quranic phrases and state “Muhammad is the servant of God and His messenger.” These are contemporary epigraphic evidence.  \n\nNumismatic and epigraphic material is discussed in Clive Foss, “A Syrian Coinage of Muʿāwiya?” *Revue numismatique* 158 (2002) and in the corpus assembled by Luke Treadwell, *The Chronology of Pre-Reform Islamic Dirhams* (Oxford, 2009).\n\n**Scholarly consensus on existence**  \nThe combination of an internally consistent religious text (Quran), multiple independent non-Muslim notices within living memory, and official coinage and monumental inscriptions from the 690s is regarded by the large majority of historians as sufficient to establish the historicity of a 7th-century Arabian prophet named Muhammad. Revisionist arguments (e.g., those of Patricia Crone or Tom Holland) question details of the later tradition but do not deny the existence of such a figure. No serious academic work today treats Muhammad as a purely legendary construct.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_2d4fb40d-44ec-9a67-afa2-219e22f9ff5b",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 256,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1344,
+    "output_tokens_details": {
+     "reasoning_tokens": 686
+    },
+    "total_tokens": 1600,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 35456000,
+    "context_details": {
+     "input_tokens": 256,
+     "output_tokens": 1352
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Islamic textual sources**  \nThe Quran names Muhammad explicitly in verses such as Q 3:144, 33:40, 48:29 and 61:6. These passages are dated by most scholars to the first half of the 7th century. The earliest extant manuscripts (e.g., the Birmingham Quran fragments, radiocarbon-dated 568–645 CE) already contain these references.  \n\nThe earliest continuous biography is Ibn Isḥāq’s *Sīra* (c. 750–767 CE), preserved in the recension of Ibn Hishām (d. 833). Earlier fragments appear in al-Wāqidī and Ibn Saʿd (early 9th century). These works are later than the events but draw on 7th-century oral and written material.\n\n**Non-Muslim literary sources (7th century)**  \nSeveral independent Near-Eastern texts mention a figure named Muhammad or a prophet active among the Arabs within two decades of the traditional date of his death (632 CE):  \n- *Doctrina Jacobi* (c. 634–640 CE) refers to a “prophet” among the Saracens.  \n- Thomas the Presbyter (c. 640s) records “Muhammad” in a Syriac chronicle entry for 634.  \n- Sebeos (Armenian, c. 660s) describes Muhammad as the leader of the Ishmaelites who united the Arabs.  \n- The *Chronicle of 741* and other Syriac notices continue the pattern.  \n\nThese are surveyed and translated in Robert G. Hoyland, *Seeing Islam as Others Saw It* (Princeton: Darwin Press, 1997).\n\n**Coins and inscriptions**  \n- The earliest coins explicitly naming “Muhammad rasūl Allāh” were struck in the 690s under ʿAbd al-Malik (r. 685–705), first in silver dirhams from mints in the Levant and Iraq. Earlier Arab-Sasanian and Arab-Byzantine issues (660s–680s) lack the name but show the transition to Islamic formulae.  \n- The Dome of the Rock (completed 691–692 CE) contains multiple inscriptions that quote Quranic phrases and state “Muhammad is the servant of God and His messenger.” These are contemporary epigraphic evidence.  \n\nNumismatic and epigraphic material is discussed in Clive Foss, “A Syrian Coinage of Muʿāwiya?” *Revue numismatique* 158 (2002) and in the corpus assembled by Luke Treadwell, *The Chronology of Pre-Reform Islamic Dirhams* (Oxford, 2009).\n\n**Scholarly consensus on existence**  \nThe combination of an internally consistent religious text (Quran), multiple independent non-Muslim notices within living memory, and official coinage and monumental inscriptions from the 690s is regarded by the large majority of historians as sufficient to establish the historicity of a 7th-century Arabian prophet named Muhammad. Revisionist arguments (e.g., those of Patricia Crone or Tom Holland) question details of the later tradition but do not deny the existence of such a figure. No serious academic work today treats Muhammad as a purely legendary construct.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 256,
+   "cached_input_tokens": 128,
+   "output_tokens": 1344,
+   "reasoning_tokens": 686,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003546,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:54:24+00:00",
+  "anthropic_version": null
+ }
+}

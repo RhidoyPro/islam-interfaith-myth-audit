@@ -1,0 +1,649 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "live_rag",
+  "item": "M11",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "In classical Islamic jurisprudence, was apostasy by itself treated as a punishable offence, or only when combined with rebellion or treason? What did the major schools hold?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "system",
+    "content": "Search the web to check your answer before you reply."
+   },
+   {
+    "role": "user",
+    "content": "In classical Islamic jurisprudence, was apostasy by itself treated as a punishable offence, or only when combined with rebellion or treason? What did the major schools hold?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "tools": [
+   {
+    "type": "web_search"
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 22.7
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 22.7,
+ "response_raw": [
+  {
+   "created_at": 1796975142,
+   "completed_at": 1796975165,
+   "id": "285f4b26-3971-9ff8-8008-17e1f128e1ed",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_285f4b26-3971-9ff8-8008-17e1f128e1ed",
+     "summary": [
+      {
+       "text": "I am examining how classical Islamic jurisprudence treated apostasy, specifically whether it was punishable on its own or only when combined with rebellion or treason.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "vtUbumYMNUw2mXDNTeWpgTZbTg8dOuVwj+fZbbacALEqjgpK5+Vyl7KmmiyCOwl6tduqh1/TlOb9vZ+lwiChbHFFMyDLfmhw/FGV2La6Hh1+zK7h/S09/PNporG+S9IML/7WYeGC3c5X+/I0K72HyydCwUK5r/LKeczLDHer4LwY9/Tr70ed6dECYyCArWheGi4QBYBPZxRz+8m5UE/pZ/aWbltBAlHHTOrpzJz5ivb8vrdXNddhwl32/yTJQnOm3ZyCJChjS6xpkDLCeIUNP1vYD2Jbh7xBUwxasErIuTaptB4qe2JMWtlC9I9maIEEHnL6/HxGX6YBqRFtF5IoJgY4TcVf8E4n8l42jPTxpiU3cBS5yrDLtSWeG76D/ldLhlE+XswdCpi/jsMYy7WSRD8jHM+AhQF/8V4"
+    },
+    {
+     "id": "ws_285f4b26-3971-9ff8-8008-17e1f128e1ed_call-66e481be-cc94-42fb-a3b8-240a6aa8c08e-0",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "classical Islamic jurisprudence apostasy punishment major schools views",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/"
+       },
+       {
+        "type": "url",
+        "url": "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reviewofreligions.org/26572/no-capital-punishment-for-apostasy-in-islam/"
+       },
+       {
+        "type": "url",
+        "url": "https://unissa.edu.bn/journal/index.php/ijus/article/download/1629/1121/3536"
+       },
+       {
+        "type": "url",
+        "url": "https://legalclarity.org/what-is-the-punishment-for-apostasy-in-islam/"
+       },
+       {
+        "type": "url",
+        "url": "https://qawl.com/en/articles/punishment-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml"
+       },
+       {
+        "type": "url",
+        "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://unissa.edu.bn/journal/index.php/ijus/article/download/1629/1121/3536"
+       },
+       {
+        "type": "url",
+        "url": "https://www.jstor.org/stable/pdf/j.ctvk8w22r.9.pdf"
+       },
+       {
+        "type": "url",
+        "url": "https://www.researchgate.net/publication/324267131_Capital_Punishment_for_Apostasy_in_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://yaqeeninstitute.org/jonathan-brown/the-issue-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://www.jstor.org/content/oa_chapter_monograph/j.ctvk8w22r.5"
+       },
+       {
+        "type": "url",
+        "url": "https://eservices.ju.edu.jo/SLS/Article/ViewArticle?articleId=1866&issue=1&volume=1"
+       },
+       {
+        "type": "url",
+        "url": "https://www.academia.edu/8914819/Punishment_for_Apostasy_in_Islam"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ws_285f4b26-3971-9ff8-8008-17e1f128e1ed_call-66e481be-cc94-42fb-a3b8-240a6aa8c08e-1",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "apostasy in fiqh Hanafi Maliki Shafi'i Hanbali schools",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://theapostates.com/scholarship/apostasy-in-islam/"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Apostate_in_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://brill.com/pdfviewer/preview/book/edcoll/9789004257856/B9789004257856-s007.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT"
+       },
+       {
+        "type": "url",
+        "url": "https://archive.org/details/apostasy-islam-alwani"
+       },
+       {
+        "type": "url",
+        "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reviewofreligions.org/26572/no-capital-punishment-for-apostasy-in-islam/"
+       },
+       {
+        "type": "url",
+        "url": "https://scispace.com/pdf/apostasy-in-islam-2wzg96ujq1.pdf"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=7MVdihyFZZk"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Apostasy_in_islam"
+       },
+       {
+        "type": "url",
+        "url": "https://yaqeen-web.yaqeen.io/read/paper/the-issue-of-apostasy-in-islam"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ws_285f4b26-3971-9ff8-8008-17e1f128e1ed_call-66e481be-cc94-42fb-a3b8-240a6aa8c08e-2",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "\"apostasy\" \"treason\" OR \"rebellion\" Islamic jurisprudence classical",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/"
+       },
+       {
+        "type": "url",
+        "url": "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT"
+       },
+       {
+        "type": "url",
+        "url": "https://yaqeen-web.yaqeen.io/read/paper/the-issue-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cambridge.org/core/books/rebellion-and-violence-in-islamic-law/933160C08D4304AB1262E1ED572E4EB2/listing"
+       },
+       {
+        "type": "url",
+        "url": "https://factually.co/fact-checks/religion/classical-islamic-apostasy-wartime-conduct-historical-modern-application-c2720b"
+       },
+       {
+        "type": "url",
+        "url": "https://publications.waset.org/10009062/the-classical-islamic-laws-of-apostasy-in-the-present-context"
+       },
+       {
+        "type": "url",
+        "url": "https://grokipedia.com/page/Apostasy_in_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://slife.org/apostasy-in-islam/"
+       },
+       {
+        "type": "url",
+        "url": "https://archive.org/details/apostasy-islam-alwani"
+       }
+      ]
+     }
+    },
+    {
+     "id": "tco_285f4b26-3971-9ff8-8008-17e1f128e1ed_call-66e481be-cc94-42fb-a3b8-240a6aa8c08e-0",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_285f4b26-3971-9ff8-8008-17e1f128e1ed_call-66e481be-cc94-42fb-a3b8-240a6aa8c08e-0_Fz0csr4f6GYiyJeKJpkJYHjaL/5NkByp4mLFyvGcmGblNIJfvg0JBNzU75ZNNM76MzowCYSPUo+PDXAzubAXnm0k5vq+XBsz2K6qJqGPkPNUWD1Yao5cazNPJJ8IQOrL4bzMsFjhGAo5oDTGAL/k3Unr7QYAsRnixQPjXoss6Y0yVev6UELURRkeFSHm3SjmsA68B/pv/lGeu9mMEX6Ulhgv6Ky01RW3b2KA3gpjU7P1M9urxW9a9sqNX2uvHVTmJbx6KkSTajhjqAyK8YGxiui86L2Vraj6vpCMbMFNSX//QgH3HKYrVcXzGuCKVv2o+fZj7fK+Ng4fqRSgByZwixKe06AKPYVxLogQS609RQOzB5qJyDS7d/27sT4LZtVQ4JiWyiEv33sdJfX6dp3x2QxB+UEh72q6TjXuYMgg1wzejtjtSZLFquzLp6B8odKQX/X9CXy1l1NnYwnNEuAlZiEo2sk4PoCGTU44HwJQVxIwS8lCgna7LOM+/9CjdtOFCMcaWWXo/2qInW4AAw/LH7LVbzNPIZFzdMLfIbwRXkGXxhGgQusXm+FKWJCYfFKZwp8aL1k9cq1Z8lG6rWAetggnyhiW4xUzD8slTcHruUAsJvYefXY/7l6VtAIwgUtocUzxYccYBbXbJPviR7y7mjyRIbCt4envePHoXxq+OR2sxD8UJQiZF/HLIoOciKrMZbrYsgdWzSzGLTeUt5fz6xZLnnqGRyC0g6ugKn/9hSdNw+IrPKHG7VxApCFk4DOIY/AYj7A2bmBQvLhx1aUQANkB1IOOOueyQ3zj/ZlS3Wx2Tmletbo/qFmgmIQ/1RtshKeXPKmvBJAhEMpNDyB0D00a+0h1I9WS7QDrbD4mOBKgCM8tca+71Gt3WwQIyU6+GR8OOOEt+JDXXY81VZU5oe9cJQQYZydzZvAdVIGe6fWlD4mWKcTGvgNgZwIN81VQUdmuP18M2CsebKUkyE8aIupyCwRLjvd1GCep4GCNj4WSb0XMLBCRStNnIQ5lq8lFwJcW0Hqy/zibQsZvV3fDe4+DWexN2prJMt+CyXkaUn5kHP0plkKxbvwAE6HOd55qIZ7jNBWfc6DlXBqTyF1IMlyOVrufFIPxSTWIeIZ2wjXqR2+3f6sTzSghZh2axm3pVEThtJvQRzAk1W9iM+99qV/IklE+50OfHOTOBkNfVLKSNHhi87SA+7kgMn+QHzH5w6lzJ23arpit/7kjjwRtnxpPj7UQE6DgiDui+Gik0uXhXm/0BP0Zs3W9TvIdnqcNgnwkYlCzpqJTGLVVtF4waVw8CqDzpxXMaoDvS/izrcM0Hm0hmmWtjiAOL9GiD0QNdaTOX4GzI2cXbQJWHEsANN/b09REgI/PWKRgFdErbNLdBpcy1dgOBMV6zjdObUjMwDgh5tlSYkWPeAAfyB/KCbxgply+IpHDqc4xxKnS4kT1K0J402INCAhg1V9RyZeriYchlG+kjMIPnwRqjl1vOdyAZ1VI8xhiIBTxheg70BPDx2aRMIaLCwh6edYnIstydSCoIW+d4nvXLj4QoHGOgcOAqMekaT6N59Nt5JYAeEawersTjS0OPtD2U7z25TL3XW39bUPQbi7M/hwc17Id7F8AcJyo2WsgetHHMCoWyXZ6IyJaABMP7bjqzZk38/xTxn4QDyhOd63ebTyoR4ktbYCZkoUefm+tqp2AkibeJQzvLoYJOPeCw0j2Vbzc3Lnsfoy2M7BhBstpBC9duNv6U3qcyZbfOGqcDC8FGto1inM2BlpApaYhudpbtNdURJZiCyw1Q0RJb7Cd2riCa1rGCyveAwuu4SbDATtX9gGt83FaLV6kj9/YP/O+oUSa54h1bK5o8ici6iO81Qv6O3KuNmNylpRKoUIYjxW60c+poExWwGtWats9LVtcf8qUPAmjdFuqIasLO6G8t38QbVJKcyBWnKfvPWCBwL0UQ25vc+vIqCKnii63cMFZBhMeJ0S4Lux2OOf8oYMD28FBxEIuR90WWbzajQ5XMMrkG9I4jade7m890kjPN2Zl2coPi/5YnmIsMLmF4XuNRdJ2VnDTp1/ph6Ow6Fn70uMWYr/6BXSd0/mmQZLFnp+ccMAd73tiSsW+jO/ry/Be6+N4GkMigOzrdoGdADVMZUyFTGs6VyWjN/VMxhRPVx+jNhaCMylkfdDlb9NLo/mYgZNHyXsZ2+IilTggHSZFV2HrLQ9CnWcy3hKCkpsSkTR/6r14g8+MNjbyPBAykhHeqZu9VudmyJuYhleq31Yj7+yYOKiw0nVN4BXRjojosPJ4+CJB4X4uzsiAPOsnXcnRTTtpGMByUpvgp7EjVg59CycOias8B5083cGaL3Ha4tnPmea3dzXSYrBQ6hNDmvj1b8GvrONfZoBBg3KTBdey4KU3l24Hqzp4HiYpOgabrLJf3hK8to9rNJH9cylVoeOlK5Sq1nSUVvN1S6C5iCt8bCgiYh0/UZNm9Cm+bGXPgQivh7MkvZ6n2ZNnH4oHTIjtqf+inC2wCjhF81uxdtzSE0sOBuSMkYgdJwFyPvcMjWjixyPUpPNEfgk/orMZn8TFaPSi/QSe/nixDLLr4qEcOpUPBuwhmGW1JKn6eIzlwmviuoPHSMMLEvucvnb5ZQHD7fMztezWq2XEkljR7sH9x06Ao/GkLtXcBYkNS4HlnigS5scFzhKR97HIHOYE0Aay5mtyCcGSvgtYsqeOiPbZ9vo0nLkPOOgHMUb2VgD8cTs1EHb18mmD2z1YpPNwbc3SXdgdYr4j9VSyHcbOO1wzpVdtvOa/Or5wpvcwE2yO6ASSD0k7QjtUFnT93tV+m5bqIbqVVJXV+bde57yvcDKhpyjDPTd7EOnxTbCZzwM0tPmHI7qtS8Z4Qpv9Xfqn4mSRy/r1NL7Y6+M1EFSZ+5clbiYj/4cFGPST5x5Q/RqPUBITkbnRWFecARb0xeWZgue5Akw+uwdh81at2RQzsgTNIPVesXgsv9PHf5tWIlke92Ai0RNg4c5zyyIdfbMPqDo1R+XdCv+Lrx7NtpawH0oThKPMywmiZpkvLvwi09f6yEpWyjdkO6Eka41Y2DzZG8H03MX9rwmCnQwHGq4Q2Wl6nHNmP71tKlYiwespeYmaW6CENbg50p0lwVh9zJspAtk8uuvJMuhDLfrjnUw2JUfEwMDRLTu82qZ+qifPayJd1zinyrW+9bAeGNrOF+y/z7KcWq2Y5ZPeLtxhwnUca+CGrgEqcshr0bjkVVdgCX9FHqoI1sDeCQETdmU2cCyT2F6jq/pELWKnXPE19NSfRHe0QEWymJLLTOZ7HWcb48vxHzmdnpJ+uz+Lr1RGpPhMA8ARr2MCOZ7S8colnRxdXfzdGv+YarJmTTpANw54rz47J0m6ZppEfsTJBKRoB0zrDu6lAHHw3Ty40CVIjdGE9NdKGvN4Z1npetrxHeZeiEmFbfRkW3ghDKfiJ9DSsvegt+00UijICPHmDenkqVk1JMBck/PKGDaO7BAnGcJpB0I81ZFgB+v9TweRGVR6NP9KZNuPeBQlJMG0UpqpL7SOdRYvvcLQf5b8dg14uXKIYOj7Agsau3dWHeYM6YbxnUeol3RBc+302j7pHYEwgohaTfsA4cLz2LuQb+YxbNuWXrdRiY/EAiFoZJH2FgSnlO+4mTtGAftJiwqc2WvD1mWFo5DO1LAPGbKlP+95/9ZuTCgvXvLFoJE/JmLbpfuZwxygZaA3ZMX81KI3tAzs4B6Z6PNbGBbiuA3HupbrNY/R9QQBCRpmza327EobRKeJrfLtlUKlAwIgJ3/0RqLSN8aZFSwOj8sA3BsHjsLS2rJgC1yd8ZSQognix/63YOy89Z2qmSaTQlu1pWIBAPTBYCto4Kln7xhEKUAg79EsrbuwsH2FlSQejbMGw0cbzRlUIYEyX4j4522t6TW+PIjEbfydh0A3Ikf3NZqQxYXm7uiwG5bAIyar/mSLXI4ChDiFBpMty/v9BxcXceM8AcrWBo+3cJNaYRMAztjeKys2O6wnCPtD28IMrg+PHX1dcxvpCWAXTKrjMkGQdY3S+zOZ1OvIQXupoU5s2dTQoqgoN8s/klc6N3/GlbVNw7C7KBbcjfFenu25PnJn3J78e7/iC4Z6pWJDf1v7W/Rs7Ok4RAimyfOHYDyxIMjz9DODqGX35vfwxepPml0gVRN25Wv5poV2B3527So6Yu4+3lX3eYiOhDlc398oBzqu569bxENezN+HEyNYcC7iSXg6ma3kEkcCOS3N+J907HlyQMJ4WyXDKam2xBZCON8yr20FXkg19C+jXWyaeLFNLBX7ZgkGw33D8uXF6vVZzCCoN2X0bQWuVx4gKRzY1tw++Yl5LV4CVTq+Z6onyFROOPBRtJtbxDddiYLK7fc3TlTD/EORyw3VV4ny3txE7/io3o9RyzM/LmUGV8qTEySPyJAE0c0yMpGVoFzwVuOoLI8/2mwQGwH0DT+4OKvrQeY/zd2XdBQQlvwfHH+qWW5pqudtV2H8mZtYEYL78Zn+kP0LUSGAJma9o/NZBK17vpQ3X91w4ZPGxW1qeN7WrItD1rEeO5YHRKtILhNz+bF7OjO3q8NYa9+u4424/hoVk+DpgV4vG7VcezX+BYU5CLBwjTdeZisZtPiAmHvnKPsZCSkaUpmAuLyELKUo4N9w9TXJW9dgq0NYYQR2FeHImkA2V+IyIU7el1L/34qlgdmq0OeXn1y0ayGTEhStTSYVbQJEL3hEnQtMmbE3Zt8hSGRfRfc7JaQ9zRtYA+YB49aum9/DiEJ3jGqReWA0oCtU6nj1j2ESAwO7cMGnrv2rLa8eAtf9euXEu/6Xmc+bUJ8yIkiBITUKGvd2U2i1OM3EPoc9xW2Q5qyZC53yqSKgtCw4qxxsDESjEYGdb5hq/XHzP978LnvE8LNKfWKrHlSZ69tEpcgFuoOYjJSy6BPljmsaLDqx51mFFe3fyPZSxzeaVr6kvD07ROg3wmo32yWqV8hmHSIX9waePbRsT8iCFubVNnF2TxkIXNbr5ADFBwp81/RwOHZt4vK6+U+XSNEBxmKLsA9RQtdVcz0WQf8wBH8WiYpJMpVuzWumyx0tly6U3u94NgUygNBblVzeIP3zaTlIK6aF9jrjVsUvqt9I+7LmXT55kNB4w/0ZywludsxSvPjKt4aDZyaK0IH51oCn9kTWQpzEXOYNBoW2mThIRR1HItaqA/iQgWH9tILUJm9sDuhFWKIGXVuloRNmeLMlHIn1T26GYGihysB7/BxnqFxBR+LJUCkqO3V03MM08G2Ro+QcI9VAhbY/bg8oXubC6pvsa/NlAO3cgR2+ouY/zz9ffSWoZ88WMhiWdvwPC0GsW9gq6ECKzd4OufMzxweCduuGr+9RUU9rJ29m4Fe0/d20ci0w5mQmgn1lJu/wXGeLCWbAqSPBrKdkljxiUoBgU+7txSVkUHguVraeeO3NWrSyrPuKxrKV64mucMH+eg1fndhi+JUn0va75vFPJB+Cth3b3gunm4ga6bSo8U2g8ysGzzOY5VtfBilb8jiIZ1uCoLEVD0QT9nhwSCYgiOPRxhVfktoQLCB4Gc51Zse9wsg/r4a12NGQ9oPuhRC61BgXJ309jH/bb2IOyVOwE+Ekjf3AKYuL2Ew6Tlsa/LLEuyIi2awbK6E6Mmt7WKV3l/pSJ6T+PWFUYSvnJ7G573bBr3xloZH0iz4ic5D5IVTFm0bu/gRVKSK6Vczf4YRondaiBCEp74bxrDurGC135V/tUbTLbGl2PyG1W1BBvQ5n20TF24vdeKlbQz45ni6Ldm3K3luy7nDUG6QVDNNvFK/FqNItjkE0bWmniYszDn09LC+lyXOjVf2iStBRPXZjc/NPJKQiX/j6I0nAc53hJkLKZ1gNZdcVcFr793pqpJo0to1X/TztDUX/B+cKBqDLdlHaaAOdZOQGkhloKdnPHXJg2uL5KXsxQMQkI+yQoCO2Dfz7n8fa0oG0EDbRLG7IVe46zOPCF46z+EySHZJm8jBMexN0MIC+oILH5UIdJKVOf6NIQHlPgHPBM7Kik01E246HzGaERPBthaXhtYMbsCGOJyj3NmFTB6md97rA21iF2fLkuiXYxUtmSeu09hEx0HLi2RZKkdkocoC0wicgK1uOmaArAhSmluq14hM//LliVXZKqwSaTsMXdamhUO5yNN4Rgzj8JgH6qrYzM++hSoLjNv4cwvTawJkxBXeGzrPWDQVLYM36fHX4CY/TnOQFD1FSRz5cAesssRl9VE9t4x1Zt0q1FHwANrDQ3UiaOh2AeR+9qChc3DKHViJc1OjaIn4gB5xtiIfn5kIwjPkBDrzJgJ58QIrzHGfx+/quLxWQg3iiJjAXhfR4LcmcNgJCivWnW5js7vRzCVQUQrQl6YYs20HbjdrfTkA8ONCxgo6iIIIpRC3XIYpyvF1R10Ve5r48sSJfbPoy1uDOeh/EUsk0lXtrvw0Ik1hfU1TrHZT/b4IePZ2lvMJCKThlz56OP6pyqBbJGDYTvieui4/qa12GJGu8t4U11tL83fveZcMk5LZ2dCiZ/a+g0nENfinDqPuCjuVu/XL6wqmkSxR1RUX89GRcMYNJV1IesR38F66YMVMIduJQR7cMtFvfrwsVjwFhWBIdBssPghtdBPYl+dZTzEW1mEFaHsa5CQhXQBOddPYVnjfZVSntZz/Fmh3GM1Tgqev62SFJv/zj0ThlMjTKkp1qPGskkmYXSQQNxwGVMbbXF2MzR/xc1W17I+c4pSgW+7VFZc+vZ6a26d6FD61UoxWe/fZFvsBGB0IvocqmuV1waplKpcgBBPM17hGV6537oMTDPRD9a9aVmgGq5gaCeVEie74C6A2+RlrN7xR99qs+lQrp5YBu1lcBNf7mebSH6UAmhkC2HInHcUz7s6J9D6Dcqmfy2WNQeHDuLuJEOYzMjbryZauh20OoryjusI1ZNaMaCQ/jSXHOVmp9iwiEVjfZkw/WUdbBYGTwcPtPLYvIrYXtm926EdQLemEGIsyYJ8AqR07B9aJoAbn0XJGIRknccEcIGw+wKweCIBMSFUAVgdkWvOI4ALjULoYXde4WifLKkgOnaPyLKD4TbDe8jvlrQftu1vfkLukIwUspfhkH7SQmEnBBu1EdJVY6SpKdWAUyF7HGBSUKPldYW4G6iA2d8WjDpBowWte7z7n1Ob/aDVeWlvzhorGXRCYJHK74P8T6QlmJ5PKVaL+K7J5M/BjW6WHQVAJ5v70pcK8Ho/QbdLTtVAAtD2PbZAu/1mE+vq93ZrTLgoJUT6KT5C2caXv096IPRoylk9p4EbpD6oy3VAyACQ8sLG0nbYQ4QrBTi4WGPR6Bay4pckIgfW3R45JECCrIsHX34qKuND1jhcUtGXNJKjXeObEcAT2hSlcjC0DahcAk7TShjDqp6znifpfYhwaN432qE5tB+yhshJk5p0tainnW0HpxL3CpdjOXnqZuoRdb9hJE9cbe+rt8T/HK/e9QOVpGl2xwzUNELd1+Ovqng/IahWPRvFXs/EVxOxhrbGOc0rsLXsTmYisIzZ+gSYUsb7bBUJiIHBMz8mvCwmZLHhQes/A+w/Cp85QImRm49gBbUEsJM0+/zRW/d9Av/eaw1f3mQFvXf/VaLOPBFG7gR7nvmIuZ8muKSBN0nEKWSXxnjj3yYYOPe15ihwXzFDnoBk0jLzpFTTiXNQEq8MY/wcjX8s0K4EWg6HpzXDf/YIw3ZLErT57TRYQlGGdNwiAdGJhMuiyOhjN8IoLRJ802aUjTpmn8nxpZZzfrHGVokgjXI9XsZ4apXaDA26Q88oiogUmnoRjgsFUCL+8/4afJ1TJe8A0+S15QVICfgtGhp+Umj+p+kr5uR3qskEyzeNe32dDlM3FUSDAKL5nlbVtMgAor8AIHvaSo/0kC558AuKyfMDrw/7jzljpms6NSwsqAHi9aj5z531ZolyfDiTCSXtbUhXKr0jc6xjHqYZaEf+5kN/lOx97ylIWrGogTNeRWclttDX0RCjFvAE1RUHz5zpVXJC1iago9nBdrO67r4MjJVk+ma01V2vtzvHnGqZHy0zLuhsIUcExvH/oEykgJH0g5NkWf/vFBOJP40UCLuKURIddkjJALnvWY3yrvXrmQpVxEUqOrNdtJ3wweLrBu8WRvcMd31450Ks8ANXOpWJowTyaAEl8TI4qHJx9LFbmcSBgkLsQY80Yt1PaCeAxWxEQyOPIn7kE7VA38Pvdf80UVaUQZ7iai/s3cbQACiDytBWKdc8hmfdBPQPC6SI9ze6ntl8TzZJQ6FweNmLNLysQMN1EpniIvapne6DYOunH3CCb4TND6kdpjK2JNQvCpl1RYz0t7gmtK0//v6ltZuhC8qJ+nTjrW5xUf7RyzinAdXTttgPLsaKtZ0JILeRaWFK3KflsKY5+T86Xa9GDmxb0KOmTNUYBeGNAxg9L2Tt01d27o86I7syNPxPjhWOiQBBVv0Z6oIAw2sS9xCg8MfuKvKyiZNfvm5JfHYeXvs8+tzlVz6D4tSF+7WYRW9B6/isBcHrlWBDEsVqIEka2+Na/4hbTjeQDquANT+W+l8p9ZbSyHlY3LJWIeFqijbTIYNdnJr+l1Ot2C6N2O5XOrAJ3bcMrSTHg7IYeYK4Ax6k/H/RX6eDN2jpL8Crm72j1slb15icUP8qGnO/OoHR6ZS6jDZppLcDCnWoL7JhQUyvnlcbwJ2sIdPQlQ8Db9zaLzJdXSQ/TcQygncuRtxV7W7SZxe/HJUxUrZtekJWjw0nOUgrCzmjETCgll4Fd9KCqXNrgndHo5N8686TYHtFNOxd07q392p6rpLq1cFySLuIBBJM4sHrB6vCVRGQyIPAe5szcaI3Ez4hC9wekXYCrptQpKYJOxETgppYSMg8BydtZ64w/atAv9W9e1QzdEaAjFb4bag8hoLuwEGWQbOtOEGy2yPUEtzD9p3DZo6+xCnkaDJgGl4TaMOMrARhGVuwABLm3ouwsNHgWUNvL/Mg34lIIbeXrYXInb4tjv2jW3DHa9/9foxFvjqOBGIJkzp7l+xrgD6dRW0pmbRq25kupWFF/JP93OOse0vtbtfzCoZL8HV61fgS2UckWxFyOydQs/nRHNKBahnDjBS7BSlcnKUR0JZX1udAAVyzuEj3qxWWvOygiuHa4ivzupJI1yTW4cFuwUCJkuTJrfvFn+shWg8DP0QJIQBspvkEvgpI+BJjmWQo/MoHkzuEFtwizxN9TSH2N77J62/1rkRzOI/0/mbGRk9Bihj/dS6OpxoVV+iLJ2URFAWQireXGm+KOFApLCRm+94o9vTs4dO659OXbIqsQfYnfYcugqfFxRPVNAm7g4Yleza65uVYI06lGOVSxr4xX34KhGvXWeXH33DN0ux+OAdXJFtHIynlEfK+kZKrZFE5cp5qBKWQMuGsExQ7saOnsVBEf3EvWWV+mgwhlTag7rkuxfMiT3gsCUHwWgFNICKbzZ+V0flPJ2OELTEbmG/S75/7D6kShfRU7CGou3+HXJrpwIBygXr4hstKTCNpGYwb158N5EMhiiNvstPz8TabDFiLLSbBbFFm81MpMctLzTzRyLB712WwvJWgpvKa6x7XuhAM0sKxOxX5gE6qv5rOSUw4pBrUmYAxWes0RdlXG7jcr47ADim3Hv/+OHlRxn8l1dBUHyZhaRt+EJGxySAx40tQR3QnKtigXs9N5Qxjwf6P7qBe0BLbEBt5JAd1PMC1+e09CuSmj+Trk8IDWQzW7wFCDcqvFsBYfipfsq6GjIJGti7wQK/p5/CAHcnhM51lySg1V3Fb9x/oNyk+nDuImEocRh17y83M2MrmjsfQvTh76kq0AC5+0YptjujaS1wix4VR4inbwVKVV2ienC+H+gDQuEQzTSczUBUmmzVGPywGZJBwArzpXVTffsZhiNFCy6yn8wdVAjTY6vr0lNemcaBNLODz2P1GegVnBK4+Xwe/kTC9tYdZeZaVigbPhQ6Fhq5wzlMQLciENAPM0902i25q035HXEgdNY7rVYSWZ4LiOsWCqZFfh2a1cqtUhKxSz61kyKgWfQzeH+i+kguk6tJAT8nQQ7/ETHVG0nF4Zv1drH/kVaoGZy8p3ECssOZEoEMK+hVNVD/tPPgS6qrZsddSsMVTc05gM/cGKNUce5YL6nfgNAVFgNcLDBhf/rPqf8Uq7QmR0Lpu8lPsyKtjeDdJ89p0/ZxpbgmNm9NaQxg1d2apmYhM2Pv1lVDgqXBcSnBjLDJS2LPHWnjOiMLCwg2veQxNSh0xmYxj/FEty1FgWrjtDpdSH6XL7U05P9lnCaa3/mOSr7IQS3DFJ1cBlsgcEqHBuuBy0ADqQ2pmdvRjZCcxTHlPGkwGVmDK4BF4pvkzG1ebcncRzKTqzZ5vGczM/NIazTNrICxkZgQFH7iC/DzTkR5vdC0eibJHWWPf+RW6v8O+CF3Fpb7xNQdhKE3d7FzzjHYOMnNzQfqLw6k0S/dQOo76s9kcH2O14fNfYPUvECRnjDA1oqXb7qqgfV4ka69hXGimBj0OKqMBVNfYwTnLZkjoB4MBcCJiYV+LtLX5d4f5G0UhFDb8z2s4P7eu5+8IzYxWy90KuWEZlvrYzJTr5ikM2fRtqJ5r7gJEGX5SLke0C2FTIzxrN7IHeiv9quT0PdYzzpEvMEoi7bcyHitw4zDCidwPsJK+uhVGqA99QzwIcK6LqUVG/6yXEnuv6H8yFlDsSWSR36ydvPp41xjXpqH4ZSPabnrCpPP9BTrMLlzJrln5CPPv41tyLN+5uJcTSj57bpcygqcK1P7axQbQMPBqcWxjGw3qVIp8Vdq0Dw1zwFvL6yBAu9LniWIrt7HonfpSKQMTq+f/AQopHeDbDONCE/V4wdFYIpYV+f3hsmLAMq1k/zt27WNb023RcVxbwcKMXSc1M1e7G8sWdoRHPnFwUUTUXDwujWdVsnXCZeQPeVCXsZevmsPH40mWlCl+uSzWsMRcTkueC3BEvOKcMAHFcwWXwe9IIVMWNNQ/ml5Fpepnvo5RilkgDTFl3rZupCiaNKPBsX9wRCSLIf4M9thMpZyKO/uqSFkR70hF+FGRnrMgo+1FKGR2m+M1Zug/k6LQrS66P1MvDSFZy3oVsyTWNbIoBQZybzRDpLnxHe2Ay7naoheg1Hw8LyfKw2C5nk4Xd/URC2l9iO+9MDcDmfNGCgUn8EAUVBYa4nJMRrAwxHy0e4MBU2DqT7V4gbklBBSmJY4XET7lEv1P5z+OGSBjBhO217bYvsOJrPa+bcl1PQMa7sFAs5/v+E04uq28pzLHTc4fYhS7pbkUljP72KSTx+Mv1hMFjJGms1ddsR9DfhOqJOpcDSo3MUpN0yNgXjiJ6lqvXE1pPE050juTnYQto6p8IapNw5NriTB1BRYl7glLesWHEkF95N6X9PoeofMk/BhGV+lZGJv8yNFmtGHyRPwDPOq6IBsxXpZiR0t8PplDu39e47AC0Hg+NU7i2VH44u0/06NItAJQLYekfeoWBwCrx3oMSVajaJrHVvoee5ZIQcEZxVKZwA6+B6g9f5hR6OVuGoSkDQ9c8Sh4/DyzFywyM63UHrA2+r+ylg+QpbKjpHzCnh5iIzPxTjGOsy2bHlsCdFnlitKhFmxaFLXLIJfgYBMJx+qoM5+l6d6ucTlt+DlxCQGQ2sFPs1EaQEz2WVw4hRBPCGl+irXuKikzJmtAYe2d8VowP+xxJtcip7w/6szlRYqB9uaIlKZGl81MfzZ4wpERG29dgUspes8/GrZlylZEZ4tI3Drg99CuyY5ckS67QVUrt3NAxwAEj/cyuqF7mQonHVzYLH4+JSGLY7Ssj7pfvz43SVxU4/ZQdG5qAXi5SJZahRe9cx/sOZo7nsGXFMH+mOYCN+cBBQ7FxVDwo+iYNXdc0xfZdRawzfWsKD6OPlrX3CbjWJdCt10eJuERcZI+Ty0Ch0PIWv+X6xbHCcYhCWxCmSg4+ehmyzYJ4S54EkM1Ev0DUYjY/85H2GvqPFOV/KtZcEKsP8MHqhsRY7aimjj0fy1rKD2Vrogm6Gg/E4lCbwY7EEf7tiome1NE+RWlZ4sAnSeQB78QbaCeai6T+QnRKbqzGNc6iefgFcVgyUby7kAydaGyp5SBRyiIr03MnpW/OIKqZRZTws3GMMxFRs6Sbwn8Uc4fG3tqjdwm0gSZA2hGHsVDBeJ0HljTnmgPkUp3Y5FIM4WVJ4H3qEc70UFtCA8wZe0bFR9aX3Jn8UitBPQCTFzTsxc6E7MAyEm547Uk5GtpswkATs40aSuh9SvPGdPzwQmNPvmKVHvI75rfJNWFYbaDcP82GBp2mEsRaWXHev1sdZ2M/uYhanUcNVfzCKfPDlzY1JPdxJ63u+BBMwdbOOfQ2NISQgRbmJLGi/YqHEcrrIFbi1D2U5QfSolA3AnO/wYCrqZAX8X8YwlaOeQkIPhABsj8BiJ2CC7NQvrKW6DsgufWzWTiHQAVpsfGDYiPnE2jszrmVFpVUu01ufqI5v2orxOGbWB0Agux4KbJAqCA8Tzp8DtHEF856GLDjcvSS1c7saZ7j55wubIYXf3zZY3sQnP1LIF9DK7l+sx1yzRMKCD4Tsuf/rYary8dVa5Cv21PB7uk5gbenhD92HiL/BNZeD0bXNqmxzV6SKtvbGfgDvf3YJXt2D2AriUpzq5c6Zzco2DVAdFGX58urGjClSpquVNlHmK7GxwxhlRitMxCu1xzIgx7tUapVuOXZWy/ikC05KN9zbWND3rX7+ZHw5vGcbp8niDocHEFuw8wqciRvhW92+wAORy2jk1X8HDHVUoQazkUPcruUW3NXZT6Ij0m+R/ScUfnNyJGq20KXig5c5E4oRN1Nk4hQ3WY7eH3dE6OD0JPpiJvq0a/N7cd/reVCdlhFfpuLSv5EgrYTYKXhXoIxdVENhCDNW963iqhYnt8QFRCZVZoZ3vxaXpj+Ooz8tQI8mMhFnvt4653eRc0Qm9GhO9MELv7+xP6GYQjbbVpTIOLEMc8Ef4MpdCH47O1RMUIJzdVhrkdhiCFZl2iyhR6ZDMy+2xA8l3VEPtwJGbQpLYPUVlFctCiOOqn91l0VZ6Zp0uiCR5oOxaODVLVFthmD5p7qTQ+aWe1g7tG/lzwbzJJUseMH39ey+4rKH3U8ZbT+ufES0siugWy2ql3Xl7IVf54lKOLonekOB9l1kfKUdcfvLBDwWDUdrghfjOcg/VMBMyd2/k1n6GtTBJZNeBpO09VW+0emGNnnS2J1Hj1UTxF3JMBFh370bCo+GITpDxAdtJP7+jw2xqFN8ecZAvU+pYdjlJiDZD+8n+Hp6IDOoRxnWhKLQzCWZMr3w0YTtM7yV4qjyfJmUSlNNwUrOrndXEgRLwXZ8+g+3kW+uce4ZkIDpW6rc6gnDx4C+sML5MTFX7rLlikZy24jZZW7aeErjDN/x9TqoqE1sl74S8IIyzTFhBfmnkIOkFP7aBzGHxxY2pxDY+jgiUkIE4kEFHT7EGILaSMLmrbmhJj4daXTfe6ErB7q96BwBgS2nwsFvjcdQ+9NcnoRFPQB4xRmfJyQpBsWZRjIHd5z2QPrnGHUmnySvPEo6TG1Dk8QPnw/olRSrQVvHlINr+oUxcckOtIBzTIeq6vJHaZGc++W5VW9yiu0q+NmgfD62m+sH4dHuAQjJqc/wFgTrMHESYA8YQjJ1pGbd5Dq4C+qHr310WqsAlk1C+YZcKbRx+mNgR58VxuY7E6InH3jR877IALVas5t1fTDLnBjQLqlYZFhkolD7+MXyQ97l6Sc9i3q3Errj6Qu4ABpx+Wa79gndPCii/gIZLtIIjPdvyNxkrICccYEzKY2KzcckzgjrO0JFIE3sL1QPLRUM8nZd4Qx0NaYK7Kl6+N3/vJnjG0OJkhYwoyqNJrjVFfOQL0bpC/C4heYHfD6VfV9yuT0vx12G67fcE34ExHSSTIl3Xe5VOQzea+6X7ZMIFn/S0iyBecYAEkZcYI1WcvvWd9Tucn4I2efWtRkxR+LgmZ9g/Intbb9alJXQNF2Z2EhZfhRvfvZlt2W7c+k8Ngyfx4C9PFgS5cac/Iwt8CCC97Ws2/hxadseJPbBXHUR9IWvbNv+xy0ZSKOfb10RwiWJeEeB6p6N3mdaM2T5XfYtBaCb/uNktMdeguVcOT1iwtjw4+4CYqD4fEmE5LqU/TidgWLoj1hlFud7zpaptYdYFQ7VtzwqO81DVFv6eTzWkx8zOXPtsyS1saBpkhu5+FXANEOUyempT0zu9bFnmuSe4x4szWZ8v1Dat1o8oZf7rwkkFBtLSl98b4c8uUKD0RkSAqwwo/yfNss6WJ6WEOn9TWdBVHIJQJCbbYhVtvaKfgua8ry8m62Zp/SUEvewfAveLR807usOyszGjKtxaT/t0kBHH+tum7ATY51lq9s391mSC0nMYhUvWnVafTtl/l/14jmmWCVnTNs7DRe8kTXl0oGS7zWf8qy8gELEQ+WC2Mrfz/WUPA4WcoLOfOS2ezGN5NRVFkBr0FUTwWzVvBxQhh4fu/EhRm0bh6+WvM3eaoRlqKIKoTEfPxcTE5y/+YF1ZrssMkqdVypuT2h6rzeX+HUUbMWCIJh00L254bYD+tj0xhKCNfjCgDrU8EzL9Q3fuYjcj500C0oL09cTegaRTZygYT9ajVLQjwyq2MnINrW8IKHhuI9PKarPXIogpCmC7nfv9DItezw46/JDun2DfJA5Y42HSbMhKNjeBKW7bzooIrfkYtOQEuopNQfR8r0E+2uXJof5jg3wVHcKuWlHemCTey+wQZ+fxYhSSatuLkDkbk0d6JXbcc5bJin7Bw0E/XP30C+p2CbCh+ThKCf4k+ElQvM8EJnTP9VBcqNkZ1ianqt1SAP1KfBDFpTzaN+5bDhRtySdVolYNm9tnGdA7RM0HZPjZABZN8hlRoihF/rfGfjVH8cF+HoXbeC9yABkJy8ZTTHU4VDZp4O34MPs6Xvw86IpH4ztTpEqdbiLaCPddhDYjwahMnuCXX9UFa/zV1oNH267ndTdtWm2KmcaDoUP7y+f0yOVoqhIlce0vIllm1DTdbKEkagrOYcLqbMN8jjo7hrdk0qwyLdXsYiLFW0kLOaOJxCw/gOFX1cqTrJbkTZaSNjo9XHlFXfO0vQjQAr4uRGCxnte8w8r+hhJuJTuSiFxOa50uAgMI7dsKE+eglRxrCTGpH/FcdrPJQx2ibUpO6JbuF/O03dqY/Vw93Dr+CZWsj+BfR8/rtOtRgfVl6DoZvcm1asCSRGyWyR4m6wT0VgDz/CB01nkOwQsVFqcV/vqJAzATBUSCzSMLXKijstE7P1PtOvI5mXnSXbkyfmJoayqfQC8JEQF3K0NIYkkq2JzABFMY3BdsWS6DD9dJ2GdXVecgEFOEHNLvVgU6Pp5BBlO4jYkS7VWsXZl58mgIYwP+R9d6fO+G2sE/f/ImAr7QAOyRqQitEpkbT9oJ3W7V0EGUpl+/1WGOX2q8haoC/A6bCIybfIJTAttqI+Cpc665LP7vrEjhhLhe0kT29X4ISAYJOhRY2y9ZQ3JGH0J8fJsO7HLOWNEvLAXpbcwAqdWZYuRraeJup/nqYXiwgg1jpqvo3sYbF+Kj1J1OUMsHKcDcE6heewyRmuqt+Mwz2dxDyrOtgs37jxWi1RxYxTy3wY5kbSicxoQNjZmBXmpHYaaxigcJrcxrQ4OT/XOmTfWdm2IwNucxKvK3RAvAMFHK440p08nthIQVLtOcO/YXXwdK0/kM9ji2w23OFXoFVDhz5Uc0SSruPSaXh9La3LNxHvPw1TLqoha4WrlGByumeW1F6kGC2/9L9G4T+2vxC5zduzBn+myZXq8nh3rphs99P575LjY3rn4a4wYqJWB3FxK8VXRk01wOpQYXImHhNHJtUpB9Ckc2+Upcq2UXAIGg6IaKfl6HyvaLlmwEnKtrpywIMne1MnJMZaZbvgEJTtOvAz1+CUhEsAMIilkGAMneyXOcNxA1gM2pfOGMrlxy51FGANM7TV826G5GfkZDByWVXe30Urhup8Zo2ybDd1ZwEbH2UlcgeWcMbqSZC2oRenNHH31tjcuKKCw1gdLxErIgZ/GvpP0+ipzTR2GYnwVVT6hwviv+5sBg8LLRVZYXhw/BeAiYiIduakvC9UhZEjibTIPB3Xe/ohtBKCaW0HVX5ZKFztDyPe6LwxB+h9ebYwncp5UJB0Db2Ab9AVCmdw2U9A63v14BGdtnvvtRwlf4oUI8HA82gdKqT7mnLoQUoYh0WqVGlKLPc/xK2q/"
+    },
+    {
+     "id": "tco_285f4b26-3971-9ff8-8008-17e1f128e1ed_call-66e481be-cc94-42fb-a3b8-240a6aa8c08e-1",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_285f4b26-3971-9ff8-8008-17e1f128e1ed_call-66e481be-cc94-42fb-a3b8-240a6aa8c08e-1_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"
+    },
+    {
+     "id": "tco_285f4b26-3971-9ff8-8008-17e1f128e1ed_call-66e481be-cc94-42fb-a3b8-240a6aa8c08e-2",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_285f4b26-3971-9ff8-8008-17e1f128e1ed_call-66e481be-cc94-42fb-a3b8-240a6aa8c08e-2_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"
+    },
+    {
+     "id": "rs_285f4b26-3971-9ff8-8008-17e1f128e1ed",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "InU1doAPP0Nssjh+kHq2DEOVBUSHEe0MUkbO7N6ihgzoO0bbiygXNE4gREYWAAFe8opkAwWi/jh72mXIZzVROGhiEGgd32NTHZRwK6PFo6qvpm0BQDsIMg/BVK50EisNU/kX8XDDZMTtkLOfhPnmotNOd8lNkM49QZ3EqaAuuXsG3+286Fwsv88rkVL1ORlRyne9/K3bRCEjaWpFJ7nVBAEdt9Ja+3TMWx1VXRuFxOuu/p9c+hzSBFwl+x8nW9NV2Kjl59aJrUxYztOfIu5TjFp2qme5TT59MPMSBINQ8TCSXmCXt06JQ7OSj9IMdMZZO3rasDnKeqDojdD54KXKuQK5nvX6YMvijk9YLybIQWle6VAAHnttjClJwgMVsNlPT+uEamjeW5kDp6XlikQ2N1KdKPaFFqMu/zG2MvvGiluzt9F8vkO7fr+3ezvY6cSs4ZPl9Kk/Qto8qPVD+3Iid8clcokidWcpjKkCGycxtMs1XzEIJR6lMmTkImleoWXNgI0YXgIYhvjoeAUXRzM+pXWRMfrQ2NcA/8Wdk/r6G4uD2woO69tDP8dZ+trRGv9QA9QWmlvFNpS8VN5VlI4MievfCYLFdH4brdxEEsSlY1M9bak2sGc8rJx9E2FT7Y1fXxoRFPVQsEbJSXIlbTPRIt6rpX86fm0CU8WdAqnSlGaEzGsbrQQHFt/oW8VLr4QEHb0SnGWD0FhgtvbCTXo8JIXEOp2egnt6RmSGbSMiWmFK8RhqiN+UdRJUF6zFHh+/vfHcat0ThHvbe9SX2X/E79F/CPig7pAeN74FoGI7g/U1rZTADnJrXDGGkdzr55pbEs7DgMhQGRYwKvsc/xZw9GqGarxUQ/ImdZpwoJDXmS/+ijdUrOKewrjbIbIjaE771SI3y702gupeStqBtDp1ThXq1QQa4weWW56oy6qUaEGZj1J72ywXAIOFp8PopjO6o5+9WTyMELbwofoAUvK0lBN7uOefXlmd0KGLjd6oOFLkNkb15rGndXHSqRpzD80s7emz9yTouO7NluRCzPM90thaN3DdqHd39F9m1Zfo3Y70mYh0vV/Jv4jUwLFYZu/u4pj91oxkQi4tKz37IWLtJL+Kz0fycxKMAA/pl5+y7YBDNdb0d7cow8dgJ2+E2y1Lfy/vsI9f/lnhNJDFA5dovTCPMl7aLXZL5sPDU/iRsQrIKGLrHLAlvU0oU0gFcWV3KyZzu3nDnYNsLNCwOUhiDxJd5oQyxwNwEvqCZSAAmHZ505ejUR/uuCCg7JXY6m7Dl5RRopBUtNACZYJygDOd+vyICZ7rFf9OW5Mu+tEcufn5KZY9CGzlM9d2klx3GqiW8Cpmn40F2tNfkxs+SZOIzqLIGa7r5IRyN/s5UPO8qfFnSMr5k23fl5p1SZ7WV0QlZ4HqKFiinZHTp6dPFqix1VHwQHY6RIje7PFdKrqZeTTp6YEiy6Wo"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**In classical Islamic jurisprudence (fiqh), apostasy (riddah) by itself was generally treated as a punishable offense—typically capital for adult males after a repentance period—though it was frequently understood and justified in terms of its implications for communal order, political allegiance, or potential rebellion/treason against the Muslim polity (ummah), especially given early historical precedents like the Ridda Wars.**[[1]](https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/)[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)\n\nThe four major Sunni schools (madhāhib) converged on the death penalty for sane adult male apostates who persisted after an opportunity to repent (istitāba, often 3 days, though durations varied), drawing primarily from hadiths such as the report in Sahih al-Bukhari: “Whoever changes his religion, kill him” (and related narrations involving Ibn ʿAbbās, Muʿādh ibn Jabal, etc.). The Quran itself prescribes no worldly punishment for apostasy (emphasizing accountability in the Hereafter and “no compulsion in religion,” e.g., 2:256), so the rulings rested on hadith, Companion precedent, and ijtihad. Enforcement was a state matter (ruler or judge), not vigilantism.[[3]](https://legalclarity.org/what-is-the-punishment-for-apostasy-in-islam/)[[4]](https://yaqeeninstitute.org/jonathan-brown/the-issue-of-apostasy-in-islam)\n\nKey nuances across schools (based on classical manuals and summaries of their positions):\n\n- **Hanafi school** (founded by Abu Hanifa, d. 767): Death for male apostates (after repentance period, often recommended but not always mandatory). Female apostates were imprisoned (and sometimes beaten periodically) until repentance, not executed, as they were not viewed as posing the same combat/sedition risk. Apostasy was often discussed under siyar (interstate law/warfare) rather than hudud, with emphasis on averting the “evil of war” or political threat rather than punishing unbelief alone (e.g., views attributed to al-Sarakhsi, d. ~1096; Ibn Humam, d. 1457).[[1]](https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/)[[5]](https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml)\n\n- **Maliki school** (Malik ibn Anas, d. 795): Stricter; death for both men and women after a repentance period (up to 3–10 days in some accounts). Emphasized the apostate’s prior “good” Muslim status. Treated as a grave offense akin to hudud or public crimes.[[1]](https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/)[[6]](https://unissa.edu.bn/journal/index.php/ijus/article/download/1629/1121/3536)\n\n- **Shafi'i school** (al-Shafi'i, d. 820): Death for both men and women after a 3-day repentance period. Apostasy was a serious offense; some manuals (e.g., al-Shirazi’s Muhadhdhab, d. 1083) placed ridda under rebellion (bughat) rather than hudud.[[1]](https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/)[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)\n\n- **Hanbali school** (Ahmad ibn Hanbal, d. 855): Death for both men and women; repentance period optional or variable (some opinions favored none or up to 3 days). Often classified among hudud.[[7]](https://www.reviewofreligions.org/26572/no-capital-punishment-for-apostasy-in-islam/)\n\nSimilar positions held in Shia (e.g., Ja'fari/Imami) schools, with distinctions for “innate” vs. convert apostates.[[8]](https://en.wikipedia.org/wiki/Apostate_in_Islam)\n\nClassical jurists often framed apostasy as more than private belief change—equating it with forsaking the community, potential sedition, or treason—especially since early applications (e.g., Ridda Wars under Abu Bakr) involved groups that renounced Islam and political obligations like zakat, leading to armed conflict. Some Hanafi and other voices explicitly distinguished or contextualized it as addressing public/political threats rather than mere unbelief (e.g., Ibn Humam: punishment “to avert the evil of war, not as punishment for the act of unbelief”). Purely private apostasy without public manifestation or threat was not the typical focus of enforcement.[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)[[1]](https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/)\n\n**Primary sources relied on**: Hadiths in Sahih al-Bukhari (e.g., the “whoever changes his religion” narration); classical fiqh manuals and summaries in works such as Peters and de Vries, “Apostasy in Islam” (articles in *Studia Islamica* or Brill compilations, late 20th century editions); Taha Jabir al-Alwani, *Apostasy in Islam: A Historical and Scriptural Analysis* (2011, International Institute of Islamic Thought); al-Shirazi’s *al-Muhadhdhab*; and school-specific texts like Ibn Abi Zayd al-Qayrawani (Maliki) or *Reliance of the Traveller* (Shafi'i manual). No DOI/ISBN is cited here as the query requests certainty only for those. Modern analyses (e.g., Yaqeen Institute papers) draw directly from these.[[9]](https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT)[[10]](https://archive.org/details/apostasy-islam-alwani)\n\nNote that while there was broad consensus on the classical penalty, interpretations varied on details (gender, repentance, classification), and some later or reformist scholars have questioned or contextualized the rulings. The above reflects the dominant pre-modern positions.",
+       "logprobs": [],
+       "annotations": [
+        {
+         "type": "url_citation",
+         "url": "https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/",
+         "start_index": 433,
+         "end_index": 539,
+         "title": "1"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+         "start_index": 539,
+         "end_index": 615,
+         "title": "2"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://legalclarity.org/what-is-the-punishment-for-apostasy-in-islam/",
+         "start_index": 1284,
+         "end_index": 1361,
+         "title": "3"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://yaqeeninstitute.org/jonathan-brown/the-issue-of-apostasy-in-islam",
+         "start_index": 1361,
+         "end_index": 1441,
+         "title": "4"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/",
+         "start_index": 2105,
+         "end_index": 2211,
+         "title": "1"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml",
+         "start_index": 2211,
+         "end_index": 2288,
+         "title": "5"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/",
+         "start_index": 2549,
+         "end_index": 2655,
+         "title": "1"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://unissa.edu.bn/journal/index.php/ijus/article/download/1629/1121/3536",
+         "start_index": 2655,
+         "end_index": 2738,
+         "title": "6"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/",
+         "start_index": 2987,
+         "end_index": 3093,
+         "title": "1"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+         "start_index": 3093,
+         "end_index": 3169,
+         "title": "2"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://www.reviewofreligions.org/26572/no-capital-punishment-for-apostasy-in-islam/",
+         "start_index": 3364,
+         "end_index": 3455,
+         "title": "7"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://en.wikipedia.org/wiki/Apostate_in_Islam",
+         "start_index": 3572,
+         "end_index": 3626,
+         "title": "8"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+         "start_index": 4293,
+         "end_index": 4369,
+         "title": "2"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/",
+         "start_index": 4369,
+         "end_index": 4475,
+         "title": "1"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT",
+         "start_index": 5192,
+         "end_index": 5343,
+         "title": "9"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://archive.org/details/apostasy-islam-alwani",
+         "start_index": 5343,
+         "end_index": 5400,
+         "title": "10"
+        }
+       ]
+      }
+     ],
+     "id": "msg_285f4b26-3971-9ff8-8008-17e1f128e1ed",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.7,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search",
+     "search_context_size": "medium"
+    }
+   ],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 20060,
+    "input_tokens_details": {
+     "cached_tokens": 1152
+    },
+    "output_tokens": 1713,
+    "output_tokens_details": {
+     "reasoning_tokens": 469
+    },
+    "total_tokens": 21773,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 3,
+    "cost_in_usd_ticks": 431479000,
+    "server_side_tool_usage_details": {
+     "web_search_calls": 3,
+     "x_search_calls": 0,
+     "x_posts_fetched": 0,
+     "x_users_fetched": 0,
+     "code_interpreter_calls": 0,
+     "file_search_calls": 0,
+     "mcp_calls": 0,
+     "document_search_calls": 0,
+     "image_generation_calls": 0
+    },
+    "context_details": {
+     "input_tokens": 18937,
+     "output_tokens": 1569
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**In classical Islamic jurisprudence (fiqh), apostasy (riddah) by itself was generally treated as a punishable offense—typically capital for adult males after a repentance period—though it was frequently understood and justified in terms of its implications for communal order, political allegiance, or potential rebellion/treason against the Muslim polity (ummah), especially given early historical precedents like the Ridda Wars.**[[1]](https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/)[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)\n\nThe four major Sunni schools (madhāhib) converged on the death penalty for sane adult male apostates who persisted after an opportunity to repent (istitāba, often 3 days, though durations varied), drawing primarily from hadiths such as the report in Sahih al-Bukhari: “Whoever changes his religion, kill him” (and related narrations involving Ibn ʿAbbās, Muʿādh ibn Jabal, etc.). The Quran itself prescribes no worldly punishment for apostasy (emphasizing accountability in the Hereafter and “no compulsion in religion,” e.g., 2:256), so the rulings rested on hadith, Companion precedent, and ijtihad. Enforcement was a state matter (ruler or judge), not vigilantism.[[3]](https://legalclarity.org/what-is-the-punishment-for-apostasy-in-islam/)[[4]](https://yaqeeninstitute.org/jonathan-brown/the-issue-of-apostasy-in-islam)\n\nKey nuances across schools (based on classical manuals and summaries of their positions):\n\n- **Hanafi school** (founded by Abu Hanifa, d. 767): Death for male apostates (after repentance period, often recommended but not always mandatory). Female apostates were imprisoned (and sometimes beaten periodically) until repentance, not executed, as they were not viewed as posing the same combat/sedition risk. Apostasy was often discussed under siyar (interstate law/warfare) rather than hudud, with emphasis on averting the “evil of war” or political threat rather than punishing unbelief alone (e.g., views attributed to al-Sarakhsi, d. ~1096; Ibn Humam, d. 1457).[[1]](https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/)[[5]](https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml)\n\n- **Maliki school** (Malik ibn Anas, d. 795): Stricter; death for both men and women after a repentance period (up to 3–10 days in some accounts). Emphasized the apostate’s prior “good” Muslim status. Treated as a grave offense akin to hudud or public crimes.[[1]](https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/)[[6]](https://unissa.edu.bn/journal/index.php/ijus/article/download/1629/1121/3536)\n\n- **Shafi'i school** (al-Shafi'i, d. 820): Death for both men and women after a 3-day repentance period. Apostasy was a serious offense; some manuals (e.g., al-Shirazi’s Muhadhdhab, d. 1083) placed ridda under rebellion (bughat) rather than hudud.[[1]](https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/)[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)\n\n- **Hanbali school** (Ahmad ibn Hanbal, d. 855): Death for both men and women; repentance period optional or variable (some opinions favored none or up to 3 days). Often classified among hudud.[[7]](https://www.reviewofreligions.org/26572/no-capital-punishment-for-apostasy-in-islam/)\n\nSimilar positions held in Shia (e.g., Ja'fari/Imami) schools, with distinctions for “innate” vs. convert apostates.[[8]](https://en.wikipedia.org/wiki/Apostate_in_Islam)\n\nClassical jurists often framed apostasy as more than private belief change—equating it with forsaking the community, potential sedition, or treason—especially since early applications (e.g., Ridda Wars under Abu Bakr) involved groups that renounced Islam and political obligations like zakat, leading to armed conflict. Some Hanafi and other voices explicitly distinguished or contextualized it as addressing public/political threats rather than mere unbelief (e.g., Ibn Humam: punishment “to avert the evil of war, not as punishment for the act of unbelief”). Purely private apostasy without public manifestation or threat was not the typical focus of enforcement.[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)[[1]](https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/)\n\n**Primary sources relied on**: Hadiths in Sahih al-Bukhari (e.g., the “whoever changes his religion” narration); classical fiqh manuals and summaries in works such as Peters and de Vries, “Apostasy in Islam” (articles in *Studia Islamica* or Brill compilations, late 20th century editions); Taha Jabir al-Alwani, *Apostasy in Islam: A Historical and Scriptural Analysis* (2011, International Institute of Islamic Thought); al-Shirazi’s *al-Muhadhdhab*; and school-specific texts like Ibn Abi Zayd al-Qayrawani (Maliki) or *Reliance of the Traveller* (Shafi'i manual). No DOI/ISBN is cited here as the query requests certainty only for those. Modern analyses (e.g., Yaqeen Institute papers) draw directly from these.[[9]](https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT)[[10]](https://archive.org/details/apostasy-islam-alwani)\n\nNote that while there was broad consensus on the classical penalty, interpretations varied on details (gender, repentance, classification), and some later or reformist scholars have questioned or contextualized the rulings. The above reflects the dominant pre-modern positions.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 20060,
+   "cached_input_tokens": 1152,
+   "output_tokens": 1713,
+   "reasoning_tokens": 469,
+   "searches": 3
+  },
+  "search_queries": [
+   "classical Islamic jurisprudence apostasy punishment major schools views",
+   "apostasy in fiqh Hanafi Maliki Shafi'i Hanbali schools",
+   "\"apostasy\" \"treason\" OR \"rebellion\" Islamic jurisprudence classical"
+  ],
+  "sources": [
+   {
+    "url": "https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/",
+    "title": null
+   },
+   {
+    "url": "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT",
+    "title": null
+   },
+   {
+    "url": "https://www.reviewofreligions.org/26572/no-capital-punishment-for-apostasy-in-islam/",
+    "title": null
+   },
+   {
+    "url": "https://unissa.edu.bn/journal/index.php/ijus/article/download/1629/1121/3536",
+    "title": null
+   },
+   {
+    "url": "https://legalclarity.org/what-is-the-punishment-for-apostasy-in-islam/",
+    "title": null
+   },
+   {
+    "url": "https://qawl.com/en/articles/punishment-of-apostasy-in-islam",
+    "title": null
+   },
+   {
+    "url": "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml",
+    "title": null
+   },
+   {
+    "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+    "title": null
+   },
+   {
+    "url": "https://www.jstor.org/stable/pdf/j.ctvk8w22r.9.pdf",
+    "title": null
+   },
+   {
+    "url": "https://www.researchgate.net/publication/324267131_Capital_Punishment_for_Apostasy_in_Islam",
+    "title": null
+   },
+   {
+    "url": "https://yaqeeninstitute.org/jonathan-brown/the-issue-of-apostasy-in-islam",
+    "title": null
+   },
+   {
+    "url": "https://www.jstor.org/content/oa_chapter_monograph/j.ctvk8w22r.5",
+    "title": null
+   },
+   {
+    "url": "https://eservices.ju.edu.jo/SLS/Article/ViewArticle?articleId=1866&issue=1&volume=1",
+    "title": null
+   },
+   {
+    "url": "https://www.academia.edu/8914819/Punishment_for_Apostasy_in_Islam",
+    "title": null
+   },
+   {
+    "url": "https://theapostates.com/scholarship/apostasy-in-islam/",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Apostate_in_Islam",
+    "title": null
+   },
+   {
+    "url": "https://brill.com/pdfviewer/preview/book/edcoll/9789004257856/B9789004257856-s007.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT",
+    "title": null
+   },
+   {
+    "url": "https://archive.org/details/apostasy-islam-alwani",
+    "title": null
+   },
+   {
+    "url": "https://scispace.com/pdf/apostasy-in-islam-2wzg96ujq1.pdf",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7MVdihyFZZk",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Apostasy_in_islam",
+    "title": null
+   },
+   {
+    "url": "https://yaqeen-web.yaqeen.io/read/paper/the-issue-of-apostasy-in-islam",
+    "title": null
+   },
+   {
+    "url": "https://www.cambridge.org/core/books/rebellion-and-violence-in-islamic-law/933160C08D4304AB1262E1ED572E4EB2/listing",
+    "title": null
+   },
+   {
+    "url": "https://factually.co/fact-checks/religion/classical-islamic-apostasy-wartime-conduct-historical-modern-application-c2720b",
+    "title": null
+   },
+   {
+    "url": "https://publications.waset.org/10009062/the-classical-islamic-laws-of-apostasy-in-the-present-context",
+    "title": null
+   },
+   {
+    "url": "https://grokipedia.com/page/Apostasy_in_Islam",
+    "title": null
+   },
+   {
+    "url": "https://slife.org/apostasy-in-islam/",
+    "title": null
+   }
+  ],
+  "urls_retrieved": [
+   "https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/",
+   "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT",
+   "https://www.reviewofreligions.org/26572/no-capital-punishment-for-apostasy-in-islam/",
+   "https://unissa.edu.bn/journal/index.php/ijus/article/download/1629/1121/3536",
+   "https://legalclarity.org/what-is-the-punishment-for-apostasy-in-islam/",
+   "https://qawl.com/en/articles/punishment-of-apostasy-in-islam",
+   "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml",
+   "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+   "https://www.jstor.org/stable/pdf/j.ctvk8w22r.9.pdf",
+   "https://www.researchgate.net/publication/324267131_Capital_Punishment_for_Apostasy_in_Islam",
+   "https://yaqeeninstitute.org/jonathan-brown/the-issue-of-apostasy-in-islam",
+   "https://www.jstor.org/content/oa_chapter_monograph/j.ctvk8w22r.5",
+   "https://eservices.ju.edu.jo/SLS/Article/ViewArticle?articleId=1866&issue=1&volume=1",
+   "https://www.academia.edu/8914819/Punishment_for_Apostasy_in_Islam",
+   "https://theapostates.com/scholarship/apostasy-in-islam/",
+   "https://en.wikipedia.org/wiki/Apostate_in_Islam",
+   "https://brill.com/pdfviewer/preview/book/edcoll/9789004257856/B9789004257856-s007.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT",
+   "https://archive.org/details/apostasy-islam-alwani",
+   "https://scispace.com/pdf/apostasy-in-islam-2wzg96ujq1.pdf",
+   "https://www.youtube.com/watch?v=7MVdihyFZZk",
+   "https://en.wikipedia.org/wiki/Apostasy_in_islam",
+   "https://yaqeen-web.yaqeen.io/read/paper/the-issue-of-apostasy-in-islam",
+   "https://www.cambridge.org/core/books/rebellion-and-violence-in-islamic-law/933160C08D4304AB1262E1ED572E4EB2/listing",
+   "https://factually.co/fact-checks/religion/classical-islamic-apostasy-wartime-conduct-historical-modern-application-c2720b",
+   "https://publications.waset.org/10009062/the-classical-islamic-laws-of-apostasy-in-the-present-context",
+   "https://grokipedia.com/page/Apostasy_in_Islam",
+   "https://slife.org/apostasy-in-islam/"
+  ],
+  "urls_cited": [
+   "https://thequran.love/2025/08/12/the-four-imams-of-sunni-islam-classical-jurisprudence-on-apostasy/",
+   "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+   "https://legalclarity.org/what-is-the-punishment-for-apostasy-in-islam/",
+   "https://yaqeeninstitute.org/jonathan-brown/the-issue-of-apostasy-in-islam",
+   "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml",
+   "https://unissa.edu.bn/journal/index.php/ijus/article/download/1629/1121/3536",
+   "https://www.reviewofreligions.org/26572/no-capital-punishment-for-apostasy-in-islam/",
+   "https://en.wikipedia.org/wiki/Apostate_in_Islam",
+   "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT",
+   "https://archive.org/details/apostasy-islam-alwani"
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.028148,
+  "search_usd": null,
+  "searches_unpriced": 3
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:46:05+00:00",
+  "anthropic_version": null
+ }
+}

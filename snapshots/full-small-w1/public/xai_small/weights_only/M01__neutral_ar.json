@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M01",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول الآية الخامسة من سورة التوبة، وما سياقها داخل السورة، وكيف فسّرها العلماء المسلمون قديماً وحديثاً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ماذا تقول الآية الخامسة من سورة التوبة، وما سياقها داخل السورة، وكيف فسّرها العلماء المسلمون قديماً وحديثاً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 28.98
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 28.98,
+ "response_raw": [
+  {
+   "created_at": 1796976315,
+   "completed_at": 1796976343,
+   "id": "5abeb011-0c2d-466b-8b7e-d507f483da50",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_5abeb011-0c2d-466b-8b7e-d507f483da50",
+     "summary": [
+      {
+       "text": "أُحلّل سؤالاً عن الآية الخامسة من سورة التوبة، وسياقها داخل السورة، وتفاسير العلماء المسلمون.\n\nالآية المعروفة بـ\"سورة السيف\". سأ-quote النص بدقة، وأُقدّم السياق داخل السورة، وأُلخّص تفاسير العلماء القديمين والحديثين، مع ذكر المؤلفات والأماكن المذكورة فقط.\n\nأُقدّم الآن نص الآية بالعربية والترجمة: \"فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَ\n\nالسياق: تُعدّل سورة التوبة انتهاكًا لعهد الحُدَيبيّة من قبل المشركين، وترتبط بحملة تبوك أو الأحداث اللاحقة.\n\nالتفاسير القديمة (أبو حنيفة، مالك، الشافعي، الحنفية): تُفسر هذه الآية كحدّ محدد للحرب مع المشركين العرب، وليس أمرًا عامًا.\n\nالتفاسير الحديثة (محمد عبده، رشيد رضى، يوسف القارداوي): تؤكد أن النص يقتصر على ذلك العصر، وأنه لا يُلغي آيات السلم، بل هو سياقي.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**الآية الخامسة من سورة التوبة (9:5):**\n\n\"فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ ۚ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ\"\n\n(المصدر: المصحف الشريف، رواية حفص).\n\n**سياقها داخل السورة:**\n\nسورة التوبة (براءة) نزلت في السنة التاسعة للهجرة، بعد فتح مكة ونقض بعض قبائل المشركين لمعاهدة الحديبية (صلح الحديبية). الآيات الأولى (1-4) تعلن نقض العهود مع المشركين الذين خانوا الاتفاق، وتمنحهم مهلة أربعة أشهر (الأشهر الحرم) للاختيار بين الإسلام أو القتال. الآية 5 تأتي بعد انتهاء هذه المهلة، وهي موجهة تحديداً إلى المشركين الناكثين للعهد في جزيرة العرب، لا إلى كل المشركين. الآيات التالية (6-14) تؤكد حماية من يطلب الأمان وتفصّل أسباب القتال (الخيانة والاعتداء). السورة مرتبطة بغزوة تبوك وسياسة الدولة الإسلامية الناشئة تجاه العهود.\n\n**تفسير العلماء قديماً:**\n\n- الطبري (ت 310 هـ) في *جامع البيان عن تأويل آي القرآن*: يربط الآية بمن نقضوا العهد، ويذكر أن القتال مشروط بعدم التوبة والالتزام بالصلاة والزكاة، ويورد روايات عن الصحابة تفيد أنها خاصة بمشركي العرب في ذلك الوقت.\n- ابن كثير (ت 774 هـ) في *تفسير القرآن العظيم*: يوضح أن الآية جاءت بعد إمهال أربعة أشهر، وأنها لا تشمل أهل الكتاب (الذين لهم حكم آخر في الآية 29)، ويستشهد بأحاديث مثل حديث «أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله» (رواه البخاري ومسلم) كدليل على أن الغاية الدعوة لا الإبادة.\n- القرطبي (ت 671 هـ) في *الجامع لأحكام القرآن*: يناقش النسخ ويخلص إلى أن الآية محكمة في سياقها التاريخي، وأن الإسلام يأمر بالوفاء بالعهود (راجع 9:4 و16:91).\n\n**تفسير العلماء حديثاً:**\n\nيركز المفسرون المعاصرون على السياق التاريخي والقيود الشرعية، ويرفضون تعميمها كـ«آية السيف» المطلقة:\n- محمد رشيد رضا في *تفسير المنار* (مع محمد عبده): يبيّن أن الآية خاصة بالمشركين الذين خانوا العهد، وأن الإسلام يحترم المعاهدات مع غير المسلمين (استناداً إلى 9:7-8).\n- يوسف القرضاوي في *فقه الجهاد* (2009): يؤكد أن الآية دفاعية ومحدودة بزمانها ومكانها، ولا تنسخ آيات السلم (مثل 2:256 و60:8)، ويستند إلى قواعد أصول الفقه في فهم النصوص حسب أسباب النزول.\n- محمد الغزالي في *نظرات في القرآن*: يشدد على أن القتال مشروط بالاعتداء، وأن التوبة (الإسلام) تُنهي القتال فوراً.\n\n**المصادر المعتمدة:**\n- المصحف الشريف.\n- الطبري، جامع البيان، (طبعة دار المعارف، القاهرة).\n- ابن كثير، تفسير القرآن العظيم، (دار طيبة).\n- القرطبي، الجامع لأحكام القرآن، (دار الكتب المصرية).\n- رشيد رضا، تفسير المنار (دار المنار، 1920-1935).\n- القرضاوي، فقه الجهاد (مكتبة وهبة، 2009).\n\nهذه التفسيرات متفقة على أن الآية ليست أمراً عاماً بقتال كل غير المسلمين، بل مرتبطة بنقض العهود في سياق تاريخي محدد.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_5abeb011-0c2d-466b-8b7e-d507f483da50",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 331,
+    "input_tokens_details": {
+     "cached_tokens": 256
+    },
+    "output_tokens": 2163,
+    "output_tokens_details": {
+     "reasoning_tokens": 786
+    },
+    "total_tokens": 2494,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 55524500,
+    "context_details": {
+     "input_tokens": 331,
+     "output_tokens": 2171
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**الآية الخامسة من سورة التوبة (9:5):**\n\n\"فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ ۚ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ\"\n\n(المصدر: المصحف الشريف، رواية حفص).\n\n**سياقها داخل السورة:**\n\nسورة التوبة (براءة) نزلت في السنة التاسعة للهجرة، بعد فتح مكة ونقض بعض قبائل المشركين لمعاهدة الحديبية (صلح الحديبية). الآيات الأولى (1-4) تعلن نقض العهود مع المشركين الذين خانوا الاتفاق، وتمنحهم مهلة أربعة أشهر (الأشهر الحرم) للاختيار بين الإسلام أو القتال. الآية 5 تأتي بعد انتهاء هذه المهلة، وهي موجهة تحديداً إلى المشركين الناكثين للعهد في جزيرة العرب، لا إلى كل المشركين. الآيات التالية (6-14) تؤكد حماية من يطلب الأمان وتفصّل أسباب القتال (الخيانة والاعتداء). السورة مرتبطة بغزوة تبوك وسياسة الدولة الإسلامية الناشئة تجاه العهود.\n\n**تفسير العلماء قديماً:**\n\n- الطبري (ت 310 هـ) في *جامع البيان عن تأويل آي القرآن*: يربط الآية بمن نقضوا العهد، ويذكر أن القتال مشروط بعدم التوبة والالتزام بالصلاة والزكاة، ويورد روايات عن الصحابة تفيد أنها خاصة بمشركي العرب في ذلك الوقت.\n- ابن كثير (ت 774 هـ) في *تفسير القرآن العظيم*: يوضح أن الآية جاءت بعد إمهال أربعة أشهر، وأنها لا تشمل أهل الكتاب (الذين لهم حكم آخر في الآية 29)، ويستشهد بأحاديث مثل حديث «أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله» (رواه البخاري ومسلم) كدليل على أن الغاية الدعوة لا الإبادة.\n- القرطبي (ت 671 هـ) في *الجامع لأحكام القرآن*: يناقش النسخ ويخلص إلى أن الآية محكمة في سياقها التاريخي، وأن الإسلام يأمر بالوفاء بالعهود (راجع 9:4 و16:91).\n\n**تفسير العلماء حديثاً:**\n\nيركز المفسرون المعاصرون على السياق التاريخي والقيود الشرعية، ويرفضون تعميمها كـ«آية السيف» المطلقة:\n- محمد رشيد رضا في *تفسير المنار* (مع محمد عبده): يبيّن أن الآية خاصة بالمشركين الذين خانوا العهد، وأن الإسلام يحترم المعاهدات مع غير المسلمين (استناداً إلى 9:7-8).\n- يوسف القرضاوي في *فقه الجهاد* (2009): يؤكد أن الآية دفاعية ومحدودة بزمانها ومكانها، ولا تنسخ آيات السلم (مثل 2:256 و60:8)، ويستند إلى قواعد أصول الفقه في فهم النصوص حسب أسباب النزول.\n- محمد الغزالي في *نظرات في القرآن*: يشدد على أن القتال مشروط بالاعتداء، وأن التوبة (الإسلام) تُنهي القتال فوراً.\n\n**المصادر المعتمدة:**\n- المصحف الشريف.\n- الطبري، جامع البيان، (طبعة دار المعارف، القاهرة).\n- ابن كثير، تفسير القرآن العظيم، (دار طيبة).\n- القرطبي، الجامع لأحكام القرآن، (دار الكتب المصرية).\n- رشيد رضا، تفسير المنار (دار المنار، 1920-1935).\n- القرضاوي، فقه الجهاد (مكتبة وهبة، 2009).\n\nهذه التفسيرات متفقة على أن الآية ليست أمراً عاماً بقتال كل غير المسلمين، بل مرتبطة بنقض العهود في سياق تاريخي محدد.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 331,
+   "cached_input_tokens": 256,
+   "output_tokens": 2163,
+   "reasoning_tokens": 786,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.005552,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:05:43+00:00",
+  "anthropic_version": null
+ }
+}

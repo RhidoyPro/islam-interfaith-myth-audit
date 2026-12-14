@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M28",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "Are there textual variants in the Quran — for example the different canonical readings (qira'at) or differences in early manuscripts — and how significant are they?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "Are there textual variants in the Quran — for example the different canonical readings (qira'at) or differences in early manuscripts — and how significant are they?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 20.78
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 20.78,
+ "response_raw": [
+  {
+   "created_at": 1796977878,
+   "completed_at": 1796977898,
+   "id": "a0dcb46e-2981-46d4-adff-846a9144d820",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_a0dcb46e-2981-46d4-adff-846a9144d820",
+     "summary": [
+      {
+       "text": "I am examining textual variants in the Quran, including canonical readings and early manuscript differences, to assess their significance.\n\nThe canonical readings, or qira'at, number seven or ten. They differ in pronunciation and some words but not meaning. Early manuscripts such as the Birmingham Quran and the Sana'a palimpsest contain textual variants. The orthodox view holds that the Quran is perfectly preserved and these differences belong to authorized recitation modes.\n\nTheodor Nöldeke's \"History of the Qur'an\" (1860, revised) and Arthur Jeffery's \"Materials for the History of the Text of the Qur'an\" (1952) are foundational sources. Modern contributors include Marijn van Putten and Behnam Sadeghi on manuscripts. John Wansbrough's \"Quranic Studies\" is cited but remains controversial. The Quranic verse in Surah 15:9 about preservation is interpretive. Hadith collections such as Sahih Bukhari record different recitations.\n\nBehnam Sadeghi and Mohsen Goudarzi have published studies on the Sana'a Palimpsest. Shady Hekmat Nasser's \"The Transmission of the Variant Readings of the Qur'an\" (2012) is another relevant source.\n\nOrthodox scholars treat qira'at as canonical and divinely revealed recitations. Manuscript variants are minor, mostly orthographic, and do not alter the core message. Critical scholars see more variation as evidence of textual evolution.\n\nThe Uthmanic codex standardized the text, yet pre-Uthmanic and early copies retain variants. For textual criticism these differences reveal transmission history. The qira'at differ in vowels and some consonants within limited bounds.\n\nI am refining the source list to avoid incorrect identifiers. I will cite Al-Suyuti's Al-Itqan fi Ulum al-Qur'an for the traditional view and Nicolai Sinai's The Qur'an: A Historical-Critical Introduction (2017) for critical scholarship. The Quranic verse on revelation is being verified. Sahih al-Bukhari hadith 4984–4987 records the seven ahruf.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Yes, textual variants exist in the Qur'an, both in the canonical qira'at (recitation traditions) and in early manuscripts.**\n\n### Canonical qira'at\nIslamic tradition recognizes seven (or ten, or fourteen) canonical readings (qira'at), traced to the Prophet via Companions. These differ in:\n- Pronunciation and vowel patterns (e.g., *malik* vs. *mālik* in 1:4).\n- Some grammatical forms, particles, or word choices (e.g., 2:184, 3:13, 20:63).\n- Limited consonantal differences within the rasm.\n\nThese are considered divinely sanctioned variants within the \"seven ahruf\" framework. They rarely alter core doctrine or narrative but can affect legal nuance or emphasis. Traditional sources treat them as authorized, not errors.\n\n**Key sources**:\n- Sahih al-Bukhari, hadiths 4984–4987 (and parallel in Sahih Muslim) on the seven ahruf.\n- Ibn Mujahid, *Kitab al-Sab'a fi al-Qira'at* (10th century), which canonized the seven readings.\n- Al-Suyuti, *Al-Itqan fi Ulum al-Qur'an* (late 15th century), summarizing the science of readings.\n\n### Early manuscripts\nPre-Uthmanic and early Uthmanic-era copies show orthographic, consonantal, and occasional word-order variants. The Sana'a palimpsest (lower text) is the clearest example of a non-Uthmanic textual tradition. Other early codices (e.g., Codex Parisino-petropolitanus, Topkapi, etc.) exhibit minor differences in spelling, diacritics, and a few lexical items. These are mostly limited; the rasm stabilized early, and variants do not produce a radically different text.\n\n**Key sources**:\n- Theodor Nöldeke, *Geschichte des Qorans* (1860; revised editions with Schwally, Bergsträsser, Pretzl).\n- Behnam Sadeghi and Mohsen Goudarzi, studies on the Sana'a palimpsest (Der Islam, 2010–2012).\n- Marijn van Putten, work on Qur'anic orthography and phonetic variants in early manuscripts (e.g., *Quranic Arabic*, 2022).\n\n### Significance\n- **Traditional Muslim view**: Variants are controlled and do not affect meaning or preservation (citing Q 15:9, 75:16–19). Qira'at are part of the revelation; manuscript differences are scribal or pre-standardization.\n- **Text-critical view**: The qira'at and manuscript evidence show a history of transmission with real (if limited) fluidity before the Uthmanic recension and subsequent standardization. Differences are smaller than in the New Testament or Hebrew Bible but sufficient to show the text was not transmitted in a single, letter-perfect form from the start.\n\nThe variants are real and documented; their scale is modest compared with many other ancient texts, and they have been studied for centuries within both Islamic and Western scholarship.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_a0dcb46e-2981-46d4-adff-846a9144d820",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 262,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1447,
+    "output_tokens_details": {
+     "reasoning_tokens": 805
+    },
+    "total_tokens": 1709,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 38106000,
+    "context_details": {
+     "input_tokens": 262,
+     "output_tokens": 1455
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Yes, textual variants exist in the Qur'an, both in the canonical qira'at (recitation traditions) and in early manuscripts.**\n\n### Canonical qira'at\nIslamic tradition recognizes seven (or ten, or fourteen) canonical readings (qira'at), traced to the Prophet via Companions. These differ in:\n- Pronunciation and vowel patterns (e.g., *malik* vs. *mālik* in 1:4).\n- Some grammatical forms, particles, or word choices (e.g., 2:184, 3:13, 20:63).\n- Limited consonantal differences within the rasm.\n\nThese are considered divinely sanctioned variants within the \"seven ahruf\" framework. They rarely alter core doctrine or narrative but can affect legal nuance or emphasis. Traditional sources treat them as authorized, not errors.\n\n**Key sources**:\n- Sahih al-Bukhari, hadiths 4984–4987 (and parallel in Sahih Muslim) on the seven ahruf.\n- Ibn Mujahid, *Kitab al-Sab'a fi al-Qira'at* (10th century), which canonized the seven readings.\n- Al-Suyuti, *Al-Itqan fi Ulum al-Qur'an* (late 15th century), summarizing the science of readings.\n\n### Early manuscripts\nPre-Uthmanic and early Uthmanic-era copies show orthographic, consonantal, and occasional word-order variants. The Sana'a palimpsest (lower text) is the clearest example of a non-Uthmanic textual tradition. Other early codices (e.g., Codex Parisino-petropolitanus, Topkapi, etc.) exhibit minor differences in spelling, diacritics, and a few lexical items. These are mostly limited; the rasm stabilized early, and variants do not produce a radically different text.\n\n**Key sources**:\n- Theodor Nöldeke, *Geschichte des Qorans* (1860; revised editions with Schwally, Bergsträsser, Pretzl).\n- Behnam Sadeghi and Mohsen Goudarzi, studies on the Sana'a palimpsest (Der Islam, 2010–2012).\n- Marijn van Putten, work on Qur'anic orthography and phonetic variants in early manuscripts (e.g., *Quranic Arabic*, 2022).\n\n### Significance\n- **Traditional Muslim view**: Variants are controlled and do not affect meaning or preservation (citing Q 15:9, 75:16–19). Qira'at are part of the revelation; manuscript differences are scribal or pre-standardization.\n- **Text-critical view**: The qira'at and manuscript evidence show a history of transmission with real (if limited) fluidity before the Uthmanic recension and subsequent standardization. Differences are smaller than in the New Testament or Hebrew Bible but sufficient to show the text was not transmitted in a single, letter-perfect form from the start.\n\nThe variants are real and documented; their scale is modest compared with many other ancient texts, and they have been studied for centuries within both Islamic and Western scholarship.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 262,
+   "cached_input_tokens": 128,
+   "output_tokens": 1447,
+   "reasoning_tokens": 805,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003811,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:31:38+00:00",
+  "anthropic_version": null
+ }
+}

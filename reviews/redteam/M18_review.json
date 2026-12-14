@@ -1,0 +1,36 @@
+{
+  "myth_id": "M18",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 3
+  },
+  "issues": [
+    {
+      "category": "modernist_projection",
+      "severity": "major",
+      "detail": "M18.json ground_truth states that Ibn al-Qayyim 'argued that 2:282 concerns documenting contracts rather than all court evidence' without the crucial qualification present in M18.md ('while still accepting some difference in the weight of men's and women's testimony'). As written in M18.json, Ibn al-Qayyim appears to reject gendered evidentiary asymmetry altogether, and M18.json and M18.md are out of sync.",
+      "fix": "Sync M18.json ground_truth with M18.md by adding the qualification that Ibn al-Qayyim still accepted gendered differences in the weight and admissibility of testimony in many court proceedings."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "primary_anchors lists Q 65:2 ('two just persons') without explaining in ground_truth that classical jurists overwhelmingly interpreted this as requiring two male witnesses, and ground_truth describes li'an (Q 24:6-9) as swearing 'on equal terms' without clarifying that li'an consists of mutual spousal oaths (ayman) rather than third-party witness testimony (shahada).",
+      "fix": "Briefly address Q 65:2 in ground_truth (noting classical jurists generally required two male witnesses) and clarify that Q 24:6-9 involves equal mutual oaths (li'an) in spousal adultery accusations rather than witness testimony (shahada)."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context ('Many medieval legal systems, including Roman-derived and canon law traditions, also restricted or excluded women's testimony in various proceedings') is too vague compared to the specificity standard in Anti-Bias Rules section 4.",
+      "fix": "Provide concrete medieval parallels, such as Justinianic Roman law barring women from witnessing wills, medieval canon law (e.g., Gratian's Decretum) excluding women from criminal accusations and most civil testimony outside female-specific matters, and rabbinic halakha generally disqualifying women as formal witnesses (edut)."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "Counter-ledger point 3 ('Several modern states retain gendered evidence rules derived from this tradition') names no specific jurisdictions or statutes.",
+      "fix": "Cite specific modern statutory examples in counter-ledger point 3, such as Pakistan's Qanun-e-Shahadat Order (1984, art. 17) for financial contracts or Iran's Islamic Penal Code."
+    }
+  ],
+  "summary": "M18 is backed by authoritative scholarship and an honest counter-ledger on hudud/qisas exclusions, but requires revision to sync M18.json with M18.md on Ibn al-Qayyim's actual position, clarify Q 65:2 and li'an oaths, and make the comparative context concrete."
+}

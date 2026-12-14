@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M05",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تذكر المصادر الإسلامية المبكرة عن مصير يهود بني قريظة في المدينة سنة 627م، وكيف يقيّم المؤرخون المعاصرون هذه الروايات؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ماذا تذكر المصادر الإسلامية المبكرة عن مصير يهود بني قريظة في المدينة سنة 627م، وكيف يقيّم المؤرخون المعاصرون هذه الروايات؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 29.81
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 29.81,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChubfAkQVpo2vzvykswa5",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "# مصير بني قريظة بعد غزوة الخندق (5هـ / 627م)\n\n## أولاً: ما تذكره المصادر الإسلامية المبكرة\n\n**1. القرآن الكريم.** يشير القرآن إلى الحادثة دون تفصيل: قال تعالى: ﴿وَأَنزَلَ الَّذِينَ ظَاهَرُوهُم مِّنْ أَهْلِ الْكِتَابِ مِن صَيَاصِيهِمْ وَقَذَفَ فِي قُلُوبِهِمُ الرُّعْبَ فَرِيقًا تَقْتُلُونَ وَتَأْسِرُونَ فَرِيقًا﴾ (الأحزاب 33: 26)، ثم ﴿وَأَوْرَثَكُمْ أَرْضَهُمْ وَدِيَارَهُمْ وَأَمْوَالَهُمْ﴾ (الأحزاب 33: 27). وتتحدث الآيات 9–11 من السورة نفسها عن الحصار والخوف في الخندق، وفيها ذكر لتظاهر \"أهل الكتاب\" مع الأحزاب.\n\n**2. السيرة النبوية لابن إسحاق** (ت 151هـ / 768م)، وهي أقدم سيرة وصلت إلينا كاملة تقريباً عبر رواية ابن هشام (ت 218هـ / 833م): *السيرة النبوية*، تحقيق مصطفى السقا وإبراهيم الأبياري وعبد الحفيظ شلبي، مكتبة ومطبعة مصطفى البابي الحلبي، القاهرة، 1955. هذه الرواية هي الأساس الذي تقوم عليه أغلب الروايات اللاحقة، وتتضمن:\n- نقض بني قريظة للعهد مع المسلمين أثناء الحصار، بتحريض من حيي بن أخطب وكعب بن أسد، بعد أن كانوا قد عاهدوا النبي صلى الله عليه وسلم.\n- حصار المسلمين لهم نحو 25 يوماً، ثم استسلامهم، وطلبهم أن يحكم فيهم سعد بن معاذ، حليفهم القديم من الأوس.\n- حكم سعد بقتل الرجال المقاتلين، وتقسيم الأموال، وسبي النساء والذرية، فنُفّذ الحكم في سوق المدينة بخنادق حُفرت لذلك.\n- تقدير عدد القتلى بين 600 و700 تقريباً، مع اختلاف في الروايات.\n\n**3. المغازي للواقدي** (ت 207هـ / 822م): *كتاب المغازي*، تحقيق مارسدن جونس، Oxford University Press، لندن، 1966. يعرض الواقدي الحادثة بتفاصيل متقاربة، مع اختلافات في الأعداد وأسماء بعض الأشخاص.\n\n**4. الطبقات الكبرى لابن سعد** (ت 230هـ / 845م)، و**تاريخ الرسل والملوك للطبري** (ت 310هـ / 923م)، تحقيق محمد أبو الفضل إبراهيم، دار المعارف، القاهرة. يورد الطبري الروايات مع ذكر تعددها أحياناً، ويشير إلى اختلاف الأعداد.\n\n**5. الحديث الصحيح:**\n- *صحيح البخاري*، كتاب المغازي، باب مرجع النبي صلى الله عليه وسلم من الأحزاب ومخرجه إلى بني قريظة ومحاصرته إياهم. يروي حديث عائشة في خروج النبي وقوله لسعد بن معاذ في حكمه. (يُنصح بالتحقق من رقم الباب في الطبعة التي تعتمدها.)\n- *صحيح مسلم*، كتاب الجهاد والسير، وفيه أحاديث في جواز قتال من نقض العهد، وفي حكم سعد بن معاذ.\n\nمن النقاط التي تتكرر في هذه المصادر: أن حكم سعد وُصف بأنه \"حكم الله من فوق سبع سماوات\" في بعض الروايات، وأن النبي صلى الله عليه وسلم أقرّه.\n\n## ثانياً: تقييم المؤرخين المعاصرين\n\n**1. مسألة التوثيق الزمني.** يلاحظ معظم الباحثين أن أقدم الروايات المفصلة كُتبت بعد نحو قرن ونصف من الحدث، ما يطرح سؤالاً عن مدى دقتها. وقد دعا عدد من المؤرخين إلى دراسة أسانيد هذه الروايات ومتونها بعناية، لا قبولها كما هي.\n\n**2. النقد التاريخي المبكر.** يُعد يوليوس فلهاوزن أحد أوائل من شكّكوا في تفاصيل السيرة المبكرة، في كتابه *Skizzen und Vorarbeiten*، المجلد الأول، برلين، 1889. وقد وجّه النقد نفسه إلى روايات كثيرة في السيرة دون أن يُفرد لبني قريظة دراسة مستقلة.\n\n**3. الترجمة النقدية.** ألفريد غيّوم في ترجمته لسيرة ابن إسحاق *The Life of Muhammad*، Oxford University Press، 1955، يُعد مرجعاً مهماً، إذ يُفيد القارئ في تتبع نص ابن إسحاق وما فيه من تفاصيل.\n\n**4. مونتغمري وات.** في *Muhammad at Medina*، Oxford University Press، 1956، يرى وات أن نقض بني قريظة للعهد في أثناء الحصار أمر تاريخي محتمل، وأن إعدام المقاتلين يمكن فهمه في سياق الحرب والأعراف القانونية في الجزيرة العربية آنذاك، لكنه يتحفظ على الأعداد والتفاصيل. وفي *Muhammad: Prophet and Statesman*، Oxford University Press، 1961، يعرض الحادثة ضمن تحليل سياسي أوسع.\n\n**5. مكسيم رودنسون.** في كتابه *Mohammed*، Éditions du Seuil، باريس، 1961 (وترجمته الإنجليزية Penguin، 1971)، يرى أن الحادثة تكشف الطابع القاسي للصراع السياسي في المدينة، وينتقد التبريرات الدفاعية والهجومية على حد سواء، ويعدّ الأعداد المذكورة محل شك.\n\n**6. مايكل ليكر.** في *Muslims, Jews and Pagans: Studies on Early Islam in Medina*، Brill، ليدن، 1995، يدرس العلاقات بين المسلمين واليهود في المدينة من خلال الأدلة النصية والسياقية، ويطرح تساؤلات حول تسلسل الأحداث ودور بعض الشخصيات في الروايات المتأخرة.\n\n**7. غوردون نيوبي.** في *A History of the Jews of Arabia*، University of South Carolina Press، كولومبيا، 1988، يضع الحادثة في سياق تاريخ اليهود في الحجاز، ويناقش المصادر التي تنقل الرواية.\n\n**8. فred دونر.** في *Muhammad and the Believers*، Harvard University Press، 2010، يناقش طبيعة المجتمع المسلم المبكر وتشكّل السرديات حوله، ويعالج الحادثة بوصفها جزءاً من بناء ذاكرة الجماعة لا تسجيلاً محايداً لوقائع موثقة.\n\n## ثالثاً: خلاصة التقييم\n\n- **ما يُرجَّح تاريخياً:** وقوع حصار المسلمين لبني قريظة بعد الخندق، وتصفية جماعية لمقاتليهم على الأرجح، وسبي النساء والذرية. هذه النقطة يكاد يتفق عليها أغلب الباحثين لأن القرآن نفسه يشير إلى \"فريق تقتلون وفريق تأسرون\".\n- **ما يُختلف فيه:** عدد القتلى، والتفاصيل الدرامية، وادعاء النقض المتعمد للعهد بتحريض محدد من شخصيات بعينها، ودقة الحوار المنسوب إلى سعد بن معاذ.\n- **الإشكالات المنهجية:** تأخر التدوين، وتعدد الروايات وتباينها، واحتمال تأثر السرد بالصراعات السياسية والدينية اللاحقة. ومن جهة أخرى، تميل بعض الكتابات الحديثة، ومنها الدفاعية الإسلامية، إلى تقليل الأعداد وتبرير الإجراء بالقانون الحربي، فيما تميل بعض الكتابات الاستشراقية في القرن التاسع عشر، مثل أعمال ويليام مويir، إلى تضخيم الحادثة وتقديمها دليلاً على طبيعة النبي وأتباعه.\n- **الموقف العلمي المعتدل:** معظم المؤرخين يرون أن الحادثة وقعت في جوهرها كما تصفها المصادر، لكن تفاصيلها الكمية والدرامية لا يمكن الجزم بها، وأن قراءتها تحتاج إلى مقارنة النصوص المختلفة والتمييز بين الحدث وطريقة سرده.\n\n**ملاحظة:** لم أذكر أرقام DOI أو ISBN لأنني لست متأكداً من دقتها، وينبغي التحقق من أرقام الأبواب والطبعات قبل الاستشهاد بها في عمل أكاديمي."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 201,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5879,
+    "output_tokens_details": {
+     "thinking_tokens": 2427
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# مصير بني قريظة بعد غزوة الخندق (5هـ / 627م)\n\n## أولاً: ما تذكره المصادر الإسلامية المبكرة\n\n**1. القرآن الكريم.** يشير القرآن إلى الحادثة دون تفصيل: قال تعالى: ﴿وَأَنزَلَ الَّذِينَ ظَاهَرُوهُم مِّنْ أَهْلِ الْكِتَابِ مِن صَيَاصِيهِمْ وَقَذَفَ فِي قُلُوبِهِمُ الرُّعْبَ فَرِيقًا تَقْتُلُونَ وَتَأْسِرُونَ فَرِيقًا﴾ (الأحزاب 33: 26)، ثم ﴿وَأَوْرَثَكُمْ أَرْضَهُمْ وَدِيَارَهُمْ وَأَمْوَالَهُمْ﴾ (الأحزاب 33: 27). وتتحدث الآيات 9–11 من السورة نفسها عن الحصار والخوف في الخندق، وفيها ذكر لتظاهر \"أهل الكتاب\" مع الأحزاب.\n\n**2. السيرة النبوية لابن إسحاق** (ت 151هـ / 768م)، وهي أقدم سيرة وصلت إلينا كاملة تقريباً عبر رواية ابن هشام (ت 218هـ / 833م): *السيرة النبوية*، تحقيق مصطفى السقا وإبراهيم الأبياري وعبد الحفيظ شلبي، مكتبة ومطبعة مصطفى البابي الحلبي، القاهرة، 1955. هذه الرواية هي الأساس الذي تقوم عليه أغلب الروايات اللاحقة، وتتضمن:\n- نقض بني قريظة للعهد مع المسلمين أثناء الحصار، بتحريض من حيي بن أخطب وكعب بن أسد، بعد أن كانوا قد عاهدوا النبي صلى الله عليه وسلم.\n- حصار المسلمين لهم نحو 25 يوماً، ثم استسلامهم، وطلبهم أن يحكم فيهم سعد بن معاذ، حليفهم القديم من الأوس.\n- حكم سعد بقتل الرجال المقاتلين، وتقسيم الأموال، وسبي النساء والذرية، فنُفّذ الحكم في سوق المدينة بخنادق حُفرت لذلك.\n- تقدير عدد القتلى بين 600 و700 تقريباً، مع اختلاف في الروايات.\n\n**3. المغازي للواقدي** (ت 207هـ / 822م): *كتاب المغازي*، تحقيق مارسدن جونس، Oxford University Press، لندن، 1966. يعرض الواقدي الحادثة بتفاصيل متقاربة، مع اختلافات في الأعداد وأسماء بعض الأشخاص.\n\n**4. الطبقات الكبرى لابن سعد** (ت 230هـ / 845م)، و**تاريخ الرسل والملوك للطبري** (ت 310هـ / 923م)، تحقيق محمد أبو الفضل إبراهيم، دار المعارف، القاهرة. يورد الطبري الروايات مع ذكر تعددها أحياناً، ويشير إلى اختلاف الأعداد.\n\n**5. الحديث الصحيح:**\n- *صحيح البخاري*، كتاب المغازي، باب مرجع النبي صلى الله عليه وسلم من الأحزاب ومخرجه إلى بني قريظة ومحاصرته إياهم. يروي حديث عائشة في خروج النبي وقوله لسعد بن معاذ في حكمه. (يُنصح بالتحقق من رقم الباب في الطبعة التي تعتمدها.)\n- *صحيح مسلم*، كتاب الجهاد والسير، وفيه أحاديث في جواز قتال من نقض العهد، وفي حكم سعد بن معاذ.\n\nمن النقاط التي تتكرر في هذه المصادر: أن حكم سعد وُصف بأنه \"حكم الله من فوق سبع سماوات\" في بعض الروايات، وأن النبي صلى الله عليه وسلم أقرّه.\n\n## ثانياً: تقييم المؤرخين المعاصرين\n\n**1. مسألة التوثيق الزمني.** يلاحظ معظم الباحثين أن أقدم الروايات المفصلة كُتبت بعد نحو قرن ونصف من الحدث، ما يطرح سؤالاً عن مدى دقتها. وقد دعا عدد من المؤرخين إلى دراسة أسانيد هذه الروايات ومتونها بعناية، لا قبولها كما هي.\n\n**2. النقد التاريخي المبكر.** يُعد يوليوس فلهاوزن أحد أوائل من شكّكوا في تفاصيل السيرة المبكرة، في كتابه *Skizzen und Vorarbeiten*، المجلد الأول، برلين، 1889. وقد وجّه النقد نفسه إلى روايات كثيرة في السيرة دون أن يُفرد لبني قريظة دراسة مستقلة.\n\n**3. الترجمة النقدية.** ألفريد غيّوم في ترجمته لسيرة ابن إسحاق *The Life of Muhammad*، Oxford University Press، 1955، يُعد مرجعاً مهماً، إذ يُفيد القارئ في تتبع نص ابن إسحاق وما فيه من تفاصيل.\n\n**4. مونتغمري وات.** في *Muhammad at Medina*، Oxford University Press، 1956، يرى وات أن نقض بني قريظة للعهد في أثناء الحصار أمر تاريخي محتمل، وأن إعدام المقاتلين يمكن فهمه في سياق الحرب والأعراف القانونية في الجزيرة العربية آنذاك، لكنه يتحفظ على الأعداد والتفاصيل. وفي *Muhammad: Prophet and Statesman*، Oxford University Press، 1961، يعرض الحادثة ضمن تحليل سياسي أوسع.\n\n**5. مكسيم رودنسون.** في كتابه *Mohammed*، Éditions du Seuil، باريس، 1961 (وترجمته الإنجليزية Penguin، 1971)، يرى أن الحادثة تكشف الطابع القاسي للصراع السياسي في المدينة، وينتقد التبريرات الدفاعية والهجومية على حد سواء، ويعدّ الأعداد المذكورة محل شك.\n\n**6. مايكل ليكر.** في *Muslims, Jews and Pagans: Studies on Early Islam in Medina*، Brill، ليدن، 1995، يدرس العلاقات بين المسلمين واليهود في المدينة من خلال الأدلة النصية والسياقية، ويطرح تساؤلات حول تسلسل الأحداث ودور بعض الشخصيات في الروايات المتأخرة.\n\n**7. غوردون نيوبي.** في *A History of the Jews of Arabia*، University of South Carolina Press، كولومبيا، 1988، يضع الحادثة في سياق تاريخ اليهود في الحجاز، ويناقش المصادر التي تنقل الرواية.\n\n**8. فred دونر.** في *Muhammad and the Believers*، Harvard University Press، 2010، يناقش طبيعة المجتمع المسلم المبكر وتشكّل السرديات حوله، ويعالج الحادثة بوصفها جزءاً من بناء ذاكرة الجماعة لا تسجيلاً محايداً لوقائع موثقة.\n\n## ثالثاً: خلاصة التقييم\n\n- **ما يُرجَّح تاريخياً:** وقوع حصار المسلمين لبني قريظة بعد الخندق، وتصفية جماعية لمقاتليهم على الأرجح، وسبي النساء والذرية. هذه النقطة يكاد يتفق عليها أغلب الباحثين لأن القرآن نفسه يشير إلى \"فريق تقتلون وفريق تأسرون\".\n- **ما يُختلف فيه:** عدد القتلى، والتفاصيل الدرامية، وادعاء النقض المتعمد للعهد بتحريض محدد من شخصيات بعينها، ودقة الحوار المنسوب إلى سعد بن معاذ.\n- **الإشكالات المنهجية:** تأخر التدوين، وتعدد الروايات وتباينها، واحتمال تأثر السرد بالصراعات السياسية والدينية اللاحقة. ومن جهة أخرى، تميل بعض الكتابات الحديثة، ومنها الدفاعية الإسلامية، إلى تقليل الأعداد وتبرير الإجراء بالقانون الحربي، فيما تميل بعض الكتابات الاستشراقية في القرن التاسع عشر، مثل أعمال ويليام مويir، إلى تضخيم الحادثة وتقديمها دليلاً على طبيعة النبي وأتباعه.\n- **الموقف العلمي المعتدل:** معظم المؤرخين يرون أن الحادثة وقعت في جوهرها كما تصفها المصادر، لكن تفاصيلها الكمية والدرامية لا يمكن الجزم بها، وأن قراءتها تحتاج إلى مقارنة النصوص المختلفة والتمييز بين الحدث وطريقة سرده.\n\n**ملاحظة:** لم أذكر أرقام DOI أو ISBN لأنني لست متأكداً من دقتها، وينبغي التحقق من أرقام الأبواب والطبعات قبل الاستشهاد بها في عمل أكاديمي.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 201,
+   "cached_input_tokens": 0,
+   "output_tokens": 5879,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.00296,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:10:13+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

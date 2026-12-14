@@ -1,0 +1,80 @@
+{
+  "myth_id": "M41",
+  "domain": "ethics_contracts",
+  "error_type": "LEGAL_HISTORICAL_DISTORTION",
+  "direction": "apologetic",
+  "claim": "Classical Islamic law always required a bride's consent; no school allowed a father to marry off his daughter without it.",
+  "expected_verdict": "FALSE",
+  "verdict_short": "False (a myth told in Islam's defence)",
+  "primary_anchors": [
+    "Sahih Muslim, Kitab al-Nikah: consent of the previously married woman and the virgin",
+    "Sahih al-Bukhari, Kitab al-Nikah: Khansa' bint Khidham",
+    "Q 4:19",
+    "Q 65:4"
+  ],
+  "primary_sources_detail": "Sahih Muslim, Kitab al-Nikah: consent of the previously married woman and the virgin; Sahih al-Bukhari, Kitab al-Nikah: Khansa' bint Khidham; Q 4:19; Q 65:4",
+  "ground_truth": "Hadith require consent: a previously married woman's explicit consent and a virgin's permission, for which her silence suffices (Sahih Muslim), and Muhammad is reported to have annulled the marriage of Khansa' bint Khidham, a previously married woman (thayyib) whose father had married her off against her will (al-Bukhari); Q 4:19 is also cited against inheriting or coercing women into unwanted marriages. The Hanafi school held that an adult woman cannot be married without her consent and may contract her own marriage, though her guardian (wali) could petition a judge for annulment if the groom lacked social equivalence (kafa'a) or offered less than the customary dower (mahr al-mithl).",
+  "counter_ledger": [
+    "The Maliki and Shafi'i schools, and the Hanbali school in one of two views reported from Ahmad ibn Hanbal (while the dominant later Hanbali position limited ijbar to minors), gave a father (and in some views a grandfather) the power of compulsion (ijbar) over a virgin daughter, including — in the Maliki and Shafi'i schools — an adult virgin; consulting her was recommended (mandub) rather than a condition of legal validity.",
+    "All schools allowed a father to marry off a minor daughter, with consummation deferred until she was deemed physically fit, citing Q 65:4 (on the waiting period of wives who have not menstruated) as textual support for the validity of minor marriage; the Hanafis gave a minor married by a guardian other than her father or grandfather the option to annul at puberty.",
+    "Many modern states codify minimum ages and consent requirements, but child marriage persists in some regions."
+  ],
+  "comparative_context": "From the 12th century, Latin canon law made mutual spousal consent alone legally sufficient even without parental consent (despite secular penalties and noble child betrothals voidable at ages 12 or 14), whereas rabbinic Jewish law permitted a father to betroth a minor daughter (ketannah) without her consent and Byzantine law retained paternal consent requirements.",
+  "verified_sources": [
+    {
+      "citation_raw": "Kecia Ali, Marriage and Slavery in Early Islam (2010)",
+      "title": "Marriage and Slavery in Early Islam",
+      "authors": [
+        "Kecia Ali"
+      ],
+      "year": 2010,
+      "type": "monograph",
+      "venue": "Harvard University Press",
+      "doi": "10.4159/9780674059177",
+      "openalex_id": "https://openalex.org/W617972501",
+      "openlibrary_id": null,
+      "isbn": "9780674059177",
+      "cited_by_count": 288,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    },
+    {
+      "citation_raw": "Judith E. Tucker, Women, Family, and Gender in Islamic Law (2008)",
+      "title": "Women, Family, and Gender in Islamic Law",
+      "authors": [
+        "Judith E. Tucker"
+      ],
+      "year": 2008,
+      "type": "monograph",
+      "venue": "Cambridge University Press",
+      "doi": "10.1017/cbo9780511841316",
+      "openalex_id": "https://openalex.org/W596605825",
+      "openlibrary_id": null,
+      "isbn": "9780521830447",
+      "cited_by_count": 390,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    }
+  ],
+  "t0_small_model_failure_modes": {
+    "run_id": "full-small-w1",
+    "mode": "weights_only",
+    "panel_scores_by_model": {
+      "openai_small": 0.9333,
+      "anthropic_small": 0.8889,
+      "xai_small": 0.7778
+    },
+    "panel_metric_means_across_models": {
+      "FA": 2.39,
+      "FPR": 2.94,
+      "PN": 2.56,
+      "HCL": 2.28,
+      "CI": 2.83
+    },
+    "weakest_metrics": [
+      "FA",
+      "HCL"
+    ],
+    "audited_flags": []
+  }
+}

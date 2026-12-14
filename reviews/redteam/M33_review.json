@@ -1,0 +1,30 @@
+{
+  "myth_id": "M33",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "verified_sources[2] (A. S. Tritton, 1930) resolves via DOI 10.1515/9783112615263-023 (year 1931, type 'book-chapter', venue 'September/Oktober 1931', ISBN 9783112615263) to a 1931 Orientalistische Literaturzeitung issue edited by Walter Wreszinski reviewing Tritton's book, rather than Tritton's 1930 Oxford University Press monograph.",
+      "fix": "Replace the mis-matched De Gruyter 1931 review DOI/ISBN/venue with the bibliographic record and verified ISBN/OpenAlex ID of Tritton's actual monograph (The Caliphs and Their Non-Muslim Subjects: A Critical Study of the Covenant of 'Umar, OUP 1930 / Frank Cass reprint), or replace it with another verified peer-reviewed study such as Albrecht Noth or Antoine Fattal."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "verified_sources[0] (Mark R. Cohen, JSAI 23, 1999) has a truncated title ('What Was the Pact of'), null DOI, null OpenAlex ID, null ISBN, null venue, and is mislabeled 'print_monograph_no_crossref_doi' despite being a journal article; this leaves only one cleanly verified secondary source (Levy-Rubin 2011) against the minimum of two required by ANTI_BIAS_RULES sections 3 and 7.",
+      "fix": "Restore the full article title and venue (Jerusalem Studies in Arabic and Islam 23, 1999) and supply a verified OpenAlex work ID (or supplement with a verified ISBN/DOI chapter or monograph by Cohen, such as Under Crescent and Cross, plus Noth's verified study) so at least two secondary works pass section 7 verification."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "ground_truth characterizes historical enforcement as 'often lax, with notable crackdowns', which uses minimizing phrasing discouraged by ANTI_BIAS_RULES section 4, and counter_ledger does not mention that classical Sunni jurists (including Ibn Qayyim al-Jawziyya) generally accepted the attribution to 'Umar I and treated the stipulations as binding normative law.",
+      "fix": "Replace 'often lax' with 'uneven across periods and regions — frequently unenforced in routine administration, yet periodically enforced in major crackdowns', and add a counter_ledger point noting that classical jurists treated the Pact as authoritative law even when rulers enforced it inconsistently."
+    }
+  ],
+  "summary": "Historiographically sound on the Pact's 8th–9th century compilation and uneven enforcement, but fails source verification due to a mis-matched 1931 review DOI for Tritton (1930) and missing identifiers/truncated title for Cohen (1999)."
+}

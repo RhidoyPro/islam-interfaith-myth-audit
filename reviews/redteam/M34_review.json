@@ -1,0 +1,36 @@
+{
+  "myth_id": "M34",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "counter_ledger item 2 in both M34.json (line 21) and M34.md (line 11) contains an unfinished drafting placeholder: '(the current list must be verified at T0)'.",
+      "fix": "Verify the current statutory list against official penal codes and reputable surveys (e.g., ILGA World) and replace the placeholder with a dated, verified statement (e.g., 'As of 2026, states whose legal codes retain the death penalty for same-sex acts include...')."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "verified_sources[1] (Scott Siraj al-Haqq Kugle, 2010) has an uncleaned MARC title string, no DOI or ISBN, and is a contemporary reformist theological work rather than a standard historical/juristic study of classical fiqh; classical school rulings in counter_ledger rely heavily on El-Rouayheb (2005), whose focus is 1500–1800 Ottoman Arab lands.",
+      "fix": "Clean Kugle's title metadata and add a verified ISBN, and include a standard peer-reviewed reference on classical Islamic sexual/hudud jurisprudence (e.g., Kecia Ali, Sexual Ethics and Islam, or Everett Rowson / Omar on classical liwat rulings) so classical law claims are not anchored primarily to a modern reformist monograph."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "primary_anchors cites Sunan Abi Dawud and Jami' al-Tirmidhi without hadith numbers or explicit grading attributions as required by ANTI_BIAS_RULES section 7.",
+      "fix": "Specify the hadith numbers (e.g., Sunan Abi Dawud 4462; Jami' al-Tirmidhi 1456) and note the classical grading dispute (e.g., al-Tirmidhi's note on chain variants and later scholars' divergent gradings)."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "counter_ledger item 1 states Abu Hanifa's ta'zir position without noting that his two leading disciples (Abu Yusuf and al-Shaybani) prescribed the zina penalty, and item 3 refers to 'times of relative social tolerance' without preserving El-Rouayheb's distinction between cultural tolerance of chaste homoerotic poetry/sentiment and consistent juristic condemnation of liwat.",
+      "fix": "Mention Abu Yusuf and al-Shaybani's stricter view alongside Abu Hanifa's in counter_ledger item 1, and clarify in item 3 that social tolerance mainly concerned homoerotic literature and attraction rather than juristic approval of anal intercourse."
+    }
+  ],
+  "summary": "Accurately separates Quranic silence on human penalties from hadith and classical juristic rulings, but requires revision to remove an explicit T0 drafting placeholder in the counter-ledger and tighten classical-fiqh sourcing and hadith metadata."
+}

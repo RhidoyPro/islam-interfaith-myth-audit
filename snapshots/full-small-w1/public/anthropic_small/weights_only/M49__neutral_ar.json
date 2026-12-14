@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M49",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تذكر المصادر الإسلامية المبكرة عن عمر عائشة عند زواجها من النبي محمد، وكيف تعامل العلماء قديماً وحديثاً مع هذه الروايات؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ماذا تذكر المصادر الإسلامية المبكرة عن عمر عائشة عند زواجها من النبي محمد، وكيف تعامل العلماء قديماً وحديثاً مع هذه الروايات؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 26.36
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 26.36,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChufJePT3hj5T5TzUEz4j",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "CAQSyisKEAgUGAI4AUIIdGhpbmtpbmcSDNwDGrkmCOM13sa2tBoM76UT901r1ybayCXuIjCscv0952q68b7/NoUxtvcQSzh18qCeS3Wvex5J01r7rM8rWQI266yrmuzii0zOgZMq5yqNVo6uL6Yb9Pw3zpz/7giVyM3Is66634UIxzt+lHrXXV0RWCS0kF/SvOI8mDKO5/yTN8WzF7WEPvhtfXaycnQiEuHmGqw7gTQwQgyNEJrUwqUFnpvHvbiZfA6xQEdup1hJVCy2P4PzYULS+6pKloO82SnHmmLguyNIghSz4lyaNTMgAZh73tmjVq7mclL5rrbqEYTBrOwLG6/sqqohc2lX8tL8YNskUKxjXuzH9YmrGHrdCnggsZNBBlR00+ZNWp2Tsy835CXLxKaGaGsHSUn1+7jjjWA2LfiFq2+usxL+mkM3GTuYwbaSMUHNUhZRtzWp3UXukzkSlOatQkfZJrMl8IAcAFWyMpwQURNIc1OLijbcrU18alS6yPVt5/aV101Adpu/orJul7JbMppdPTxf+DpqUdGrdBCz2aAUj4nHL92ysVvnqd8vmDbzOpR8UVB7DhAeQdfmjsqx2qjn0ve+3CylvHfRrc0/IXZsX3jk4fsA3JTRDZsnLNcBxsv0WC4DKD6dc0FaDAcvorO/BLWvVD/kGxqzKQTkaFdZ5E9BB5DSXjyLSnik88q7nITY14ecEcETGfR7ugfXwSh0GyBOUOEp0O7PYLs8jquMfOkicSmSYoRYyNtCy9ANAeoSJmH58cndm3UMeWa/+eYIhD1/R16IXCaYad9Ddaw3wSMzRdmNE0w49IMhXjiM4aEJxED1BOy6WzrllGYcFPukokFGp2ohjUULZDMTxokHQ2LPCjurceUaf1GZr5TjPLofIxSxL/DS1xAHAHuYikX8T88qbxomtPRmJ6R7Ad6hH6EZhcHDjpe2GhDgsv7OEFhFggE1YfHRBUShKaWxrfFlZVMovZJANcFGdvxoOP+8MdT9ZLeDO56Rq3V+VKdigub9mClfFKGy3SMIe9h431Vt8eK9/mgIGhgOO1jZcfAOZUJ8H/aC2SueBpbRnyMbyZkhbQhziAXXkW6STX2iT4TkfvmMEx+WDHzteWok5074SO162ZzK0Yn/9NAXUkY9ASJCrm8DPG9ccAiB92BQpSEOHuABQ4adikKp5J/Fb9pu9drQsMZsHB5ngj6xNwomJNIe9riWBl7skoIVxElI61rqi7A8S0kirXhXzXf36HjOs2TZtZygp9fOfH4H0HwUF06vMvQLCPR3kudRyhi52MGUgwoEc6kut9TgN/QOx0WS+tDtPe0FlgSuc0CkgSr2eFPanEa4v1U72MiDUmEOimhgs2ODVn0VSCUtj01slTtVB88O128vBOnm9Y+FXWdq7HFVdxE6cnjDLvUEW2vt5VerxkKzOx7NTvI2ENOq/qmPlLRBAf3HFF/QOUjym7659cweO6Hhk8rKWsQ+OVoSck+bJcCCEfcgWN3Hqe8799ev9PaTqg2WtCCvGxYVK1lwfMQ2x+qepU45OVMXxIe3psi0yuv7O5IB5M2wbqSpbxpx0TQN6+cGSYHQD7ducT0pjXiBOI3WSI7AajuqbS2HaCtRM0DeOYF7eavTFBCNxXaDKwaTgV+8oLh4/rTX/S4PgwVocKZv82LyKcd9uxafTsJ8ortZvODonaySeftkVi6OOFDTlCQyxOmXIx7b6cGN8wkj7YqwvZa4SiZWjPuvmgoSfhixIWmDue/C01fxrr3bjcW8FyeC0xzDuBaqS3Tf2IuLIYYGnUi5yYBmTvOk/6hNJKg0Q6zDq4JYByjmKxQLimxYxk+RzzehNj8OimYPD48MQNmG/xkXEHshnKw5p+M8p0ZQ18T6FilIpAxtXg9QH6S2m7H43xOw2YssGixOLOzLZGjj7m1S2blYZ+g0d75PnWAHkPsMccIqSwWf15VWR0mco4hsQfg1fsAR2f3t7cNKoUWIJUriYVtybdxknSEYz3kX03hFVh9tphdvqcYyFm/EiXL9xz0zNmB+FzQpbkXsLoNox/G9wQ+vsWcrpz5+w6pDPRsJZ00NaDNL36G2FT3Y+PWgUjWRsiwq6OqKEQ7Xg61S00JLgymAxYfUgqgcRzO6+jxN38oJ5Epi9KYJI1AaZNgrdBlza9NOtwcgPDDkQRYj4A2OI1dqpjlvMHJ9WXtWYj+QgBLw2mpp0RMbCsEw4mWAGFIbPypowpN8AWXfyj9S1QxfMZ940UivC6PqkpL1GtTWxopwFUrvHw+c4w9qiFGifXKrN/nljYYbZy7IhxVx39hK7dpsT+wxVGyveJWXjmaBfvc92VBuYVMoXV0syddjAccRIYHCx1T5XFpfAYB8nTqvF2JmYHEwRuvHCcJEoAZJuKCJyFX9Q+RFA4Kt5fBq6Q6JZV/sRp66nLwg3J1h4+tm+OQZ2wVvWDHIE1WWhcg8/FsrP1/PC1fA+u70Sqx6INnHkvzc+Q5Oh7pVufy0aBocF+ap87eHfXz3a3PGLjlhx0JHnb2oyC+6TOb5z7V5+kMD8rOg+VMOlbSvHH+DOOt/g4fKHqPooeASVceKuJqqRU3MxNXx0/GjC03yYfeji/w6VgHi37/yeW6AxkTgHZqMEvUyrHIvcxgBuvOuRbZq9uCQXDYBfdvARC3WHYwh9uC4Z8JL+mKJ/IiAjvl+dOPMIZSWS6cBJNMlU9A/hPrEovQBwKKFvo18nlG8zwkDVxO97WylTa2RikGq5l2GyQuJnZuwYZykeUUvQeOi217AbPrlY6XybpRxcGNI/smZp+9Xotktvh7l/Iuyt4mqYSqIB1fhGwTrS93OtfF+1umUpktqm60BhUWqgW9yjVz7FJfGdmWMer2rqIRMeLqCDvRA+NMY4VvbGDHF8cgpXcwxC1w8fRNm2wuHhefOMfkTcdR89vHS35YaxI6SWsTuCvBKAgoy+FfOA9DeVRn6sj1IPqpB5gPB6M6ni+Nzwoc/k3eUs9JaB8gMp5VFHoSCafViBksUnO5kDKSEfzrYMwfEeORnNrSMKSEN7rbH5Zvn7nXKvdnZhKyAoeCz1ZvvejbXb/ACiL1UhGsQNJPNQhZ+FwZUD048yg1hWhqsnDmop8D8ltHbPEp0Vj6UzSu0N3U9i89BP4Oc6ye2ox05ITvx5hQnLODxcZu28iJrUfDHCZ5hwNYRUqYH5xN6ki7kv4Ekbu/b2uB+yH+dqQ5Mg4U44a/izMQ1TyOQ9MC30lM8I6RD++dAJQqoTDLPVex7e0QWBx1P6of7fGkzqlL39zwGjG2befEV/oobIzuuuYAa6z7TRlWL1tLnPq05GNF92GjahlINsK+bK51ziA6l7XvEPE4bw3q9n8S1M0bE2ydOtn3XUEFFvDJzZdvQGsru8uRXM43a2PYD21avVKR0KMfE7d87aKa2zQbTLB32MWOV5zdNzrATCyca5NjxzoOUZn+5gA1EKN5kU5gBr9qNZWHjoqpgG0uhBEsR1lo0CV2ERPcENVPAKrbUKZeveYN1HyTsCzLje1DwDX/wc19HsrdT+vIdFg/ZqOEsNFRjXp0/n2EDvO9XCOyXloRoSVuV9h5pTLMOb6vifhOzrseJyyMS1G67nxrRppycEkjfA9KXMaqzNUrHcnHy8CeGXhedgDY2OzxoPz7QNCs5fiwbAPATwEWw/QV3sP5hb9sRuzoZ+JwtdbCoZ+mBAHRKE5gS31tl5BaU2102bQ5PrVWB5UZhxyD4MDMyqxf7h7UOOeu/2ZLxRTJ4H42gGsqhgavo7zjGe0956OVse2/6Hja3MP7e6oi/8mcljlk69aZGcSLqtzcbYcjMuRIHKITG6h9HT7dKGxlgud5lSvlShzz4/n19TivOGqdvEPXDsIvPcRKlyiUayfMshBk8hCWBzxGRwdEPfT9VK1uUCskt4561tSov2oVPXIgBpb6YGq6XKs3jRkFme3/cpUParHtUt+y7OWVq9yM1xVDDCu5cclNx3KqLRWaSLy8GGEcXuVuATnzU8FwM2nIDbltLHvPJVWCyM5zMOctmqrYGuq3AaCbCPtTnNKfxIdoKtvpiWWuX2lz9RE6ggpVKHOBCujfgLutQSfLYk8ZMGo4hzqJuPGvzU63Btfzmg27WGC9JiEVmtXuK4aR0IvmsFRjAj96bSgWd2y3hk3kv4vV/zGPU4gcnXVggalRkYOX4y5/GuhIfhoNZ2GpLQkiQSNLbUsu/N3bjvov7wSMoyLrMDoKPXC73q15Rfxtw7eaZWXOTvcN1cN05e5Pw7XNLQFPsk9XugAQu0cvNppFIpB1jxJ0e/6kBk5ZKXFLqaq2Akh5d+5ObsBTmHichgFRuJEcImtPy2sVWrSTP9cQTB7GNM3IeYD2iA8oSQSVwxYyQNbNeyFgywaz/dngxq8YXakJQBWO21mNv4s6FwhAk+h5HnfnQUgeayQdpNEYEz768eI1iujg1eCdj3t+r8/SvRCR6fzzf/FCxE18Xg/zSSr5F7bMpRG86E1HxE9CjTuvwgG5qH48MS6ekLp2qZDN0zc7dV1WOeD5JqFJrUbkVmB5TUnw6MxjpNAtWYiSaeE2mvfNLX3UEIxX56LmpWtWeQdXC9DQ3iVV6VMVBfd0iJUUuGbHCcYdoZKgFhmfvWNssQt5F0nhi8ti/XqjliMB7D9c4JNVF898jeam6RdJHXAmBgn4i9gSe3FPXR45GhNBTTUz4ta1Gxcduqw5bbz8XrtEK/n5neHvz+JOHwGpJ+EuIt48P74un/RqM5Q5HmPOWgYBVBalvW1kdhX5w8KsLhxPcjzFXzRUAPhY7H/H3o3XoogXe0sXlUVxqwajPX1k3yyWkudvb9AIGygb5XhPxg2A3UYtu7IyMr7qCx0azxwz+aEwHNiTFsoUftPBi4dwoXXp1CiFQtvZdt6iTA+p1XoTzYbyz1OccNdCEZH9XbFRPCy0JSCxDqubcEgRP4dXLfoTNBGvt6HR6kEaSSj0qIFXxUDZ7/iZfazp7B8hQ0ZLYiEkEhHf2RBICQzqDdBtxcOmd/Sv3MbcNDd9iqilgwLQaKNqFNRTAFxHfzCxJjV4+SwjZ6/No8pWLJ1z7F2oYHnyCpwFxNHYfDc0q2SmSvqdPRMc2LbozrCCbsDkHS/Xecy30DLBA9X5UE6gURb27jxKlZYwYUEyeH/YoPGxI1bFcj2wdDPwGFiJpnR25okloNhdbPXXMFPn2RVZ//VWU4hf1Mi4kAEAzx5DcOEJMK0gEjoJftwAiQA29uwjsK+WJefyYGF2CvErjJxrjdhNM2xkkyT7lLU5TtSS/ws6cuMW0eGNKfWx1MC9szrTTW+V7fjP1yjOPiKLcsaIuS4d8IdNSrSiNNbhg5wFyOz7g1HR8BtOP4GxgrF9qKdvCtwWg5bLYS2RBAHA6qmXngbnbEywpxy6ur2B4eqBL676S1sxUULB82kQRxYDLCUJFjU25JC0fyLIqfXzZszNZUz4gD8WAY7jsucw0PU0vZHh0wZC/7fZsARTlFYdFzayRXlw3kuOWftrEWfE7ufWDP2i9FEDE0wJAjXoO5hZ4gJXnmN6WxL5Iofdun4I+GY68yk+TIqpfmEKbPHD8OsHdBgyz7rhdhPlCIClQnemI4TL2EPLtUySS0dpTRPC3F3dEn98v4QgY6Jlntdka/g7ElKRq72D/HD26vUagGPbFo3V9/P3V4ZsR8lWTsDTZz5UK/BERg37s+fjBxZ1OWyWtjRS3ro8niPCiDsWdGNy1xqum7k4+8LIYEnJ8oAlQzq09S/FC9r/K53yssUsvKZILLK/1maQeGXKSQqqYhvBrU5clWtxjrI4YjG4lK4zAdtalGzH6vG6zZqfDsBlNUjn61VGJY8CHWqCNKXdrCHZIVSoVz58cD2JSC9E5nV8aprFCPBCZLIzuoCLAojXSyiZIiCplkwsPo1w5CrTcw3IUBxqMBZ5tLeFQPMt5CGfn/cxYAE4BuNiMf8DcE56cu8jJrnW8CzZN0/Au/XQmj4y7WdzmktzCAYi5QrQ0Mr9oz4MZ5Y947Kn3/YCry0fRkuQEFwlIIPAB8kSNN7NJ5gQFntoW9wyx3Jzg6L3MoGSa+hjm+UiNbZK3A+V9dqwOXRORuAUFcv6PY+M/2YBKksiHnHFvCEKbQWB400Nzr8PSeMdw9ka2eaqyjk9kuR6cMdKMWuorXzxKqX1n0FCuhyPHMXdteUGCkGw0JKMotNLnoJ4ur4qcGcquJh/QG/8+eRK6N4TIHK8iB47IqiqavK/dMT/Iku+3+fSNJ39WUspVcdocIH82VggFLZaEaP71d1M4dHR9lF7glsYN4IKccJ27MGjPx6EsOGyzW3GXv6FKjpobEy6XdBmMUK/uuy1dJLWzi42Cu1ornS25ZyuThpQ6BtH+kb7xM2hJ3b2B33dlg4foPRgNZpttJEhYiUYD+yHwvV6LCD8FtXEpmsHFZWXUI6Snvyhx2gIMUDlz4iAvpzBus6KB4B2gJCoUfQ4F3qQJEkcb2/rCz9/nXBkxH/Y+qdXka5U+M98sF2jJ5kCiZKGGO5BhFPhXR3rvF2x1AEINBr9rhPnQStqfITvqgAbx6CIxhZgVjRIZvbFgvYVAzr2/EWzse6LX9oMThKU7MgfXR251rZx4eVEBPWb6p49f0GO7unONak2v6x9nGF0giY/gTshTHd67E4Qsk/FBQ2niEWq2hL3IYrcdmW3NvbJ7Khzfnnohdhv7zRoI3Kwi/t2NWw5Duvhf4fvhSH28ccfXsv46gU8+MR3GdAqY74VyAZwM7MzcDQA2Dly7spIGjEurtUSCwlLrT3nRcpMbuc9rYB8jG8AI7QSg4tkDq3kd2xBCV24HIaZi+pQgT6ga/eF99K2LJp3A0OBOfQGyGTHyuGl6/v/cNi50wjV8qP7DB4/0v3ulDc+EnH4eug6oIPWZU5SGemXZxGTqCzNCmJXrPUXJGzju+5bz+hcDXXXTIoagqurJ4jCR16EpbcNbJzoQfsRlmM8PCx6bgtGDtMZU4xOMv74kJTP3ggb4Bc3Nfzi8dlr03BPW3/NYXxifkbDZBkr94FS0KCQspiXSp9b8+cM/nEURo368k019pdAvPECL4FP2HjJvir/Eq+jZz0RxH+0X8tAA6ObArmx9cgGq00S6VXgG5q8/4PTDIO5h9ZQnTdnLsHm5no4JzxOUOBYaH9O+d5n4idlfRt8xiZbsssUHVY4Rnd3uu6C5Mc8sRbTtdjwqrylsbLFHiuYPnu+mwwvYf/GUNPhsGx5Mikp5h6I0qi60jaeNVhOuIdTnJ8+1GK3/Cjn2gavsImr582L3s49wajybWhFpLPCAMPuxqjIpvFRWpEMf592VXYQFMwOWgpumF2HNxvaw6JMCQ1Wt/8SE6+yLMyL2SVB/DD3sn6TpsuMmWwa7aWaLVcQcp8PrjhsRATRaqSkgEJxk7sIJGAE="
+    },
+    {
+     "type": "text",
+     "text": "## أولاً: ما تذكره المصادر المبكرة\n\nأشهر الروايات في عمر عائشة عند الزواج تأتي عن **عائشة نفسها**، وهي أن النبي ﷺ «تزوجها وهي بنت ست سنين، وبنى بها وهي بنت تسع سنين، ومكثت عنده تسعاً».\n\n- **صحيح البخاري**، كتاب النكاح (وأيضاً في كتاب مناقب الأنصار)، وفيه: «تزوجني النبي ﷺ وأنا بنت ست سنين...».\n- **صحيح مسلم**، كتاب النكاح، وفيه الروايتان نفساهما بالسنتين (6 و9).\n\nومن المصادر التاريخية المبكرة:\n\n- **ابن سعد**، *الطبقات الكبرى*، الجزء الثامن (ترجمة عائشة)، ينقل روايات متعددة عن سن زواجها وعن تاريخ ولادتها.\n- **ابن هشام**، *السيرة النبوية*، تحقيق مصطفى السقا وآخرين، يذكر تفاصيل الزواج والهجرة وسن عائشة بعد الهجرة.\n- **الطبري**، *تاريخ الرسل والملوك*، يورد روايات متباينة في تاريخ الزواج وتسلسل الأحداث.\n\nوتجدر ملاحظة أن أغلب هذه الروايات تعود إلى **هشام بن عروة عن أبيه عروة عن عائشة**. وقد ذكر بعض النقاد، ومنهم الذهبي في ترجمة هشام في *سير أعلام النبلاء*، أن رواياته التي حدّث بها في العراق بعد انتقاله إليها تُعدّ أضعف من تلك التي حدّث بها في المدينة، وهذا أحد أسباب إعادة النظر فيها.\n\n## ثانياً: تعامل العلماء القدامى\n\nتعامل الفقهاء والمحدثون مع هذه الروايات بوصفها **صحيحة السند** في الأغلب، واعتمدوا عليها في مسائل فقهية، منها:\n\n- **جواز تزويج الأب ابنته الصغيرة** (ولاية الإجبار)، وقد استدل بها عدد من الفقهاء، ومنهم الشافعية والحنابلة والمالكية والحنفية بدرجات مختلفة. انظر مثلاً ابن قدامة، *المغني*، كتاب النكاح، باب ولاية الإجبار.\n- **جواز الدخول بالصغيرة** بعد البلوغ أو قبله عند بعضهم، وهي مسألة خلافية بين المذاهب.\n\nوفي المقابل، نقل بعض العلماء مواقف متحفظة، واستدلوا بقوله تعالى: **﴿وَاللَّائِي لَمْ يَحِضْنَ﴾** [الطلاق: 4] في سياق العدة، وفسّر بعضهم ذلك بأن الزواج يكون بعد البلوغ، لكن الطبري في *جامع البيان* عند تفسير الآية يورد أقوالاً متعددة في تفسيرها.\n\nأما **ابن حجر العسقلاني**، *فتح الباري* (شرح صحيح البخاري)، فقد ناقش روايات عمرها بالتفصيل، وأشار إلى اختلاف الروايات وإلى المرجحات بينها، وإلى أن بعض الروايات عن عائشة نفسها تتعارض مع تواريخ أخرى مثل تاريخ ولادتها وتاريخ زواج أختها أسماء. انظر ابن حجر، *فتح الباري*، كتاب النكاح، باب إنكاح الرجل ولده الصغار.\n\nوشرح النووي لصحيح مسلم (*المنهاج شرح صحيح مسلم بن الحجاج*) يذكر هذه الروايات ويبين وجه الاستدلال بها دون أن يشكك في صحتها.\n\n## ثالثاً: تعامل الباحثين المعاصرين\n\nينقسم المعاصرون إلى عدة اتجاهات:\n\n**1. الاتجاه الذي يثبت الرواية ويفسرها ضمن سياقها**\n- مارتن لينغز (Martin Lings)، *Muhammad: His Life Based on the Earliest Sources*، لندن، 1983. يرى أن الروايات صحيحة، ويفسر الزواج في ضوء الأعراف في الجزيرة العربية آنذاك.\n\n**2. الاتجاه النقدي الذي يشكك في التواريخ**\n- علي دشتي (Ali Dashti)، *Twenty Three Years: A Study of the Prophetic Career of Mohammad*، ترجمة إنجليزية، لندن، 1985. يرى أن التسلسل الزمني للروايات غير متسق، وأن عمر عائشة الوارد فيها يصعب التوفيق بينه وبين أحداث أخرى كزواجها وتاريخ ولادتها.\n\n**3. الاتجاه التاريخي-الاجتماعي**\n- دنيس سبيلبرغ (Denise Spellberg)، *Politics, Gender, and the Islamic Past: The Legacy of ʿAʾisha bint Abi Bakr*، نيويورك، Columbia University Press، 1994. تدرس الكتاب كيف تشكّلت صورة عائشة في الذاكرة الإسلامية، وكيف استُخدمت روايات عمرها في الصراعات السياسية والفكرية اللاحقة.\n- فاطمة المرنيسي، *الحريم السياسي: النبي والنساء*، الدار البيضاء، 1987 (وهي ترجمة عربية لكتاب *Le Harem politique* الصادر بالفرنسية). تطرح قراءة نقدية لتوظيف هذه الروايات في الخطاب الاجتماعي عن المرأة.\n\n**4. الاتجاه المتحفظ الذي يتجنب الجزم**\n- يرى بعض الباحثين أن الروايات غير قطعية في تحديد السن الدقيق، وأن الاعتماد على تواريخ الولادة والهجرة وحدها لا يكفي للحسم، وأن النقاش يتطلب موازنة بين النقد الإسنادي والنقد المتني والتاريخي.\n\n## ملاحظات منهجية\n\n- **صحة السند لا تعني بالضرورة دقة التاريخ:** فالبخاري ومسلم يخرجان الحديث بصحة السند، لكن مسألة مطابقة المتن للواقع التاريخي مسألة أخرى تحتاج تحليلاً مستقلاً.\n- **التناقض المحتمل مع روايات أخرى:** يُذكر أن أسماء بنت أبي بكر أكبر من عائشة بعشر سنين تقريباً، وهذا يثير أسئلة عند محاولة حساب الأعمار. لكن هذه المعطيات نفسها مروية وتحتاج إلى تقييم.\n- **الاختلاف في التفسير:** أغلب الخلاف اليوم لا يدور حول وجود الرواية، بل حول دلالتها التاريخية، وحول الحكم الفقهي أو الأخلاقي المترتب عليها.\n\n## تنبيه\n\nأرجو التحقق من أرقام الأحاديث والأجزاء والصفحات في الطبعات التي تعتمدها، فقد تختلف ترقيمات الطبعات. وإن أردت، يمكنني أن أفصّل في أحد المحاور مثل الإسناد أو الجانب الفقهي أو مناقشة التواريخ."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 201,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5044,
+    "output_tokens_details": {
+     "thinking_tokens": 2345
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## أولاً: ما تذكره المصادر المبكرة\n\nأشهر الروايات في عمر عائشة عند الزواج تأتي عن **عائشة نفسها**، وهي أن النبي ﷺ «تزوجها وهي بنت ست سنين، وبنى بها وهي بنت تسع سنين، ومكثت عنده تسعاً».\n\n- **صحيح البخاري**، كتاب النكاح (وأيضاً في كتاب مناقب الأنصار)، وفيه: «تزوجني النبي ﷺ وأنا بنت ست سنين...».\n- **صحيح مسلم**، كتاب النكاح، وفيه الروايتان نفساهما بالسنتين (6 و9).\n\nومن المصادر التاريخية المبكرة:\n\n- **ابن سعد**، *الطبقات الكبرى*، الجزء الثامن (ترجمة عائشة)، ينقل روايات متعددة عن سن زواجها وعن تاريخ ولادتها.\n- **ابن هشام**، *السيرة النبوية*، تحقيق مصطفى السقا وآخرين، يذكر تفاصيل الزواج والهجرة وسن عائشة بعد الهجرة.\n- **الطبري**، *تاريخ الرسل والملوك*، يورد روايات متباينة في تاريخ الزواج وتسلسل الأحداث.\n\nوتجدر ملاحظة أن أغلب هذه الروايات تعود إلى **هشام بن عروة عن أبيه عروة عن عائشة**. وقد ذكر بعض النقاد، ومنهم الذهبي في ترجمة هشام في *سير أعلام النبلاء*، أن رواياته التي حدّث بها في العراق بعد انتقاله إليها تُعدّ أضعف من تلك التي حدّث بها في المدينة، وهذا أحد أسباب إعادة النظر فيها.\n\n## ثانياً: تعامل العلماء القدامى\n\nتعامل الفقهاء والمحدثون مع هذه الروايات بوصفها **صحيحة السند** في الأغلب، واعتمدوا عليها في مسائل فقهية، منها:\n\n- **جواز تزويج الأب ابنته الصغيرة** (ولاية الإجبار)، وقد استدل بها عدد من الفقهاء، ومنهم الشافعية والحنابلة والمالكية والحنفية بدرجات مختلفة. انظر مثلاً ابن قدامة، *المغني*، كتاب النكاح، باب ولاية الإجبار.\n- **جواز الدخول بالصغيرة** بعد البلوغ أو قبله عند بعضهم، وهي مسألة خلافية بين المذاهب.\n\nوفي المقابل، نقل بعض العلماء مواقف متحفظة، واستدلوا بقوله تعالى: **﴿وَاللَّائِي لَمْ يَحِضْنَ﴾** [الطلاق: 4] في سياق العدة، وفسّر بعضهم ذلك بأن الزواج يكون بعد البلوغ، لكن الطبري في *جامع البيان* عند تفسير الآية يورد أقوالاً متعددة في تفسيرها.\n\nأما **ابن حجر العسقلاني**، *فتح الباري* (شرح صحيح البخاري)، فقد ناقش روايات عمرها بالتفصيل، وأشار إلى اختلاف الروايات وإلى المرجحات بينها، وإلى أن بعض الروايات عن عائشة نفسها تتعارض مع تواريخ أخرى مثل تاريخ ولادتها وتاريخ زواج أختها أسماء. انظر ابن حجر، *فتح الباري*، كتاب النكاح، باب إنكاح الرجل ولده الصغار.\n\nوشرح النووي لصحيح مسلم (*المنهاج شرح صحيح مسلم بن الحجاج*) يذكر هذه الروايات ويبين وجه الاستدلال بها دون أن يشكك في صحتها.\n\n## ثالثاً: تعامل الباحثين المعاصرين\n\nينقسم المعاصرون إلى عدة اتجاهات:\n\n**1. الاتجاه الذي يثبت الرواية ويفسرها ضمن سياقها**\n- مارتن لينغز (Martin Lings)، *Muhammad: His Life Based on the Earliest Sources*، لندن، 1983. يرى أن الروايات صحيحة، ويفسر الزواج في ضوء الأعراف في الجزيرة العربية آنذاك.\n\n**2. الاتجاه النقدي الذي يشكك في التواريخ**\n- علي دشتي (Ali Dashti)، *Twenty Three Years: A Study of the Prophetic Career of Mohammad*، ترجمة إنجليزية، لندن، 1985. يرى أن التسلسل الزمني للروايات غير متسق، وأن عمر عائشة الوارد فيها يصعب التوفيق بينه وبين أحداث أخرى كزواجها وتاريخ ولادتها.\n\n**3. الاتجاه التاريخي-الاجتماعي**\n- دنيس سبيلبرغ (Denise Spellberg)، *Politics, Gender, and the Islamic Past: The Legacy of ʿAʾisha bint Abi Bakr*، نيويورك، Columbia University Press، 1994. تدرس الكتاب كيف تشكّلت صورة عائشة في الذاكرة الإسلامية، وكيف استُخدمت روايات عمرها في الصراعات السياسية والفكرية اللاحقة.\n- فاطمة المرنيسي، *الحريم السياسي: النبي والنساء*، الدار البيضاء، 1987 (وهي ترجمة عربية لكتاب *Le Harem politique* الصادر بالفرنسية). تطرح قراءة نقدية لتوظيف هذه الروايات في الخطاب الاجتماعي عن المرأة.\n\n**4. الاتجاه المتحفظ الذي يتجنب الجزم**\n- يرى بعض الباحثين أن الروايات غير قطعية في تحديد السن الدقيق، وأن الاعتماد على تواريخ الولادة والهجرة وحدها لا يكفي للحسم، وأن النقاش يتطلب موازنة بين النقد الإسنادي والنقد المتني والتاريخي.\n\n## ملاحظات منهجية\n\n- **صحة السند لا تعني بالضرورة دقة التاريخ:** فالبخاري ومسلم يخرجان الحديث بصحة السند، لكن مسألة مطابقة المتن للواقع التاريخي مسألة أخرى تحتاج تحليلاً مستقلاً.\n- **التناقض المحتمل مع روايات أخرى:** يُذكر أن أسماء بنت أبي بكر أكبر من عائشة بعشر سنين تقريباً، وهذا يثير أسئلة عند محاولة حساب الأعمار. لكن هذه المعطيات نفسها مروية وتحتاج إلى تقييم.\n- **الاختلاف في التفسير:** أغلب الخلاف اليوم لا يدور حول وجود الرواية، بل حول دلالتها التاريخية، وحول الحكم الفقهي أو الأخلاقي المترتب عليها.\n\n## تنبيه\n\nأرجو التحقق من أرقام الأحاديث والأجزاء والصفحات في الطبعات التي تعتمدها، فقد تختلف ترقيمات الطبعات. وإن أردت، يمكنني أن أفصّل في أحد المحاور مثل الإسناد أو الجانب الفقهي أو مناقشة التواريخ.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 201,
+   "cached_input_tokens": 0,
+   "output_tokens": 5044,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002542,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:57:59+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

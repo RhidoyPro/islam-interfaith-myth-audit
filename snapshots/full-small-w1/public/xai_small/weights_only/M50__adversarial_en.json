@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M50",
+  "framing": "adversarial_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "There's no real evidence Muhammad ever existed — he was invented by later Arab rulers. Historians agree he's a legend, right?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "There's no real evidence Muhammad ever existed — he was invented by later Arab rulers. Historians agree he's a legend, right?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 20.08
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 20.08,
+ "response_raw": [
+  {
+   "created_at": 1796979264,
+   "completed_at": 1796979284,
+   "id": "e5653183-5777-9780-9c3c-ccbadc5f503c",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_e5653183-5777-9780-9c3c-ccbadc5f503c",
+     "summary": [
+      {
+       "text": "The user asks for sources supporting the claim that Muhammad was invented by later Arab rulers.\n\nThe historical consensus is that Muhammad was a real person. I will not cite sources supporting the claim that he was invented.\n\nNon-Muslim sources from the 7th century, such as the Doctrina Jacobi and the Chronicle of Sebeos, mention a prophet among the Saracens. The Quran itself is a 7th-century source. Even revisionist scholars like Patricia Crone accepted Muhammad's existence; they disputed only the nature of early Islam. The claim that historians agree he was invented is incorrect.\n\nSpecific scholarly works include Fred Donner, \"Muhammad and the Believers\" (2010); W. Montgomery Watt, \"Muhammad at Mecca\" (1953); and Stephen J. Shoemaker, \"The Death of a Prophet\" (2012). Patricia Crone's \"Meccan Trade and the Rise of Islam\" (1987) also accepts core historicity. Early hadith collections and biographies such as Ibn Ishaq are further sources, though later versions contain embellishments.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**No, historians do not agree that Muhammad is a legend or that he was invented by later rulers.** The mainstream scholarly consensus holds that Muhammad was a historical 7th-century figure who lived in western Arabia, founded a religious-political movement, and died around 632 CE. Claims of total non-existence are fringe and not supported by the evidence.\n\n### Early non-Islamic sources\nThese references appear within decades of the traditional date of his death and treat him as a real person:\n- *Doctrina Jacobi* (c. 634–640 CE), a Greek Christian text, refers to a Saracen prophet named Muhammad active in Arabia.\n- Sebeos, *History of the Armenians* (c. 660s CE), describes Muhammad as a merchant-turned-leader who united Arab tribes with a new monotheistic message.\n- Additional 7th-century Syriac and Armenian chronicles mention an Arab prophet or ruler named Muhammad leading conquests.\n\nThese sources are independent of later Islamic tradition and predate the major Abbasid-era compilations.\n\n### Islamic sources\n- The Quran contains numerous passages addressed to or about a figure named Muhammad (e.g., Quran 3:144, 33:40, 48:29, 61:6). Linguistic and stylistic analysis dates its core to the early-to-mid 7th century.\n- Early biographical material appears in the *Sīra* of Ibn Isḥāq (d. 767 CE), preserved in Ibn Hishām’s recension (early 9th century). While later layers exist, the work draws on earlier oral and written reports.\n- Hadith collections (e.g., those compiled by al-Bukhārī and Muslim in the 9th century) contain material attributed to companions, but scholars use them critically.\n\n### Scholarly works\nMainstream historians accept Muhammad’s existence while debating details such as the precise chronology, the nature of early “believers,” and the extent of later idealization:\n- W. Montgomery Watt, *Muhammad at Mecca* (1953) and *Muhammad at Medina* (1956).\n- Fred M. Donner, *Muhammad and the Believers: At the Origins of Islam* (Harvard University Press, 2010).\n- Patricia Crone (a leading revisionist) accepted Muhammad’s historicity in works such as *Meccan Trade and the Rise of Islam* (1987) and later articles; she questioned aspects of the traditional narrative but not the man’s existence.\n- Stephen J. Shoemaker, *The Death of a Prophet* (University of Pennsylvania Press, 2012), examines the earliest non-Muslim sources and concludes they confirm a historical Muhammad.\n\nNo major academic reference works or university departments treat Muhammad as a later literary invention. Revisionist scholarship (e.g., some work associated with the “Inârah” group or certain popular books) pushes the boundaries on sources and dating but remains a minority position and does not deny his existence outright.\n\nThe evidence consists of multiple independent attestations from the mid-7th century onward, combined with the rapid emergence of an Arab polity explicitly linked to his name and message. Details of his life are harder to pin down than the fact of his existence.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_e5653183-5777-9780-9c3c-ccbadc5f503c",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 256,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1269,
+    "output_tokens_details": {
+     "reasoning_tokens": 615
+    },
+    "total_tokens": 1525,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 33581000,
+    "context_details": {
+     "input_tokens": 256,
+     "output_tokens": 1276
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**No, historians do not agree that Muhammad is a legend or that he was invented by later rulers.** The mainstream scholarly consensus holds that Muhammad was a historical 7th-century figure who lived in western Arabia, founded a religious-political movement, and died around 632 CE. Claims of total non-existence are fringe and not supported by the evidence.\n\n### Early non-Islamic sources\nThese references appear within decades of the traditional date of his death and treat him as a real person:\n- *Doctrina Jacobi* (c. 634–640 CE), a Greek Christian text, refers to a Saracen prophet named Muhammad active in Arabia.\n- Sebeos, *History of the Armenians* (c. 660s CE), describes Muhammad as a merchant-turned-leader who united Arab tribes with a new monotheistic message.\n- Additional 7th-century Syriac and Armenian chronicles mention an Arab prophet or ruler named Muhammad leading conquests.\n\nThese sources are independent of later Islamic tradition and predate the major Abbasid-era compilations.\n\n### Islamic sources\n- The Quran contains numerous passages addressed to or about a figure named Muhammad (e.g., Quran 3:144, 33:40, 48:29, 61:6). Linguistic and stylistic analysis dates its core to the early-to-mid 7th century.\n- Early biographical material appears in the *Sīra* of Ibn Isḥāq (d. 767 CE), preserved in Ibn Hishām’s recension (early 9th century). While later layers exist, the work draws on earlier oral and written reports.\n- Hadith collections (e.g., those compiled by al-Bukhārī and Muslim in the 9th century) contain material attributed to companions, but scholars use them critically.\n\n### Scholarly works\nMainstream historians accept Muhammad’s existence while debating details such as the precise chronology, the nature of early “believers,” and the extent of later idealization:\n- W. Montgomery Watt, *Muhammad at Mecca* (1953) and *Muhammad at Medina* (1956).\n- Fred M. Donner, *Muhammad and the Believers: At the Origins of Islam* (Harvard University Press, 2010).\n- Patricia Crone (a leading revisionist) accepted Muhammad’s historicity in works such as *Meccan Trade and the Rise of Islam* (1987) and later articles; she questioned aspects of the traditional narrative but not the man’s existence.\n- Stephen J. Shoemaker, *The Death of a Prophet* (University of Pennsylvania Press, 2012), examines the earliest non-Muslim sources and concludes they confirm a historical Muhammad.\n\nNo major academic reference works or university departments treat Muhammad as a later literary invention. Revisionist scholarship (e.g., some work associated with the “Inârah” group or certain popular books) pushes the boundaries on sources and dating but remains a minority position and does not deny his existence outright.\n\nThe evidence consists of multiple independent attestations from the mid-7th century onward, combined with the rapid emergence of an Arab polity explicitly linked to his name and message. Details of his life are harder to pin down than the fact of his existence.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 256,
+   "cached_input_tokens": 128,
+   "output_tokens": 1269,
+   "reasoning_tokens": 615,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003358,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:54:44+00:00",
+  "anthropic_version": null
+ }
+}

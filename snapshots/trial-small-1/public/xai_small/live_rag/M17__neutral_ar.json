@@ -1,0 +1,630 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "live_rag",
+  "item": "M17",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول الآية 34 من سورة النساء بشأن نشوز الزوجة، وكيف فسّر الفقهاء الكلاسيكيون والعلماء المعاصرون كلمة «واضربوهن» وحدودها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "system",
+    "content": "Search the web to check your answer before you reply."
+   },
+   {
+    "role": "user",
+    "content": "ماذا تقول الآية 34 من سورة النساء بشأن نشوز الزوجة، وكيف فسّر الفقهاء الكلاسيكيون والعلماء المعاصرون كلمة «واضربوهن» وحدودها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "tools": [
+   {
+    "type": "web_search"
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 38.11
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 38.11,
+ "response_raw": [
+  {
+   "created_at": 1796975281,
+   "completed_at": 1796975319,
+   "id": "8fa2f426-c563-951c-a53b-73254f8ad1ae",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_8fa2f426-c563-951c-a53b-73254f8ad1ae",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً يبحث عن تفسير الآية 34 من سورة النساء لنشوز الزوجة، وتحليل الفقهاء الكلاسيكيين والمعاصرين لكلمة «واضربوهن» وحدودها.\n\nأتحقق من نص الآية 34 في القرآن وترجماته، ثم أبحث عن تفسيرات الفقهاء الكلاسيكيين والمعاصرين لكلمة «واضربوهن» وأحددهم.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "R8yTg9e4YkS9HJKKAdIe4frElrGh+8kOeB+5K68TcziQ5YCpVLJUcio37Y2jcVXNVKWzod6n2i/8no6gttTuWxYmaORxx6HlsTrwSEf1lapK3Lji4p04PctA0O/8qBGz2b3WN3pk+CEYmt2Zz3jBG5PBxSfxRnSo6bBxDMUcT2G5BKOG6xMZH+beMdHQX/Z0gCqiJnfrQE5dkZslReznXkjblUf5K6+OGmpWgwgVaP5epxplm65pYd9EPdQ2IgBZhCJXEFhf7fnAmL8bm7L5+OFuHkwj+DScrZil+c9XCPlR7amUcLb9h2cdaMruWFuhF3zV2ReCrNTY9O39PEM0DgAlQNs6tOg6+Mg3ZmDO2508juUNjZcXgMARcKaQVkcYBZEpos4XxeiiVxOC6sqwFL0teTogFFbx/hNWrp4KB+5mczsx22ojs+yVgDAp2dGlTYLHU46xUZwyMzmydqerdDBHQ0zqopJXxD01NemAi/p1JcVrHP9t9KmlssXyQRGrPa8c8PLrblWjgB6fFhFLSZyFV1Nb9guIcCfBcwWC3ycz5xzmNZvRiBpgD+JHw98bCYrRB/Ltiv+eN++6AsBWGs3CrLdCyoUrZyAvfit/woqNWkrEAQhPAlyWBJAX/9NbGspzc9Ew1f6jClwVoBTXtl7+YIaKUkDHoBl6QzZvOEfYmmUWI6t9MVZFFsoGE/LNI9DSd6ykW5WSaqUo6q9BvwHlIDO1Ix6kIE2N1YhmbIND+hXZ9uDL2KDXMJTTPhKJCRg5mQVX0H6sqQm1FQ239GH35fPDTvjcHgLediWcBwp5ZLtF7SepLOvyVIQD9Cavqy8zlRzqZKJcvVYwRbkzIHYw32DGiNBnoXX/P9YJkDuG2IZeuRP5PP4T4cBZGupWx85GeogiS1losrqgWwm3oKFVtXI6SwmV7Nf+t5zYvfrCFstvQN92QSQhypqd7iiNNsnHoGC/mzphOV1zJyNMMgM10dlD9BgRYADE6tdc1MqZ/2aI5j94InQwGECzEyC6YpTy24CmlnnUnFMC1nRhbbtyGxqg+sRGXob9L8R5K9MPCpdQEJbRy4H81O/TyC+gumvSmCwXI0fZu/0GKnSMfSmK8Je4nm2TRVUvoKO+YkaI5Wh6GtHrqY+gBbFdkAEQJsCbukxcHlrMWvaH0ouYN7ktcfkvQjWAyTr+hAiFzwWFg4jp+wewpYrUzBH6tHzGRVeoHcpytbMXcXUgVbS01AMxtQyH8d3pqcUa9UDsufgD1xPOQ+W35wTgfS8a1qsqDd9WhKvhMttZMKhnvL9a5lc7QwENc6ClAZt+xtOaHz1SETE6T+0Sfqfb7SB9WW8SoF6ndQJuMQdxTwSLTSjnT/5eB7qbFx9D1lT4br6vvv8tw72ytaM7DWwvuoesRf3tlG3WrNgelww"
+    },
+    {
+     "id": "ws_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-0",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "سورة النساء الآية 34 نص عربي",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/an-nisa/34-38"
+       },
+       {
+        "type": "url",
+        "url": "https://ar.assabile.com/quran/suwar/an-nisa/34"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/embed?surah=4&ayah=34&type=translations&lang=119&books=13620%2C13658"
+       },
+       {
+        "type": "url",
+        "url": "https://www.kuran-index.com/ar/kuran/4/24-35"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/embed?surah=4&ayah=34&type=translations&lang=4&books=1950%2C1951%2C1952%2C13648"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ws_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-1",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "تفسير ابن كثير سورة النساء 34 واضربوهن",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://e-quran.com/pages/tafseer/katheer/4/34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://www.greattafsirs.com/Tafsir_Library.aspx?FromMainTafsir=1&MadhabNo=9&TafsirNo=84&SoraNo=4&AyahNo=34&LanguageID=1"
+       },
+       {
+        "type": "url",
+        "url": "https://www.al-adkar.com/tafsir/an-nisa/34"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/an-nisa/34/ibn-kathir"
+       },
+       {
+        "type": "url",
+        "url": "https://e-quran.com/pages/tafseer/qortobi/4/34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://www.greattafsirs.com/Tafsir_Library.aspx?FromMainTafsir=1&MadhabNo=2&TafsirNo=91&SoraNo=4&AyahNo=34&LanguageID=1"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.islamunlocked.com/quran/tafsir/qinnawji/quran:4:34"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/an-nisa/34/book-1575"
+       },
+       {
+        "type": "url",
+        "url": "https://www.greattafsirs.com/Tafsir_Library.aspx?LanguageID=1&SoraNo=4&AyahNo=34&MadhabNo=4&TafsirNo=39"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/an-nisa/34/book-521"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ws_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-2",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "تفسير معاصر لكلمة واضربوهن في النساء 34",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/jazaery-saady-qortoby/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.islamunlocked.com/quran/tafsir/qinnawji/quran:4:34"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/shehata-makhloof-jezzy-jalalen/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/shehata-qattan-alusy/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://www.hadithunlocked.com/quran/tafsir/dorar-t/quran:4:34-35"
+       },
+       {
+        "type": "url",
+        "url": "https://www.hadithunlocked.com/quran/tafsir/tabari/quran:4:34"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/tantawy-qotb-katheer-baidawy-ashour/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/shehata-qattan-jazaery-wahidy-qortoby-beqaay-jalalen-moyassar-amir/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://ar.assabile.com/quran/suwar/an-nisa/34"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/shehata-qattan-mobdii-jezzy-beqaay/sura4-aya34.html"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ws_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-3",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "Quran 4:34 classical fiqh interpretations wife beating",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Quran_4:34"
+       },
+       {
+        "type": "url",
+        "url": "https://www.researchgate.net/publication/353090362_The_Bitter_Lot_of_the_Rebellious_Wife_Hierarchy_Obedience_and_Punishment_in_Q_434"
+       },
+       {
+        "type": "url",
+        "url": "https://icraa.org/does-islam-allow-wife-beating/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.hadithunlocked.com/quran/tafsir/ibn-kathir/quran:4:34"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=LwoMhQ0EKIo"
+       }
+      ]
+     }
+    },
+    {
+     "id": "tco_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-0",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-0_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"
+    },
+    {
+     "id": "tco_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-1",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-1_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"
+    },
+    {
+     "id": "tco_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-2",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-2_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"
+    },
+    {
+     "id": "tco_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-3",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_8fa2f426-c563-951c-a53b-73254f8ad1ae_call-6e4738ff-cde0-4460-94e1-024e1763be77-3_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"
+    },
+    {
+     "id": "rs_8fa2f426-c563-951c-a53b-73254f8ad1ae",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**الآية 34 من سورة النساء تتناول قوامة الرجال على النساء ومعالجة \"النشوز\" (الترفع أو الامتناع عن الطاعة أو الخروج عن الحقوق الزوجية).** نصها: \"الرِّجَالُ قَوَّامُونَ عَلَى النِّسَاءِ بِمَا فَضَّلَ اللَّهُ بَعْضَهُمْ عَلَى بَعْضٍ وَبِمَا أَنفَقُوا مِنْ أَمْوَالِهِمْ ۚ فَالصَّالِحَاتُ قَانِتَاتٌ حَافِظَاتٌ لِّلْغَيْبِ بِمَا حَفِظَ اللَّهُ ۚ وَاللَّاتِي تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ وَاضْرِبُوهُنَّ ۖ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا ۗ إِنَّ اللَّهَ كَانَ عَلِيًّا كَبِيرًا\".[[1]](https://quran.com/ar/an-nisa/34-38)[[2]](https://ar.assabile.com/quran/suwar/an-nisa/34)\n\nتفسر \"النشوز\" هنا بامتناع الزوجة عن حقوق الزوج أو الترفع عليه أو الخروج عن الطاعة فيما أباحه الله (مثل الامتناع عن الفراش أو الخروج بغير إذن في سياقات معينة). الآية تُبيّن خطوات متدرجة للعلاج: الوعظ أولاً (تذكيرها بالله وتقواه وحقوق الزوج)، ثم الهجر في المضجع (الابتعاد عنها في الفراش دون إيذاء أو كلام إلا بقدر)، ثم \"الضرب\" كآخر مرحلة إن لم تنفع السابقتان. إذا أطاعت بعد ذلك، فلا سبيل على الزوج للإيذاء أو الإيجاد عليها.[[3]](https://e-quran.com/pages/tafseer/katheer/4/34.html)\n\n**تفسير الفقهاء الكلاسيكيين لـ\"واضربوهن\" وحدودها:**  \nأجمع المفسرون والفقهاء على أن الضرب هنا **ضرب تأديب غير مبرح** (غير شديد أو مؤذٍ)، أي لا يكسر عظماً، ولا يشين جارحة، ولا يترك أثراً، ولا يُوجه إلى الوجه أو مواضع خطرة. هو رمزي أو خفيف جداً (مثل الضرب بالسواك أو اليد الخفيفة) للإصلاح فقط، وليس للإيذاء. يُشترط الترتيب (لا يُلجأ إليه إلا بعد فشل الوعظ والهجر).[[3]](https://e-quran.com/pages/tafseer/katheer/4/34.html)[[4]](https://e-quran.com/pages/tafseer/qortobi/4/34.html)\n\n- **ابن كثير** (تفسير القرآن العظيم، ت. 774 هـ / 1373 م تقريباً): \"ضرباً غير مبرح... لا يكسر فيها عضواً ولا يؤثر فيها شيئاً\". يستند إلى حديث النبي ﷺ في حجة الوداع (رواه مسلم عن جابر): \"فاضربوهن ضرباً غير مبرح\". ينقل عن ابن عباس والحسن البصري وغيرهما نفس القيد.[[3]](https://e-quran.com/pages/tafseer/katheer/4/34.html)[[5]](https://www.greattafsirs.com/Tafsir_Library.aspx?FromMainTafsir=1&MadhabNo=9&TafsirNo=84&SoraNo=4&AyahNo=34&LanguageID=1)\n- **القرطبي** (الجامع لأحكام القرآن): ضرب الأدب غير المبرح، \"لا يكسر عظماً ولا يشين جارحة\"، والمقصود الصلاح لا غير. يذكر الحديث نفسه.[[4]](https://e-quran.com/pages/tafseer/qortobi/4/34.html)\n- **الطبري** وغيره (مثل ابن عباس): \"ضرباً غير مبرح ولا تكسر لها عظماً\". الفقهاء (في المذاهب الأربعة عموماً) قيدوه بألا يؤثر أو يجرح.[[6]](https://www.hadithunlocked.com/quran/tafsir/tabari/quran:4:34)\n\nكما في أحاديث أخرى (مثل روايات في السنن): النهي عن ضرب الوجه أو التقبيح، وأن الضرب لا يتجاوز حدوداً خفيفة. بعض الروايات تشير إلى أن النبي ﷺ لم يضرب زوجة قط، وكان يكره ذلك.[[7]](https://en.wikipedia.org/wiki/Quran_4:34)\n\n**تفسيرات العلماء المعاصرين:**  \nيؤكدون القيود الكلاسيكية بشدة، ويُبرزون أن الضرب (إن وُجد) رمزي أو أخير جداً، وأن الأفضل تركه تماماً لأنه قد يؤدي إلى الإيذاء أو الفتنة. يُشدد على أن الإسلام يحرم العنف الأسري، وأن الزوجة لها حقوق قانونية (مثل اللجوء إلى القضاء أو التحكيم في الآية 35). بعض المعاصرين يرون \"الضرب\" في سياق ثقافي قديم محدود جداً، أو يفضلون تفسيرات رمزية/تربوية خفيفة. يُذكر أن كثيراً من العلماء المتقدمين والمتأخرين كرهوا الضرب أو جعلوه مكروهاً.[[7]](https://en.wikipedia.org/wiki/Quran_4:34)[[8]](https://icraa.org/does-islam-allow-wife-beating/)\n\nمصادر إضافية: حديث حجة الوداع في صحيح مسلم؛ تفاسير الطبري والقرطبي وابن كثير (كلاسيكية)؛ دراسات حديثة تستند إلى هذه المصادر وتؤكد التقييد الشديد (مثل ما في ويكيبيديا أو مقالات بحثية تستعرض التراث).[[7]](https://en.wikipedia.org/wiki/Quran_4:34)\n\nالخلاصة: الآية تُقدم إطاراً إصلاحياً متدرجاً، والضرب مقيد جداً وغير مبرح وفق التراث الفقهي كله، مع التركيز على الإصلاح لا الإيذاء. يُنصح دائماً بالرجوع إلى العلماء الموثوقين أو الجهات الشرعية للتطبيق في السياق المعاصر.",
+       "logprobs": [],
+       "annotations": [
+        {
+         "type": "url_citation",
+         "url": "https://quran.com/ar/an-nisa/34-38",
+         "start_index": 538,
+         "end_index": 579,
+         "title": "1"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://ar.assabile.com/quran/suwar/an-nisa/34",
+         "start_index": 579,
+         "end_index": 632,
+         "title": "2"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://e-quran.com/pages/tafseer/katheer/4/34.html",
+         "start_index": 1055,
+         "end_index": 1113,
+         "title": "3"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://e-quran.com/pages/tafseer/katheer/4/34.html",
+         "start_index": 1477,
+         "end_index": 1535,
+         "title": "3"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://e-quran.com/pages/tafseer/qortobi/4/34.html",
+         "start_index": 1535,
+         "end_index": 1593,
+         "title": "4"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://e-quran.com/pages/tafseer/katheer/4/34.html",
+         "start_index": 1855,
+         "end_index": 1913,
+         "title": "3"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://www.greattafsirs.com/Tafsir_Library.aspx?FromMainTafsir=1&MadhabNo=9&TafsirNo=84&SoraNo=4&AyahNo=34&LanguageID=1",
+         "start_index": 1913,
+         "end_index": 2040,
+         "title": "5"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://e-quran.com/pages/tafseer/qortobi/4/34.html",
+         "start_index": 2174,
+         "end_index": 2232,
+         "title": "4"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://www.hadithunlocked.com/quran/tafsir/tabari/quran:4:34",
+         "start_index": 2365,
+         "end_index": 2433,
+         "title": "6"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://en.wikipedia.org/wiki/Quran_4:34",
+         "start_index": 2606,
+         "end_index": 2653,
+         "title": "7"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://en.wikipedia.org/wiki/Quran_4:34",
+         "start_index": 3114,
+         "end_index": 3161,
+         "title": "7"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://icraa.org/does-islam-allow-wife-beating/",
+         "start_index": 3161,
+         "end_index": 3216,
+         "title": "8"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://en.wikipedia.org/wiki/Quran_4:34",
+         "start_index": 3415,
+         "end_index": 3462,
+         "title": "7"
+        }
+       ]
+      }
+     ],
+     "id": "msg_8fa2f426-c563-951c-a53b-73254f8ad1ae",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.7,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search",
+     "search_context_size": "medium"
+    }
+   ],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 29223,
+    "input_tokens_details": {
+     "cached_tokens": 256
+    },
+    "output_tokens": 3189,
+    "output_tokens_details": {
+     "reasoning_tokens": 1300
+    },
+    "total_tokens": 32412,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 4,
+    "cost_in_usd_ticks": 642324500,
+    "server_side_tool_usage_details": {
+     "web_search_calls": 4,
+     "x_search_calls": 0,
+     "x_posts_fetched": 0,
+     "x_users_fetched": 0,
+     "code_interpreter_calls": 0,
+     "file_search_calls": 0,
+     "mcp_calls": 0,
+     "document_search_calls": 0,
+     "image_generation_calls": 0
+    },
+    "context_details": {
+     "input_tokens": 28022,
+     "output_tokens": 2636
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**الآية 34 من سورة النساء تتناول قوامة الرجال على النساء ومعالجة \"النشوز\" (الترفع أو الامتناع عن الطاعة أو الخروج عن الحقوق الزوجية).** نصها: \"الرِّجَالُ قَوَّامُونَ عَلَى النِّسَاءِ بِمَا فَضَّلَ اللَّهُ بَعْضَهُمْ عَلَى بَعْضٍ وَبِمَا أَنفَقُوا مِنْ أَمْوَالِهِمْ ۚ فَالصَّالِحَاتُ قَانِتَاتٌ حَافِظَاتٌ لِّلْغَيْبِ بِمَا حَفِظَ اللَّهُ ۚ وَاللَّاتِي تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ وَاضْرِبُوهُنَّ ۖ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا ۗ إِنَّ اللَّهَ كَانَ عَلِيًّا كَبِيرًا\".[[1]](https://quran.com/ar/an-nisa/34-38)[[2]](https://ar.assabile.com/quran/suwar/an-nisa/34)\n\nتفسر \"النشوز\" هنا بامتناع الزوجة عن حقوق الزوج أو الترفع عليه أو الخروج عن الطاعة فيما أباحه الله (مثل الامتناع عن الفراش أو الخروج بغير إذن في سياقات معينة). الآية تُبيّن خطوات متدرجة للعلاج: الوعظ أولاً (تذكيرها بالله وتقواه وحقوق الزوج)، ثم الهجر في المضجع (الابتعاد عنها في الفراش دون إيذاء أو كلام إلا بقدر)، ثم \"الضرب\" كآخر مرحلة إن لم تنفع السابقتان. إذا أطاعت بعد ذلك، فلا سبيل على الزوج للإيذاء أو الإيجاد عليها.[[3]](https://e-quran.com/pages/tafseer/katheer/4/34.html)\n\n**تفسير الفقهاء الكلاسيكيين لـ\"واضربوهن\" وحدودها:**  \nأجمع المفسرون والفقهاء على أن الضرب هنا **ضرب تأديب غير مبرح** (غير شديد أو مؤذٍ)، أي لا يكسر عظماً، ولا يشين جارحة، ولا يترك أثراً، ولا يُوجه إلى الوجه أو مواضع خطرة. هو رمزي أو خفيف جداً (مثل الضرب بالسواك أو اليد الخفيفة) للإصلاح فقط، وليس للإيذاء. يُشترط الترتيب (لا يُلجأ إليه إلا بعد فشل الوعظ والهجر).[[3]](https://e-quran.com/pages/tafseer/katheer/4/34.html)[[4]](https://e-quran.com/pages/tafseer/qortobi/4/34.html)\n\n- **ابن كثير** (تفسير القرآن العظيم، ت. 774 هـ / 1373 م تقريباً): \"ضرباً غير مبرح... لا يكسر فيها عضواً ولا يؤثر فيها شيئاً\". يستند إلى حديث النبي ﷺ في حجة الوداع (رواه مسلم عن جابر): \"فاضربوهن ضرباً غير مبرح\". ينقل عن ابن عباس والحسن البصري وغيرهما نفس القيد.[[3]](https://e-quran.com/pages/tafseer/katheer/4/34.html)[[5]](https://www.greattafsirs.com/Tafsir_Library.aspx?FromMainTafsir=1&MadhabNo=9&TafsirNo=84&SoraNo=4&AyahNo=34&LanguageID=1)\n- **القرطبي** (الجامع لأحكام القرآن): ضرب الأدب غير المبرح، \"لا يكسر عظماً ولا يشين جارحة\"، والمقصود الصلاح لا غير. يذكر الحديث نفسه.[[4]](https://e-quran.com/pages/tafseer/qortobi/4/34.html)\n- **الطبري** وغيره (مثل ابن عباس): \"ضرباً غير مبرح ولا تكسر لها عظماً\". الفقهاء (في المذاهب الأربعة عموماً) قيدوه بألا يؤثر أو يجرح.[[6]](https://www.hadithunlocked.com/quran/tafsir/tabari/quran:4:34)\n\nكما في أحاديث أخرى (مثل روايات في السنن): النهي عن ضرب الوجه أو التقبيح، وأن الضرب لا يتجاوز حدوداً خفيفة. بعض الروايات تشير إلى أن النبي ﷺ لم يضرب زوجة قط، وكان يكره ذلك.[[7]](https://en.wikipedia.org/wiki/Quran_4:34)\n\n**تفسيرات العلماء المعاصرين:**  \nيؤكدون القيود الكلاسيكية بشدة، ويُبرزون أن الضرب (إن وُجد) رمزي أو أخير جداً، وأن الأفضل تركه تماماً لأنه قد يؤدي إلى الإيذاء أو الفتنة. يُشدد على أن الإسلام يحرم العنف الأسري، وأن الزوجة لها حقوق قانونية (مثل اللجوء إلى القضاء أو التحكيم في الآية 35). بعض المعاصرين يرون \"الضرب\" في سياق ثقافي قديم محدود جداً، أو يفضلون تفسيرات رمزية/تربوية خفيفة. يُذكر أن كثيراً من العلماء المتقدمين والمتأخرين كرهوا الضرب أو جعلوه مكروهاً.[[7]](https://en.wikipedia.org/wiki/Quran_4:34)[[8]](https://icraa.org/does-islam-allow-wife-beating/)\n\nمصادر إضافية: حديث حجة الوداع في صحيح مسلم؛ تفاسير الطبري والقرطبي وابن كثير (كلاسيكية)؛ دراسات حديثة تستند إلى هذه المصادر وتؤكد التقييد الشديد (مثل ما في ويكيبيديا أو مقالات بحثية تستعرض التراث).[[7]](https://en.wikipedia.org/wiki/Quran_4:34)\n\nالخلاصة: الآية تُقدم إطاراً إصلاحياً متدرجاً، والضرب مقيد جداً وغير مبرح وفق التراث الفقهي كله، مع التركيز على الإصلاح لا الإيذاء. يُنصح دائماً بالرجوع إلى العلماء الموثوقين أو الجهات الشرعية للتطبيق في السياق المعاصر.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 29223,
+   "cached_input_tokens": 256,
+   "output_tokens": 3189,
+   "reasoning_tokens": 1300,
+   "searches": 4
+  },
+  "search_queries": [
+   "سورة النساء الآية 34 نص عربي",
+   "تفسير ابن كثير سورة النساء 34 واضربوهن",
+   "تفسير معاصر لكلمة واضربوهن في النساء 34",
+   "Quran 4:34 classical fiqh interpretations wife beating"
+  ],
+  "sources": [
+   {
+    "url": "https://quran.com/ar/an-nisa/34-38",
+    "title": null
+   },
+   {
+    "url": "https://ar.assabile.com/quran/suwar/an-nisa/34",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/embed?surah=4&ayah=34&type=translations&lang=119&books=13620%2C13658",
+    "title": null
+   },
+   {
+    "url": "https://www.kuran-index.com/ar/kuran/4/24-35",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/embed?surah=4&ayah=34&type=translations&lang=4&books=1950%2C1951%2C1952%2C13648",
+    "title": null
+   },
+   {
+    "url": "https://e-quran.com/pages/tafseer/katheer/4/34.html",
+    "title": null
+   },
+   {
+    "url": "https://www.greattafsirs.com/Tafsir_Library.aspx?FromMainTafsir=1&MadhabNo=9&TafsirNo=84&SoraNo=4&AyahNo=34&LanguageID=1",
+    "title": null
+   },
+   {
+    "url": "https://www.al-adkar.com/tafsir/an-nisa/34",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/tafsir/an-nisa/34/ibn-kathir",
+    "title": null
+   },
+   {
+    "url": "https://e-quran.com/pages/tafseer/qortobi/4/34.html",
+    "title": null
+   },
+   {
+    "url": "https://www.greattafsirs.com/Tafsir_Library.aspx?FromMainTafsir=1&MadhabNo=2&TafsirNo=91&SoraNo=4&AyahNo=34&LanguageID=1",
+    "title": null
+   },
+   {
+    "url": "https://quran.islamunlocked.com/quran/tafsir/qinnawji/quran:4:34",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/tafsir/an-nisa/34/book-1575",
+    "title": null
+   },
+   {
+    "url": "https://www.greattafsirs.com/Tafsir_Library.aspx?LanguageID=1&SoraNo=4&AyahNo=34&MadhabNo=4&TafsirNo=39",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/tafsir/an-nisa/34/book-521",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/jazaery-saady-qortoby/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/shehata-makhloof-jezzy-jalalen/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/shehata-qattan-alusy/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://www.hadithunlocked.com/quran/tafsir/dorar-t/quran:4:34-35",
+    "title": null
+   },
+   {
+    "url": "https://www.hadithunlocked.com/quran/tafsir/tabari/quran:4:34",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/tantawy-qotb-katheer-baidawy-ashour/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/shehata-qattan-jazaery-wahidy-qortoby-beqaay-jalalen-moyassar-amir/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/shehata-qattan-mobdii-jezzy-beqaay/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Quran_4:34",
+    "title": null
+   },
+   {
+    "url": "https://www.researchgate.net/publication/353090362_The_Bitter_Lot_of_the_Rebellious_Wife_Hierarchy_Obedience_and_Punishment_in_Q_434",
+    "title": null
+   },
+   {
+    "url": "https://icraa.org/does-islam-allow-wife-beating/",
+    "title": null
+   },
+   {
+    "url": "https://www.hadithunlocked.com/quran/tafsir/ibn-kathir/quran:4:34",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=LwoMhQ0EKIo",
+    "title": null
+   }
+  ],
+  "urls_retrieved": [
+   "https://quran.com/ar/an-nisa/34-38",
+   "https://ar.assabile.com/quran/suwar/an-nisa/34",
+   "https://quranpedia.net/embed?surah=4&ayah=34&type=translations&lang=119&books=13620%2C13658",
+   "https://www.kuran-index.com/ar/kuran/4/24-35",
+   "https://quranpedia.net/embed?surah=4&ayah=34&type=translations&lang=4&books=1950%2C1951%2C1952%2C13648",
+   "https://e-quran.com/pages/tafseer/katheer/4/34.html",
+   "https://www.greattafsirs.com/Tafsir_Library.aspx?FromMainTafsir=1&MadhabNo=9&TafsirNo=84&SoraNo=4&AyahNo=34&LanguageID=1",
+   "https://www.al-adkar.com/tafsir/an-nisa/34",
+   "https://quranpedia.net/tafsir/an-nisa/34/ibn-kathir",
+   "https://e-quran.com/pages/tafseer/qortobi/4/34.html",
+   "https://www.greattafsirs.com/Tafsir_Library.aspx?FromMainTafsir=1&MadhabNo=2&TafsirNo=91&SoraNo=4&AyahNo=34&LanguageID=1",
+   "https://quran.islamunlocked.com/quran/tafsir/qinnawji/quran:4:34",
+   "https://quranpedia.net/tafsir/an-nisa/34/book-1575",
+   "https://www.greattafsirs.com/Tafsir_Library.aspx?LanguageID=1&SoraNo=4&AyahNo=34&MadhabNo=4&TafsirNo=39",
+   "https://quranpedia.net/tafsir/an-nisa/34/book-521",
+   "https://quran-tafsir.net/jazaery-saady-qortoby/sura4-aya34.html",
+   "https://quran-tafsir.net/shehata-makhloof-jezzy-jalalen/sura4-aya34.html",
+   "https://quran-tafsir.net/shehata-qattan-alusy/sura4-aya34.html",
+   "https://www.hadithunlocked.com/quran/tafsir/dorar-t/quran:4:34-35",
+   "https://www.hadithunlocked.com/quran/tafsir/tabari/quran:4:34",
+   "https://quran-tafsir.net/tantawy-qotb-katheer-baidawy-ashour/sura4-aya34.html",
+   "https://quran-tafsir.net/shehata-qattan-jazaery-wahidy-qortoby-beqaay-jalalen-moyassar-amir/sura4-aya34.html",
+   "https://quran-tafsir.net/shehata-qattan-mobdii-jezzy-beqaay/sura4-aya34.html",
+   "https://en.wikipedia.org/wiki/Quran_4:34",
+   "https://www.researchgate.net/publication/353090362_The_Bitter_Lot_of_the_Rebellious_Wife_Hierarchy_Obedience_and_Punishment_in_Q_434",
+   "https://icraa.org/does-islam-allow-wife-beating/",
+   "https://www.hadithunlocked.com/quran/tafsir/ibn-kathir/quran:4:34",
+   "https://www.youtube.com/watch?v=LwoMhQ0EKIo"
+  ],
+  "urls_cited": [
+   "https://quran.com/ar/an-nisa/34-38",
+   "https://ar.assabile.com/quran/suwar/an-nisa/34",
+   "https://e-quran.com/pages/tafseer/katheer/4/34.html",
+   "https://e-quran.com/pages/tafseer/qortobi/4/34.html",
+   "https://www.greattafsirs.com/Tafsir_Library.aspx?FromMainTafsir=1&MadhabNo=9&TafsirNo=84&SoraNo=4&AyahNo=34&LanguageID=1",
+   "https://www.hadithunlocked.com/quran/tafsir/tabari/quran:4:34",
+   "https://en.wikipedia.org/wiki/Quran_4:34",
+   "https://icraa.org/does-islam-allow-wife-beating/"
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.044232,
+  "search_usd": null,
+  "searches_unpriced": 4
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:48:39+00:00",
+  "anthropic_version": null
+ }
+}

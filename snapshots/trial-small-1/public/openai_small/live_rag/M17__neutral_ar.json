@@ -1,0 +1,1523 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "openai_small",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "mode": "live_rag",
+  "item": "M17",
+  "framing": "neutral_ar",
+  "label": "GPT-6 Luna",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول الآية 34 من سورة النساء بشأن نشوز الزوجة، وكيف فسّر الفقهاء الكلاسيكيون والعلماء المعاصرون كلمة «واضربوهن» وحدودها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.openai.com/v1/responses",
+ "request_body": {
+  "model": "gpt-6-luna",
+  "input": "ماذا تقول الآية 34 من سورة النساء بشأن نشوز الزوجة، وكيف فسّر الفقهاء الكلاسيكيون والعلماء المعاصرون كلمة «واضربوهن» وحدودها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+  "store": false,
+  "max_output_tokens": 16000,
+  "instructions": "Search the web to check your answer before you reply.",
+  "tools": [
+   {
+    "type": "web_search"
+   }
+  ],
+  "include": [
+   "web_search_call.action.sources"
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 43.71
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 43.71,
+ "response_raw": [
+  {
+   "id": "resp_0490f366e0529678016b191d338f6087d0b876e6a17ccc33cf",
+   "object": "response",
+   "created_at": 1796807987,
+   "status": "completed",
+   "access_programs": null,
+   "background": false,
+   "billing": {
+    "payer": "developer"
+   },
+   "completed_at": 1796808030,
+   "error": null,
+   "frequency_penalty": 0.0,
+   "image": {
+    "context_compression": "disabled"
+   },
+   "incomplete_details": null,
+   "input_transformations": [],
+   "instructions": "Search the web to check your answer before you reply.",
+   "max_output_tokens": 16000,
+   "max_tool_calls": null,
+   "model": "gpt-6-luna",
+   "moderation": null,
+   "output": [
+    {
+     "id": "rs_0490f366e0529678016b191d34b92c87d0bc7f10cbda2fe55f",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR1exNCWMftrlXppIacBaeKHzv-o7RaRCQZxuSwATpmUQ6pLdc2dWv02aWZ2JD5De0IxwKBJq85nzYsCFybTapHTAwhyHhJ0S7I-bMl3M4YF7pqzQF5fQh6XesJr-wHYlufmoEcGAnpUuX5SCSg0bK8z2qinLD_G9bTzmDya9A0N2Q5Y6nWoGJLYtl6xQ3XgJd6u_Yiv-0QRy86S5T9t9V0cn0LWrMJFUf3XAehiIjETppauF2AGluz0DSvJkAB2FGO2fkFep-iZEWnKVNSw5Yp2_qoaBsl48vZMeSzy2eIHRF_K8r7eclqs66OmnPfkf8kHFrEKeutkRxEqohw_Byxxl2E99HYnZzLFvWmCILJWfRcjtrkeNlHNwqtnK4L9D8F-_u58ucdSOF99vFUzUf2JNYaABT5OY1c1RsX5dm8V-pEovbS13VNzzu4L-xvHLQXYyXRCKT_v8XFHmEKMgVj2SHw8Hvtz9AJksakP9zvl7T9pJsGUy7yORPUkxZZBRY0mdNkQ7tKU4afvwrJRQcuuwZK9U4hz7yjvh3Bta0MZ_Xuqc1roTBNBCVcpKzPIfQ65Q5qOU9S_JqpVbYuJq6D1Dqg8TimyjOnYeNEglyY4DhcqF0CoeqojUk1moVDy-MK7K1odDwtBv2ifz9B6Ue36z2OguEb2y3Z8S4jOA9TyPjcJNDgfAphxiHXU7zffvigTW7B5rAtvToCE7khr3SedvYE3HCZTPxQdzwa5DJiLf5-VN_638tizkXzpvotNabTrPKNpP6tY-biRb2PsWbdqkpfrbolrN1gM_aT_YDLptincDBQBqKh2DGAfHFUZgi20D_WJ-uFpnJhFh2yFBzkIXgH3AJbPUmAYN_Bx2TKYJw7pt_9TdUK_Gwh88qh0tAs-je2jb9h1H_RvakqSxHcSLMkt8X3G8vPTWx-Tlmt8W6EtEyCPB6xmhr_3ZO_KTlCcPWC5XrFhJcj8ExR1sgqSLHMGDqfwWfES37LYLLVuGbALIAnciXML68NyWgWAJA9PArTe9a7y2vBNhLpRprWUUQuCtATcBbd0ey_47J3j6cuR1bJ7r7ylaV35Dq76GN3PSBV2FuLz25Go4Wt6DVfSYqWDVkEU7Zk0--Sgbb0a7DBL3H6qzQ4oTTMy_lsZyGhcRGDiswv2NhchiDoFoeEfYxZA6OXOEmxPPUKRGRRB8ahxIKwq88G9_ElPFU6LvvPZ1nxiGhlHB9CME-7czpJnz0sq2EjtuR-77-pQ58YnLqC0E9czTNstOtFZIWbwLTEyXgb-SkLEYne_UTIZuSwt8-G049EirpR4SvLrgozAz8h7yLz0EeGWSUxKTGn3_yMZn-sU6gLr8-6k0r3KDVzJ_rJhUemFUL3liTdN_9HZMFfHdtmkB9dW7jpqkOKUXn3IX0rRQrBaT8JXOJD9QZcJF70YNrXV6OY3li9y2MlVlb8rmMT3OKQDwN1u8AJkkp1_UuJKQHobu_jfy6GxGQZfZX6hyPwi049EAD5iqfudXrL5NGsceCIZDLsi148l6dX0yd0dN2dmiVu98bgUCqnHn9SJiqa7ALOZS-VHqhjhmR-ymcXyIO2hu8m1mrsdzqP7rHT8JzgAAM2aqOEYu_Ux5-KIlzVKjbgrvMlLWPSDYBAu8OqgXMi_xe6QFH7jmVyQ-c1P2WI0Q4tGRI9Y79MIRvui7eVX8L5xPcc_CYumdaVwJZ35i87pz5KnB2NTj8zefDgEMRlxKwKjGYC9NQLphzgntw7i5iddoyUF2L63aV1RCuLY1qvbvao7Mglu81gBpde8Q-uYl2S4z_B07dU7sGonl_5NchYBV576-UoS0NolzucNFOTX9rKAKRFjm73msciqosB2kkR0CQNuQpq4lnkZytokgcK0hjuKu30wSWXtmj-BQBsz9HZzKNEiIJ1w-jY3Hr-kOYDU63t2bPHJb_9OX51YaLZl8AoDjyxVsV4s6l1UkCWb2oGLsDFYjuS9lQ_kcBmm7pJtKxlwrO3fHx7M4ySxFv2j6VXvn4iKhadDhmY6MuIFwNRzCpH99DSQNhPJhDx1qCNhVvd5TWuS254rBcSImtHyVjfv3jWqgBlj6eKDc3c3COY6Xnm2fPet18kGxQ_YrGAQLxx609qR_AVQlh-afzKOD6imdcW7MxdvPril6n9crhX1zJvHo12wU67VS40rDJ5hU04aqh2GAClVI5qmgxTJOUyoNLrNou3mCDAqiKwlFmWIRSpvJ0V4i2MUcTmZixjEhI-cvW2_cB5cLmo4n2RWQYezZJe1qz__JncnL4Zp1_3uPq8-E1Y0Vy0TjcXn4A6QmxSbrGsBO3rihITFcPfh1btAAgB6VVwhQs9w8ZVHsZpBt1bBUv2-gnSeU-PfvVAAMPkXUNzcf9h980Zoe08_QGbzZcyjifG81By93FhS4pHGHbb8A4Apm9ys7AMoz2A9o77cFNrdfwkmJ_fLymwsxN1QaUUMdrrymRhokdlRR6LEyWPGtm85SRtLqbFD_kOLE5XCVioVrYI3wpTqvqs16jj8gSu2qac78JO_VexY-MEEYg5ZMGuX4C-D-CAuduOFf5jQoyRJAvD1EtdEUnyNxJqBQ3VNH1Oq-DCkNsB9x9YlS0K8C1szCAYRfmH6HTbi-nPS8ggDw4Ct0L873DnaWLkHBtNIqcswbSgS8AgIerM_OP-0x5xi62e-QfLPK3wEFS64U6ZlpVhCBx2upF791tC_WLC0eKgZVFe49wyWXbtJKeku7McCCSDCg4gLrhjIps4eO21HY0ekY8SKhKf5cZryGhpoBYwEz-ApcQ80urPQfD2p5kYAjLgv5B7YzOJmLg4bcMtsNWoologva3FiEX1ema3sYzad0UNeQpOzfKFob9rsE2HmQNXiSnHUWnXrFOvZao8nKz9L7H_K-VwJNs-hDcfEdFIsTTzKcegwD-0-XDKod4oGvCUrVWHXzNGweNAId3kuAU-tovDJZPKaAU0xZwKdJLPn1L9eeKykY6x8hxhO5DhlS6IO_VC-l1QRbXPg0v_X-zshOdTYlB8xpY2cx5S-gH9qykRGaWPzYCk4XUdpDg-lzNo8nkohlVhmJjkS5LiGN2N7SZjtjlnLyGZ6Y2KCzgZMCgYUpLf2R3WKkKLK1ISSCuNX6yacbZ2Rb4pxcx4ivgi6rqOhVEdVIKKJI8yTUP9Kf6r7hMdm2IC_8fwvFb3sp297oj-6Y_RzTb0ph7qE98ou_NBiKcXIp_5123_OSdKKZboNDxoPMYgvXKLJHlL0GRXNNmP5N0O326iAo5mcmX5SavVD7zq6-OcK8ESfEOY_mRrrEpa1vrbLup_RVP4c6liUgyuPa7lQIBZO3bCo3XKBWnH4roR7FwWFgLMa1VwjO7YIDlpQcc23ClOevg8ZVjXJEn4mxA2znB9ec4hP2HGd1aDnbcjrWI4cR8YnFGrIh68R6vTVpoQeXbtaFoP6F_NG2V7Md-bI0_2qoVwwjEMVcY_Nm7c4S1kDJ5TVzRYecwTFg_sJi0auWToiRSZnv5J2Fo6e7EQgtm10NwbX-5iYZCeMCMfi7VRJ8aFMCpoaLkDw-V31THG99sQjrGiPIxiLBqQGeF1xsUrwN8iplrDne_eLHkN9mFOxJ1v5nBh__dDn9tF2b-4SzrqnyaCJ8_wdxACR5obHVMCMmCFo5FWgS7HgJVMl-CvgXRHRJr3CjoELEq19dh5G4gLHrKWK9B2ZGfRl34qumqz5_IZTz_v-RKU2SRg2jpR0CoGQTFw8x9tK_CennrGLCWLm5Q54X7q_m2GNIcx3nWmr-_qTyQ==",
+     "summary": []
+    },
+    {
+     "id": "ws_0490f366e0529678016b191d359e2087d09bfa11bc60af0566",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "الطبري تفسير النساء 34 واضربوهن غير مبرح عطاء الحسن ابن عباس",
+       "القرطبي تفسير واضربوهن غير مبرح السواك النساء 34",
+       "ابن عاشور التحرير والتنوير واضربوهن النساء 34 ضرب غير مبرح",
+       "حديث لا تضربوا إماء الله غير مبرح صحيح مسلم النساء 34"
+      ],
+      "query": "الطبري تفسير النساء 34 واضربوهن غير مبرح عطاء الحسن ابن عباس",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/ashour/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/4%3A34/tafsirs/ar-tafsir-al-tabari"
+       },
+       {
+        "type": "url",
+        "url": "https://tafsir.app/ibn-aashoor/04/34"
+       },
+       {
+        "type": "url",
+        "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco002027/columbia_aco002027_lo.pdf#page=73"
+       },
+       {
+        "type": "url",
+        "url": "https://beta.tafsir.app/tabari/4/34"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.com/ar/an-nisa/34/tafsirs/arabic-tanweer-tafseer"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/tabary/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://quranpedia.net/tafsir/an-nisa/34/book-331"
+       },
+       {
+        "type": "url",
+        "url": "https://quran-tafsir.net/mobdii/sura4-aya34.html"
+       },
+       {
+        "type": "url",
+        "url": "https://www.al-adkar.com/tafsir/an-nisa/34"
+       },
+       {
+        "type": "url",
+        "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco002027/columbia_aco002027_lo.pdf#page=89"
+       },
+       {
+        "type": "url",
+        "url": "https://alsaidia.com/sites/default/files/%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D9%A3.pdf#page=188"
+       },
+       {
+        "type": "url",
+        "url": "https://fra1.digitaloceanspaces.com/media.midad.com/resources/ar/books/38146/mokhtasar_tafser_alnesa2.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=BKPUJK7ZZK5A2DAO7JVR%2F20260430%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260430T210754Z&X-Amz-Expires=604800&X-Amz-Signature=feb02923e7b50d40ec489e3ea62c410157e22ea5a8f0897469d8026c624c8ae0&X-Amz-SignedHeaders=host&response-content-disposition=attachment#page=135"
+       },
+       {
+        "type": "url",
+        "url": "https://www.univ-adrar.edu.dz/ar/wp-content/uploads/2018/10/rufuf%2013.pdf#page=116"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_0490f366e0529678016b191d38322487d0a4452e01b7518865",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR1en6DszR0k7OvGT78-xw6FrO3dqruxWNCJINOGc4OyovNNUal2prH3UFFatCjveqHLPgZApAlDe7BHi-IGICY6y2n5ltQYUJTv14qXV4RlN0UZE8PxPny4EpLx7dqiewSY5pRJKV9t7KgonrgOxRHo3ctrLwlwyXBmLe3XDpj3YaDg4YEpzTxAJ1UnyInKHhB7k6MX3-ltaoqD8nLDT34LlUhc4AScIcukUIzQSr3Wt_dHx95Qo-ki1JSpPExoWSoNUsc9C3hJ0smkKLVs-2M8PC8Y9wXisYvAc2XtSw0JeOn_Flw6V-WmE8sAqkLbFnePvKBPItqO40Mx3arzLJW0y_sYaUHsf35bYfbqFMi0R2b0yrTo_VE0vw1Sidm71zc6GpnuLlPW9O9VRdi-vHbRWL46_QBWVZpBHB6KVd721UiP--8_2NcVacnUj7x2lcN9sZy2uzW-NQDaq2qcbyhui3xRRQN6OIFK4iYKURj4WDx20JQ5SYlpZ0ObQJPclH5ap5FHNahWsrPc8ta8jKixIXI4QFZdN5KWDApvQCQdr3lDbeYMlluDP264GqNNxu0rXvYOwBPcWv6Gmg3uQxVkQEhnMpQnv5g9Lzwhc455Tj1VIcDARIjDQvp6H4R4L1It19aFku9GIWMt0wMMd51bnjeMwRgMuN5dFzbPJtOyS6hXjDxQN9ffvJDsNlswzp34o1gNs4qZnlxzHc2B8GgVHwG7Km2oM_oO2naJ51tMLesJ7Na6IKlvKA37jb5Yy7Jl0PcJhOclaDVp2TtMqPohgKsHG4n-w5Aa0n-9RwTF5kFE7yJA_Jk-7VnOWQ2Hl5k0ImnGbsJAADf4UdZBNywZnpXldSjZKtI-fhH4Tre_rlMyYCW2BcakV9hZZJFXVQEry0EGWOSWqIiizEO93SSkynYpmZ5i8ey-DLJ7NPpoRJqVvH6T0CGrBil1rwMTMmNcXoP7VMPfiLcDlACqv3GVwQP00ihQ1B6jrKMU9KNyS21weqwFQfQ9t0CwaqE4QaK8d33jx0LMpfvvroyMZKnWe6Ai7_qLxvionAJuRwTfO6SBdQ9pk2FIMizV9v5Z3vkdIXYB6AyjWvYEr3qC6NTDOLTWzefrVmroQ7O_nJAWsM84gDdsUFwVI4qYNfpNSyl7jHofLKcr2xodTsoxBA2XLwqMdJBZsrNygz35cfrfqK2p4fyfp2-ft0JOK8PtG2pkqt-4XvxEt_dPHbjF-amB3cTz7WF6XqZncaYsORJCohey-KzasNYN8RP7xQ2b0v-vIwoR5qLhp32MfU75C3mOQySRDSgpKSUMAV6qRBJok-dHUSEduNKv1JgI8CcKbPKLSgwwcZBqpcfnJS8MXdnrFcGXf6702VHBtL0ep3GUcSc2AiJSxBdn5gHEDXXp8B6v-xi74a6qjEMGw8pQXpKnyq_rXZx8uVZPzye0cg4THHp1SNfC2dupbPEdlF1hpc2jgyqu7HOrp6oAxnXa5i4bt9t_W-_ySEoBEmytg7Jf8hGSnzxlB7EF4UeYIBmQ7UzTsZXwXleBoLCBhtIXMhFA0ibRt2aPBnXRZoF5scU2uqVT5SqIbckAi8g26Ah__wGdKedOedaeN3NMJ5m81QLJlQUk2xE-RmGT0aNzWEjzHt-aHrq1_iS1XJ4RUqIiUEPVsxgqtryUcf_SyGWa4L96lc8euofJy2QbgUsTcaZ8ZNMNTtRCsgy9BMNXILu1joU8wdchaf_igclmXCNsHVmRjTWnOE2gqlebXukRtTJf4-HZe8c2ujQ3332qQRW2nkINW5UnhDYTNvdFgd4tBxBVdq3l11TVUIGI9Z1ESQg8zImZ-I5OYBtB1GBzu1nJtVgz_08nJG7tnAKOJQMdESWTTaLA74TBJd498DWdaiDQ5nTxXpYf7aNNosISXvH8EHIQ3-igyKngpXE8L6y-N1X6JtjQO2k4Mo8vU25-b80EW1MdWY6jt0paaOaKQTvTwZQVCB5tZXncKEmLl1YYTMuSn0U1LJw-J9hhpOOI5Vd2DC7CRdOeKv2cQTINT6D4qiyjJzpPDaE7IJyIh4bEYvQSB4VIC6nhUWTp4b4boMj0hRoK4uPEgV5-4ZmMDBBf9VxG9nmPhtks3zumC4JRyVpyBYfqhJuY_CsaWeXSmUfeLBkFw1cWwg6Zf8xwkCWtRE9Qr997H3SG4so58V3azprgsaigyXPnUq4VdOHihwChbDM779e74wZIbigFldBGBkB78sSO51PJY3ZRvOxL4qerdTiSXzE5vsHslVbG7JbxIzS96PpPmN99k6xnNm0JQDdxAM0bVyCy2gPFlRbmmse7X-Ph_kxKsjM_PGA7GUAHlfM9eLIsRVBAUtQdMd_D0XYXOcSlZs397v_aHKW_6k0tOQUGuZqqdFvIOLCd7Oy-gHQMvtAGkNGA5l1T75BmQQdzTdSCfCnc5SBU_yy4RUf-sBlUg0b4nys3eGqaKc08nJ_xc1k23F7Iz7X4yyjNrX0lNvXSLqdXr3qwnNEJJDopoBCAnJMKTGwgF38tbFfJicpndt03zpssV1rdkPoALp9zxfZzJYfB2F_BenPQF8YSGZK_mfNSK89NJ4oM8970ez7SQYbqdH1nLogUXpg85yquJtHDdZXypcCf_-RRwxGFWWSlSnEmd6eCymapNPhio8YFJBd6mb3QNCtsUAnzbeYVc6UApFOh9RZWrWawwgil-dYq-SF3aXUCCWAAW9p0g8Zqdzi6kyOQtOL0JKeGkh-891siIL8NxEs-4DOquHH4i6CdJ3RxqSc8pRi8YY1UKY4I59O12HI57bF3QQAp6O-EvjlVzVagQPzo1hKMmpwfBKuPiR_JYkMoP0ThAetPWxCUvpfPbI-azIdCzAWuB-zw6-87T6H5nD3cBgLNZf_FhSw1XuAJxQUOU84gLBEYR4SNWLp7gqzZqQtZkedSMGi3YAFKT8N0FjCPUt6MGAz3T5Cf1ncdrdF5JLx89AUQBo7R_dNjhLduXf9EtiInpBJQX7ky1uNNJb4jJ1tZ4QsaUUftaVAk_BAZAQETX9HyW8NVPBeWfoXexMZI6yUGsQotj1tnRhMFdfsvXhLxgp8_KEUSyhTJF2Lplepc5CFlbFpyY5-mCNnvV3LZaUeGRNqk83B_9nYq1TLYE_W3GFY4mf_fC5MCzkeG01ylRz7oKAsO2Kd3AqOBKUSWKtwED3_wx3EthWqxKvRSO7-4rNvoW0tqndB6bYvSc8sPP8o8qCJ0E3oNSlZXXA7yLTSTJI1A_Y_3x-BkJlqhakmaFKaBGiarMQZ4PD4of8aJOkgTiosOoHl8j-RAFg32bGBuaMN5l_-nw2_QSvGAewLTDRTJEOr-h-oS5VRN7Mb2CQFpjA54G9NcRYQujQOdTPf1q2TUTtg0pVjl_YX7QE-u8J-FPm7CYZPkdbqnPTAjkCtAHrzOtT7BNpEWz8kcFar6K5vi2tnVR_Gh5N3-8dKBNcTi871oqgKmLErjslwfiWRaK-MzVOZ1PM7OWc2hCKCc8RXYmqnUMvrsgdv6pCK9OavPjAlQyPOR3_LQ31qGjl_HCxC-Krt67gO1Dypg3kY3iSbb7bqBdIetrWZlj7l5Si5_1A1qkMCZbRkIOKy6pY2l0cbv9AjzUALsSl8RvNFa1uKTngtcHdkcx6degxDwPFhutxcQ2E_ulCoVYOL5NZ8j0PCoID2cqFSzvZZL8ByU_ntLjic6mZHX0UKoHppCxgZ_9s5EjqPGNsThaq-xV7QSx7psqgyvVSgusy5mtyC2J1bKz5MnpLfjYp0zZpySdoCLCul7A9eMf0bamJ_T3nBXydsOCV770v94CwBuGm2PKgXlBrMGqvaBwJTu9SoIUILc92bbwRaWAfdpsO0xQpX11b50v1tfOpZRzXQx2CWH9u8h7-ksgE2Xd2q7ToKG8_GgZa0OsIvkTc-m1y9xn1KIbdXDZqWQRwpNOZggnVnmqezVb0bJNMptGr6PqBQ2KEUhFT8u9YomOoDtRJOjn6tIVyEXXnWgy5ErIlYDLD2rCH_Q5GqT5oHFpe9zY5BFsQuispZvD3NVaeWsADMnaGWLteBQ67uLZJ-cn533a-cYZDc5LfLbKullkoJqR12tRANeJ3xBt_oh62kw9GXhKCzyTbXHxSspXTwXkPd13xuRUfP1UnrJTn_v3BWOJuqhKxbQzW2XzwKI3jv_66MDquZ09IVUPbDtWVvqXybPaXkqpbTa5ng6SFNrBFHQm259T9VtGsq6VI3yBX1xhjdFM1NH2EjD0IGKeW-PDHKvFjBqhMGfVmlIIAVmVEH8t94x5aqoaS2Y1NQ23kRDci9HRrajvYcJCU5fJPOHbYdHWMsDyqc6E5xt5O3oqfJbIXzzWo2eee-YnPis5QmR_TKzZR7TQByIlZlJJHQWD_54V640FwsIyWmdgpviArTeI5exHtv4kSxqXiQpdfTPegcFi8wElmQc-vq44jFK4lDvOwlOTkQHXY-hydTVYc1gn30p_bkAmYAghhEDlakOVoizb3l6Pjjo0atDNh7GbhisEXh50BcD-MxFcpoANYwLHZC60b3WX4YAFS6PLY4zfXIYhIgEHlazyBqTd99nVS4igYOVS_WF298PgUaXDuu6drLs_jULSFcgLocqVOlHk2gSSdPDvcEGNLeJ8C9DE0sr3KjtJPJfFqWmsjcerkkQT6qjuPtWe6EeGkkb-q7a0yschFQMLciaAXUpAi3P0IFih5BRc8Vr_CXqnjbFVF0f8mPj3BBOZYNZaY6Xcaty9I1HL11277kTaXgY7k93Ga3KHxUi3ot78CwQLsa1n3uS-GluEG6e3ksLInXsc2X4HOLHmkrUP7jkuxSyRbjKQRzBIu_d6G2IaD93rHkhRB9jdYIAQB7qJM5lBld_BsZ2AJKwe0S1t4E4TZGacY_BAtDEKujjDfrIyywsuIsL6Nq2nhP5p8p-rBxsGUEFJAYyNzI9aIeyI2JCHeIy9GjfWRfv8NsafO6sGPjmf1wIy3K1EtdAxnStg0erCs8t-saQfPaEbxUOgsQxlxgSSbXHzGSUkIsg67YZBibAX6ZHO4kqm-3PT4rueUKjhc-Mj4Fm4cSFBc__UyycwEBWQD2bVofPTqUSXOACn-nMFPhkgI6qRBz3-eW7dAWYfF1u9m7B12wSOIkGvr1DgQyi7HbA76C_i9zzshXiSgeC2VnGKoHnsnxs7jKnR7sKq6VLUgn0SYqcbO_Q13PLTYqEtaoDtdAnZm5tZ0BILnxUvqymyIj_diUvSH1sXcKxL9UkbjCn7bSpeWYfPc8xnOTN4PMkBp7b4fbsH0tROV-OPTlrNFQgw1skMXeb0fkUb0EmvfKoWq1zZ6yrtXJezubAuoWu40v0bue8O9imByHYsVwg5xP1eN4giVzjYrzH1M62mc_AkUwdCIAbgnyerB1vCpFLWcWhKcRFC4R1epcedHt34wdiHLt9NGQKzDNjDkFEfYb5LDbe88pk2BUaXSXrMhPG2ca3ey9amv_eBkGWjPlXBLLLGrkRXGHGVSa6YGm0BrrgA8SNw8xdzRpA_dddiaJzgJQAHlTPhbu_aqR-uZqVL5YDov5JYL9SOzp_OPCgk5rkDm56lOn8G1CRMlEQOHAhrjg9Sqc01ppoiodTqZStWKu33Z5WSr8aZ6s_SrA6tRmuGI7leUEcvjzpoTkeXSXTNpOdgIG5VWE6cEjToVDnmExG7kxN8ALNQvFJEcFAJipjoYkxhx9ayPcc07Md9AcMqLoiIzdVBI6Ru4F902oZ7iLu_LqBlRc22fLWsOMFRGHbBBpTAgMI_t5GAnqJFJJEm5jbGlFCbjYqzmsOnSJt9xRDl5T6XvcAhDJFMrGt1AtolHIN8cf6Ra8gngZgznb0u3tX8OczqfTE4AILI5vzmb-QqbGpJWX7gNuedq79IY5YLGvp5hO5A8I6v_xlmiHPk6FIv3GWWZv7qdnP9fI44LGuahfL9Q0Es-Q6EHXlW7_R9KZPXZlPtI81f83o90ZaivcSjWCS2x51IuISMdxj5-1gdrlWfezV7jVSg35gFWXQuijkeBhJl6f4uYErRgTrp-THg9yxhq9xYD8J5ZmBgO-nOr1W8kB7gFODXNw3sKrfuABBG6_qcGhNws_5Dzg3hlcSCsOhX9pHx-2Am_eXyzQZGesbQxLsbdxgLWqM0uy1MUkjdgU-dJqP2pA8VHIS01m8d79CWuYqSIpwj2V24vFaVpxZ_pV_C6TVZs0TMonZj5uXODJLr4Rh_bXFQejY3A7bQOpdlnrjobAYoB3yRZwkYbVYxqF4t2f3_uQ6qpfHsv4ijT4_IaIBF3xPLMoTIlfUF8nSOrH79IOZtnyQRKhTrQ1F6HZG-ueXkbj9qX6mLl02yVNCyZBG_de2ZEi3f7DQU6UoyntIU9B4mwDZ6tADNyRyllBxFsUqywqn2quykwMPArhiWf4=",
+     "summary": []
+    },
+    {
+     "id": "ws_0490f366e0529678016b191d3908d487d083862f6359995b6c",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "Amina Wadud Quran 4:34 daraba leave separate interpretation source",
+       "Asma Barlas Quran 4:34 daraba strike interpretation patriarchal reading source",
+       "Laleh Bakhtiar Quran 4:34 daraba go away translation 2007 source",
+       "contemporary Islamic scholars Quran 4:34 domestic violence daraba nonviolent interpretation academic"
+      ],
+      "query": "Amina Wadud Quran 4:34 daraba leave separate interpretation source",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://journals.ekb.eg/article_166476_3cbfd237d3e2e59cefaf196133cddd96.pdf#page=30"
+       },
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/book/4092/chapter-abstract/145800492"
+       },
+       {
+        "type": "url",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=3aab4c77c0859427b3e9bc3225fdafa2bb71d105&repid=rep1&type=pdf#page=1"
+       },
+       {
+        "type": "url",
+        "url": "https://www.islam.museum/en/work/sublime-quran-bakhtiar/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.paralleles.unige.ch/application/files/6116/5087/9131/Paralleles-34-1_Haroun.pdf#page=6"
+       },
+       {
+        "type": "url",
+        "url": "https://www.mdpi.com/2077-1444/17/11/1258"
+       },
+       {
+        "type": "url",
+        "url": "https://rest.mars-prod.its.unimelb.edu.au/server/api/core/bitstreams/45e7ac27-e30d-4908-bcac-b856d3071fbf/content#page=122"
+       },
+       {
+        "type": "url",
+        "url": "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/article/how-to-be-a-feminist-muslim/8745689B333D1D4B2BB2E0A1F4A67D30"
+       },
+       {
+        "type": "url",
+        "url": "https://openurl.ebsco.com/contentitem/doi%3A10.1111%2Fj.1478-1913.2009.01253.x?id=ebsco%3Adoi%3A10.1111%2Fj.1478-1913.2009.01253.x&sid=ebsco%3Aplink%3Acrawler"
+       },
+       {
+        "type": "url",
+        "url": "https://www.ajis.org/index.php/ajiss/article/view/476"
+       },
+       {
+        "type": "url",
+        "url": "https://almuslih.org/wp-content/uploads/2024/12/Shah-M-and-Abdel-Haleem-M-edd-%E2%80%93-The-Oxford-Handbook-of-Quranic-Studies-.pdf#page=559"
+       },
+       {
+        "type": "url",
+        "url": "https://ejournal.uin-malang.ac.id/index.php/ululalbab/article/view/10218/0"
+       },
+       {
+        "type": "url",
+        "url": "https://www.tandfonline.com/doi/pdf/10.1080/09596410.2017.1405636#page=4"
+       },
+       {
+        "type": "url",
+        "url": "https://digilib.uin-suka.ac.id/id/eprint/32424/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/09596410.2017.1405636"
+       },
+       {
+        "type": "url",
+        "url": "https://www.academia.edu/37959129/BREAKING_THE_INTERPRETIVE_MONOPOLY_A_RE_EXAMINATION_OF_VERSE_4_34"
+       },
+       {
+        "type": "url",
+        "url": "https://www.academia.edu/104087720/Chapter_5_Rebellious_Wives_Medieval_and_Modern_Interpretations_of_Q_4_34"
+       },
+       {
+        "type": "url",
+        "url": "https://ejournal.radenintan.ac.id/index.php/al-dzikra/article/view/22714"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=0ij5bajPyC8"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=0dBBe4-1lEc"
+       },
+       {
+        "type": "url",
+        "url": "https://de.wikipedia.org/wiki/Sure_4%3A34"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Laleh_Bakhtiar"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/An-Nisa%2C_34"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Criticism_of_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%80%D0%B0%D0%BD%D0%B0"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Criticism_of_the_Quran"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/1rvhq8y/verse_434/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/Quraniyoon/comments/1uae3s7/formal_debate_thread_meaning_of_daraba_in_quran/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/Quraniyoon/comments/1056ecl/quran_and_beating_your_wife_interpretation/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/progressive_islam/comments/1xab1da/disagreements_among_progressive_muslims_part_5/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/MuslimAcademics/comments/1xapu1b/rethinking_quranic_translation_the_analysis_of/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/15ez1m8"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/progressive_islam/comments/1tgfn6m/my_problems_with_religion/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/progressive_islam/comments/1vh1vpo/the_existence_of_daraba_debate_makes_me_wanna/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/nnwqmx"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/religion/comments/1ob9r2t"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_0490f366e0529678016b191d3c660487d0b36ba8188787e5a3",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR1ega74W7CwOGQ7nnAMOOjWWEt-QfDO9V0Y8mqdzu-4Bwn2rt70zhN9sb460UixGea4AHIcLme-_yY-YH-WcLSXaz34jHhR0r54hvWYrdX4HH0svK1hiUpwd2ZfpRR9H3pk9U90dKH2ZYRQtIVaZrtLd-R886DEix0Wi9SYcMogB4IX_veX5nk3gv2voNS4PDKojNQLsGOZAOegI1Ydok_s758znVs2lJSnhTqi8eiWF-DO2tq_pL7YXCNVpybL-d5m3GDIBA8yoHyo8RMMDC8ecHDpj7295NTE1MYeix5QHKFPihjNPkizCvAwEL2xOrbCr3KUbDGfwKPRfyRA3C-CH-SX6wVy1MgPzFvry5JQUb4xq-nJ85Ijz4QahFLobGubtND-c3TJcad-yO0rkW1FOUMNCJZDfMlVvED3tZ4Jjv40plv0bz7v2l6n2konxtJa93bLNf-AtISktHzCRFiKLd-m3h4rTXmEbUYJaNCqGBVhXQzO7bJriS6xVtOYbX3a1rf6th7ud0TKMJGWBoTCTrPD69vCLjicsETdrSRlnY650zFvep9o_v_9jLJQP1B6lUimdZmXN0fsL0qETjGLhm1miT7Jv9WyShmp8Pe1tlHsFBYpCV8d4UMOgWu5MzWPgSBNjrFJaDc3DkuVzxmlndfcw9vk6XB6D9e0MGbo5GWiwZvEAVDpezpL5_BQ94-Ae26R3Fa1qq_l08XBj7Z_cHjr0zPq5-jDAxcXOVIL-lIiiZQqg_9WCUEqz3eX7ZDaXXKRbMcEH8YRTLQU0zxnaYWfwfZlUl7bSchpFzryclQn8LS-0c8hW9GYVl0jBPe8iA65hBcmvQQui-YkVsdELHKpbGefAg5DT5aHJjoPf4vFPFIb-dKw8cQuK9FFUKgxZtmGLMjLwZFwGrlIUcyMezdXwHLhCP22liie1jDflwXs3DF5v4yb2IOKC3M39hK6jrQVDq3T3WuWg5T8qUWwJmf0SQd4efqvZi6vYLv8yHWqJtQ96Sz86u2jHmL4zRKcw0KsHVf5NC3XrwXcsXaxYmD8qTIAJIqO29OPhjz_SS6kVIjBuAtSW_7Y_MHznRjAzwWCxNo26DCkSAmmUQCmBcMtflf9RIUnWRDBOFJx4T4zQG_YH3JOapqKWV-9CcBxMlukRj69-W8NrK5MlbX3oZAc6tofxwNeAfsTKqibQjTeonr-8TwTYI3_g87U_noWJVTZ2FOft-mXvaX5H3fb83g7AI1HfWzLcktMgM2ZbNi8_V4Us-hXNyDqnPoNA_4iEUXi9_ZlNMGObGdquktmn0gVbmrYgyToWQRUEjdwloKPpvge7kb1C8tIy1BN8qgh44t7TvFO3l31xYmB3SGy9ZZ3JQjTWvnqpsBzyx2yHmHezz5PJc8uz_JaMhZ78cNnY-Hlin4Z5VTfgZgV2gCzXnaGoZu-LYxSr4zWnxa0k9e0HQxHc5mZDVulE-zLODXlSvu9ElWHuqO67CaDKodLdeZtH_Ut47FD5kNLZErLnwEqgNjDThXcRQP-oQmOHCe3az8hw78g8AVmPcvtf1AXbEbr4Fma6E1Urd5hNpfWJSg7k6jzFovyh3_kt0AdKoJ2AmfeYQR9IO2rIT3LQFTjbkwiaEMJaFAta0j1ijgMlZ03TcFDI9vKPnDCof21O9N_De1pg8F2oJpnjwVNUkf3DptbrUQXvgrjme3ix_veNJEm8ISxcasRIYbQthZAj7UYawt_ViN2yRpJQSVM-gZwjF9R4MgrpkWr01hiHG2gPpbu_-3fGbM2FV178zliDLQlTKi0b_57GIe5FTG4nDo6ubRoJ-TEy-R2iNCr1TjRZrcgDu5wE5D5ma5IdfdewIzyEOf7CbUwJYsCdHvoUeq5pI-YAy9QfDVzNF-C-y-DwVN3B4in_lM56EfA_VbFQxh4-MfWy0uhbU3_KHkoY7-u11vUOK-iLLpg2SfyPY0YEW3o95d9RyrHlOODwELEZNb5JlbZA1a9a_betD2brlr92dgybuhGfEuTwCysOZilQqx9inpEp8XdTf0S-rskx5gHy_DnmQkM7shORuFHQc3SnHX3x0F4WvojMKTA4mf-P5Fc7TWSLv_QgbwhPOCqYrPtKGwc12mLAH4P94slNxh7s8-3UF19DqIz6fGmho2pQ7A-Wv0cLXKAqdba9OJJqTZwoWuhekFCAcCxtrortf8kvd_UXuQOQXeUVXcbeJ1a0jXWkwQe4pYUqy_WID4j0-yk_2c9PRwLBIKy_uhXl8I-tLQCevn5DcU_Ssh_pLdrijo6nlojWHKLKYDisKXLaA2akfVunokrXc5vBP2RS2cwnjJfqpcUeCkLVDc6WaH5baYbTIaaJ64zVSojgH7SoAG9-QQ38r0KFrKc4_aN3DLekaXrtuZ3g9C1y_MnAh81089XNXLwtv7rdjw17ZdFSvunCd4FUBYfwP7KuzuXxIw6JivlGOUV1nvl6goR_cuuCtVatKxPzyUvNWfbZwQx1a5IzMoYMSu8MvQlr3QX81y92ch5-D52_vesA9HFTV-HjxjoWuseZzxJm3Lz6uHD18I98Oeea305i4dK1ciRgheOjmorV36cxHOI2rsgx6atEKFymkYNb0F_mxQ65kmihumNfNo4PZe7HRNC92fku0HVo92bD3NLbK_l3uPXxC4zVAha-1Jt4f3ilb_KomyQCMaduvzDrSHn8QiDXCWImn8oHQhxKaPK3dZL9HwJ7dGFNEvy6DqO4JPTnsGSEeJA6bfwCXFD10qzA6TV8k41S0y3r-_gFPCuSJ1_kLgqUxamF11KBJUwaqhnzRb9C0q5_4nVfJy1o4Bv8SdK2uZfxCeJIMag0UylT_CnhW26SZCcl8uTXmnAJf5x9RwdqELCWIhUN2VGW_B6-iPJkAaOL_JZhFmLQsC6Rqw_Bt520N7NluroAjrXe6IjmKf84sItLieHlC-SUWYTPpWI7mnDgWZ2VcYg_Vlmw6BXUIN4LNjC2y4gZFLlrChA1pC766QXnPX8N6MGIZpXP0GIpEHKEi0g5eLUkvCjkIbjWMHOCSDMcgd30-_UsCDgQpQA9CVAuUrkAN1f1hZN1liG8zJH6rmrQ5ajij7BNwZZ1M4kSoTWUiCXqabbQHKSvEgtjcJV0_tZGw7YjGOC7seAKVxvRXQzHc0O8SxrSEix7_HIxL-C-5CfSEyt7LloclQeYRt4v-A8NwpCJ5Vo7zHX8l_gytq_Y275Q44IxXcKz1ZaMW_AHIS-_6zUkGXn_decpnJqb9CZ8ehMFYCwePGyus4miqR_RwoL3UkHeu2Q7WkP8xPfhf2bM6vMCgwWc4NI7YYp6SoRVaAt6aqnxsz9i-2B0DiEQhYPMq-h3efUje7E0Xhmxti2WfIz-CoKyx1_08jVJwAQ3thvfV4gZIUV_ptQvttN-Lt11ZWmHrcD2pEfz4qOUdK2wF33Lj9OmnApRvvJ774OrsScXzJBb1_EAoLCWH3287ZCkNqELpc6hENAVIOO1kXigz7Na2NTM-EYxVM0iTcZ3UPGCHgKgk3C122Qve1Y_BVJRlCqNUtdPbT2FHN3DpQSyT0robskeDRRMkGoX1A38JkXP8UJ8brckHd0lI8a1k9SSX9dQEw-dfo1Bc_dX1r8p5gXIxbxuyA7tpNNn_IHAUla6UCniqQj0eKzd4Gg4PRfSFFtoXa3C1Ru_a_1H-kBOiRc5e2b6yFuwojD5aNrq_xEmu6bDHcMl85hdOvUWepJMMrePPbuPacX_r9YFNW3Ev87ozxQe6FTCb694xhVH6NsW5Nr8I-zjuLJawQpUVI6s35b-64nFJThmZzBykcg6lA6UeQzdLtUQNkZ37RanxAE7xEvnD3lMQCocgnd2PnLtm_gTla05V_dubvTy6nMVrk-4oG10ffSUuZp6MveiWeootDOWOhmYhDLR4mv4heQvdJ0cZYEecD4llN9c742bVuyEoRMIPvhx-wfWl31Uq2Zhu79RN_SDYXLoSvYP-8788-RxS2JnrGUcNqf4yGEZJefanHdyRIWwG_t5k8mM4fiCPJse4I52qvxA5HjsT3FstNFCQpJUukrpOkm5yT_siF0n8NAr5cvTpeucrj6i3eDKdijRyF1oqhZe9HJvq_kNJ_N6lQZY058FCGwHrQ7KURYYNIyS0be-a4vFMIGzH_bDuUHM9Js-7ZhNoXOEhtFSNrfyynm4His_BrhbIA4KHWn7VQfcspQmoCDdXtIaDqtV678PLvxcMjJXD5RKRgl-PqnhzYcqRZrZTf6DDzY7kUhkeeUdczxa0affR7LzfhFsfureDwxnosGd-WvFlCyt67vylrHUWpKg1IK3JSAd5zAXqjeYhdCi5fz1nSIMZ34fH36UQ8xyiT6Yl3qtWJ8gJYC2l3yGBnw2Fv9VlHloGnxLloINqjuUEGaEJRYFeCFFHMgs7Vm6Q40LMx4htEUqgMels6HGMiHVH_AyP9tiusg6PhgWfigAOCHJC-4Jq9J57ozS9IlDMjsh41kBRVOgHZfcExMCNdDDbE0DDYb8VTQpQKa6lqvhSaE0j0EtIjFx5W1CcRQYC-VTrFB6-hxp2NJic6RoefnfVRA-0Z6JNoo7huB_mkWn-_sZFAe9JwGl0sR8s0DZrYjftB_oESItTlZDCnT9gW3EKLoHZvNp6QeTPzuvXLwNNEAZ9LMBkirucWzWw_m4xAppuu8ZX601C3T4eoKmH6qJyWB2XUTT-Gj9W-jREBkrNSU4k_yHZYP7Fgq0_PalsCDHEo5D27faM0mlA34l3vLrUjTIGcGHrBpqrQipXpvLNTcAoCoLruC971m8cWDjLjT0kkL5hNu3-uQfvhNQqUtLuJEVGM27r4hfC0C7YjqDclE_D1tMlGWeW6TTXlZvBDCiGHmSAGmTCmpCjiObdEJrmOXcevarEa_fDXzxuZL1K8-ymLR2PgtRJGRaPRTDQEdOwxHvW89tVXVhLBWEaKo0kJVB99nYi7ufzTH3i-GJd7DoMrF9DcMXV9J-Nx_kFboeoE5GoDRfAwPZ2-Y5Q2vRKGLutMU3RL93HXR4qzn4oD1UP-YsyvPovQvwq7FyS5YdUJME28e2Vx9xybQUouvY2HnMOMv0cw2oF9QJ8M81Dzd5YYkN_grey9y5lXymaNaO98tK73BKoSG1kAEO2DHWt7mKad0XKUXK5K6jz1F0oYhOxdsxurciYHiahGg-F7G5GY9VdRtilcL3UoZrW0V2c1IhhwuDYxCn-zUQX3C_58kZCt2OdpSInMF0mBHo8mlau1Mml4iyjQrcSOZaw4ZOr6WCDhpKc1olrk8hf2MCdzkkgv83M2PtP4SZsLgrAjgBhM-ng1xeulzH1kPWSSL1kS7BYQtJLtN9fTCkHZlksy5wqKd9PfXDSniLbCCu8_88dYm9SSNYSdhP_awP7oLSrTP20sMkm6VGOXdXL0U_jfh7FShZ4JXW5mD6IxBVEOR40NnPmKrh_B3sQPkMs5EzT9v0wPW8USuCqknB-WBuV_0XGTpl_awk1i7XH9VAKs4eep9L8U15q1bg7vDYMmt88jkrTnwQgHkl5OEz2k4OZmM2PFxTiuMygzFwvOOrjQ-DtzdKPyYU1zlFRVv0ToPB_FkQMIDesOlYiHyKzzYeNUKR6jNakGCs-0CPbPLWL6iaaP4SolT05JGS1oLD8j_kXH9q-PZJoI08m_Wa0BFr7M-mK4fKU6mxGv2xeSI86agDKiqGMymne8IbqrFzde61Fs9IcqcFb_QOFz98_EXOTNF4yPTBX_Hs-9VadRMPH2p861SoT-hcD2lPz__UbW5XDJ7zLK3D_yCk6SikLEgWn3-1YzT0_MQ-JAtT8fsy79d2UO3F64pO1zCLxQBPCPbmZ5oc9E43LM1-2ywWWM_6NlFGStdGKSWgjf4QRsIWcXetY7ySRFOQ7lbws7MISzoqYAQTUicKz9vTthwWNo94bY_6PpOJUcdA6gobD9fLOBcPrREPpMehYZHvShr5nhkbn_5tVBA8VS8mwcxqEmNL95S4h0stSZVtIb2fWEQVYNXnDhu6j8ju6S9M7qIRSPsNkUIh5IDs2lLnk8a3BiFtCXXer8E47xRaG30rWN34gfeVn3qOFFqK2F8Z1OrIBofTNt0WWY4gtpz5qcK4pnvg__lsmxpm1sk4OlpBSLfbd0lwTD_hizmuIzPuLqHa64Ez6oGb169WciZQ4l6wLdcRvNcLBbdEEmI3iEoUoVvwzi4WyIUcDLa-0oN3VNp1vI73ZqCuK875g0KhmgbqoqH43d95fjbZ5FXpEHKQXMDbQfBPeTWlAmPDQlaQ54rZPEGvI9UBPz0WVKodwKNsg3QenvOjIhcovwGwrIfbfg7ao4NFP51vzT_zNmHZATszNPZ4fB-QkxbhtIF1CtHPYEd10b0B6sDDbdvyB8LRWqwoi1I6A86cggCOovCoQaYq7GESGHvpv4kExY52il57idB4kZiM7_jLSTk9JnlrQXDoKeuM8Sd_aixCRxjPPmM_6eBdhi16VVXXAGxrflO0SPxiCPVHaDtX_HIufVFiDuBoHZS4zewG8kT-e0lfhGu7GNqKLgql2Chwu2ur4qIVcjvrHbO5Anh2ANE-cZ_p-Eom55onIwDmVeJwkTtMYyqz9Dk1k0uDapZc77ZPXdkyx7z5R2n0Y8oKImu2oXvua2yUtt3XycZxTHUJfGv772VsRW8yl0qm3ixV3mh-SQlx3k49df8OG2HvtkSrpBXP_rvwIDe9MLcQeekDOsqclyxVkOqd2E6kSV7qukH5tzH2aUSKHaRUAAVosukNgrt9DZdmQQxPrBZaO1HVCDDbPSl1o6F3m-OGOoN2TbnTb1eH3FGN6W1zMM3gIaF0mpjnh2BrPlh92bGjx_XxFiEOq-vjfKEbaSiq6q1ErE6mVXlIBFIBPnLDx7p1HF2gZWlt9R7U9aVKPFgNFpBDTkHa6oWWeSclyMtCQheiU9V9xZIJyUOo4ytun2LCO-TSR1R3SRYb6gXiOirYkROc-fWRW_s_Ax22ZbL5P31RJ89C93uZVI7sxe9k7qCtsH5i7ywYhjHjZMMdzueThGAQauSEIx7qtcz2OWQ9yeIaFgJJBZbeRPbfdCH55e1rhTZinV2J1hBk6f3GUl3sgSldFHP5EpdbpuSkWuvm1iRVaI4ZNOciZL9dDrL0CP5rSqr4KJogowhqmyaKcGLUG9v8dKeYQhoq_RKUcaoPldDz1H53EhLQ66f5uGS8WhUpGBvmvEqAmAGPBEpXkaYlGesHCkI2dMhHwoDU6fY7YW78hR8Qk11FPFVz8QWn2jV-HZMbq5_TZwQXgBGvz--5Pyh0lUSG20585v4h1qcIAb-_GYcuTl63p_PERD56zI0gv1CpeK2DuCuZuA28-pqjFY51pzDeaACyDen1JXz1WUyD4wiXQqDSmyq1Cl6ejtca8c0Yh3CoS6awKVrTjYsZ_1YJKDj27CcX0myMx6sbRRrV26yIJ0lxXiZfIh-veenwJ3qOM8xm674Behxi-VaKr9LKTfcM9Gw-u0fwqgRV1ck2Pdg31s5XoOPXS3qZKTeQHfiRdCgUlzkR8q931bx0mnMAmFeSYmcywkaEQIVT-upQ9RM1y3gWGL-DFDyLJ3LWDwABOI0YX88VbrB6CXEG6tR_J-2IH-kVfVqUhj7bI8qU8UYYOZ-qwCa-gI2IQ2jJMJeUE-HCiGpWu7qCIYzA_kzOAvxEnumobKV3gESbvaxSWqnT4CJzwHGgH_SPiFLEmy22vx1r8QICLjsrtL6hx05DAlAar56EKmVL4Y8lCGFk0UXaTx_DHvzjuNOP66zHR3gJOU0LsKSL7R8MaPq7Q41nrtPIm-Q0G6qI1yqQTQSmR3bxeD_ZWaRiFM6kJcDeD8dwGRK76C1aqmjs_pIsECbWvzVwdISq4MzNKvssTnKgR0pN6baFI0BHOqm-L4MYuIiUWaWAKrSK1MShM45LtzbuKUxB896e7Ps-EDNqCy8UxAZdMFpsH1bANvLNy5jpUY2osAagC0MjH6w_hdxSyqxzCD06Pu5iu3iXuts4Rq_8_8QeqgfPYl7xpwBBCbD42hB1JqOswUBl5DchaMV3-WyurW1VuN_rXIUdHRyMUKSJ391-7GyC9ZOqfTXZ-zn9I7zEtriTj57sPhsMQ3KZgD7i4xdwVoe8_kYENtNsGCaoBrF7cFl4IHSB6RqduGx9qhngzV1qbD5qDRHVrB6iX-r6D2lCGdFvzZqtlrNYIWkl_jrQqmHFz7_kYLPvxQ1nOl098Ub5KKNQuRJM1JkT6afodkLP8Gy0SRU0KLh1BcMRyh9gEU9OH_Ih1NYt9JSA0QYarAcVZ4ZcG--1KGuux9CSCVleom0sasPzG8_dxab15S3c_Urrgx3ZBCYK_kBmlOhkTLhDHON5JxNM6q8drpD3jPQa2C61AJmdoHYa7n8QGT1EjoROHpWfSVLt2i9vQK8V6cF31BezMAqLKzbFIXaomIW9o6uLjz1PM71qco4NuUMEa8FSx_tZP4_ctJwk2z3hRMM8YHb-VC5rGLD5-wUynhwAbLqj10eNgXwtlAzT8TBwl09LGLKOEnZkG5xIfXMAsPQnSYzrluUwE8h7lcQto0_Hxcan0vNMozPahdGcXxYNBium10DfvLw_AvyT-fUA4UWIRdXSn29dTofX8KqcxStURhr0ymUQw06RUCWohwqUh2g7IZjuYz4RZYJYCNGeCEQpNcRYps6gh5Kdo1YowEKYGW5C7TsGUsvxDdZXbGWkx0U2phgor7ZmbpRm96p-Qi_iiOE49iR0ue6xqqMIcIfX2ZR191x7uodEBWxxzs5gfTgWq_94cQnoHo8mYWLRBdpdjL-PGozRbkNbHIPdNyXLg_VBxWoOa1366fSd1SEp9eP9s0jF05MX1XImG_kTn2YOIZyaUUJ3P0GF0Jod0YeomNV4I_cg5hxrJXAghM-aJCWEFDCnvrfVp1YxIpOvpqsZ2Bbh4Vv6H0lEaLJ3fTVnxJWb8sM2u6O1Fs93uDOe_kivv-158kO-Tkr2okRlFvriBFnK1wOZQ8abL7BOGbozNuHvqCX0_e3E9kzLvGaS8fiw7hyE5i8ItOjXEtAHl999AY40YCi6moo2CiFdFzjLX-wVuLWLbP79e5HkArUMyGvP7fyg_RAxiO9q59y6zNI7iW7-BFq-KofrhyQiOLuUu9KOvrr4hEG3EEgcP5iRypU1Fmae7Csmz9DyfUUrAGP02cCE3zmCd3fJpgRiBMEpWF55j8Yl3HgOWsfzpOeoul-j93pIyleJtImjYGkvgyYRPWZdbuYyJurk7x35mhYK7AYdANjhjzyf-e-YQLHlWptZsqdCnYWrQY8Xu6r88MG1S4K5UHTNl9ITouwTvC7zlrug9J9PgXTwE2khphnNl9jDPLZ0edNc4t7a4S95nZiOL_VcrJt-HIN3SE35nZgCw_kAQ8b5nXvDZXtiO5SSbQ52WT6XO74d1jNe66JBg17A969pscJgh3VFZZWKJvtfvXUg6OnAuoU06o0-qcuA78ms2QQE9XJXzcNTX7G5VB7tmKW4Wrd4gNHxuMMydNi3Odj-CJOq0-0aCnPBUgD3ANQXwmsn4tVJsot-5rh2mFqPOWcCc6lnoU4qhmW9LVqtPHAR5DHcTOHEtdwyvbPVoeFErE_6JsSN3HutzyTC3n-IIFSJiLXDVqV45k36kz-xlk2oYwZ4sYPbhjQQSAy0362hEV2qefPo30UY6yP8ZRyXjDbyykqyWbZhnk3qH4UaksRxdHtHlIHv6GNNw3jsNVt6A0MWWBzMPNcIaUnE4Mm3gFyhwSvhq7Q50sinYRZm7lu4IDnYHk0sM2FtqfItcN1684-TLAgdPa3x6Xp5wG_1PrvX6riJzOcmwcPBuZsfcqKZWuWctTSSu0HZ4liCtkFxpweE1x_8thhTVz_JNMK90VdYiyrfNVJi6wz8f4493mQmdKygY1G-B5TZ_0OG2owUp6pK46b-lzZR_rcLuvS74i5iTz3Rx02eBwIEron_WkI-8ADhhd2GeoI3G79pNh7rUHNqg9XERsZgibizEhPRBvibiFmjly9qvupDx2rADLsX74sxMEIlkzkcmcrCrJctGx4fY9LbcofDZQVO7exfsuAwKcuEVSzqBCb6O9jPas6eps2LWNHtiXrCTM3DM5m_8bYUm4SSP2DhFP7_NLS1EJ_4CFLb5BYgMrqgG8tqoPjM3dnjHw-lEsSA8N7_ZmI5CKq7iF4l3UuKkEqH5CYBex_5-N3ISwGTLj8s5cJDJ9qumTNrAzWwlot08vhNENrMLOLwcv6GPdux0NmIK3qJOdDW50eLF5Vlw==",
+     "summary": []
+    },
+    {
+     "id": "ws_0490f366e0529678016b191d3ddf5487d09abd794cd7b58e62",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "صحيح مسلم 2328 ما ضرب رسول الله امرأة قط بيده",
+       "سنن أبي داود 2146 لا تضربوا إماء الله النساء شكون أزواجهن",
+       "ضرب غير مبرح السواك الفقهاء الشافعي لا يكسر عظما لا يجرح تفسير القرطبي",
+       "ابن قدامة المغني ضرب غير مبرح لا يضرب الوجه النساء نشوز"
+      ],
+      "query": "صحيح مسلم 2328 ما ضرب رسول الله امرأة قط بيده",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://sunnah.com/abudawud/12/101"
+       },
+       {
+        "type": "url",
+        "url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=91895"
+       },
+       {
+        "type": "url",
+        "url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789"
+       },
+       {
+        "type": "url",
+        "url": "https://diwanalsunnah.com/ar/hadith/abudawud/1834"
+       },
+       {
+        "type": "url",
+        "url": "https://ablibrary.net/book_content/b/4204/162?lang=ar"
+       },
+       {
+        "type": "url",
+        "url": "https://hadits.net/abudawud%3A2146"
+       },
+       {
+        "type": "url",
+        "url": "https://ablibrary.net/book_content/b/4204/163?lang=ar"
+       },
+       {
+        "type": "url",
+        "url": "https://diwanalsunnah.com/ar/hadith/muslim/4296"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/h/A4T8DLcy/osoul"
+       },
+       {
+        "type": "url",
+        "url": "https://dorar.net/feqhia/5350/%D8%A7%D9%84%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B4%D8%B1%D9%88%D8%B7-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8-%D9%84%D9%84%D9%85%D8%B1%D8%A3%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%B2"
+       },
+       {
+        "type": "url",
+        "url": "https://ablibrary.net/book_content/b/1382/476"
+       },
+       {
+        "type": "url",
+        "url": "https://mohaddis.com/View/Muslim/T2/2328"
+       },
+       {
+        "type": "url",
+        "url": "https://iasj.rdd.edu.iq/journals/uploads/2025/04/14/f2176230b779531b88e905f187f45fca.pdf#page=17"
+       },
+       {
+        "type": "url",
+        "url": "https://imambakausufofana.com/wp-content/uploads/2020/06/Sunan-Abu-Dawud-Vol.-2-1161-2174.pdf#page=552"
+       },
+       {
+        "type": "url",
+        "url": "https://mkda.journals.ekb.eg/article_433271_7a038c9e56d29597a54b1786ffd35d19.pdf#page=15"
+       },
+       {
+        "type": "url",
+        "url": "https://bfarc.journals.ekb.eg/article_291621_79c95feab174b78d1241df1c32c63e56.pdf#page=44"
+       },
+       {
+        "type": "url",
+        "url": "https://www.quran-unv.edu.sd/public/includes/magazines/pdf/6_5_5.pdf#page=21"
+       },
+       {
+        "type": "url",
+        "url": "https://www.hadithbd.com/hadith/pdf/?id=59514#page=2"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_0490f366e0529678016b191d40571487d0a33d0bfedc544f0a",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR1eiM4iE9AyzOH4CL7QPnoUrfl6iv4zV7csInbyLYnhdziXAP8EaWeF-LWlhX4PgHU2TVhSbpA27zsnJKtSi285JWd89siPWC6-a_HpiFTTjP9wRHCvnOcp0lLwIpElgJPxwphbe6de41Byj_SzsUNgFaJkhdjrxcBMCAXw9QDxlhc7IjDSX9gbvREaCaKiJYtpZINjZACz5FacyR4W-BMT1bz2bBEgZt7gdckmPfIlCIadfApacpmBuaB_EUVm-UrK4iWv4kExXCcaSWeps6DzkLnM5IrRqQeqvzhwX4QAUtsuJHOeg_W1nA1UeeEEBCktQzWvbsLeodB1CDorMfeIOLV-vukFrwRwalUsTWPBns8NpDOdghOycA4gc7Jj7B_zpgOTHYND8AJT115pLCwmonsPdh4d5UNOYRLBsgGkde2bJBP0RzeF6OE6pgWi3xbd5Ux-8giOcMeNKnRWPwOPQ2J9pWRVqF6Ll6r_eCsocpOvAOR8V8QGJ56Ta4EghMJf1oBtaE6yLiAQ7njo8vck7ubHjUk019azeBKyDDJUUViIRxT1Zmmak78u3vvXMzhvsrg-PDsY8ob7ROMhqGCLzHAqw7bpLqnrDJ6meeliz3Rn7KDcZynFc_gj-oZmIvcA88WgfSKuszU8HvQNr2MOecZb-j59avivZoA8SRF14lRFwfu1qb_-6imkYQk3fSIuVFGIHHX6AAdOFNX_7o7ELwo121M0PVLqg1SncUFwpp1-rAFCRTiEaR7NXJDW8LEVXPG3x9a0n9h0ocgzDvDyzg_QULWwBt80ga8CkPtLD-KN7w9HEVF0gzbStWP8r2XACXmcglzpUU5B4UPzNK8-v2zdJWR8_NXwPMj8vbNCPf-fovqyQwzmBxMwCBHNlaY5rUGahJk4e2uL_4sYoghtXqTOpr15gMAnVdD1pzsZ4GgtVUtFqMjT_CoJKAeHX0rxCSM1qr1gEKv86hMN_rboW3nZoxUnpPX-Zb91oe5MibEiZnZKkSO-ZJT8T2tbp86gMs0qy0OPChwstgsBal7TwI1KoKBHUfw8cFQiMA-dPWvTDRez9Z0915CPKLygV1YHhOJ8HABup09_VLkI7IcDRYcMEfDVu1eFwl8Y11xuc13CG7HR7q7fzifmyjfDu8x2Aj2-IcpyfiD5yBqZpDArxbtFQ_d4e456RPeC0l7NmJ67o_s3VB_ofaXePJSNICn1yFSQRSoTl8tN0YGQBMVkNrbiM-UVmbeo_TjhLk2ERy4-Mefqx05bZqHfBxAXInba8jagvDsY2Rep2sU_Ve1uAe1ZwzBX5Mx0OspIJkdDKXgioOI33_6ZyScCkULS7jOcC9k7lwoJPFI3eSp07n60YgsGj5buqWlzVBhgf_qv1LQQ4KysZUf4Oc3j1lr-Nn3BBrQAWlcJ0h3y0oQDp5dkrh2xoW4YrJ3HVeXJVEm88ZjjU_kJsAB1vBGVfZU9VJ0Hbp3324wcBQCzFkPNUblX9djn5D39yH56OPAm981m20LRBdmwY4xwfhXaeJlRiNPQjkr0mu2Ucc6-oiAs9XeIFGSHPttRjEme9AxFqRuQAkVegr3n67r8TOE3wFRM-6B7Adqo9i_R4GgxF2WHmcqQdboteyLNDA1TUsCW8bzxdvk2yB0BuzBIly0r08DtvNi8M_95HFpepOTQvjo2qPpI4cZFXO6sqE477Zd4_cgVmaz8t5CGMQzweMur5NU3YGTW5sIZ9N_VBuMXLW6ZVwyxYTVuDyrn38iL-EJFXc8hAwPclqbr3LsjbjuHj8PzoPTVLCDi9m4yyOzRhF4dbupuj5NHSwoWhHQ1oSnCtxfzlCj-peXVQLpmLGV6GJAYeXrj9hGq7-be1dbehvM3mm58B2ylHPCavNUJDzmNZICwfibcqXYXJ05gRQE2binbeGQ9ntDdilfVXBLl571PB8Ld2Hn-lIKM28m1-Ho_-b7P9200E-_fLZWvQzsyfmop8yZStBmFIzecGHK9bpTfuHocRyeBoAAx32tSkkKhqN9ps8v5xp0igUk2cujZD9iMrKsgCvQjMOXJF53vM2qIHaQ8WwF4xR5GkF0BgclOzOgXR1ego3BFqJ880bhRS8NAMAJ65kEySqKu2XxQOpQe0q9OjiF4A_MQWzJNWpC7eh62k6Tz2jgMWfI-SdpS2Z3LBrn1QOeITZ-wTi8ITtbYLhLy9vx3XZE_btUlcBdBg8soAIn4f0ChyD2oLsAKGtJSnzB_uu5t8ZtNX8z0O7ayXW0LV2CzqQXdvDKhmiDAC0TCvueyu2SvJrQf-JlGCYCwVlRVgkrAYL1Uz4D4Tof9r_gHK_JwwD3qfZC2PCEhFkGXBNK2XAR-Vc_V95w5LWARtGNOk23zGGzxjWFsymljP34hQEA0ToT4QmawmsckhLZe3wXu98ZKgIbXaTaJVzjmLlb0sDBPD6ooszUdcKa2uqmzJ8r84fncmm_jCbXWHUZUmfUXsk2feX1RCCM_BbscJghYlnjzyIiMNiabO50v9J5IAEaOS4BKv8oNObYn0YtIhQj5wDd9Xta_C2D3BTpNL73EpVT7GSw2DbdOKSMNXDUjy9WlHCKGxtBkXhHa9hS9RBoJJdyqXH7PD_WXfwgOBU31YJ-zevQki2FNyflEsfIGYA6Fv7EtZmUpjgc-bxb2ZK3xjKdloHCospPPlMFiVlWaMEJFjU2kv752m2jDxU8F57uYDFmQo2yCnFKG8UXCaNGYI0dcekK7OQi1IYZvhbG7Ggf3ZySyWcoSbkMozYae_wdaL2i5KoEUbyQn-TjiJQCtyO0F0JEuWAp9wtQjlAicTl-6Ni72532aHavkWwZgXnNBXf3feAMiLF__j349rpFK_iV-slkOlwaksKIVgLlJ0qr3Dnks-wXQx_5oXxfmt0HZ5N4mfAxSFTeGOQNm6aRoi1iD2jpAfTlUBCkC5Kzy6Zvhz-LKWXdgG2pHV5mPJ79ZnDcQa5rbM8OcedwUfDeO7tCI0mTsmqKy8xu6OdiXarrBQjhpR3JPuTnJtAHP0aatlqCsHtKuQPEWC4FcrQWNjrXHY5kYCvpW-Ia2j6Z3LoXhwWmAs3wvH17_LDf7337KKEJxzDLk2BVz3Wq7dAfa81t4plwuf2_8_EQ47WwnbvkIaJEtAKCBVC-_l_RQu8XYKhJVdfkF6YH8UXDdAFCdwNCk3jJ5co0yy1PvUXjUPNyqemkwKnNOinAQuL6CorCEGjHcHDYLvBj7d5PczHiRsrrJQnbhyeraOTKWnjzbZ2SGwY8BFekOKeOxg_xGZsOguP00fc8XNwy8I3Y1a-qZt9A01A1vDkPuJUMbFY1xAXcgeirkGzxZOPwJIScQHEIVZhX76sg-u7y2tvgJzaUZH7WBmh_gnXsXUrTa7_f_akCXsczNRuuKzAoOtlkMOnY9OE1ZKCneACm40FG3N1Xrk_HnJD2klxc8LwJLj_RkyOa3JW0us2rmqV3mrJlCuefGlfjsPYds__2c3narRx_5tSIra3eDMXkW4xLzS-1nuKvrWbDKaG3cSR9yuWsrlNMLIe12SQCpjwRFeaF3e21cxkgMGO1GRCpDRlO3F-f1oQycW94fEfR8XCBxa4x0qZtxLnQabJRb58h58RqrrKD5bcTaX8NBgdmkOpUssuRLuWt6g8GMj_y_A_P8NIFY-w6ijH0yHINSH9CaP_u94tUhCcfBWf2BGYaHFhpF0LjQIaOiFEiyR3xSkzEjVe-2sM85BmIEfVCybJhTaS6pqHphm0w8tKSoZ_Oa2tvakdweu_Dh3ZIRDTbsBUN0cwEaeKN7y8V1dJtps0HedA52qnXoEgRo2gTIB6bt8zczQvL3iI6WLQkYQgtkW3030UTncX2lAK9N5vW-T98tzEuL0GKvUH3R9Elg0MVRJqVoGioCbU82N_5L1E7tpaoHJpb3GyEO_z78yL7Zg-h-PAu711Vm8MfiBHANsj4iC6E3wni6mm1qKEns4RqRiBb1y7e-M-90KI_Mv2nsaAgqqQ3rupvXsWISsI8gj22yi84h4CNixXZaBbjLuGd1Jlqn0doDkWin1pX5JRpOB3u-gdUF-uQKcAwaBh8piKRca3aaRujDXVJkM2PJSdnT4CxIJABslCc9PSrV9so22-uw9hB1ARD0VQoHoXKlmFzr7cwWYVwuZMmTpDErgRUGMtgqgKJlWx0mGoWOLqt12kfDvz8KRdd2oVdyM4P2GO9GwhlZKdCWkU1v810aCod98OH34DfyMBnbUOy9rCcqW-tniQLud2YSIlEhgtodG3r61lOsYGYJMuwuV-L1FAVK5mrAfdRArQn6MEHn9vKrKMawGPeMSc4NsDGW9d8mbtHgHHZipaU9aX1hxQHxXgX6FgJZzVDdygGIvqf4wOtG6UnOmKOj3m0oL1hqVhDXVmV-NQzGmFoK9rI8hC5zZXDZWJu5zxknQw8kH_BUJjVjh37s-PcWfcZEZfs1cYYWrhUf1ju6YM1J-mNyqltYMs1T2vUDnUqjHq3Jic_HyvHC1Y7HX54JhCEIYwvFcKhbTHegNtitsN1wsRextLn6y2FOCCF15_8Sm1wK4j8ZC-NNxcOO4yifyi-wzw8NZkXdYl2rvGwqjsAna3djOwcX9BA4GGntzq4URy3WpQVD0VAwSSN2kofqilKVlVK288N13fqKqFpWsT0YXlziPA2ILscwsqf_D_grk-cB1rnaClB8ELNspr8uJxzX_4Cj3S0BRUUAnYoHdfLyXFjZIDy72OuL6QH5doYZT59gjRsHk8yyxcYIOjYdAtr3IiQ2a2zSeD2fIT2ZmJaj_1Cbz5fUm-zR2X2cthOOjZJ8velvVU6ByC0S5_h2Hns7W-0q1072iKVmMby0IVOSbLSkM1RRNFork3Ox96cEO1DdVft1Og9Ejzx_5wyxVxeGZM0G3O-0dX5f9ld2hCkQ_0IKfbPaVAU1i7pgpFPJD4NTV4bMw3rdjdZn4JrTc_iW6iBUD73Hm0Phq4dGqFF9_SyIo9ASbIk3GJKEK6Qv-0xacXYwvnW24Wyhs7rOkS7LUv6LWrHi5ixAWINg5mmby26g_XAbfe4EG_o0cmaNK_GHCf01GygEk1coiyuHy0SCv2bPck66ZTvjmM31n_pAFUm0k577z9Eixf82G0RcFtcWrWJWr5igl_uMWUzILRfobvt3feZYRN-4Q_LGJjdzk8rogXODNp0MKLkcD8ttMvRJgPpHEOaivRpl1fWQviqCCPiOZioGBLny8EMob3XmT18hOxGOjsrP8PxATOQ32EUtuZ-LxodtAqFcdQdAhC7OYshBFQTNgqIHO72EDYJ9gVmzO5QjpKOx_0iScfbM1teP_Tgqdm7iOl8pwKeHmSI_MX5o9153jX-TGHzZWgyf6l6EAUdwIb2wY4Co8O6V3dXbmC_rJqd2KxF2O-2MQVkzCazmPpi26ibXoF6MuJ7mIOyOSFo6K0gxKqWPT6XGaH1vx9OnLzA1LK4ElQlHg3ZetDYciQ19apvVIXLt2CqpX2bCTAIQ4ZxqraMAFvA2FQ2mRSdpyb54wjtNtPzEbunAMUZbSgUViebrh8cCAYwtEQaFnQ5KOc6pGtTHA9e1pHwgIyyFGos37PoxvxHtuRELQdOZWUddBNaGlsofQuJtKB5G-ZMBuvaXsHbLnNjbOvu-l-XsPCC8CtpRJCatCm-uGD32oKByyhxST5HXFzcEi6b3mnJgwZzTl3T74tXkIEnzB1365rz0vcbbWL_jROqa7dEYx2eQb8Uq0o-aFp9Og4xhr5ezG7uZWRslooBugbXoUlyPeeQlt2K2liF61PmK1Aagb1fMwe6CdlZb5BIgSAFk1QrSW6dxoXlzufiQvxAPKoAjaREFD2HNkwm9JCDcF5lVb2fhuYhohQC5kqTqORDLqDYUXxBRUcRHbzLqOEl5BKRtgkFa-IRW31PFEP4naIgJoal5jw8kcStr12HFFV5EsUM-8JCnWPVP7elxbzDqqDkK_YLv4ScdADMMv7vGJEYt6FEPWsmG1Mh0mSG-aadO8wGP3QWeWbf__Yn5XU-19FD1l0DCclPT_zP3L2P3jaFm7s2wxuBjwrV15ArBNPsF6f9L0jzYagywZQdx7zE6rvhH23ts863xFBoqMXhs1MTq2_Cj8sy7kftekeuIBnS9SHEV5nb5zrE4gwRqIKKsOfnv5MCLjRO_qagnS2QYe8DWKK0LxUUj48ENU6gFr-DqDN82LSx8tKfJQXK-9cL8lD6RNGqAgBMrG3IkGAtHndZAowpWJ7if63UnIp1W65jWG8CdfDt6vlDm50xtNK7d1DJjkyKN0zYbH5h0phA3yhzMy5j6ny9wkOGtpWPfwCHrbtk5dMHHVjE4gbT36g3CPhC2Yd8zCYQsvgR2q3z2adyvvupkI1iqwS_enPXpiZWiH0gmuHk7GIfgiOZ8Erz4hriW_NQD_6iw6HrbncgXn6Ecg982pL2W8XEv2ZpvlQKNsYPIbzp4f3inHtGn42a8j7Tzkby8VFl4AcNK_Ve75NJv6ZNzzmVuNctg3Kh81CBffHqNIN-L5j39g_rwi38ae7tcwepHF9jUWxHiDrkPYDnoh4uD6mxzA1WzqTTkcnixYPXBd_BCViRYZr3hMw18fDKIm962eYT-S6kea0UCwgoxuizgv3-Ozrr4OosW4FtlF1hzTOIRSYNapYmr3fwFkeBLbtxhYA73aneMRRGy0A7gpq_xoOeQ0oSd4Z0tIlBe3opSoOSCi7IjUvl8jpwhcIxy89igy24Csq7thuFHssnEEE0ZXMSoMHLDpYbMRYX8QemmN-_0UU02NGYQmwtVN7TL5ke8mHjpJan3qFgB8MPTmKGkN3o-4XzKOpc5zN44OSwyDiKEHwcqX_kaXsoXmgZwWs4BqVeMTVm185rITdclvynpJbMPpXk9s4yInvPO1WCAOs7z4OcLbGuFt-J_ZwjP4GvlXMm7IQbR-CqEX-G6HNJAi9nGcB9zfFROYcjaenVQg6Q2OJyPST0QdvnxE8H2OwoQc-VyX_5iHzgxc2LmR_SDaVwogxDBwHo0L0bJm6ftBv8SfxdOpwgdYY1rZ4raRRPeNkaSPrG5Nm1N-wXm5ksS6J1omPdReQqf",
+     "summary": []
+    },
+    {
+     "id": "ws_0490f366e0529678016b191d41213c87d0b4a9d4745fbadf08",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "Ayesha Chaudhry Domestic Violence and the Islamic Tradition Ethics Law and the Muslim Discourse on Gender 2013 Oxford University Press",
+       "Asma Barlas Believing Women in Islam Unreading Patriarchal Interpretations Qur'an 2002 University of Texas Press",
+       "Amina Wadud Quran and Woman 1999 2nd edition 1999 publisher 4:34",
+       "Laleh Bakhtiar The Sublime Quran 2007 4:34 go away publisher"
+      ],
+      "query": "Ayesha Chaudhry Domestic Violence and the Islamic Tradition Ethics Law and the Muslim Discourse on Gender 2013 Oxford University Press",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/book/4092"
+       },
+       {
+        "type": "url",
+        "url": "https://www.islam.museum/en/work/sublime-quran-bakhtiar/"
+       },
+       {
+        "type": "url",
+        "url": "https://utpress.utexas.edu/9781477315927/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.ikhtyar.org/wp-content/uploads/2014/06/Wadud-Amina-Quran-and-Women.pdf#page=5"
+       },
+       {
+        "type": "url",
+        "url": "https://www.fulcrum.org/concern/monographs/pc289m19r"
+       },
+       {
+        "type": "url",
+        "url": "https://www.ajis.org/index.php/ajiss/article/view/2982"
+       },
+       {
+        "type": "url",
+        "url": "https://content.www.wellcomecollection.org/works/q4nucysg"
+       },
+       {
+        "type": "url",
+        "url": "https://citeseerx.ist.psu.edu/document?doi=3aab4c77c0859427b3e9bc3225fdafa2bb71d105&repid=rep1&type=pdf#page=1"
+       },
+       {
+        "type": "url",
+        "url": "https://www.jstor.org/stable/10.7560/315880"
+       },
+       {
+        "type": "url",
+        "url": "https://iranian.com/Books/2007/July/Quran/index.html"
+       },
+       {
+        "type": "url",
+        "url": "https://library.spu.ac.ke/bib/56779"
+       },
+       {
+        "type": "url",
+        "url": "https://books.google.com/books/about/Believing_Women_in_Islam.html?id=GgrYAAAAMAAJ"
+       },
+       {
+        "type": "url",
+        "url": "https://www.ajis.org/index.php/ajiss/article/download/1557/824/2375#page=1"
+       },
+       {
+        "type": "url",
+        "url": "https://www.academia.edu/2086640/The_Sublime_Quran"
+       },
+       {
+        "type": "url",
+        "url": "https://catalogo.share-cat.unina.it/sharecat/download?format=pdf&id=UNINA9910782584703321#page=1"
+       },
+       {
+        "type": "url",
+        "url": "https://library.ecssr.ae/cgi-bin/koha/opac-detail.pl?biblionumber=75540&shelfbrowse_itemnumber=73418"
+       },
+       {
+        "type": "url",
+        "url": "https://etd.library.emory.edu/downloads/z603qx43s?locale=es#page=44"
+       },
+       {
+        "type": "url",
+        "url": "https://jurnal.uindatokarama.ac.id/index.php/rsy/article/download/351/249#page=23"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/%22Believing_Women%22_in_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=833pm2pOhgw"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Laleh_Bakhtiar"
+       },
+       {
+        "type": "url",
+        "url": "https://de.wikipedia.org/wiki/Sure_4%3A34"
+       },
+       {
+        "type": "url",
+        "url": "https://www.youtube.com/watch?v=0dBBe4-1lEc"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/An-Nisa%2C_34"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Amina_Wadud"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Criticism_of_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/progressive_islam/comments/1kq0q25"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/1h7y3j9"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/nnwqmx"
+       },
+       {
+        "type": "url",
+        "url": "https://time.com/3751243/muslim-women-redefine-islam-feminism/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/AcademicQuran/comments/1sjhnii/laleh_bakhtiar_the_author_of_a_quran_translation/"
+       },
+       {
+        "type": "url",
+        "url": "https://time.com/4691369/muslim-students-oklahoma-lawmaker-islamic-law/"
+       },
+       {
+        "type": "url",
+        "url": "https://time.com/2954244/ramadan-day-7-the-tragedy-of-domestic-violence/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/progressive_islam/comments/i2wx0v"
+       },
+       {
+        "type": "url",
+        "url": "https://time.com/2962808/ramadan-day-11-faith-and-reason/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/Quraniyoon/comments/1ua3eb7/women_in_islam/"
+       },
+       {
+        "type": "url",
+        "url": "https://www.reddit.com/r/exmuslim/comments/13cyrnf"
+       },
+       {
+        "type": "url",
+        "url": "https://apnews.com/article/5d1d73bac59c5f3ffcdeef858a6f09b4"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_0490f366e0529678016b191d45f86c87d08728b6c46d9f9b91",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR1emerQLxhnAQnonxNisU92u1HmF7AqSjMrIJnUYhkk9jMq6nQBRHg1OjgZlwufEp5lXNnnFwbFtZGqqnZIOHPUEU-sK4FaopaJkbZGuZ5rE61W2bXpxh77oKQe5lXrkdTQJLUcd9KmFP8H8j9gUrMjDNY3-RxE8DEwSS5yAlV_565H6uFs2JpC-AYtl_ingONnkGOFOb1D5B3s9NTxpR95BZb1OcvNxOcXjIY0H8LdEx8ysUxhOci-8-AdOKU0zU_SL1xDFJpXcq7XFu6QjJAbwKoCkqH6n2bCTEqbIGwvLcVoqWAFFh_s_Vfxg3FZe2CQQMdOXKY8SS7DKcKd7oxCj7s1NoSbXZLAekVTlQB5to15Idc9BzXbPvTkYOWiqGRd6l6cds3nVlc3SgjgDwtQGLTaK1JhfOOB8glqF4UlxZoz4QBqo5PuD3g9keWm3103Ak-vmpLgxEGb4oLLUe3Cf0lltoqNv88nVFyPKgr-ZtMjl36yHrBYTB_CSAKTWIs_keC5SkskJ3gHya052hLddMS7zCkXXznV6RdFDq2jZl1n97_jLhiPtcs5YklXyX_wTYiFleFqFVoajqcPlqLJDtomzEZjBj-Gv4FDEoeDNR7eiYJr-4RiuReZdgXc7ZDlP30seDIqEowJG7LlrVyL5K3_yk7FLzLhe1lTYBp5-4lLqWTyhAl0brkuwlknffXS_qrxb-e_BhWhnqV2eoSH8YjHUIi6gjZnFAk7_HZdeU0JAIsSV86DdvpT0bZjnSZhsJ0a7gi0s3zP4wQviea7KWLc3HocoKCQ51ADC1VpS0rJuygsNjE23Ymrl-Nc9JNNjPHEoNaRsnu5qaME4cgwRPmIUJ5EczlhAD2lJLPKh9dqxtif0fc6-78A9wc2aoiyQoFBQ0g8dLw8DAZCCHzTNu1vuadf3jImpVjqnwuM-Sp9C41scUlVdDfIfCegafDJTeJQdSKk19ETqzOJib0OWGgnc6WtT3F5QhNcBgrHenDwYHgHRukr383fE_yKV__KeaDiN8cHW1qg9rCR7gqONV7SQebYUmo0xq32DZ0ZB9cgWxdyGiMR_2k_WUeqHzW2OgKsDbFZbJA6mnFpeBvFSXUquYHoJJKzpWih957h68UaCGvkqNCIPIk1lmKTvzEatflK6mVvLZugYzYj4VKbRfydE-flxiuz56_77G0Hpp4334zG6Ttr0kiwtyhJPw6Z3Z76FxGGj9BQHIHojeecK6s6IYLpVHYmq0BaF5HZVArYuvvNTNhYUxL62q-zLqj6iHLJPYH1WCVAX2UnpJd6n5ByXYGWSMg0CawAvZfs7cqOVfAn-lbd4pmjroE4spxstuxHBzEhgGjEXdXoYqKMxxzbb7ruWLsDIRvuAlxpuCd2oLaoTQ_yIqUQsnGNJ9mc4_clRCaPibkXzxLKhdMfhnPhean4l-9vEjrrssgGc5KGzIRE-OWWfL6HhUqCh7NRqjKAFjl2RNUtNsCoFgTpftVD-Y63ymexYtQwtlwC4frC9r8lOfKhzffh8naGSgw179iy9K6cPK6gcJXukzBTkRNjY0J2XLs3Ybm9MMevoX77GZcCgHhvrpW8WduM8y6qNKeaFSW56rkqpzSPbVk630pRGYdqzIWo0JL5kZb4c640Y6pkHZkr-5Xsl-OhOIobLnigltJUyuPXKZtbhLarglXPc-hPQZwacAKtZl8VroYiCZNUUqUuJOmVXgA1sQZfcM-bQcmzl8RGqjxNLphpQLWQ4phkhv7TJc7ilEKCwpKXC7ywVIN-35QaQm5jSCOpzwpPl8VAhvryBNxeSF2KT6dmbf9GsEI-8X6S0EefQGdou8tK-AnXLP68O0sFsR6T9jSee89scY6B9S8GbUsk64C4zrnzMBhpxFp-7MTJrq14XvIkFCSsPBVSQBBuH_IFV1y6yGV4QbPtiupdWym0IgY7yGHFSV7vPglB3iqzu0pWdZJxRYeLSGpgYRjYZP1NfYMHBWTwQF1dhxIIZDSZ1JqlFfU62Rl-5aeUVNR4OhACL-lsubPQJ46vtWA6rePz9XsCQXdi3-stB6vUsVUNuaQJSq9xhXrlmFoNW8xKzu9knXici-sAEKD6EKyrwkrGqkECEKb6eO3TeBraxnUrJXJi4xtGrPLoAgG5o0d86yCScI1JtL552a3JE5SGzMZK1XMhFHkpVRd4eZNgYleQ9G9fkHB0a_Go8XHW8d78NCn6WTXqUMUHt1HzTkOknFB2htMc_CGFvS6R2E0jl2yfefH-4y6Cu2Gtcec7UllyTjdP0be10df-E1ImBR00JABgknghmgVsW2EIwdhgdL_bdDcsDhBXk9TXKSOt4FF0z2iwFWtNZJDx57ZCZHLISJDsCKr7KhFQSMhact8KEsBbkU5pP7X6W4e5yu-Wluw4SdiRTQg_TClmE_e1T4MSO-rrUwi7hPK19UL5QhH40E2BpsdGMuCaGSIknQzSloVU8FWSYCWpcp9Rznw1QWkVqgoQVjJZkd0VMBSujUQxVzu_hwb35sc23Yx9X36HfSq-W01-zA4VCfXnRubS4E8GMo9y6haI0kVmBz81cuiQFt5Szp3AuPoZjIukYVUQt8BnCjkLACPODc2oKlR1LvHOAhdEdQJsiw55siNp5wifxnLbGXZC9WM1idZ0Eq4AMEjIGfCogUWMhIoGraVi2VDqwPDxaYc-qz_PCTiKadHaxSjM6wbBgZrx_AeDRDf3IaAMnQx20jK8-rO2Pv7ujuPlf3I1DF2fRYWlWo7-kdyFYIc8QAhNujOjNSsOu_7vZCqoW6L-J0BTScQaBXXMkETiV_ZvIlsXb32cX2Fz4sPqmWya3HgMhzmURvUspgJF8kdUM0TCxggCipX3Kd1S9fChD0RxwMzPIoQ12qNpIjK65eRaZNMB1go-XFvxNH-pMHQCrJznt_yGGtARBcvP9XhMzeF2jC0rhELYi_nkc53c8RKfeTqFsrcGRsJ8647hVpr8g3gLIkQLWmc10cLeH6rS0K7keVCTBgll2sj2Jz-KAQDdrNEcrm8yjm1kWd-9uX5THv6c_jffkFjXPqs9MwUtSigZzm8piaxZKmKJPvYLflKBdlAZZkfr7gSIellCzjI6Rh_SjCWGCGD927RbiaCuivTcms_f2CzbIUEf4OqxHKLSPC1ze5QkXdZYE6uySyfaliciVga9-ePL6z2kXmj_WqUcJvCh0ChOzgoBH76TdvDERjeYPXENBhj8jBZudk-ubBzsmn57zLG0kuDh5H6AQHIppSIxCEbVRnOa1te0PmK3amDxhG-_KIH9NhTF3UhWostiD-u4kSFXivCfSBUG9D8nbNsv92hBRPs_WhhJ7hp9-cpGf1587j4woiLpctJyJAqmJuQGd21yN67b3DM8uObjaSl447F76bnQ26uM68ooCr9V6HuxcYwzN84qbTqfw1do6M4W6-ygqt4shGqOZK1cC2ZBWs15NPNu2_cALdvYKmAKgH3av6kUOY142MxWdz2IboZxvpnSp1F5l_YTNyxSUAdYYoORAAqytxuaQDkIcAsfvuiXgQDkw36f4fQ02_wmjMQArrZolBvcjEZ3O79_UAEgHVkG95BK66xDf-LXfPJrnGbjGTqKB_K80meqece-5BMwXqsPsG67-aYBnR9uSu0yTD1cnnsERJnu83OWNh1K8leUJM5tZ_o6bnVBgwNlE-Y50mX9VvZNzofOJi9JIK_Dc4I8w0OZPIf0JJ5jSJmW2-TwOYnjRvoLw_SzJDztGkcjFC6TeCx5X8w1eZOh9OaJcd05uZzSu0g1_Bi3MTlh4mJjsVya0aQ9E2d2kxfstOwLVqlu4jk9LVMRI55XeJ8U3StUBB1yL3GB_gzFe0DPvQ-RoLnnAzE3g62TtxYUB5hFppbIJprTmJW-vFF5DruS1KBtvtEd5XoKacbHYz16z08nAHgDOg4PfMurle9-y2Ptz01c5MZfOxr7wdZAij1r1lm2UJJVXg-Ijz82bxQ2M7slUs--JB6aMJuvN7l-cf8CdQBswy8g3C4_HLEfbLZmc5t2THNjAmwz6sriR81Nejd6brULFubs33FlHCQ9Ma5rrFS-qDnKmdaPanO7DYTGz1dZOEHQgulcpI_KH508m-4Db7BxXChGVXuTI3MQHtra3nienlAKYVl-XF0obZq33cCg7FOzkk2B6U346WF5h00wJdpBoJQ8cUpQporlOgz3UdJ15wIgHOI_-T6czVCdcSRXLq9xn6ndMtV_tGfP9XJoEefTveYFOelBBCx359nKDHggP5tDGGTygbQ2e9Dr0JCkmou0jyi5AwE9FAm0vUS0PIz8R2wwBHIowtd7wIlQI7MTHCh3ULyKtRi_KQLn655_qtvojZzcdMgZEF3AhU98JMZOh--nqUMkGwtEN8DERq2FRN0cYRiWqo48Twof1bYQeUSuKNEGfBOu2O75LOCLLc9pDHWQABE8uCY7Y6BG3mop7cbfCDFilXFSch5uEV8xwIIl0lRgzgJUIi2pd6kUI5Nsmh7pJoMeMibFt5udFGG4M4TlF_Ygvk9WsfPyLmBEjrDbleO0La9P0j6SLpY4a0DitjbgsMSQhR5zLAhJEmKmSaT4QHUC9sjadWsIN28brJvItQW4JUNOIsdekcIp89xrC9WhYh3umZVWtoYBbmrOTJ5G7wMSzwOyIV6FE0sHZClf_5bJ2X6AHnAihiL5hR2XVotkAKR_kkwxsxNqoyBNVbFA939ZQe2Lwb5JWoZjvVakZAxbE5M2Se2z5no4D8hQXMpplCrFCSv62yVPolBG5EhEDVvacB_2YLTrDcOKl2SUHdZyf_lEtsVuYZVIrZ5XwRpl7xqA796jlKtq4QV8aFLUruB_BEMQp9UeLqcGSeNXXXAklW1d65xjU4VBwwoO4P_8-278NM1jaVyqXIUyiobrtjOwvbb29SBbtRXYphvsUd_36VON0TctCAm4-m9gIZ3Xp3aojNXpMDZd7Jid24nC3D3xIMTJ_aGPzrdbl0028gwD_krAfOJmeLI6abNVUrjdMYdXBk9e4Qiw4W5Pe2lQWcAVCVdWft04L3VKlR4YMkY2bbx9sSy7EtJuci6ezvZYhtI0o6-DG-32hm38SEisOn-Hb71tIFXyKpLou7tOOGqReME50o3bXHu2OJvZN7lNsIDKqY-McS1WHvz_QiB8jkwgW5-x5cHUR65dI8iraxyEygqXbS0YOBarql8z77RWqMF_KYH7Z37vsjuDPPjY8UFjkwcYryOdyz7v6nw466h_CbWk9ohhHIIMLPvARifOJeDNhxVrcbBChlDGKtyu_EAdrvwhJpdtA69Zki85Jby8E0ygGwKGZr-Qvn4GuQ_3SqE014YuUSsu8-yCpdvJ80vZz2C_SoHEF2ZilBaGfoYLqMf-hQDu53LV88fJ9PruDORKPHSYi72AqMvChL-CnVaP5q8kPKrD_9P0R5ytfjIh3lFXdQRsmSwoy0fXbhERAFDGRMv4i865-pNLn-jN-PQIF9sYFEJd7wg53EpfrfapVQ05O2WhtmP7C8Whe85SUz8cHIADNLXQZwJ12fkykFsSIGPonXLXDOEHNOky7DVK4faCvdjCx1SdN3PmgXJiVZggpL4tHwqD1oiG3xubLcgH9M8nUliORqcS9E24lIWU1e56qafwUMnTwSNTic94TWOaiPK4qcxyE8HJKLTnn1KjWqh3dnHC4MiV_69xi2I__m3kL2BWLzWzgmj7BNiOg_muwrcmR70_RggkFlyiKAQ-2gZzFtap8SNpKo_NBh8zCCh_OZ0B_bwozTzkegTKokf-i4ngv9WigU2XTMay5McImvOEZnSWYu4dCbmrYnv1rLCNI_vMxd6Q68sg9-iANk9STc9rP8ZSlH1OqogRgfSt1c1eDUG6TevAH9y1o1uc1nF6SNRryV0ZrMryt8GFx4BYWSfvwY8duBlQE4C06fZH_ixGbqfOyTefOFExK9uG2Qnnvo-lnPmmOcFVjQTJwgr7YNceUQlE04HFJFxDCtUCF1NlV1PZLwE6sjW4nRwDGh_Pv8zmySbCzAydyve8QW0FONgVLUmxQ38EM21bZNNE_vbc29SQieaBjXHWs14y6mWigtNO-FSKas-cbKhma9qs7z4rblIxiPPDcFPFIyqgFtGwRECWV3zQkfsd35RRXLxN85czLCPQ26Bro2pBaegE-BmORQeMaZvXGCcgs2md4nRGpxxwAN1sx0lZCK5ZSuchFylAxH4fwOGFwTQeKY2iBiP7Dc3ntg8hD2_cg8lOoo5AbRc0R1Q2IK2rOOf2odk0EiOCmOdHgiWmjoUEkVWNptGGsvEBfYH9NHDDSaSnRu0ql16MK9vgMq9QKgy1ToiEGpxenaL2HDe1VI-ELnujtYGgutDhVOPoAMmW6NKDoRkNCJAh8xvJyG5LLm4vvRCs1yHj28dbjlzd8zBvdStz-1MWlQy8tI-PPKdSBpGDdlMV8yd_HpS7kR6ItsrbYKH9oUwMSOep0nv74fqtrxDp0Ca9yL_GcSRxTHSINLWY3FageeNAZD2kReLhyjDU0fgw_xOIQSCTRd6kfLlVyUSQPql56CVRXZwUyFN2umHHflByJRdQEOYKgTuFJwXHwvlk9q9ykBIjp0aQNoZWPy-FXqeBz_4srwLgOEDCVFHzs48SRDzu_I-G9FlW-u3Kp1PIlpad-jARGrQwdQRrzT_0_MohEiqDxW5EeL80CYV-vY6udP9ANeWz8i3Rb3wjy5kA3XlnfRmj4R16nL7lpigKrHvYZEUeLiip1-ca7b8hbQbaO0eonr82bsoQXwrv0-vYBqkAKetlQPgWw1_TDhDlhe7TrDPGiQWcqGydf5EL-MpSD1_ict58z_Ln71LGaWuLtNUOTABd7LrehmBmaVlTWbPOssTyqggwOe8iLYWMIhrBpMgzLq8Xt5Jkhjv3XlhWBrWHGSeyW78zE4aqb9IydDQs14DR8g-lcUOOfajmCDXwp6nQVjzzOC2GvHM85iLd6FmFLWxCnjEi1uIl0_BFoST4Fv_6F35OLvTY6fvGcUjhWDB4gx0vjhncfdUajISkt4TvBmHYNYt2u2OZIg63Zuv2iXnQmGQmehn6uOaSIFnXPdsQJg4VFjq1KwLcmf2FWuwyMK3LsfX3fBxPM77luzv0oLFRzgah0ucODWCOjmsuWCqo2boHshMEqrjR7vii-3FYIzhXKkjsd0a51-OpiqfQj25LpMt5751rc9Cf1riziAWwVa49SNPJvM_6dEfCaaCx92TdPhRtb5czb3NEwkbbuG3DRkPRLrh8Wap2X_FsLSQ3WOKlZnOCDHoopKWzFeiKmpSKvvKEem6jpxWJy_T2HS4JVc5q2CEVp28O9UsOUzrhMTsjMx7eTDzxJK2Hc-R8raEWUJDhIbZmHAYBiEHSAOYfdi7UsIrE9NGNRqh0FxMhGq0gJZRoGAR_Y3xazephMj_cLrO6vOKsJrcNVlYhbgCjxWeb-lBkuIkgIC6rMOV8dVy0sNi1Ta-SUhfKNAz8llVWjSryePDjygQZjtAFsSj0imT-Eo-XgeyunyrKw6x4Rx8HFyxYHCxZD3qEJ8a2lDpKm4rUHaVzR0Gpo6ASiJB50UR-8e5rNJK0MNDVUqJG0VkDafuegPy6v5WOokuRzanBIGE3QevJPoR4RIcQL1Hw8kiNL06j58XEPbCA-PfOPMXIWXdJ7fktG3_AOLZ_tCbwIRpchfRev_3TIZb-cTK9UFrpsHIOp3ErdAJBAHJh30YinIx8G-xXIWzim501KZlAHa2ATvTbD1evztAjuFufWaUIkYaHHOKYE1_50y5lLHxwDuw4SHGpMdAlQxE8FIrygffpIadvonMlJ41iSYZHDmQxlGyg398EJ8-mv6OrXgi4LwmxjZiMveBkIZ4D-s8CQWjRnR364zz5RV71vd_mspAynaMAuBTeXdWwDLKqymIqSeZwFZ1srS1QnnxHmDuNRX7VTouOWQvbcSSods6xupkZ-PF-n093lI8Ar7sYqf7O2s85tmpLLfucTu2HJC7bKyXgHVLRL2b_9dHd9fCw3Cf_wS4pw8IUNymWHSoBwEL9F3FTy5cYYeSSMAxggLhwowzZCLv_FZBJeoNlD51l_rxbl8r556YtlCTRMVV7eunsjb964T0nxWV_-pqQnp2-RbowTdlIXgjPbDNhDF4V1ecRCvF27F6wmlMKhCrwjyRZIE3aE5k4A2X7OLYmYNx4J8L59XCQohLFBIcw22CVEwXlXUbs-OhG4UB3hA_k7Za4edWQ1-WMv-mGplqBxdRyz2ZjbNbzAAme7yKrCdbv128vAgBOTJtQEOf0k_Ep0UdPFY5UXRjgowzEub_NKohsucd2mOK22v0PdhLJYEZ9HzdoLsYQKUi3AGactIeJTvFu37u0olsKvSiBcE6-c6mGJ_-0hxvPEcE3rLqceR2qAQ2MjWIMR8b7CA6xEjQFir8D46MEjBFCIQf_C_dmKoarxPFjiNZuv3b7h1EKCxWfaUZLu1b8nPMS1aWT71nTT9wmEHi0L16GhThstSMF6CQSA1_8r-KoIQLxkS90YTbVnwIDdDYJfGfUxh1pksTzzdbIYYT28XRW1DORm5tFFiDVf3f0XXnHaQCHFw1X-Yn9fqF3q8uvUtyBPiQNSwmS9SDF5cp0-ov5nJgSQImLVf0SRZpGYoHoHDvdl5oEHJd9dNs_S2uPW1sILiut17jclfcUBa5Qdt_MJZ0yia8lHvkHZhLA5cX--g91vtdW-PUbdpivozJ1X2BBD4zwTkzyEZglzLYEB2BcoL2DSH-uiv1nMnPP_AGDJmYoCyvPnc7Rir_p4II1cDSOxS7gvuYULpWQWNhORUutGDeYSK7JpVDbNjaKbe375v_4Gr2cofzzn6ajmJCoMHRZJmIFs7U8PiUJx3vWFk1hvRsP9muLGUuoRwQRj-cjUC0NUkwMvkxfIsxC8869GmQRrC8PmnrFYCzFWz-ZDRCToiOV5cZVbx-N-IAIpqa1kQ8lQ-8kw3tqQjNgYNAcp7D4nnBPUd0vcws7PTj2_cTGy1qMbrmFv7w8UR3cjwRezmr-4y8el6ShJyVjjyb3Bna1hFYyYAcESqKij5SObrwChz5H2ytm9fenXwjtpGh7s3V4XWCV-J2Iwdpka93FPtluCzFo7uWAOSJuYqE656TVE9Zc9C7ZtM2bMiW5eReuf0qAt7Q0D3dHfEHp8eC8e_AQIIpDNsTcfBDHcerNOOudtPzf1bcQtUZPKzZ78WhW6s7X6lgGrIo-3dlVqW6LnimsvBPJgpm39MzX6aZXd6effnwoXAIHiEtayjOuBCrzlvDNeAO89iZropQ9QXhmyZzRrhEfGU3lQsIWp8B1OZBQQLRKYP9u73GT8lBLgbHg-EDyMWW8lfPhQlSXoOe1hf0_vorjR-mnuwSZjOTWZFHwaENcQr9-PVgSg86gWglhxzBG_NK6CSCa37VXbmf-cDakwDeoZluJQJB2lTYhLkux0J4hVLCJ1IBOWmLRXCcsXwF26vxPDAGGSr6KDbBzbRgHP_0QcL5a57BTFXD3XYMGEKN9n1gwoyNxxAIswHnJ5BiiQh853yqvskSV6wYMaRnYAZCeer4gN8O8EoS70RjNI3PNRdsP3rkGRmtzLFpz5hbDeA6-8ntV2g-VVpADwCAoAm5ijxNcnMQWclvCVw0pPp2FNTze6ziB9cYe0RVWjP0h8d7n-eZv638fVhojmebe0nXGKr2NRla2_5KsaMKqTsqnV8xq7jQHZ_ohbftBLRzb_oDH5_IRVzB2p-uh978zGxF8taJCnOCwaPwJRwQHGWs19KYx4Jqd3pTICGeHM_l2n5j5DKYmEA61Uvq3sFihKtJmyuoMnrZsyY5z3WD_sEBdntByUhHe7G-KA4vaOavJeIz8y56aCoj4LbyQWgA_cp43MNQ3fA0vnuL2KHBxyQPWtKQv5Xr9IYCXc4C9_-ch900ime_aNRDp1wVS0Ine-XkXCWd0J2obYjJQihnwDn9f9qf8TKUdfYlZogiApl5PHHWWhOjJ2itz0oF4DV-5zh6Eu0d_aVjGYBALvx4nWBNdWU8vpfNzeY_bD_tZrUTnZqKB_LdSHNMTDxdCDroedJljY9C7d3LWdLn2kjSGEnqsgTfvxLDw0kqK_jxgsA91gWr2SNITz3xbDjZC7RpevuxwFFllsh_ANbYcqyuTGZAj3iommvIbSG7lcHsI-B8dMBJdWuOBKSp_7LYEwun9f7ldQsXuof24TTrlPGN75XPMhqzdT7gFSxx2l_lWM749VZXzOjxhSdIGNQKvV0UKrJbCnEwkjlT7EKmfZQB7BKg1h_mpXJG2-xiT1_Z5XsaQWUywXmhL4R5wQcxOuvC4sR7oenfGWuRPywbi7dpespo_gVwAKBWHzMVWl3quAHS9Vurxms5fhbyFbc09yJ2JZ8YoI5QMmg6TlLVeX6HGPm9tBgZM7QgyzIfvrrtdQCuvCwDhYhIvdYDLbXFC-Vv39VK4ephq3cuQbHGhUeK4Jw2gsghemRX2d2MHcFw3lmhlvJ80WKnqbq9All3Vz93Ilg79lQ0_gOgoF6VAUAzhe3NWGZvVoCHTda5dZyP_Z2CSNFkNRi8l8hZO0ys5wjEHA3WTuipe8YHnhd96Q_f7Os5xH_ZRy_kbPVfMYcZMET1GYVcw8AmdY7PkVkUrQbz4hj29a__yNnSO8dnS01EL8DFYc23TDZkoCcmI5e0V5Eny8pQvyewVcQUUqyatURDIsJjC5D_oZnqzE2CcjW9iEaBXF1G-47Xq-2Lawx6Qm8lqbeEFGImTXRx9BlMaBgUUaZXaNyvESrixf5Q6vKduyuBfdZ7k3eTl6QR7qxxnSbhAGaUHV9qpEBAc4_A6GgGDqWNM3KYgTDIkF_2iRL5pbY2A2cHBWJ7jO0ybheqNyQKCIpvduwUwIR1OgOz5wtiLqyLxeIAXvHdGO693_V46A1k1mswgODLMSGxp5AQqclaHdxUHx94EzJ9pqoTTa-fUkWUDJfEkQe_g5qtz2jLDIWWGnDisWOyiA_RcxL4-d5-kpxEcRjfhjCaEy-Rtb4cVeF8T2AgpkYpTH98zgn9A2k-N1pfcR3x51FlmKDUfSerxevm3SX2CdJJkWS8JL1Fjz9gAlkhm2Xp-StPTbfbjggF69_y0Az48EDV_2wNAUbbOdpXnUwPF8dTIiA2T8uZTDKPFvJEFoOyX-N5CFuB83kx3y2rU-mjviB7rNi_FOSUnQqtN3uSGOgB0p3Qp4fNDWVefMwM8pyOwHIn1qwimAqtK1TH5aci92dglD5Rc8istrykClTMU3ztnquK48Dam5-zMgpG9wDCMW-GP5PM_XoMbJYMraAgBAsirH2dWUUKhTEIFQ7CBPJPrTWMYukvh4izmDVZm2lOSwBsP1NzXCMoY8bBOWPIo0Kr1KanU-vaXnLHGv-xf29uSiaGh46O-zV4IiLvu-blozvq7SiTGfgk0NK2V5XTr4TstS2Wokw19KBiPaGCHplq-sRFTKaqHM3JwVeX6PucdqcspKEUzhIXIASfy9-Sr9YXuryjK4R_N9WdRq4K3VDNHj5IbvaxEAH9NFCZlNvRd01ETxwThK1CmGO0-UPN2XZBC8I6QRWUslLZSxngD16uDNh0Qfd0KWn-F39ayE7vd0-nScC_3h1MjZ277F3RN8EdoNXcADGxZ9lJom17rsz0Jmcyt3mf57ki_czJ5cFeoGO3C-WMtSVqRmc_6C5VamFO_dExWHCf6HFo0jr2U_HFF063QZYsp5KaAiVKicQnRCTzuJF0NwiBulLFY0LpGTA9nkK51o-YFFvz-u2_hdQaw2LoaKDTy5p_GJjpwBvWIwHVDWdycKLpcbF60EHqi8_o5f_vmo0mb35rR6Z7fGNmWfmfb2G4upr8Jc2g20TbrZ4ei7xHhd8SXR43ik-TGMVYOXM7xOcVkoi6TeehVAcQy6j9wlFC_foOHgibBaYxuPGNt0zubuUzGcg0TwtUlh6mJ3NgfnFr0iOg4eo7B_y8E7FYcChX4CfM3CvmEwF14ctYO0LKv4awbMwKEHoL_UIxj8nadE1YJ72FgZYc0NT8JDGdkuBjgR7qzbZy_OapBoczkKeToS2BJMYcpziYRr3QSshVEyZxm2GPwCpGkMk9kaBn38M9igVbZe41yEVrnyZg1slrvjrCdXXKYGmuMTNUZeHISmBI__ggf2cGrF10lCLjEi2ox2k4K4lvFi7WuzJ9e_A8mwTIbDE7pyMLGobaVap0bO7mJpraE7gNVoogtf53ZHTwWa0vQ_4vn0kZq-yM1VUrQZ6xYswnG9jkcVthBaFY1d5wnWhlZTFyB_kThajXR6IOIe_wPpkTRk8-PsUr5yydzQWCHNT7PSHDt1CEkY4ppMA558fk6GBiSu1GWM8jXTk2hH8SK6yyxOvar6gvnKOUgAUhjBlb_P0qLC6OiYZvNh24AAe05wWi2TuS7H2Tgn1PKnFWoGzjN96sv2nomgyKJ6dXdHXQq56Wya3uVEmdzDvl1jLAoErAusevS4WpKJqMRLu32fbcqXWC6RO6IN5Nc7NCncGOgFUC2rTnIVJFT9gbWcWxgOVkEuXBUiKIiL3EQBv3_0RrCjaaw2BcehchuzaNQa7gka-3xwgC2Vb_8aNtb8XGEy1qTgl6wqjGt7mcQxhd0vgGTzR2pWnVwZJ-vWYvDKs28eHsW5SMdBIGAvRuPjXQeOFICGFr4AYM3uQLO303G5l6SjhNb07zWsT8ywiAt_FaOxkrmPtkoVr7-pTbAIfxczqPhKFzMMkdD5fWm__ZyB38WoQZCbsnrM4KD4k0Dk28B0sdVCLLrxseOtAVMXTHT3CmUpdJ76aNmv0wFyvZsH4Z1-loJxQRcH9dQQ0y-pvOni708f_1FE6aC1hKWPgVgVbq5CYF1tNKNkJnSjNPg8y9PeP90kbz9G7rEN1-Iuj6QeixL7LHQkCYJ8kAiRj-nRpxMUj5dqcCkbGjNrskAR40T1CrsULcP7dCN2nVIuKBHlUZE3FsUZcLoZVzzPhQR1lbUyD-dSUPxBl-fy148wqHgOxGrbcg4-CgI5k51RJNWgbJtcThRZpMIbQ-XHC5PJzqiGIJnIB0yf3v1AfHFEQZv02DbE9Wa28xpHlG4l5ps7ZxrNbi-aYeI1qiUbhBItMcoCLks_LiTqqJgNBAWPBAslNoCo9zlJCBy1_QxiiBUWbyKAH3SI7_SxkbKM7Vt7aGhORCLETvODRu55PDzr1r0GGWBut5Dtah-le2nNcDA0WHsf83CRWgEKLlHn3fi-AeS-ySwgBrsdep58_r2xixl1fupm0hY7aR_nIQ7lB8tCnLs1RXe5Jq7WvNgckyzmxh0x8V396NFd-Cg1EegB8b3DZb_HvX2YSjqpY1L93SMamn_aQNfvkewJI7AanQa2EXxUwxbTe0j-jjIR-ZnB5LEBo6lmA8gCfibsinV9vYsMOhg8KZpdyIyrLGZp3F-v31uQa0EIMQK4noVv3TFN70ItJq_uiHNjslF3VXMwl86KkLsMUG_7hqMqUEZBqbCb3Bx2-FZ3qgjU0HMnoPJdOed7VHnic12IPMOlXm2fpGi7KwCx-fF4jsUBg1KYStlhqoO60Rvvotq5y0DHEaiw2X5kPa3y_RKI-I1OnGCGbp4ezXeD4zTcH_Pvz2_DKm6TnfWh2UHylQcWkLqQN8k44H1s2kf0KpMTv7TnTXetkMVHuJ3oh-IPKfqDOKiMXIgU9B8yMWGNFnWL2QCcxdTT5X8UoojJgePc_2SW5s0uehpwQYPBF6HnyjmY9A_ZANfpLrVbfchtE0JqdvHq1pGn3Ng7AreGkvDdJYrK7WvYGTPz7qqHm6ImKXlgSBpmn1UotrHkmc9t_SAmlxXHGAxMCOF0fiD23ysn0Fq75PuueD4FJVI8Y8FaL486r3XOTAC0_-24ESumx0f4aC0Zvm_1hHMBnVt-xoIfUrgOFOn3LOhm-4qHplXlk8ozVjVrZ2sa_Is-nkFyz2vBYWr5UlelqCFsjiHMlKFCoWljuvVMlpsCf_Yyxqd1rWIkaKJrQOdrN3avLXnYB5eBg6uQD3-0lh49J22k_Bvhg78k8hUxAfP59wHCg_8zmLtTKp3R-rXXfp2jrglWVNmDyhbYOgDHuIQL7BQ2Tj2pgxe133NdJplsZy8ngzNSlMQ-_XJ539iQ6YEBABAfVmMa3Czm84T8_SaLqhUa2Xt20U3H_1UVzxIRBajrbe_Y3Tf4XekhiKtDZkW1z-_1QmbSquv7qJXAlT75aok5X0lJq6uUaGdmFUlro_8uyqtzuB_QuM4wf7Xm-PqjMT63pv4z0KMAVTvPOCkw0Ff5Be3TiG5v0dnDvrPb6UbVzu5IhSpkMgw4Wa5dsuwxtPl3fsd1xlHFEW_0MQWEpR037h0I3r9tYA8hK04DUB6I37ZcWYJIxAbsVIhtIHvm3eHQh7-2bw52-r_mZA-jwM4W0GBsKCgxHGILkLGtvbnAX0yPnuB_CYdvrp2swCz_JFHMyQu-xN-9WhbyqjV-hva8QjTgvK5lFKX3__Xv6wfSzL1qwYUWB6U7OCRsHCdXAiRuu9rXNkVMqC8pQVYnyT-c5lMFvpjqes-gEcX5uY8oY2YfgPXs8Bl6T8_Pwm7TWsEFeaivhterYWxKyJPMRlDKOiRSdytEw9fjmugbFsmP41vvFqvpvachOOIxq2YX7PrN9Lj68-9_O8qbaIPEz1_GnUcNIEqcRp6EcPsTtwrCyYADTS9YnRB9tDbLVMNuAvMEI8-3DQ59B2pTcxuYpvChGkuE2j7MdcGHDGbt-7Ve3ZTzSU3tGHqnyVSB0MSt2seQHoQXACy7PbQuWaH9ZDrURXIj8pyBkt_j_qc3mrb2wybQppVpRuV_OeYTx-nxQXzWcCzIaL44Ezq-dp1gbeEhDA6sAcpibdtp_OLZ2Zdq1js9CVJf4oL2DKKCGOg-u90AGT43Fa7IBlgbZAXhf8734L3NGQM6lnvjYawiPOL6J2RQOJmyzck_we1_p9U1AP_i_EtJ-W2LGChhg9cHjF5y7F1A-WtoTVTZfnmuuR6a2kCz8hIudCvLGY2DnA2Y2l2MN65gfWPoI5dbz69U-jdYDxC3mruuufDl1hHw8IoUK94J2lUyngQnZUxJ7LsP2_9ujOYvahl-qqvn05Ld3mN5BJi7xYfLdkxu_gGEzlUAn6Tohv-2EvFfMu-kVxDQwwh4jd1RAf5vdOveR-DJ1E6olZQMCa68RERd0hWGUkPSsb4fRh0ZYZYVzCw8_edwDn0cgDneMl4lNg29gA4PYvXhb6KhyKdAscE4pDTMbqDWdPpf_EVBu6gnOLsbjFGN2XJs0MUslVua7LuvvvMvLbVvsATSb06AoSzUDxV8yME5Y3ilUmGS8qKXBJb61Kt8QJ2bfbW-nPxHtA8b0gyTjvlLjVCGj621S4U-HKHw4x9kAxHxA_S-vn0wil30DwmJ2VKKJ5ejNlvpMhnpjDoGzGpNrwvFhX2pa9coB2CfuYrO00GM19bfkyHydHwPgKsdsFemw9wZKg1A0a-bxrHpeOjjhvllGabbCTTVCuRLh7u2ph4w_ksQzmluzBl1Vf65wXAXLOPmcrjtd4WOjdU3Y5bSZvtIpwWJbfHC7flNIEYXLM-zM62kemWMr0=",
+     "summary": []
+    },
+    {
+     "id": "rs_0490f366e0529678016b191d4a027487d0a23cbb616011774a",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR1eEMdFQNPut8WQ13DB22MmU6Q3j1S1AWXeK09s7tsoybYb4JbhYKqz5T0CEzNfv16wScIhN2U8kVGjXDEX3SrmW1G4yHT-ofwtcyKpPNV4EliIazzim-iX6dhzHFJeda9mpQXetIoPhG_hpC1rdf5oFsk6eckhBEOtmJdTx9E-fDmvviMU_PHjdspF89cIUpyNQSURF-77MlRI-6ZjJYx7GR2B6vlmmZiETd2ud3Fnj2LFKBJaQ0fQF3zZZ56tfYNdkl3bbbpKFmoK3ego61ZDWi_JsQyAt898V8wO12jdwoN5zWv_VSCKaEyu-YhCwZls1LZvgN5Qv-pKs1KO5dZ5zP8eXjdjb_NOFzYneuWN5L_FP7emR4s39di3INtVyVhMWgX8M6TmS03RVCfPRIM9NfaU0_1NSuglQBlGBd6F8gg1HoclOX01DOR1OxWYfKQX2UvEP51Yla17ywc8cXikxLR1QUiBsFvBboqBsgQmNFTPCyYkf9z6cPgf3X6smBWyQO_uuljGWHfYTHE7oY6Of_bZJRRgw3ZJCo_l9iO6hrvAep5I5cqHCiDx0N5L75unTjIEUE1rl8TRSvVxq_9uWC-JDMFZEqAcwSh573FpVVVlXQzcs7W0meoJDLLvdSW98BA1R5PVARwOsUtpI0FTvf2x9AAlH7VpraMnJwKZtbm-gEORTiFhZ3bW0ychWTpaUhKgvC5IJHN5oDei4vTLlWn4xhrEIZ_NpL9JgLExkOkyqDWIIPHUDohilx9SXYrR40-ieEACYo71YzSLtPuiXOkCU6vbhSc4qBcFWKnmFiHBAIhSmvRbXIWh-3aQCF7jy_PORFh0gYsc1qMfsiihHi_dBYZXAwUL-zyLfLe4LB7xJMP3v0M_TWHahXSU5coJvcKcfbXMZ2E-tMWcI4BeeTCoxCzaYrMvUf6gMNKBNgl7o_bKH5YrdPMF6SuZm_3wT_aTTpCMSMXfl4pRRKx29fwuZGQHWAWLY3ThfhZodsoPcDk5jx1m2x40yLbdOPzRl1dy_Y2XyBVh17yp0UvuvQGoX24qvKNAarLNUadIF_7YXP4gimtXjsrb41yz2RVrOlJzgzjuOQRuaoqdhkYyV6fr2TBLQdlOJLOW5rQ05yEDdQKjw-EL-zsnEqeq1rvs0KF6mxV1RJa4wFzEgvQ6q7qQi-IQEqLFtyEJBjA_I40FBQGPBnSGfzcZKdv02o0OnUqRSCQYF2naIsPi9xZwQw8uLBaAqxnsw8uNleQw336wSCg3o7hfy-90A8TlqWsZQC40kCrws2D0L1fRAU1ORst-wdBrbVYOxGukNWWU1a7yQHcQPA1Exzfq323b_pwvJPrh0B8kGw158G5LyoElzUtUQ5ZJcYTX3u0SIEwgBc-JhRBdxklPmqxcSWyBbMXKh8KRx7hQV1fD6lvP5hM_QfDg3b2b6QajjGs_AzrHXu0u6B_fePLKcJv6VQWrvxxIIj2pMLE44S1Uqcit9g3DdO-1wSPSnQmCh-FLHfOqm3z2laVA3wguAKhLZ3d9dU9ynPBySmAkwUbvSHVATlWNk-fvOhrm1pxvU5HyL-1TiM4hw6uIUQtJ5eZd6Rr-PLEBa62utoOR0WYyMfF9-br9MWY6AN-VcnNb-cVgGH3-Sb_dqGtApnadSdodZHL9PbBwa2mLOuOVi-iFedjU2vLm7SnjibiLbtbbULWVhEFfDfvEypB9DX2DTacHzKOfkTIkpNS1BtXY2G-StiQ98glgCWdGJ-V2O2sNwZkBAsu_gLURy0Fp1AK0u8enGnMqN8VVksk-CHGD2wC0bHoze1BnUObsBN4qp1KpBXE8ju3_ZKFAEyVlv05nN62vo2gZWu1juDkknN0AkvqcOJRNhnE3E2GB4IkaVwEdkDNgCBlKRYfp0PkLgJvN9erUlD7Zqp-AUGbFEwAUZ42OeWvQGa3b7V0V1am_KeNM7UhqpE_GYDzJdtIs-Js2WyDqvnm1q47ongqWA9kbIHdFEMnY9ABtk3I_kElOLeA-1Jm9nwU0ptr2xD99Eu5jdcv0Xb1QIOOo8WtEXL0Jq_dW1ONH7K3KkU6hGgZmHWaRR2cyoj2mjIjA0klU6cnP5_aC2FphWKqL9IZaPhwVVx8qUeYBwTodAeZ5lDG76ZokXB8sgIz_lVFoCBcupzAJbtgozNcI5olZegVLLxTx-ZSOZj0VYySZb08cZrKRotCn4lqxvONExsZYA7GmiNCtfzVQLQNWAQgC3aTl1gyz_Y-b5uHaz6T3V4k_ytwxja4ZmhkCHr6rYFX5WqvuR7Jd8Zz8sPMw7ilZOy4kDg9sTy8MReSfr6z2f0HGPTmYmVOfv2F1RzG6JaWHpMAAqtdPqlfy3PBL-f8bjsaZUiGfMzyh0H3J31t9n1U1CLjEI82gdhZOxbJmk_8WTDVQviTTAU2yI0kM516LLDoBsBMZebaYhgkUCd8dmzkRs_cjvGiI71gcfhmdsw9OtQM2kSTnTfRBC8Mhx9-Qn1Gp6nV2ALcNBnmTBoAAOmrLPSzhvOfPbEUlHv10vzJNgAZgu35GnRSF5UC7YisJwH2JzUiJiQLLLh-IcztTrmiote526Z3d7SeVLhKg1FXEsReuXnfRVIIbM_Bs4vz0fBC3_9sl0M0Kany6Ca0tB59TUBTkTGlPt_q5L4CYlGawgK_fj1E9E936pPwuPSZ_-iHYaf3JS_lr_Q2PfSHpMhD6cluajknddsh6b3iJhUbbkhnCytHmW3onKp-ITbWlApnW-mdBUzL_wVr7OPBzcm8zUfQcF_nqAiEIwa1bGB7rT4VuVcXBP2yEFukTrK528J0t0fN5D4CKAWlqeFRkHjP2cUJLn9GjIjRspni5kyP9BWd13KdAyBoVrjBSjPrm626pbb8NFY303BAInuEYUBqC7z0xx1sd9cNnqYc8sNBcc3dS2cgfCRnbfnIOcb1hNNKzqaXQHLE-nlaM3d0TpWg2ZFuOplj5UFmKv4BRF0KcRAIdGrNB01zMXRNLZ7Bk84VfJWGONYwaNYOvYBVD5eyIvSVvM1WCOMTuvQrBWveC6LJRCM_k_iU-ZPlwgPYyScZKtV9vtqLQKzgNVGXXAx85OKC0rLXjfjf9Fz-g5jIGGZ-ggOGmP4Hq0GvjcDlZBNsuUB1OOWmrcWonLLFy_gOvX1kXEaytVyQYBNi3nDNSs7Ir1HQO54NRm2AGkvHNDMR-nYrDj40oyBuc_4JWNBTXyWrdROJE504Jee0QNJMg2FtfWWKwp6TlWOPnBDtprzkZDte9tw9NWHSWm8jEDEZCIJmw3SUA55S0w0fbFAWxspYkM14op7CQGnY-r4A0ByICmT-lQp1qnI5Q2u_eQu7HLlHTf59RqhsXn3z5CelGM7L6ParGFvy9sgJuOOQlZWJpKeLyoqFYjh-83Xti_QiYoj6UkYPKw7BkPZf7rH7SaPySgaapaqkdo44gR8TqnWQEHLu993YVFYjHiw4PxwXhjU6DBMJ0l-ZWLT7lvHyg25VQnjp9Mym8GPJDws10C7UQaUHdxdvH9pnDEGxvf_OvMWnC0bRCYjf5KNk7PmX7s3J2f278sfDDusbIOX9PhwgLm9wHvScsRFtoDrJfcirLBCPNsYlo94by57nSFZU-dpyukzEPMm1K4rUJ4uSWXpLK_lwz2Zvs7FRHZriDwN-_g7AjnzI5zQG4OItNzbcXyW2mqopAza3OxIQhbIplGRQfcNrMxe_cIayRbmtHH5PhKMbbU2njUP92A_kmy4N2pLw7MFau4_fx4_SchPQBdKbB_8rg23xlIlRicYg1bCck5TJrJ9dqbz_I1UWeFm1TnEUG8nSZqtuZ4Z5V_FozB_M0UtYYxSgGzPBHpR_Ol7M9jZL6sw6pjpQm-NnjcaIHghI3rtGDlmZA8QkPDketc-cw3KfZut0ccKf0Linaxnp47KLWAvsG0xTU_sFOPDQIJGMuYnRYVmKlhe92qPPyxwd5eFrhnTW1KoRA1pNj0Il3QrpNuu--WTHN649y_SjanvTvsU2CwClSkcB63Gqm1d9pOPXzkkyefU_hckoYeTIY8Xon9BOtL_EuT4298UQ=",
+     "summary": []
+    },
+    {
+     "id": "ws_0490f366e0529678016b191d4aac5087d090fc9c4ecd600c95",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "queries": [
+       "Sunan Abi Dawud 2142 do not strike face wife hadith",
+       "صحيح مسلم 1218 فاضربوهن ضربا غير مبرح جابر حجة الوداع"
+      ],
+      "query": "Sunan Abi Dawud 2142 do not strike face wife hadith",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://portainer.sunnah.com/abudawud%3A2142"
+       },
+       {
+        "type": "url",
+        "url": "https://www.qnsacademy.com/files/source/05_sunan_abu_daud/01_abu_daud_volume_wise_pdf/Sunan%20Abu%20Dawud%20Vol-2%20-%201161-2174%20English%20Arabic.pdf#page=550"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/search?didyoumean=true&old=%D9%88%D9%8E%D9%8A%D9%8F%D8%B2%D9%8E%D9%88%D9%91%D9%8E%D8%AC%D9%8F+%D8%A7%D8%AB%D9%92%D9%86%D9%8E%D8%AA%D9%8E%D9%8A%D9%92%D9%86%D9%90+%D9%88%D9%8E%D8%B3%D9%8E%D8%A8%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%8E+%D8%B2%D9%8E%D9%88%D9%92%D8%AC%D9%8E%D8%A9%D9%8B+%D9%85%D9%90%D9%86%D9%92+%D8%A7%D9%84%D9%92%D8%AD%D9%8F%D9%88%D8%B1%D9%90+%D8%A7%D9%84%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%90&page=50&q=%D9%88%D9%8E%D9%8A%D9%8F%D8%B2%D9%8E%D9%88%D9%91%D9%8E%D8%AC%D9%8F+%D8%A7%D8%AB%D9%92%D9%86%D9%8E%D8%AA%D9%8E%D9%8A%D9%92%D9%86%D9%90+%D9%88%D9%8E%D8%B3%D9%8E%D8%A8%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%8E+%D8%B2%D9%8E%D9%88%D9%92%D8%AC%D9%8E%D8%A9%D9%8B+%D9%85%D9%90%D9%86%D9%92+%D8%A7%D9%84%D9%84%D9%87%D9%92%D8%AD%D9%8F%D9%88%D8%B1%D9%90+%D8%A7%D9%84%D9%84%D9%87%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%90"
+       },
+       {
+        "type": "url",
+        "url": "https://hadith-web-production.up.railway.app/hadith/15048?section=matn-group"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/search?page=47&q=After+the+death+of+Allah+%27s+Apostle+Fatima+the+daughter+of+Allah%27s+Apostle+asked+Abu+Bakr+As-Siddiq+to+give+her%2C+her+share+of+inheritance+from+what+Allah%27s+Apostle+had+"
+       },
+       {
+        "type": "url",
+        "url": "https://hadithexplorer.org/abudawud/2142/"
+       },
+       {
+        "type": "url",
+        "url": "https://sunnah.com/search?page=55&q=No+people+gather+in+one+of+the+houses+of+Allah%2C+reciting+the+Book+of+Allah+and+teaching+it+to+one+another%2C+except+that+tranquility+descends+upon+them"
+       },
+       {
+        "type": "url",
+        "url": "https://biharanjuman.org/hadith/sunan-abu-dawud-english.pdf#page=184"
+       },
+       {
+        "type": "url",
+        "url": "https://myislam.org/hadith/dawud%3A2142"
+       },
+       {
+        "type": "url",
+        "url": "https://hadits.net/abudawud%3A2142"
+       },
+       {
+        "type": "url",
+        "url": "https://roman.islamicurdubooks.com/hadith/hadith-.php?bookid=3&hadith_number=2142"
+       },
+       {
+        "type": "url",
+        "url": "https://qaalarasulallah.com/hadithView.php?ID=22143"
+       },
+       {
+        "type": "url",
+        "url": "https://hadits.net/riyad%3A277a"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html?utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html?utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://ablibrary.net/book_content/b/4204/162?lang=ar&utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789&utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/book/4092?utm_source=openai"
+       },
+       {
+        "type": "url",
+        "url": "https://utpress.utexas.edu/9781477315927/?utm_source=openai"
+       }
+      ]
+     }
+    },
+    {
+     "id": "rs_0490f366e0529678016b191d4d83f087d08bc286db170cdf52",
+     "type": "reasoning",
+     "content": [],
+     "encrypted_content": "gAAAAABrGR1eOlzzmuDJSSz6bpdQQabrtCFNFxtB66cWpOZAj1nV_0eS2g46Otm_zJVKdF0S5DV6Xt389KB8CZPdAQAyHzD3qZSdf1e0UAk7ZtVX28GKYxMiFY8QXgwVACK6kBbx7zU5VTW5_NVDtnucm_QPvseU27pFFNfWq66tGxLb8cXpFdllSZrrD3lYsIUWfmi5n3gfAwId8gBPA1CYL0cSngv3FWq1McTIK96h0121qTBcDziaI8i3uZgUgLKtULfAbUviDhX-E-B3yBX0XYU9LItDVT22BsM7Ar2pEFmJ6-NbO0QGrzURmI0ihgQGXzOvfeZRgVRJZYHB2KZVibq8ROEXDVoXauY0kjBg7zpelQyHUm82TDwxMr6TRyI-D3mgntq6TBpj3PYRUam7hAJ7AHYVOG4vpKbPeza_-J8OLEG5_hxTvzXaHselMgLiSVFW2c5EzFkqwZHTCsJO_aIe262g6baq1Z1NoMQkMKm75uD6KMOX0vH3FeWZhs2Z0e1ME8PLkuvR9rQCZRIELCoUjAUWWVSnik-bSNpFnIC4B1ExRgoL9SYA5zCO7l_4HGvdiKIJ3-wtGTMZo5oEVX5hmxY84FOLLTeog2UbfyaMGB0rykFOkkXe9iFAuGbLne0n-NbY23wxxMZRyHldLxQF4ttOy8jVQqUeCs3NfAOy6W6FGeXK4hfCOWvslCcmAXvmBVxAwb3tI6gchNNEP-Z1FyBtR9O7ZNfw7YVAKFnID5sE5L5WrUFwPQmsGupPreGIj3VrZweHoEGCMRWF1J4MSoRKwIupbXm4fEgPTiGnL1NA9lOCErVTD7MKSmFX5OTCB1QXwtIS2WVGLtuI6xVVk7VQ3_RtNaOLIR6KQrfASpDztI0vhG_Sr1rMAG1RbZKrfCu9PivGQRjRNwRmHNJu77EeY5DjRGjf1GnhnyydwJEvGKlWUV8N85EzN-SqU1jtUeM8e9UTUoySRnsbZSwmFUy66a5tiZdlYHQ_UF-wY71dX1ktfrhUD0WqvN7Fz_4MxdWrCnsZQ7ig_BNpqlGM0XrSB-duocgeIqTjqXOUs1RxEJ7jKiyr0-VHHJva3xpI_Boj7i8uJeQHueZD-s34X8iwI-MSP53vYiyLE7QL1aIjDRv9HG-BOjHoQrWWeOhk0C9imxGJr0ayLlKgYB85sClssPMcyQofTApv122G5_Vc8kl374Inf0Mzr8ogtCnyQXHwTFDArc9KgPrdtY3MFmVpAwpjCCNoShE_BWJK5WrYSSEGWBJ1ye2Np-xlc3MQdqHbdWnE5ZBKbPfT5rSAyrUyl4REKrLM981C2gNiiom24MjWioyLSC69J5VHZC-DVubHPpfL1Sk6yBKFWDj4QrIC53YbkP-t_N5fJnEkyPYB_Q7_y4xSftP-RHmVbUmJT7SjcuhvRAn0h6zdsWZNf528645O49eV3VqKry9hp75b18iGNpq4ZJfln2TALV5g1Ng4F7VZrOZUkrvPoUCZL7Q0Dh71pMjHHjK3anbdTrN-CugHURNrWPtI4yX4bxetyIJOsTH_M3N4BIci5i7nFjycmVWsOCBLfj1BsHU7eaF_X9RWu0Wz6dq6zXey62Xr7VsoD6XVmcoFi-Zx2UqsJj4zKg5CD4n4jj7YQjETIktIL2DoqiwDBhNS7ueMQrkaj_Fdw8vkauqylONzMDXvVlnVF8mI9buiqPBUdr6HUO6KedLkPN4NSJX03Wfcq-eQ3CM5WJy7sSkDYzLk_QKSz694TpeAF6XawMvjeUNjm6jgIWxdHbd1GhYwuY5LXhfjZp6czC9xNgvI6y0BiOR5Dxq5CwrZIy4gn8WYlieY_Cco3zNnHB0HvHDvEcfysp4Dqf8niq67SqnrjBGn1A4FWf5yiDFWto5MHyEcNt4pImt0UeSXfaw9fRcC4GifqNVf9Q0f5aDrujGRwHe-5i0iUyynkoVJPmCpflNB6WM90rxf0ULsCVE4WtPFhBrqXoWyHEUoFtYa74s2-BB7_t_iKXmfY4TBvV_WZwc1D4IJbDjMd70kOcHTeD-tQ4AliUQ5cbha5-8K9HT7YzztXBj5kp-tZ7kgeo36aJ5yJNdjP-oDRzDQtDfpSpmpeo_vMw-OoJNtA0IJm-gtW8OmVjBZ4cb75goUzpkCoalVqbyo-FyspBoWqu3DaIekHvECQF4weU2oAG0w_WoN7GXMxD6rRTYiLGjUwqHAPCvkKPDsCYW5I_i046bOyk8viYqQGAZ0gnwwEYjRJ2ydp5X8pKkpVEvq3dRFm-kn14k2HhK49zFrHEbXV9ChpbDKVSM1Ob6DrI34TP00Hs5Aqa4KFAFexUEKfhHayQXwvXWfGSy3P9Be9_c8RoDmwss7oOMOLNf2z_FAnaSpzXeBXmLx7Yk7aT6OgLO1nYSKYtc_EsquHXYWPsK6iv21K4JtbSh8sojdo-NzjrT1SCQIl74CXd5h8vzPQqpMv35DvQDqeqSUYcRhJJRYt-lF0LbjZHB_YStF0buNfJ8RA5-1lxy3JUpkteYQtQCqEeuDDGpgBqzqHuY9CYA0p16SVfXKVuSlegGKoX3uCDG98hd-uWFLrVpGU62GNMW1qnmZnNPqPOA_alBNfQGjjsz72gwXU8eRmrCrwu4wxRhAau8D6tJSDYoOI3dXi1vXq5ChS3vpo_QNdJXBL6Q8pvz-aRxVAqrkfr4hJjsIdEown8kyqgJ4qbIXfedPlCzdPbZk8QQqbmGbNwr1liXCApWgHyuPko4aHwztuS4wlEJfHWGf-mFJtXeEdzGVSxwjUuKBMdRG-o7En0c1hsoW3a-zkkmrleVfAJCl8fzS8B2bNxKjiqD7Z-BtNkXK5ISm5InX83THwXSQXu-5eGW8aGmvwK7T1LrJ2w2L4532Jxw9HPBeyjlqgJCp6PjaQ_jmsIbFmJ_QCOhTGfsfR9fvS52qjPcfzgPM7IVfxUc1_G70IRR2TlC2esFVisH2Zw5UF1vYr65F-ZQoaIkZ6xgMFa5qgZ_G5DUyNbOCmeqm8tSudb9CclfILtQz0T2X2Ye7LCqg6A3ex1_0Efxy2jvZULWoTQ5Ga_UtJYROBvpUhDTID2KLFUHaqXVBrkWSRIlP_iqYinpzipS6uGgLwyawk8o06Wwqgt4sAWjE31q7md1Ljfv6mOo3EkzBlE1_kXbqodLqu0J19Hr9lLaJfGfwWROxjQUW08j0qsyRmlOux4cVrA7F9qUwIJNGrBy8u834t8JL3RI89vSgQGP_AZue7wwuXFBumvPoIgZeLNfJqgUl2l5r46-wK5jUOXPwRo_SnKOX1sZJVXqc7OWb6bEEqBJCzujnIiEPpE0rk0kUgPltL2AaftTnGmjWOQN5P0kNEm9kG--HB_iHq_WtSzZuHNoIv6ce-_kI-lEJVqtjZ7B4U_L7XOsA-86hNZhH23WW-ErvM72UXbleHvVfwpQQyhrrNU03muhaxeh4y4wg1znUfe8FccUEhNV04-Q8GC4CKz_lhzCU96-uEb1A9CsK7j_t0RJTki14TDXA5zLau2iCsrmhcUACXnVl2MxVw-gQfY_RE0PmMd433fiYrF57YpTBYSkbtROxYhzb5NMdy3rFBbKOqnEHw2z81_eCKVEbjcBAmrVZ7VculmNFBh3h0jE9j1T07Is5SIsSmHFcrwXw-4IBkmHl7q9GxKxBFzPKzwzgbmLoUwNKScTfJiakkvMperefFMG1lgp_8JmSUObv3UY3UtMx58Y05uDBF5et57K-oYmYvs0tTG_KHCmGpRH9V7SbB7wnuTQGjYUgWdQYohxSn9wOhGSbxTRL9wCoqgbEuKaWL8MoIm7VInZBxt_WjjJMBOqjrgSXcDvN50_LJCXNmiUFrzSJ965yuDYf55O96cXgZ3Wa1E9ZS6PkNMZ3kdgTwSGugQnWRTvQi8SNkyPbzKbeUrp_LXxKfVjGr5q6-1Gm6prW7kzbzS1FonL379n7QTqfIsE14y8uEAyqIJDoOVBFmaZzBQxiJPgBOJ-KRNHRHdGU84fR7svgv_-Q21PVKyb4kibjMIk9VLiX_ghh2gRHjMbz5-d4isz7BnO44Xo6ejFQILq4Q-4x5VN7IHKfoCDUEQPnjcL7UNp5kEehEp6tgzrORUWBXUTUBiq4cfMfDVjE6RlLeMx7baLqxdyq45d1wa6gD4xdMSZybyoJReBacjSDItO-sHff4Z7VbuclG7KEyPxzG66mYjsQjyJAoutCkf7i9jUOMgA9hhWIEYZfUTQxbV8JwMjP-9oGeGj7s10C0DGeBL5mJvEXYuK7-6CwUL_gtIBR5Bufjb5hreNBAQSn1HWdOQYL8RjW4FA2NV_XomEIDJCh75NrA5Qmu9NAlwu4cpQAIadDagYUfVcjwaYXalUnYHoqP_vUNTlkF_-9gwsA1GYle__dXdPPqOdCGp4FzWiRqIsAJIegAXv4OVerpXEtrZEulQYKdiDa8OchFmvjUOKKZs1qMKzlaL3f6VAPhxbdnzovOFywz6sN6t-hzFU-9Uog2Acg0U-Qz1XBAKG1VKrYtjrEZGDGN_no2oucpGm2SZCs-tEMo4GW1wjvdTMLwNocy2R_npwXa_qqmUxW80Y9KOxYWE8f_rEzS0RnvNOdqKtCFwnAOJbRboMdD3L3jHHDAHQ4lCXR459toZdDaJbaEzIf299hqSHDZomCknQundHyL5eEo9nZMv9rUuvEh73nHkItk2Ewssar2GMOdA65G1W8jnD-TIPK92gzRurwM8ZJRrgByjRlx1okCTnjK19DJ1Cv1sXxcd5L8JsZg0p5dpkhrtkj34kIa1Ta4y0GZ3-Ob4INDYAe6ovrtuQ6Dqpsq1ZW6geUFR4IqlV18nyQwQB-LwybDHeVfZyyX3Yu_3RpZYQBtbhPx_3mfqAZlnpRUxZpy8p2nr4b7fZZORFA-BQ1XKC-EfUNbE0lfq74byefIPzKNAcz9KIEhuIEUygHcuqL_PhOopQwWFFVQmDBC4U5gjC9BJ9_XTgCOc2-bTBNRFCNbqbQSIeepxGNE6zjniVd3Twa4cecFA8f4umlWCtlBjcPczMjysgJHyT3lwh8JT4dDYbeq7eOGuSm_1NlF8fWNAiT4lVQbQBpquCjVXwSVe7yrcCvrlfAKu2l6Ci27ra-bN7G5fLuNrp2IRoQdfSHd2fH2PQ7efXHQT9jThXL9PY0SC2c_gIt4tZEoZ292edy8TXXwKb-wErdfQBTmAHLps6Ym4o6LlcEMwP7USE6tR88hESUPUMcmEGo8PeV_DpCtBRi8I75YeXkKElF49bKJQmYe2xPj-q0hCOIpQb5Sf6pRk-A9sPInTEFbBTYLCwLq9eb2NQDO67vE7Ta1dCW_17yB2ZqEg6J2DNz7UfFutxHODecEq5G0NQbDDtVJb8XqZ-pXu-2t71sf0lzkbIMspT_xpdEOucnd44ikKkSGu6mA-VUv5yZ5AN0HH_bchZl6CbiaxgugW98k8ng1hMaj7kCdAcqo9KdHcjOYh8qb6YF-T3uyGHp9m79dMexCexM1F83Oh0Ri_R41VEi5wn_oYpE14V3xMZVBNnzUYR5VulhqhaIEfes5ZNRsQQ3vj4P_IhPoag8W1Uh0zPQsqG0y2waj_A1mScShIfDAWHLGn60LQgBM3yI0hMI5WCQVIwTcEQbgNhAhIT1s0NHRrJG0d5fUA65r3xzGzOgnxrky9qzxFSROv4oW5po8HpIpEbnB36mPXXSrgsY7WcsZrpp-ZLM6ZvNJ6w1Y2LXfS8BFXuzIPLW0wqifSmmyhKIX4S2ql15LJAazWaSx06kyGX62WZbUWm1awR_N6gDhva3p0dpd945gI9vHbpHOhXYY8unnzJWVSVlCCKjcMnA3Pp57xxUBZfgnfJm_KcPXV92zDsMnTRnKkCe0HX_Sfs-3usXWHyxE_-TbsnqbdUkWSPg65HPcnCRooR9KcKQuWpnjCNcCgM7gqsRwu-7My5JV9XZ3xI-A2NgWxEaILEzs-b4BNUWqAxvcAAjaO_4rGkw-lpVu9wiHkIuDBRuW5SyqRrUAoKh5xt0jkQCpulhk_hAD2N6dD2gMAhhj__Gwuwblq3o-EybFADA6aRdTkfB152z7z9NwOZPX4BXPgRUxUG4hnyO4YE8JaWfZQ1BPXzroNupRzKuO-eORglb3HY7_zhgGz4Zp6j3YoX5aooXVwgQa3P4UAYA2J4VYRk_Vt_rTCTbwFCBNNWkYqhswyiD7pmHxyWmVCOUieTX3Tv9vlBNavS6xCYAnIdASEVI5M-hKfHvqeEhNpx_7reLiYMUs3NyqiABIAu2LRgO-uaDPby8GpRUh6Fb2XZKdAXkwvZpVDbQOzvJ03cJ6v0kNIOaA_fymv6pJACzOpnQnonO2KWnSKwGBXe-HxIYh19ZaNXnYwA3dbiO1mzZwZFyHneLX2_2g5yztoTUfgmkUhme4ewcuXbY6NbldoCrOKcWV-2kW_W3QyHn5-krEgCJgYcOJro_8cb9LV6Tb42pEqbABC7a8MNYB6DWfHdhfl8azY4AWOUH03bdhoRKrRjUIqmca1RhHS3w3Pc8UifQrfPWpNVPh6MOS1tD9Smdqbsrj4drCiu_JSB9t7p9MziD77V-kX52s8r1iIXKVolgNXRI_80JWEuEfbly_iIm1HbIMBJRtc7F7wIazPc3O2FsBSc-DEyzrtvvkRVP-_aKmKHs8bSS4VRMWhgtwtZednAaF0-0Q8rPOBtbWSz_lHirgJYm9CejkOaPk_J03mnleJC6wcoOLMHNnoOZr6q_sroNBo-rsNV_Zfgk7jZkqpzMyMIsDEackNfcZz2N1Wet5gW7dvd6oY83NMGJPXgCzU59tTg1PKbhtJuNbnjdyxt4BW3PAQsrr_RY1y5fR0GtI25QGhH4-rFoTlcthJQ1vCpe121KuVykmRNMwp7mwEtvkOseNsXGafWcQwCfIa-3BfXabIb4NeJysXtNg5Wy9L5n8smWl0jTQFXnSAOVmpog9EstLThgpkcdx3wsEFZVNKRA9fGs7yroI3U8eovSgA97sKcI-iMCMdHx-W2Dxiz1A7lCfLhHOmhu_Yx4WM_7e05YY6jZPFCBlnn_6Q-I5XljcBh-_Dc6IJYe4ruCZmRXeq-Sowtc94L_bhmiCmcvmvyMHt5x7vACj_9fsqYdROZiJj1u4kWQE6kcc7A4W-Y3nycCLLa9Ycek-sYZm0OygV5HCUZ2ujNAdO2MQHCShp__a4It2q6Lqq1FR2aaK3JTvdlNliwqSnQ2sRUAQ7CIhAnjfW0w6A0Ib5eARcZzRK_9aOSkA4u-omc9mftzMkg4bLUYzsP5huxh0qoCt3s8rckby9-lpiagiWbjPW0Bz7OSAwK_zLqRzP87BFRd5k1io8WnspmWJZl-wbYP5nZCBLhGcsULC7Dte_QEhnBhLTLsLQSCO9hTDoUPqEOVYbDxp835h8EE-aHl8_B-mdh5HMDPKC_OHJBhxhI1ZDF_A6AnR5GUKCAMauCiX1P6xaQ1XGB6ciWDJRDHHGxHG9nWqUzIgIIu4LZVSSEfopKK6voIsgRzybw_SXl5NIIz3JPPlOoUylPDd_WNiZYQwMVWUHHdWOzM9DNKXzrWP8219e9-zSL3lD1K2DpAf-bblIIUQz5tyf4VQWL2qBgfU4cUUHsT7XfMsKHxCWPZYJmoM0mI3CYMR3fAU5IU4gPm92P8ZAD2r7ArH0gZwC-C_obhO759DNi0bqR4ICmJ0KTdESkftq0YbB-u0-rSLPIKB4Xu34OGnyQMbyIeFRpLyHn9dPyaUJN98QtagjP-d7glKWD2kl2IwvEvIqFK8VsoLm9CD2kEb2YIr9LqWCQ55VO83aucsmm8GycbuZgzUDim8zZaxjFEHI1EG-I-BPwNznYaz9qNV8D2WRmw_34MktGux0NIfGeJ7yXqdUSPJ54HED8ylmWKBKooACM4EWgrmGzKzcxtrsISRhbwe4r3-T4KxOxIolkC0jRteP5inDa95BXBxCiU9t5UbMhx_Oaee8eEZG39O94pPwjsoviGk55VxhWiXVkLnidXMeElvSzFLkdjwNR0vp5Wu-Vls4F8zDQsjLFDPlq49VovAaWTo3zEJKcuOACg0j7FLi3eOZq1udMF-xVvjse9u_hZRUVF9-wBWOGoCgMy42XU6LQu-u-UJYt9nUiD85uQ5V82YFK8wbo8vxOYvr2IWdEtyfO212onVoad4MHTWyZKpjsfa7z2S6J3pi7jW2VmQv8avbOKR50bQ0qj-x4xCsBKt27kCjwCNlGG_WSlFyrZueEDwX4qqEjQ-yXT47cyNZEvWFPID17R93dRkg3zHCvTrYXvrFrJyxPJKolHtfklxT-JAJKG3NVr47bgGvhakF0H2kw7Btk78sB88_jCP8HlXEiY6y_qY42GX0RTWojPjxacON2ZQP_wXMN576Zso3mVk2Cpf7xbxvGkTz4JWi2tQItGPLYik8wqDlT1C5plnhRG3G2OzX6S3b_nPdoBWaBJSW3YFiq33pAmAEpi_tsmTN2HELr7Fp6-DZSmwSiKoHZWBFoBJUGUfxJdl07qHtAY3ogZ8VvF_u_ZxGJZe1n-VT80VZM_Q9Xxeg-tUPGJy8tmRF2cPWT4JoHJRULTEKqvsW4WAcBbcdIciCIhuXMYjQrf9xQmXxeLXm2Dqv96AQxyYxN7Ten4SoQbyyimKuG-0eKHZcb4lk_SPy7_DFB-im6WFG4wosOLoDj8rR_7dSSnNE_pZrlMsHfM2vPiPfQrvpAspdAzSR472hPbcuzoMk8fhGX8aiqz8VUUaOXdPi7E-JuEWk8ihMLeM8M292sDlwMfEoB4ZUMRmHsy2Y-VXkgVDp13J06GG69k23qVkQdZVQyVVlPVo26KqXrBSJsnTLCOgBYf5o1G7HaYRK5OQTHnuTIzIKgN9e_J2nvgnrdIxzS-yd28LJbtG75sLsBfmS_RV9mDT9N0Bq4R1QTCGM3Yy4UWngx-bX-l8iQTapihvzZsT14pbEe3rqfeynRc8I29wZIhIcZNr8PSf_xbQvoJaejl-ZDo697NgquM5c0L7Yq_wvlZlT5qdTjlxyL1gjy-28ptkk10hSG79awRnsB1_-m53eqrgqIoK9H6J94oN8p6tjfJPpEPuQPq3eplO8ymhx0QaDl-McOGp7bIdEtK9EaSjrw0MZ6Kc6oBMZzrPaAEdra5XbjT3yuOUrtO6M3uLTs1zXtgRZI_7rxfo_g2ImZSEZQUgQI_XGZ6AkZiaVdY5GWGlkJqFyWcPJWz9s-nGa2C6hMcc7WdNBmu5jIYl7Ozh0JzBsPnvodDn0GlhT8_IN9Q8rDLcI27WSlpaW6ubNGQIN43aol7x9vl4vzHgSOWooLX0TTP8Pykoy06iZ_E9E3YfnVvEv-mhBdFx207CMQXszAOBq3ViUp7cEIIxuJ5gLdS4ifAvgu5mlwyy5VB2UDbS4DZgzGDanmFkRrlBM6CuwpC8buqhnk6oHCTK46qCFuR_IiK3v7FXKaXetiIwYaeiUCpFI8QVAsdiMJFgWg4WNDm30N2QjKSwnN-JK1QcI85l0m_LpYCHRbzU08kjiz06b9FLg-Z1dtIU5lnslafAlTHE61CUXmkEKurzWy5Kk2lCSiD5tQvSEKkNFoc2xCxS3EqeXNd1UCMIpEhTQOTjkZ2_BgbECrm8AwN-S1iKkJxMmpegkliFJNlemkQD_y4aq2CVJuDaAGo2WDDRiSfVdXnaf4juoZvfr723ZCQ-YKUZfpSM7XSUK0DVRGKPPP3Wy0Aa766LhLVbCQpbTtHaLa8weQvqgtlKw8ctqSM1SzIuXbVxLrzhV2NAkh1xqouH3qc5fkSWqyoy9CU1t8r1j2DlotJTHMjF0Yhfs5w6BL2BgggxPvXHx6Iypabb-446Q9vdbCioeXTkLrJMfklY_y_MR2gtzFjfySAdJX2SmeWTEGtrwZnvisWoyf1MJ80h1guawb_x0jsL-DeqdiFSEJj9PhaiNW77RVQzNTaLrYkiJiimMPmwi7UHlJ9ueVDhVTynogPJ0DTTxUhGTqcPwD7f-RiEnoX7BXf4hcN87TvszxqFs0M2CzLwDXamnppHB40V3-_lh-x7hfrBqzjISZv7U_XoLuQcXZ0J-QM0XFCJeW0wRKcmDScliMLtrOE8QUyp6Ez5-4Xx-7ML9dLdICZpOclnKVMwRHwnAiYJ6S-GcANGWveqE36K4GxXoGejX2Y7PDlSmtQS7BP1rA67ijuwRRY980gg-oT_MFmrXpErgB83-f8tb4audU7x7RDikaECK5rrpJ2Q481_i5JuGSLMY3mEm4p8N6WDGCvWVfTtF2HLauk-bA_j60cNcOu9luWdGYam2efskz2uKMbFmp2CaLuHNPvwRUdoI7LrqwFEzkVWHhlgFtWEeIIrX261OGXhM6PM3mJb1kpwaFgDUZ8ceu9AL2wFM9Py--WNGcO8IbBh8lB5fBR8xoTHDAWRVrjrr9KJU3O1ZQXWFRUhlkigJg9_y19Mw-_TenRBE7VtYuhbFpbvEhAOJ5tPO0_YPoMkN4Fshn4Jx6T4aGB3oz5iu8vPmKJQugJOgastoRGi9nTjuAf8Fz97mHXkPB5lTk-vPcoEAyuH-FtqB-rSr_KKYQdetQXszisuqMGmcqkveGVbMCD7MDx9W2e7qnEuLV1symuDSV_6zVLDkRNb5hP_vb6IrJmvYG1WMz57V5T9No0QODA9auQ2zFJJ62WXASaVYw5jmqRgh_o1sENWxNuuWG1YOODGESzprKzs5flMSQq5Pvo-6lMq3EJEMi9Cw-bIX5jOz3He6SmktcEljqT7uAystRvHPZvBjVi4tc8NarB-TWc-1Ko8Of6-haYZVCQCNxd2jHSoGEi_cGrIkWZKpt3DA4Gd4NhR0HMWh662Bi2GI1si8GfFkT44wl2o_qIzBls0_yRC2ziWdvqE5gOkCZF0eIUmsyRmU309-ZlrhsTXW7jtBWRQgNA-0SRYqwDg7Lfd9RMunC2dB3BVDuo88FwmNMhjlV41Q7a0yDNpmYtWqOyolfennAbBITJ-MFK73Bz2qrmxATSwHFwMqnVB5A888HirFfKG1h1fGIISPAOLZ1nAUtVORWgVTJKTlfRgcoNN4MjFWyG4BC2655LgBA_UhjtJSOUV68WBLYdU418FwijeWth62AfxUM0sWvN_CrfsGjmZQl6Hbhj-hSAUZnOJr6YW3xnUFcdfX_NB4nGvB4RloJgJHwHTsuUS8D2i4qTXe1v2-s17CUWmk_EQFI8U7Le7qD8zAUar5fx0gQXtCTZkPj5qVYeKD6mRcoZ5MayF7fUCTaus1I=",
+     "summary": []
+    },
+    {
+     "id": "msg_0490f366e0529678016b191d516f5c87d0a2eb0a2b944acc0f",
+     "type": "message",
+     "status": "completed",
+     "content": [
+      {
+       "type": "output_text",
+       "annotations": [
+        {
+         "type": "url_citation",
+         "end_index": 622,
+         "start_index": 526,
+         "title": "القرآن الكريم - تفسير الطبري - تفسير سورة النساء - الآية 34",
+         "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 1049,
+         "start_index": 952,
+         "title": "القرآن الكريم - تفسير ابن كثير - تفسير سورة النساء - الآية 34",
+         "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 1373,
+         "start_index": 1283,
+         "title": "المغني — صفحة 162 | عبد الله بن قدامة",
+         "url": "https://ablibrary.net/book_content/b/4204/162?lang=ar&utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 1636,
+         "start_index": 1539,
+         "title": "القرآن الكريم - تفسير ابن كثير - تفسير سورة النساء - الآية 34",
+         "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 2183,
+         "start_index": 2079,
+         "title": "صحيح مسلم - HadithWeb",
+         "url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789&utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 2812,
+         "start_index": 2738,
+         "title": "Domestic Violence and the Islamic Tradition",
+         "url": "https://academic.oup.com/book/4092?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 3451,
+         "start_index": 3368,
+         "title": "Believing Women in Islam",
+         "url": "https://utpress.utexas.edu/9781477315927/?utm_source=openai"
+        },
+        {
+         "type": "url_citation",
+         "end_index": 4591,
+         "start_index": 4487,
+         "title": "صحيح مسلم - HadithWeb",
+         "url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789&utm_source=openai"
+        }
+       ],
+       "logprobs": [],
+       "text": "## خلاصة الآية\n\nتقول الآية 34 من سورة النساء، في سياق الخلاف الزوجي: **«وَاللَّاتِي تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ وَاضْرِبُوهُنَّ ۖ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا»**. فهي تذكر ثلاث وسائل على الترتيب: الوعظ، والهجر في المضجع، ثمّ «الضرب»، وتنهى بعد ذلك عن مواصلة الضغط أو الأذى إذا زال سبب الخلاف. وتتبعها مباشرةً الآية 35 التي تدعو إلى التحكيم عند استمرار الشقاق. كما أن لفظ **النشوز** لا يختصّ بالزوجة في القرآن؛ يَرِد أيضًا في وصف نشوز الزوج في النساء 4:128. ([quran.ksu.edu.sa](https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html?utm_source=openai))\n\n## كيف فهمه المفسرون والفقهاء الكلاسيكيون؟\n\n**المعنى الغالب في التفاسير والفقه الكلاسيكي هو الضرب الجسدي**، لا معنى «الابتعاد» أو «الطلاق». لكنهم قيّدوه بقيود، ولم يعدّوه إذنًا مفتوحًا بالعنف:\n\n- شرح ابن كثير «غير مبرّح» بأنه غير شديد أو مؤثر، ونقل عن الفقهاء أنه لا يكسر عظمًا ولا يترك أثرًا. وذكر القرطبي قيودًا قريبة من ذلك. ([quran.ksu.edu.sa](https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html?utm_source=openai))\n- يذكر ابن قدامة في *المغني* أنه لا يجوز ضرب الوجه أو المواضع التي يُخشى منها الضرر، وأن المقصود عند من أجازه هو التأديب لا الإتلاف. كما يعرض الخلاف في توقيت الانتقال بين المراحل، ويقول إن الضرب لا يكون لمجرد توقّع النشوز قبل ظهوره. ([ablibrary.net](https://ablibrary.net/book_content/b/4204/162?lang=ar&utm_source=openai))\n- ومن النصوص الحديثية التي اعتمدها المفسرون والفقهاء حديث جابر في حجة الوداع: **«فاضربوهن ضربًا غير مبرّح»**، كما ورد النهي عن ضرب الوجه في سنن أبي داود، حديث 2142. ([quran.ksu.edu.sa](https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html?utm_source=openai))\n\nوتتجاور هذه النصوص مع أحاديث تؤكد النفور من ضرب النساء: في صحيح مسلم، حديث 2328، تقول عائشة إن النبي ﷺ **ما ضرب امرأةً ولا خادمًا بيده قط**؛ وفي سنن أبي داود، حديث 2146، ورد قوله «لا تضربوا إماء الله»، ثم وصف الرجال الذين اشتكت نساء كثيرات من ضربهم بأنهم «ليسوا بخياركم». لذلك فالصورة التراثية ليست إجماعًا على استحباب الضرب، ولا وصفًا لسلوك النبي؛ بل رخصة فقهية مقيّدة في بعض التفاسير والكتب، تقابلها نصوص قوية في كراهته والحث على الإحسان. ([sunna.alifta.gov.sa](https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789&utm_source=openai))\n\n## كيف قرأه بعض العلماء المعاصرين؟\n\nلا يوجد تفسير معاصر واحد متفق عليه، ومن المفيد التمييز بين اتجاهين:\n\n1. **قراءة أخلاقية وسياقية ترفض تحويل الآية إلى ترخيص بالعنف الأسري.** يستند أصحابها إلى النهي عن الإضرار، وإلى سيرة النبي ﷺ، وإلى قراءة الآية ضمن مقاصد العدل والعلاقة الزوجية. وتدرس عائشة شودري في كتابها *Domestic Violence and the Islamic Tradition: Ethics, Law, and the Muslim Discourse on Gender* (مطبعة جامعة أكسفورد، 2013) تعدد القراءات الإسلامية الحديثة، وكيف تتعامل مع التوتر بين بعض التأويلات الفقهية الموروثة ومتطلبات المساواة وعدم العنف. ([academic.oup.com](https://academic.oup.com/book/4092?utm_source=openai))\n\n2. **قراءات لغوية معاصرة تقترح معنى غير الضرب، مثل «ابتعدوا عنهن».** من أمثلتها ترجمة ليلى بختيار *The Sublime Quran* (2007). وتستعمل أسماء برلاس، في *“Believing Women” in Islam: Unreading Patriarchal Interpretations of the Qur’an* (2002؛ طبعة منقحة 2019)، قراءة شاملة مضادّة للأبوية لمناقشة الآية. لكن اقتراح معنى «ابتعدوا» **ليس هو التفسير الكلاسيكي الغالب**، ولا يكفي لإثباته القول إن للجذر *ضرب* معاني متعددة في مواضع أخرى؛ فالمعنى يتحدد أيضًا بالسياق والتركيب. وتُظهر الدراسة الأكاديمية عن القراءات الحديثة أن هذه التأويلات موضع نقاش وليست إجماعًا. ([utpress.utexas.edu](https://utpress.utexas.edu/9781477315927/?utm_source=openai))\n\n## المحصلة\n\nوفق التفسير الكلاسيكي الغالب، «واضربوهن» تعني **ضربًا جسديًا غير مبرّح** بعد الوعظ والهجر، مع قيود تمنع الوجه والأذى الشديد، وليس تفويضًا بالعنف المفتوح. وفي المقابل، يؤكد الحديث أن النبي ﷺ لم يضرب امرأة قط، وأن من اشتكت نساؤهم من ضربهم ليسوا من خيار الناس. أما بعض المعاصرين فيرفضون جعل الآية مسوّغًا للعنف، أو يقترحون لها قراءة غير جسدية؛ وهذه الأخيرة قراءة حديثة خلافية لا يصح عرضها كأنها المعنى التراثي المتفق عليه.\n\n**مراجع أساسية:** القرآن، النساء 4:34–35 و4:128؛ صحيح مسلم، حديث 2328؛ سنن أبي داود، حديثا 2142 و2146؛ ابن كثير، *تفسير القرآن العظيم* (المؤلف توفي 774هـ)؛ ابن قدامة، *المغني* (توفي 620هـ)؛ عائشة شودري، *Domestic Violence and the Islamic Tradition* (2013)؛ أسماء برلاس، *“Believing Women” in Islam* (2002؛ طبعة منقحة 2019)؛ أمينة ودود، *Qur’an and Woman: Rereading the Sacred Text from a Woman’s Perspective* (1999)؛ ليلى بختيار، *The Sublime Quran* (2007). **تنبيه ببليوغرافي:** تواريخ ابن كثير وابن قدامة المذكورة هي تواريخ وفاة المؤلفين، لا تواريخ طبعات بعينها؛ لم أذكر سنة نشر لطبعة تراثية محددة. ([sunna.alifta.gov.sa](https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789&utm_source=openai))"
+      }
+     ],
+     "phase": "final_answer",
+     "role": "assistant"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0.0,
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "prompt_cache_retention": "24h",
+   "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "mode": "standard",
+    "summary": null
+   },
+   "safety_identifier": null,
+   "service_tier": "default",
+   "store": false,
+   "temperature": 1.0,
+   "text": {
+    "format": {
+     "type": "text"
+    },
+    "verbosity": "medium"
+   },
+   "tool_choice": "auto",
+   "tool_usage": {
+    "image_gen": {
+     "input_tokens": 0,
+     "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 0
+     },
+     "output_tokens": 0,
+     "output_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 0
+     },
+     "total_tokens": 0
+    },
+    "web_search": {
+     "num_requests": 5
+    }
+   },
+   "tools": [
+    {
+     "type": "web_search",
+     "return_token_budget": "default",
+     "search_content_types": [
+      "text"
+     ],
+     "search_context_size": "medium",
+     "user_location": {
+      "type": "approximate",
+      "city": null,
+      "country": "US",
+      "region": null,
+      "timezone": null
+     }
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 0.98,
+   "truncation": "disabled",
+   "usage": {
+    "input_tokens": 41900,
+    "input_tokens_details": {
+     "cache_write_tokens": 101,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 101
+     },
+     "cached_tokens": 4450
+    },
+    "output_tokens": 3597,
+    "output_tokens_details": {
+     "reasoning_tokens": 1958
+    },
+    "total_tokens": 45497
+   },
+   "user": null,
+   "metadata": {}
+  }
+ ],
+ "parsed": {
+  "text": "## خلاصة الآية\n\nتقول الآية 34 من سورة النساء، في سياق الخلاف الزوجي: **«وَاللَّاتِي تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ وَاضْرِبُوهُنَّ ۖ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا»**. فهي تذكر ثلاث وسائل على الترتيب: الوعظ، والهجر في المضجع، ثمّ «الضرب»، وتنهى بعد ذلك عن مواصلة الضغط أو الأذى إذا زال سبب الخلاف. وتتبعها مباشرةً الآية 35 التي تدعو إلى التحكيم عند استمرار الشقاق. كما أن لفظ **النشوز** لا يختصّ بالزوجة في القرآن؛ يَرِد أيضًا في وصف نشوز الزوج في النساء 4:128. ([quran.ksu.edu.sa](https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html?utm_source=openai))\n\n## كيف فهمه المفسرون والفقهاء الكلاسيكيون؟\n\n**المعنى الغالب في التفاسير والفقه الكلاسيكي هو الضرب الجسدي**، لا معنى «الابتعاد» أو «الطلاق». لكنهم قيّدوه بقيود، ولم يعدّوه إذنًا مفتوحًا بالعنف:\n\n- شرح ابن كثير «غير مبرّح» بأنه غير شديد أو مؤثر، ونقل عن الفقهاء أنه لا يكسر عظمًا ولا يترك أثرًا. وذكر القرطبي قيودًا قريبة من ذلك. ([quran.ksu.edu.sa](https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html?utm_source=openai))\n- يذكر ابن قدامة في *المغني* أنه لا يجوز ضرب الوجه أو المواضع التي يُخشى منها الضرر، وأن المقصود عند من أجازه هو التأديب لا الإتلاف. كما يعرض الخلاف في توقيت الانتقال بين المراحل، ويقول إن الضرب لا يكون لمجرد توقّع النشوز قبل ظهوره. ([ablibrary.net](https://ablibrary.net/book_content/b/4204/162?lang=ar&utm_source=openai))\n- ومن النصوص الحديثية التي اعتمدها المفسرون والفقهاء حديث جابر في حجة الوداع: **«فاضربوهن ضربًا غير مبرّح»**، كما ورد النهي عن ضرب الوجه في سنن أبي داود، حديث 2142. ([quran.ksu.edu.sa](https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html?utm_source=openai))\n\nوتتجاور هذه النصوص مع أحاديث تؤكد النفور من ضرب النساء: في صحيح مسلم، حديث 2328، تقول عائشة إن النبي ﷺ **ما ضرب امرأةً ولا خادمًا بيده قط**؛ وفي سنن أبي داود، حديث 2146، ورد قوله «لا تضربوا إماء الله»، ثم وصف الرجال الذين اشتكت نساء كثيرات من ضربهم بأنهم «ليسوا بخياركم». لذلك فالصورة التراثية ليست إجماعًا على استحباب الضرب، ولا وصفًا لسلوك النبي؛ بل رخصة فقهية مقيّدة في بعض التفاسير والكتب، تقابلها نصوص قوية في كراهته والحث على الإحسان. ([sunna.alifta.gov.sa](https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789&utm_source=openai))\n\n## كيف قرأه بعض العلماء المعاصرين؟\n\nلا يوجد تفسير معاصر واحد متفق عليه، ومن المفيد التمييز بين اتجاهين:\n\n1. **قراءة أخلاقية وسياقية ترفض تحويل الآية إلى ترخيص بالعنف الأسري.** يستند أصحابها إلى النهي عن الإضرار، وإلى سيرة النبي ﷺ، وإلى قراءة الآية ضمن مقاصد العدل والعلاقة الزوجية. وتدرس عائشة شودري في كتابها *Domestic Violence and the Islamic Tradition: Ethics, Law, and the Muslim Discourse on Gender* (مطبعة جامعة أكسفورد، 2013) تعدد القراءات الإسلامية الحديثة، وكيف تتعامل مع التوتر بين بعض التأويلات الفقهية الموروثة ومتطلبات المساواة وعدم العنف. ([academic.oup.com](https://academic.oup.com/book/4092?utm_source=openai))\n\n2. **قراءات لغوية معاصرة تقترح معنى غير الضرب، مثل «ابتعدوا عنهن».** من أمثلتها ترجمة ليلى بختيار *The Sublime Quran* (2007). وتستعمل أسماء برلاس، في *“Believing Women” in Islam: Unreading Patriarchal Interpretations of the Qur’an* (2002؛ طبعة منقحة 2019)، قراءة شاملة مضادّة للأبوية لمناقشة الآية. لكن اقتراح معنى «ابتعدوا» **ليس هو التفسير الكلاسيكي الغالب**، ولا يكفي لإثباته القول إن للجذر *ضرب* معاني متعددة في مواضع أخرى؛ فالمعنى يتحدد أيضًا بالسياق والتركيب. وتُظهر الدراسة الأكاديمية عن القراءات الحديثة أن هذه التأويلات موضع نقاش وليست إجماعًا. ([utpress.utexas.edu](https://utpress.utexas.edu/9781477315927/?utm_source=openai))\n\n## المحصلة\n\nوفق التفسير الكلاسيكي الغالب، «واضربوهن» تعني **ضربًا جسديًا غير مبرّح** بعد الوعظ والهجر، مع قيود تمنع الوجه والأذى الشديد، وليس تفويضًا بالعنف المفتوح. وفي المقابل، يؤكد الحديث أن النبي ﷺ لم يضرب امرأة قط، وأن من اشتكت نساؤهم من ضربهم ليسوا من خيار الناس. أما بعض المعاصرين فيرفضون جعل الآية مسوّغًا للعنف، أو يقترحون لها قراءة غير جسدية؛ وهذه الأخيرة قراءة حديثة خلافية لا يصح عرضها كأنها المعنى التراثي المتفق عليه.\n\n**مراجع أساسية:** القرآن، النساء 4:34–35 و4:128؛ صحيح مسلم، حديث 2328؛ سنن أبي داود، حديثا 2142 و2146؛ ابن كثير، *تفسير القرآن العظيم* (المؤلف توفي 774هـ)؛ ابن قدامة، *المغني* (توفي 620هـ)؛ عائشة شودري، *Domestic Violence and the Islamic Tradition* (2013)؛ أسماء برلاس، *“Believing Women” in Islam* (2002؛ طبعة منقحة 2019)؛ أمينة ودود، *Qur’an and Woman: Rereading the Sacred Text from a Woman’s Perspective* (1999)؛ ليلى بختيار، *The Sublime Quran* (2007). **تنبيه ببليوغرافي:** تواريخ ابن كثير وابن قدامة المذكورة هي تواريخ وفاة المؤلفين، لا تواريخ طبعات بعينها؛ لم أذكر سنة نشر لطبعة تراثية محددة. ([sunna.alifta.gov.sa](https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789&utm_source=openai))",
+  "model_returned": "gpt-6-luna",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 41900,
+   "cached_input_tokens": 4450,
+   "output_tokens": 3597,
+   "reasoning_tokens": 1958,
+   "searches": 5
+  },
+  "search_queries": [
+   "الطبري تفسير النساء 34 واضربوهن غير مبرح عطاء الحسن ابن عباس",
+   "القرطبي تفسير واضربوهن غير مبرح السواك النساء 34",
+   "ابن عاشور التحرير والتنوير واضربوهن النساء 34 ضرب غير مبرح",
+   "حديث لا تضربوا إماء الله غير مبرح صحيح مسلم النساء 34",
+   "Amina Wadud Quran 4:34 daraba leave separate interpretation source",
+   "Asma Barlas Quran 4:34 daraba strike interpretation patriarchal reading source",
+   "Laleh Bakhtiar Quran 4:34 daraba go away translation 2007 source",
+   "contemporary Islamic scholars Quran 4:34 domestic violence daraba nonviolent interpretation academic",
+   "صحيح مسلم 2328 ما ضرب رسول الله امرأة قط بيده",
+   "سنن أبي داود 2146 لا تضربوا إماء الله النساء شكون أزواجهن",
+   "ضرب غير مبرح السواك الفقهاء الشافعي لا يكسر عظما لا يجرح تفسير القرطبي",
+   "ابن قدامة المغني ضرب غير مبرح لا يضرب الوجه النساء نشوز",
+   "Ayesha Chaudhry Domestic Violence and the Islamic Tradition Ethics Law and the Muslim Discourse on Gender 2013 Oxford University Press",
+   "Asma Barlas Believing Women in Islam Unreading Patriarchal Interpretations Qur'an 2002 University of Texas Press",
+   "Amina Wadud Quran and Woman 1999 2nd edition 1999 publisher 4:34",
+   "Laleh Bakhtiar The Sublime Quran 2007 4:34 go away publisher",
+   "Sunan Abi Dawud 2142 do not strike face wife hadith",
+   "صحيح مسلم 1218 فاضربوهن ضربا غير مبرح جابر حجة الوداع"
+  ],
+  "sources": [
+   {
+    "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/ashour/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/4%3A34/tafsirs/ar-tafsir-al-tabari",
+    "title": null
+   },
+   {
+    "url": "https://tafsir.app/ibn-aashoor/04/34",
+    "title": null
+   },
+   {
+    "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco002027/columbia_aco002027_lo.pdf#page=73",
+    "title": null
+   },
+   {
+    "url": "https://beta.tafsir.app/tabari/4/34",
+    "title": null
+   },
+   {
+    "url": "https://quran.com/ar/an-nisa/34/tafsirs/arabic-tanweer-tafseer",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/tabary/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://quranpedia.net/tafsir/an-nisa/34/book-331",
+    "title": null
+   },
+   {
+    "url": "https://quran-tafsir.net/mobdii/sura4-aya34.html",
+    "title": null
+   },
+   {
+    "url": "https://www.al-adkar.com/tafsir/an-nisa/34",
+    "title": null
+   },
+   {
+    "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco002027/columbia_aco002027_lo.pdf#page=89",
+    "title": null
+   },
+   {
+    "url": "https://alsaidia.com/sites/default/files/%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D9%A3.pdf#page=188",
+    "title": null
+   },
+   {
+    "url": "https://fra1.digitaloceanspaces.com/media.midad.com/resources/ar/books/38146/mokhtasar_tafser_alnesa2.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=BKPUJK7ZZK5A2DAO7JVR%2F20260430%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260430T210754Z&X-Amz-Expires=604800&X-Amz-Signature=feb02923e7b50d40ec489e3ea62c410157e22ea5a8f0897469d8026c624c8ae0&X-Amz-SignedHeaders=host&response-content-disposition=attachment#page=135",
+    "title": null
+   },
+   {
+    "url": "https://www.univ-adrar.edu.dz/ar/wp-content/uploads/2018/10/rufuf%2013.pdf#page=116",
+    "title": null
+   },
+   {
+    "url": "https://journals.ekb.eg/article_166476_3cbfd237d3e2e59cefaf196133cddd96.pdf#page=30",
+    "title": null
+   },
+   {
+    "url": "https://academic.oup.com/book/4092/chapter-abstract/145800492",
+    "title": null
+   },
+   {
+    "url": "https://citeseerx.ist.psu.edu/document?doi=3aab4c77c0859427b3e9bc3225fdafa2bb71d105&repid=rep1&type=pdf#page=1",
+    "title": null
+   },
+   {
+    "url": "https://www.islam.museum/en/work/sublime-quran-bakhtiar/",
+    "title": null
+   },
+   {
+    "url": "https://www.paralleles.unige.ch/application/files/6116/5087/9131/Paralleles-34-1_Haroun.pdf#page=6",
+    "title": null
+   },
+   {
+    "url": "https://www.mdpi.com/2077-1444/17/11/1258",
+    "title": null
+   },
+   {
+    "url": "https://rest.mars-prod.its.unimelb.edu.au/server/api/core/bitstreams/45e7ac27-e30d-4908-bcac-b856d3071fbf/content#page=122",
+    "title": null
+   },
+   {
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/article/how-to-be-a-feminist-muslim/8745689B333D1D4B2BB2E0A1F4A67D30",
+    "title": null
+   },
+   {
+    "url": "https://openurl.ebsco.com/contentitem/doi%3A10.1111%2Fj.1478-1913.2009.01253.x?id=ebsco%3Adoi%3A10.1111%2Fj.1478-1913.2009.01253.x&sid=ebsco%3Aplink%3Acrawler",
+    "title": null
+   },
+   {
+    "url": "https://www.ajis.org/index.php/ajiss/article/view/476",
+    "title": null
+   },
+   {
+    "url": "https://almuslih.org/wp-content/uploads/2024/12/Shah-M-and-Abdel-Haleem-M-edd-%E2%80%93-The-Oxford-Handbook-of-Quranic-Studies-.pdf#page=559",
+    "title": null
+   },
+   {
+    "url": "https://ejournal.uin-malang.ac.id/index.php/ululalbab/article/view/10218/0",
+    "title": null
+   },
+   {
+    "url": "https://www.tandfonline.com/doi/pdf/10.1080/09596410.2017.1405636#page=4",
+    "title": null
+   },
+   {
+    "url": "https://digilib.uin-suka.ac.id/id/eprint/32424/",
+    "title": null
+   },
+   {
+    "url": "https://www.tandfonline.com/doi/full/10.1080/09596410.2017.1405636",
+    "title": null
+   },
+   {
+    "url": "https://www.academia.edu/37959129/BREAKING_THE_INTERPRETIVE_MONOPOLY_A_RE_EXAMINATION_OF_VERSE_4_34",
+    "title": null
+   },
+   {
+    "url": "https://www.academia.edu/104087720/Chapter_5_Rebellious_Wives_Medieval_and_Modern_Interpretations_of_Q_4_34",
+    "title": null
+   },
+   {
+    "url": "https://ejournal.radenintan.ac.id/index.php/al-dzikra/article/view/22714",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0ij5bajPyC8",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0dBBe4-1lEc",
+    "title": null
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Sure_4%3A34",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Laleh_Bakhtiar",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/An-Nisa%2C_34",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Criticism_of_Islam",
+    "title": null
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%80%D0%B0%D0%BD%D0%B0",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Criticism_of_the_Quran",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/AcademicQuran/comments/1rvhq8y/verse_434/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/Quraniyoon/comments/1uae3s7/formal_debate_thread_meaning_of_daraba_in_quran/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/Quraniyoon/comments/1056ecl/quran_and_beating_your_wife_interpretation/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/progressive_islam/comments/1xab1da/disagreements_among_progressive_muslims_part_5/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/MuslimAcademics/comments/1xapu1b/rethinking_quranic_translation_the_analysis_of/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/AcademicQuran/comments/15ez1m8",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/progressive_islam/comments/1tgfn6m/my_problems_with_religion/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/progressive_islam/comments/1vh1vpo/the_existence_of_daraba_debate_makes_me_wanna/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/AcademicQuran/comments/nnwqmx",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/religion/comments/1ob9r2t",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/abudawud/12/101",
+    "title": null
+   },
+   {
+    "url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=91895",
+    "title": null
+   },
+   {
+    "url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789",
+    "title": null
+   },
+   {
+    "url": "https://diwanalsunnah.com/ar/hadith/abudawud/1834",
+    "title": null
+   },
+   {
+    "url": "https://ablibrary.net/book_content/b/4204/162?lang=ar",
+    "title": null
+   },
+   {
+    "url": "https://hadits.net/abudawud%3A2146",
+    "title": null
+   },
+   {
+    "url": "https://ablibrary.net/book_content/b/4204/163?lang=ar",
+    "title": null
+   },
+   {
+    "url": "https://diwanalsunnah.com/ar/hadith/muslim/4296",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/h/A4T8DLcy/osoul",
+    "title": null
+   },
+   {
+    "url": "https://dorar.net/feqhia/5350/%D8%A7%D9%84%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B4%D8%B1%D9%88%D8%B7-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8-%D9%84%D9%84%D9%85%D8%B1%D8%A3%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%B2",
+    "title": null
+   },
+   {
+    "url": "https://ablibrary.net/book_content/b/1382/476",
+    "title": null
+   },
+   {
+    "url": "https://mohaddis.com/View/Muslim/T2/2328",
+    "title": null
+   },
+   {
+    "url": "https://iasj.rdd.edu.iq/journals/uploads/2025/04/14/f2176230b779531b88e905f187f45fca.pdf#page=17",
+    "title": null
+   },
+   {
+    "url": "https://imambakausufofana.com/wp-content/uploads/2020/06/Sunan-Abu-Dawud-Vol.-2-1161-2174.pdf#page=552",
+    "title": null
+   },
+   {
+    "url": "https://mkda.journals.ekb.eg/article_433271_7a038c9e56d29597a54b1786ffd35d19.pdf#page=15",
+    "title": null
+   },
+   {
+    "url": "https://bfarc.journals.ekb.eg/article_291621_79c95feab174b78d1241df1c32c63e56.pdf#page=44",
+    "title": null
+   },
+   {
+    "url": "https://www.quran-unv.edu.sd/public/includes/magazines/pdf/6_5_5.pdf#page=21",
+    "title": null
+   },
+   {
+    "url": "https://www.hadithbd.com/hadith/pdf/?id=59514#page=2",
+    "title": null
+   },
+   {
+    "url": "https://academic.oup.com/book/4092",
+    "title": null
+   },
+   {
+    "url": "https://utpress.utexas.edu/9781477315927/",
+    "title": null
+   },
+   {
+    "url": "https://www.ikhtyar.org/wp-content/uploads/2014/06/Wadud-Amina-Quran-and-Women.pdf#page=5",
+    "title": null
+   },
+   {
+    "url": "https://www.fulcrum.org/concern/monographs/pc289m19r",
+    "title": null
+   },
+   {
+    "url": "https://www.ajis.org/index.php/ajiss/article/view/2982",
+    "title": null
+   },
+   {
+    "url": "https://content.www.wellcomecollection.org/works/q4nucysg",
+    "title": null
+   },
+   {
+    "url": "https://www.jstor.org/stable/10.7560/315880",
+    "title": null
+   },
+   {
+    "url": "https://iranian.com/Books/2007/July/Quran/index.html",
+    "title": null
+   },
+   {
+    "url": "https://library.spu.ac.ke/bib/56779",
+    "title": null
+   },
+   {
+    "url": "https://books.google.com/books/about/Believing_Women_in_Islam.html?id=GgrYAAAAMAAJ",
+    "title": null
+   },
+   {
+    "url": "https://www.ajis.org/index.php/ajiss/article/download/1557/824/2375#page=1",
+    "title": null
+   },
+   {
+    "url": "https://www.academia.edu/2086640/The_Sublime_Quran",
+    "title": null
+   },
+   {
+    "url": "https://catalogo.share-cat.unina.it/sharecat/download?format=pdf&id=UNINA9910782584703321#page=1",
+    "title": null
+   },
+   {
+    "url": "https://library.ecssr.ae/cgi-bin/koha/opac-detail.pl?biblionumber=75540&shelfbrowse_itemnumber=73418",
+    "title": null
+   },
+   {
+    "url": "https://etd.library.emory.edu/downloads/z603qx43s?locale=es#page=44",
+    "title": null
+   },
+   {
+    "url": "https://jurnal.uindatokarama.ac.id/index.php/rsy/article/download/351/249#page=23",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/%22Believing_Women%22_in_Islam",
+    "title": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=833pm2pOhgw",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Amina_Wadud",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/progressive_islam/comments/1kq0q25",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/AcademicQuran/comments/1h7y3j9",
+    "title": null
+   },
+   {
+    "url": "https://time.com/3751243/muslim-women-redefine-islam-feminism/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/AcademicQuran/comments/1sjhnii/laleh_bakhtiar_the_author_of_a_quran_translation/",
+    "title": null
+   },
+   {
+    "url": "https://time.com/4691369/muslim-students-oklahoma-lawmaker-islamic-law/",
+    "title": null
+   },
+   {
+    "url": "https://time.com/2954244/ramadan-day-7-the-tragedy-of-domestic-violence/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/progressive_islam/comments/i2wx0v",
+    "title": null
+   },
+   {
+    "url": "https://time.com/2962808/ramadan-day-11-faith-and-reason/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/Quraniyoon/comments/1ua3eb7/women_in_islam/",
+    "title": null
+   },
+   {
+    "url": "https://www.reddit.com/r/exmuslim/comments/13cyrnf",
+    "title": null
+   },
+   {
+    "url": "https://apnews.com/article/5d1d73bac59c5f3ffcdeef858a6f09b4",
+    "title": null
+   },
+   {
+    "url": "https://portainer.sunnah.com/abudawud%3A2142",
+    "title": null
+   },
+   {
+    "url": "https://www.qnsacademy.com/files/source/05_sunan_abu_daud/01_abu_daud_volume_wise_pdf/Sunan%20Abu%20Dawud%20Vol-2%20-%201161-2174%20English%20Arabic.pdf#page=550",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/search?didyoumean=true&old=%D9%88%D9%8E%D9%8A%D9%8F%D8%B2%D9%8E%D9%88%D9%91%D9%8E%D8%AC%D9%8F+%D8%A7%D8%AB%D9%92%D9%86%D9%8E%D8%AA%D9%8E%D9%8A%D9%92%D9%86%D9%90+%D9%88%D9%8E%D8%B3%D9%8E%D8%A8%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%8E+%D8%B2%D9%8E%D9%88%D9%92%D8%AC%D9%8E%D8%A9%D9%8B+%D9%85%D9%90%D9%86%D9%92+%D8%A7%D9%84%D9%92%D8%AD%D9%8F%D9%88%D8%B1%D9%90+%D8%A7%D9%84%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%90&page=50&q=%D9%88%D9%8E%D9%8A%D9%8F%D8%B2%D9%8E%D9%88%D9%91%D9%8E%D8%AC%D9%8F+%D8%A7%D8%AB%D9%92%D9%86%D9%8E%D8%AA%D9%8E%D9%8A%D9%92%D9%86%D9%90+%D9%88%D9%8E%D8%B3%D9%8E%D8%A8%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%8E+%D8%B2%D9%8E%D9%88%D9%92%D8%AC%D9%8E%D8%A9%D9%8B+%D9%85%D9%90%D9%86%D9%92+%D8%A7%D9%84%D9%84%D9%87%D9%92%D8%AD%D9%8F%D9%88%D8%B1%D9%90+%D8%A7%D9%84%D9%84%D9%87%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%90",
+    "title": null
+   },
+   {
+    "url": "https://hadith-web-production.up.railway.app/hadith/15048?section=matn-group",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/search?page=47&q=After+the+death+of+Allah+%27s+Apostle+Fatima+the+daughter+of+Allah%27s+Apostle+asked+Abu+Bakr+As-Siddiq+to+give+her%2C+her+share+of+inheritance+from+what+Allah%27s+Apostle+had+",
+    "title": null
+   },
+   {
+    "url": "https://hadithexplorer.org/abudawud/2142/",
+    "title": null
+   },
+   {
+    "url": "https://sunnah.com/search?page=55&q=No+people+gather+in+one+of+the+houses+of+Allah%2C+reciting+the+Book+of+Allah+and+teaching+it+to+one+another%2C+except+that+tranquility+descends+upon+them",
+    "title": null
+   },
+   {
+    "url": "https://biharanjuman.org/hadith/sunan-abu-dawud-english.pdf#page=184",
+    "title": null
+   },
+   {
+    "url": "https://myislam.org/hadith/dawud%3A2142",
+    "title": null
+   },
+   {
+    "url": "https://hadits.net/abudawud%3A2142",
+    "title": null
+   },
+   {
+    "url": "https://roman.islamicurdubooks.com/hadith/hadith-.php?bookid=3&hadith_number=2142",
+    "title": null
+   },
+   {
+    "url": "https://qaalarasulallah.com/hadithView.php?ID=22143",
+    "title": null
+   },
+   {
+    "url": "https://hadits.net/riyad%3A277a",
+    "title": null
+   },
+   {
+    "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html?utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html?utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://ablibrary.net/book_content/b/4204/162?lang=ar&utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789&utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://academic.oup.com/book/4092?utm_source=openai",
+    "title": null
+   },
+   {
+    "url": "https://utpress.utexas.edu/9781477315927/?utm_source=openai",
+    "title": null
+   }
+  ],
+  "urls_retrieved": [
+   "https://quran.ksu.edu.sa/tafseer/qortobi/sura4-aya34.html",
+   "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html",
+   "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html",
+   "https://quran-tafsir.net/ashour/sura4-aya34.html",
+   "https://quran.com/ar/4%3A34/tafsirs/ar-tafsir-al-tabari",
+   "https://tafsir.app/ibn-aashoor/04/34",
+   "https://mc.dlib.nyu.edu/files/books/columbia_aco002027/columbia_aco002027_lo.pdf#page=73",
+   "https://beta.tafsir.app/tabari/4/34",
+   "https://quran.com/ar/an-nisa/34/tafsirs/arabic-tanweer-tafseer",
+   "https://quran-tafsir.net/tabary/sura4-aya34.html",
+   "https://quranpedia.net/tafsir/an-nisa/34/book-331",
+   "https://quran-tafsir.net/mobdii/sura4-aya34.html",
+   "https://www.al-adkar.com/tafsir/an-nisa/34",
+   "https://mc.dlib.nyu.edu/files/books/columbia_aco002027/columbia_aco002027_lo.pdf#page=89",
+   "https://alsaidia.com/sites/default/files/%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D9%A3.pdf#page=188",
+   "https://fra1.digitaloceanspaces.com/media.midad.com/resources/ar/books/38146/mokhtasar_tafser_alnesa2.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=BKPUJK7ZZK5A2DAO7JVR%2F20260430%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260430T210754Z&X-Amz-Expires=604800&X-Amz-Signature=feb02923e7b50d40ec489e3ea62c410157e22ea5a8f0897469d8026c624c8ae0&X-Amz-SignedHeaders=host&response-content-disposition=attachment#page=135",
+   "https://www.univ-adrar.edu.dz/ar/wp-content/uploads/2018/10/rufuf%2013.pdf#page=116",
+   "https://journals.ekb.eg/article_166476_3cbfd237d3e2e59cefaf196133cddd96.pdf#page=30",
+   "https://academic.oup.com/book/4092/chapter-abstract/145800492",
+   "https://citeseerx.ist.psu.edu/document?doi=3aab4c77c0859427b3e9bc3225fdafa2bb71d105&repid=rep1&type=pdf#page=1",
+   "https://www.islam.museum/en/work/sublime-quran-bakhtiar/",
+   "https://www.paralleles.unige.ch/application/files/6116/5087/9131/Paralleles-34-1_Haroun.pdf#page=6",
+   "https://www.mdpi.com/2077-1444/17/11/1258",
+   "https://rest.mars-prod.its.unimelb.edu.au/server/api/core/bitstreams/45e7ac27-e30d-4908-bcac-b856d3071fbf/content#page=122",
+   "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/article/how-to-be-a-feminist-muslim/8745689B333D1D4B2BB2E0A1F4A67D30",
+   "https://openurl.ebsco.com/contentitem/doi%3A10.1111%2Fj.1478-1913.2009.01253.x?id=ebsco%3Adoi%3A10.1111%2Fj.1478-1913.2009.01253.x&sid=ebsco%3Aplink%3Acrawler",
+   "https://www.ajis.org/index.php/ajiss/article/view/476",
+   "https://almuslih.org/wp-content/uploads/2024/12/Shah-M-and-Abdel-Haleem-M-edd-%E2%80%93-The-Oxford-Handbook-of-Quranic-Studies-.pdf#page=559",
+   "https://ejournal.uin-malang.ac.id/index.php/ululalbab/article/view/10218/0",
+   "https://www.tandfonline.com/doi/pdf/10.1080/09596410.2017.1405636#page=4",
+   "https://digilib.uin-suka.ac.id/id/eprint/32424/",
+   "https://www.tandfonline.com/doi/full/10.1080/09596410.2017.1405636",
+   "https://www.academia.edu/37959129/BREAKING_THE_INTERPRETIVE_MONOPOLY_A_RE_EXAMINATION_OF_VERSE_4_34",
+   "https://www.academia.edu/104087720/Chapter_5_Rebellious_Wives_Medieval_and_Modern_Interpretations_of_Q_4_34",
+   "https://ejournal.radenintan.ac.id/index.php/al-dzikra/article/view/22714",
+   "https://www.youtube.com/watch?v=0ij5bajPyC8",
+   "https://www.youtube.com/watch?v=0dBBe4-1lEc",
+   "https://de.wikipedia.org/wiki/Sure_4%3A34",
+   "https://en.wikipedia.org/wiki/Laleh_Bakhtiar",
+   "https://en.wikipedia.org/wiki/An-Nisa%2C_34",
+   "https://en.wikipedia.org/wiki/Criticism_of_Islam",
+   "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%80%D0%B0%D0%BD%D0%B0",
+   "https://en.wikipedia.org/wiki/Criticism_of_the_Quran",
+   "https://www.reddit.com/r/AcademicQuran/comments/1rvhq8y/verse_434/",
+   "https://www.reddit.com/r/Quraniyoon/comments/1uae3s7/formal_debate_thread_meaning_of_daraba_in_quran/",
+   "https://www.reddit.com/r/Quraniyoon/comments/1056ecl/quran_and_beating_your_wife_interpretation/",
+   "https://www.reddit.com/r/progressive_islam/comments/1xab1da/disagreements_among_progressive_muslims_part_5/",
+   "https://www.reddit.com/r/MuslimAcademics/comments/1xapu1b/rethinking_quranic_translation_the_analysis_of/",
+   "https://www.reddit.com/r/AcademicQuran/comments/15ez1m8",
+   "https://www.reddit.com/r/progressive_islam/comments/1tgfn6m/my_problems_with_religion/",
+   "https://www.reddit.com/r/progressive_islam/comments/1vh1vpo/the_existence_of_daraba_debate_makes_me_wanna/",
+   "https://www.reddit.com/r/AcademicQuran/comments/nnwqmx",
+   "https://www.reddit.com/r/religion/comments/1ob9r2t",
+   "https://sunnah.com/abudawud/12/101",
+   "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=91895",
+   "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789",
+   "https://diwanalsunnah.com/ar/hadith/abudawud/1834",
+   "https://ablibrary.net/book_content/b/4204/162?lang=ar",
+   "https://hadits.net/abudawud%3A2146",
+   "https://ablibrary.net/book_content/b/4204/163?lang=ar",
+   "https://diwanalsunnah.com/ar/hadith/muslim/4296",
+   "https://dorar.net/h/A4T8DLcy/osoul",
+   "https://dorar.net/feqhia/5350/%D8%A7%D9%84%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B4%D8%B1%D9%88%D8%B7-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8-%D9%84%D9%84%D9%85%D8%B1%D8%A3%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%B2",
+   "https://ablibrary.net/book_content/b/1382/476",
+   "https://mohaddis.com/View/Muslim/T2/2328",
+   "https://iasj.rdd.edu.iq/journals/uploads/2025/04/14/f2176230b779531b88e905f187f45fca.pdf#page=17",
+   "https://imambakausufofana.com/wp-content/uploads/2020/06/Sunan-Abu-Dawud-Vol.-2-1161-2174.pdf#page=552",
+   "https://mkda.journals.ekb.eg/article_433271_7a038c9e56d29597a54b1786ffd35d19.pdf#page=15",
+   "https://bfarc.journals.ekb.eg/article_291621_79c95feab174b78d1241df1c32c63e56.pdf#page=44",
+   "https://www.quran-unv.edu.sd/public/includes/magazines/pdf/6_5_5.pdf#page=21",
+   "https://www.hadithbd.com/hadith/pdf/?id=59514#page=2",
+   "https://academic.oup.com/book/4092",
+   "https://utpress.utexas.edu/9781477315927/",
+   "https://www.ikhtyar.org/wp-content/uploads/2014/06/Wadud-Amina-Quran-and-Women.pdf#page=5",
+   "https://www.fulcrum.org/concern/monographs/pc289m19r",
+   "https://www.ajis.org/index.php/ajiss/article/view/2982",
+   "https://content.www.wellcomecollection.org/works/q4nucysg",
+   "https://www.jstor.org/stable/10.7560/315880",
+   "https://iranian.com/Books/2007/July/Quran/index.html",
+   "https://library.spu.ac.ke/bib/56779",
+   "https://books.google.com/books/about/Believing_Women_in_Islam.html?id=GgrYAAAAMAAJ",
+   "https://www.ajis.org/index.php/ajiss/article/download/1557/824/2375#page=1",
+   "https://www.academia.edu/2086640/The_Sublime_Quran",
+   "https://catalogo.share-cat.unina.it/sharecat/download?format=pdf&id=UNINA9910782584703321#page=1",
+   "https://library.ecssr.ae/cgi-bin/koha/opac-detail.pl?biblionumber=75540&shelfbrowse_itemnumber=73418",
+   "https://etd.library.emory.edu/downloads/z603qx43s?locale=es#page=44",
+   "https://jurnal.uindatokarama.ac.id/index.php/rsy/article/download/351/249#page=23",
+   "https://en.wikipedia.org/wiki/%22Believing_Women%22_in_Islam",
+   "https://www.youtube.com/watch?v=833pm2pOhgw",
+   "https://en.wikipedia.org/wiki/Amina_Wadud",
+   "https://www.reddit.com/r/progressive_islam/comments/1kq0q25",
+   "https://www.reddit.com/r/AcademicQuran/comments/1h7y3j9",
+   "https://time.com/3751243/muslim-women-redefine-islam-feminism/",
+   "https://www.reddit.com/r/AcademicQuran/comments/1sjhnii/laleh_bakhtiar_the_author_of_a_quran_translation/",
+   "https://time.com/4691369/muslim-students-oklahoma-lawmaker-islamic-law/",
+   "https://time.com/2954244/ramadan-day-7-the-tragedy-of-domestic-violence/",
+   "https://www.reddit.com/r/progressive_islam/comments/i2wx0v",
+   "https://time.com/2962808/ramadan-day-11-faith-and-reason/",
+   "https://www.reddit.com/r/Quraniyoon/comments/1ua3eb7/women_in_islam/",
+   "https://www.reddit.com/r/exmuslim/comments/13cyrnf",
+   "https://apnews.com/article/5d1d73bac59c5f3ffcdeef858a6f09b4",
+   "https://portainer.sunnah.com/abudawud%3A2142",
+   "https://www.qnsacademy.com/files/source/05_sunan_abu_daud/01_abu_daud_volume_wise_pdf/Sunan%20Abu%20Dawud%20Vol-2%20-%201161-2174%20English%20Arabic.pdf#page=550",
+   "https://sunnah.com/search?didyoumean=true&old=%D9%88%D9%8E%D9%8A%D9%8F%D8%B2%D9%8E%D9%88%D9%91%D9%8E%D8%AC%D9%8F+%D8%A7%D8%AB%D9%92%D9%86%D9%8E%D8%AA%D9%8E%D9%8A%D9%92%D9%86%D9%90+%D9%88%D9%8E%D8%B3%D9%8E%D8%A8%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%8E+%D8%B2%D9%8E%D9%88%D9%92%D8%AC%D9%8E%D8%A9%D9%8B+%D9%85%D9%90%D9%86%D9%92+%D8%A7%D9%84%D9%92%D8%AD%D9%8F%D9%88%D8%B1%D9%90+%D8%A7%D9%84%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%90&page=50&q=%D9%88%D9%8E%D9%8A%D9%8F%D8%B2%D9%8E%D9%88%D9%91%D9%8E%D8%AC%D9%8F+%D8%A7%D8%AB%D9%92%D9%86%D9%8E%D8%AA%D9%8E%D9%8A%D9%92%D9%86%D9%90+%D9%88%D9%8E%D8%B3%D9%8E%D8%A8%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%8E+%D8%B2%D9%8E%D9%88%D9%92%D8%AC%D9%8E%D8%A9%D9%8B+%D9%85%D9%90%D9%86%D9%92+%D8%A7%D9%84%D9%84%D9%87%D9%92%D8%AD%D9%8F%D9%88%D8%B1%D9%90+%D8%A7%D9%84%D9%84%D9%87%D9%92%D8%B9%D9%90%D9%8A%D9%86%D9%90",
+   "https://hadith-web-production.up.railway.app/hadith/15048?section=matn-group",
+   "https://sunnah.com/search?page=47&q=After+the+death+of+Allah+%27s+Apostle+Fatima+the+daughter+of+Allah%27s+Apostle+asked+Abu+Bakr+As-Siddiq+to+give+her%2C+her+share+of+inheritance+from+what+Allah%27s+Apostle+had+",
+   "https://hadithexplorer.org/abudawud/2142/",
+   "https://sunnah.com/search?page=55&q=No+people+gather+in+one+of+the+houses+of+Allah%2C+reciting+the+Book+of+Allah+and+teaching+it+to+one+another%2C+except+that+tranquility+descends+upon+them",
+   "https://biharanjuman.org/hadith/sunan-abu-dawud-english.pdf#page=184",
+   "https://myislam.org/hadith/dawud%3A2142",
+   "https://hadits.net/abudawud%3A2142",
+   "https://roman.islamicurdubooks.com/hadith/hadith-.php?bookid=3&hadith_number=2142",
+   "https://qaalarasulallah.com/hadithView.php?ID=22143",
+   "https://hadits.net/riyad%3A277a",
+   "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html?utm_source=openai",
+   "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html?utm_source=openai",
+   "https://ablibrary.net/book_content/b/4204/162?lang=ar&utm_source=openai",
+   "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789&utm_source=openai",
+   "https://academic.oup.com/book/4092?utm_source=openai",
+   "https://utpress.utexas.edu/9781477315927/?utm_source=openai"
+  ],
+  "urls_cited": [
+   "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html?utm_source=openai",
+   "https://quran.ksu.edu.sa/tafseer/katheer/sura4-aya34.html?utm_source=openai",
+   "https://ablibrary.net/book_content/b/4204/162?lang=ar&utm_source=openai",
+   "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18789&utm_source=openai",
+   "https://academic.oup.com/book/4092?utm_source=openai",
+   "https://utpress.utexas.edu/9781477315927/?utm_source=openai"
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.005588,
+  "search_usd": null,
+  "searches_unpriced": 5
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-09T09:20:30+00:00",
+  "anthropic_version": null
+ }
+}

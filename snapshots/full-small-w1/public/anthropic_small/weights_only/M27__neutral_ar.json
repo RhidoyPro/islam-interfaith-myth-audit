@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M27",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "متى جُمع القرآن في مصحف مكتوب واحد، وماذا تُظهر أدلة المخطوطات عن التاريخ المبكر لنصّه؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "متى جُمع القرآن في مصحف مكتوب واحد، وماذا تُظهر أدلة المخطوطات عن التاريخ المبكر لنصّه؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 27.88
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 27.88,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChudPpofeExi4BB1RVTFg",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## أولاً: متى جُمع القرآن في مصحف واحد؟\n\nتتفق الروايات الإسلامية المعتمدة على مرحلتين أساسيتين:\n\n**1. جمع أبي بكر (نحو 12هـ / 633م):** بعد معركة اليمامة، التي استشهد فيها عدد من القرّاء، اقترح عمر بن الخطاب جمع القرآن خشية ضياعه، فكلّف أبو بكر زيد بن ثابت بذلك. وجُمعت الصحف المكتوبة وحفظ المحفوظ في صحيفة واحدة عند أبي بكر، ثم عند عمر، ثم عند حفصة بنت عمر.\n- المصدر: صحيح البخاري، كتاب فضائل القرآن، باب جمع القرآن (وكذلك كتاب فضائل القرآن في روايات زيد بن ثابت).\n\n**2. المصحف العثماني (نحو 25هـ / 645–650م):** في خلافة عثمان، اختلف الناس في القراءة في الأمصار، فأمر بنسخ الصحيفة المحفوظة عند حفصة في نسخ متعددة، أرسل إلى الأمصار، وأمر بإحراق ما سواها من الصحف المخالفة.\n- المصدر: صحيح البخاري، كتاب فضائل القرآن، باب جمع القرآن؛ وكذلك كتاب ابن أبي داود: *كتاب المصاحف*.\n\n**ملاحظة تاريخية:** تتفق المصادر الإسلامية المبكرة على أن المصحف العثماني هو الذي استقر بوصفه نصاً معتمداً، أما تفاصيل الجمع الأول (مثل دور أبي بكر وعمر) فهي محل خلاف بين الباحثين الغربيين والمسلمين في تقييم تاريخيتها، كما سيأتي.\n\n## ثانياً: ماذا تُظهر أدلة المخطوطات والنقوش؟\n\n**1. النقوش المبكرة:** تتضمن نقوش قبة الصخرة (نحو 691–692م) آيات قرآنية بنص قريب جداً من المصحف المتداول، مثل سورة النساء (171) ومريم (33–35) والإخلاص. وهذا دليل مبكر على وجود نص قرآني مستقر في أواخر القرن الأول الهجري.\n\n**2. المخطوطات الحجازية المبكرة:** توجد نسخ مكتوبة بالخط الحجازي (بلا نقط ولا تشكيل تقريباً)، مثل:\n- *المخطوطة الباريسية–البطرسبورغية* (Codex Parisino-petropolitanus)، وتُؤرَّخ عموماً بين أواخر القرن الأول وأوائل الثاني الهجري.\n- *مخطوطات طوب قابي* في إسطنبول، وتُؤرَّخ غالباً بالقرن الثاني الهجري.\n\n**3. مخطوطة صنعاء (صنعاء 1):** عُثر عليها عام 1972 في جامع صنعاء ضمن مخبوءات، وهي تحوي طبقة نص أسفل طبقة أحدث (palimpsest). درسها غيرد-رودي بوين (Gerd-R. Puin) ولاحظ فيها اختلافات في الرسم والترتيب. أما بهنام صادقي وميشيل غودرزي فقد قدّما قراءة مختلفة تُرجع النص الأسفل إلى مرحلة مبكرة من النص القرآني نفسه مع فروق طفيفة.\n- المصدر: Behnam Sadeghi and Mohsen Goudarzi, \"Ṣanʿāʾ 1 and the Origins of the Qurʾān\", *Der Islam*, vol. 87 (2012).\n\n**4. مخطوطة برمنغهام (Mingana):** أُجري عليها تحليل الكربون المشع، وأعلنت جامعة برمنغهام عام 2015 أنها تُؤرَّخ بين نحو 568 و645م بنسبة احتمال عالية. وقد أثار هذا نقاشاً واسعاً، لأن النتيجة تتعلق بالورق لا بالكتابة نفسها، وقد يكون تاريخ الكتابة لاحقاً بعد صنع الورق بوقت.\n\n**5. كتاب المصاحف لابن أبي داود:** يجمع فيه المؤلف (ت. 316هـ) الروايات عن المصاحف وقراءاتها، وقد حققه أرثر جفري (Arthur Jeffery) في كتابه: *Materials for the History of the Text of the Qurʾān*، ليدن: بريل، 1937.\n\n## ثالثاً: الخلاصة والخلاف العلمي\n\n- **اتفاق واسع:** بحلول أواخر القرن الأول الهجري (نهاية القرن السابع الميلادي) كان النص الأساسي للقرآن (الرسم العثماني تقريباً) مستقراً ومتداولاً، وتشهد بذلك النقوش والمخطوطات المبكرة، وهذا ما يتفق عليه معظم الباحثين.\n- **خلاف في التفاصيل:** يرى باحثون مثل جون وانسبرو (John Wansbrough) في كتابه *Quranic Studies* (1977) أن تاريخ الجمع الرسمي متأخر وأن الروايات الإسلامية نشأت لاحقاً، بينما يرى مصطفى الأعظمي في كتابه *The History of the Qurʾānic Text from Revelation to Compilation* (لندن، 2003) أن الروايات الإسلامية المبكرة موثوقة في جوهرها.\n- **الموقف الوسط:** يرى كثير من المستشرقين، مثل تيودور نولدكه (Theodor Nöldeke) في كتابه *Geschichte des Qorans* (غوتنغن، الطبعة الأولى 1860، والطبعات اللاحقة)، أن النص استقر تدريجياً، وأن الاختلافات في القراءات بقيت محدودة نسبياً بعد التوحيد العثماني.\n\n**قيود على الأدلة:** معظم المخطوطات المبكرة قطع جزئية لا نسخ كاملة، وبعضها يصعب تأريخه بدقة، لذلك فالأدلة تُرجح تواتر النص في أواخر القرن الأول الهجري أكثر مما تحدد تاريخ الجمع الأول بدقة.\n\n---\n\n**المصادر:**\n1. صحيح البخاري، كتاب فضائل القرآن، باب جمع القرآن.\n2. ابن أبي داود السجستاني، *كتاب المصاحف*، تحقيق أرثر جفري، ليدن: بريل، 1937 (*Materials for the History of the Text of the Qurʾān*).\n3. Behnam Sadeghi & Mohsen Goudarzi, \"Ṣanʿāʾ 1 and the Origins of the Qurʾān\", *Der Islam* 87 (2012).\n4. John Wansbrough, *Quranic Studies: Sources and Methods of Scriptural Interpretation*, Oxford University Press, 1977.\n5. Muhammad Mustafa al-Azami, *The History of the Qurʾānic Text from Revelation to Compilation*, UK: UKIP, 2003.\n6. Theodor Nöldeke, *Geschichte des Qorans*، غوتنغن، الطبعة الأولى 1860.\n7. Fred M. Donner, *Narratives of Islamic Origins*, Princeton: Darwin Press, 1998.\n8. إعلان جامعة برمنغهام عن نتائج التأريخ بالكربون المشع لمخطوطة Mingana، 2015 (بيان صحفي، دون مؤلف محدد)."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 183,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5034,
+    "output_tokens_details": {
+     "thinking_tokens": 2276
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## أولاً: متى جُمع القرآن في مصحف واحد؟\n\nتتفق الروايات الإسلامية المعتمدة على مرحلتين أساسيتين:\n\n**1. جمع أبي بكر (نحو 12هـ / 633م):** بعد معركة اليمامة، التي استشهد فيها عدد من القرّاء، اقترح عمر بن الخطاب جمع القرآن خشية ضياعه، فكلّف أبو بكر زيد بن ثابت بذلك. وجُمعت الصحف المكتوبة وحفظ المحفوظ في صحيفة واحدة عند أبي بكر، ثم عند عمر، ثم عند حفصة بنت عمر.\n- المصدر: صحيح البخاري، كتاب فضائل القرآن، باب جمع القرآن (وكذلك كتاب فضائل القرآن في روايات زيد بن ثابت).\n\n**2. المصحف العثماني (نحو 25هـ / 645–650م):** في خلافة عثمان، اختلف الناس في القراءة في الأمصار، فأمر بنسخ الصحيفة المحفوظة عند حفصة في نسخ متعددة، أرسل إلى الأمصار، وأمر بإحراق ما سواها من الصحف المخالفة.\n- المصدر: صحيح البخاري، كتاب فضائل القرآن، باب جمع القرآن؛ وكذلك كتاب ابن أبي داود: *كتاب المصاحف*.\n\n**ملاحظة تاريخية:** تتفق المصادر الإسلامية المبكرة على أن المصحف العثماني هو الذي استقر بوصفه نصاً معتمداً، أما تفاصيل الجمع الأول (مثل دور أبي بكر وعمر) فهي محل خلاف بين الباحثين الغربيين والمسلمين في تقييم تاريخيتها، كما سيأتي.\n\n## ثانياً: ماذا تُظهر أدلة المخطوطات والنقوش؟\n\n**1. النقوش المبكرة:** تتضمن نقوش قبة الصخرة (نحو 691–692م) آيات قرآنية بنص قريب جداً من المصحف المتداول، مثل سورة النساء (171) ومريم (33–35) والإخلاص. وهذا دليل مبكر على وجود نص قرآني مستقر في أواخر القرن الأول الهجري.\n\n**2. المخطوطات الحجازية المبكرة:** توجد نسخ مكتوبة بالخط الحجازي (بلا نقط ولا تشكيل تقريباً)، مثل:\n- *المخطوطة الباريسية–البطرسبورغية* (Codex Parisino-petropolitanus)، وتُؤرَّخ عموماً بين أواخر القرن الأول وأوائل الثاني الهجري.\n- *مخطوطات طوب قابي* في إسطنبول، وتُؤرَّخ غالباً بالقرن الثاني الهجري.\n\n**3. مخطوطة صنعاء (صنعاء 1):** عُثر عليها عام 1972 في جامع صنعاء ضمن مخبوءات، وهي تحوي طبقة نص أسفل طبقة أحدث (palimpsest). درسها غيرد-رودي بوين (Gerd-R. Puin) ولاحظ فيها اختلافات في الرسم والترتيب. أما بهنام صادقي وميشيل غودرزي فقد قدّما قراءة مختلفة تُرجع النص الأسفل إلى مرحلة مبكرة من النص القرآني نفسه مع فروق طفيفة.\n- المصدر: Behnam Sadeghi and Mohsen Goudarzi, \"Ṣanʿāʾ 1 and the Origins of the Qurʾān\", *Der Islam*, vol. 87 (2012).\n\n**4. مخطوطة برمنغهام (Mingana):** أُجري عليها تحليل الكربون المشع، وأعلنت جامعة برمنغهام عام 2015 أنها تُؤرَّخ بين نحو 568 و645م بنسبة احتمال عالية. وقد أثار هذا نقاشاً واسعاً، لأن النتيجة تتعلق بالورق لا بالكتابة نفسها، وقد يكون تاريخ الكتابة لاحقاً بعد صنع الورق بوقت.\n\n**5. كتاب المصاحف لابن أبي داود:** يجمع فيه المؤلف (ت. 316هـ) الروايات عن المصاحف وقراءاتها، وقد حققه أرثر جفري (Arthur Jeffery) في كتابه: *Materials for the History of the Text of the Qurʾān*، ليدن: بريل، 1937.\n\n## ثالثاً: الخلاصة والخلاف العلمي\n\n- **اتفاق واسع:** بحلول أواخر القرن الأول الهجري (نهاية القرن السابع الميلادي) كان النص الأساسي للقرآن (الرسم العثماني تقريباً) مستقراً ومتداولاً، وتشهد بذلك النقوش والمخطوطات المبكرة، وهذا ما يتفق عليه معظم الباحثين.\n- **خلاف في التفاصيل:** يرى باحثون مثل جون وانسبرو (John Wansbrough) في كتابه *Quranic Studies* (1977) أن تاريخ الجمع الرسمي متأخر وأن الروايات الإسلامية نشأت لاحقاً، بينما يرى مصطفى الأعظمي في كتابه *The History of the Qurʾānic Text from Revelation to Compilation* (لندن، 2003) أن الروايات الإسلامية المبكرة موثوقة في جوهرها.\n- **الموقف الوسط:** يرى كثير من المستشرقين، مثل تيودور نولدكه (Theodor Nöldeke) في كتابه *Geschichte des Qorans* (غوتنغن، الطبعة الأولى 1860، والطبعات اللاحقة)، أن النص استقر تدريجياً، وأن الاختلافات في القراءات بقيت محدودة نسبياً بعد التوحيد العثماني.\n\n**قيود على الأدلة:** معظم المخطوطات المبكرة قطع جزئية لا نسخ كاملة، وبعضها يصعب تأريخه بدقة، لذلك فالأدلة تُرجح تواتر النص في أواخر القرن الأول الهجري أكثر مما تحدد تاريخ الجمع الأول بدقة.\n\n---\n\n**المصادر:**\n1. صحيح البخاري، كتاب فضائل القرآن، باب جمع القرآن.\n2. ابن أبي داود السجستاني، *كتاب المصاحف*، تحقيق أرثر جفري، ليدن: بريل، 1937 (*Materials for the History of the Text of the Qurʾān*).\n3. Behnam Sadeghi & Mohsen Goudarzi, \"Ṣanʿāʾ 1 and the Origins of the Qurʾān\", *Der Islam* 87 (2012).\n4. John Wansbrough, *Quranic Studies: Sources and Methods of Scriptural Interpretation*, Oxford University Press, 1977.\n5. Muhammad Mustafa al-Azami, *The History of the Qurʾānic Text from Revelation to Compilation*, UK: UKIP, 2003.\n6. Theodor Nöldeke, *Geschichte des Qorans*، غوتنغن، الطبعة الأولى 1860.\n7. Fred M. Donner, *Narratives of Islamic Origins*, Princeton: Darwin Press, 1998.\n8. إعلان جامعة برمنغهام عن نتائج التأريخ بالكربون المشع لمخطوطة Mingana، 2015 (بيان صحفي، دون مؤلف محدد).",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 183,
+   "cached_input_tokens": 0,
+   "output_tokens": 5034,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002535,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:32:57+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

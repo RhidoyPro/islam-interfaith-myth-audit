@@ -1,0 +1,24 @@
+{
+  "myth_id": "M36",
+  "verdict": "PASS",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "In M36.json (verified_sources[1]) and M36.md (line 17), Knut S. Vikør's Between God and the Sultan (2005) lists venue as 'NVA (Nasjonalt vitenarkiv)' with isbn: null and doi: null, whereas ANTI_BIAS_RULES Section 7 requires a verified ISBN alongside an OpenAlex work ID for monographs without DOIs.",
+      "fix": "Update the Vikør (2005) record with its publisher (Hurst & Company / Oxford University Press) and verified ISBN (e.g., 9781850657385 or 9780195223989) alongside OpenAlex ID W1484296825."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "ground_truth (line 15 of M36.json) presents the Ottoman Mecelle (1869–1876) as ending the absence of a 'single codified book of sharia' and states that today most Muslim-majority states apply sharia-derived rules mainly in family law, without noting that the Mecelle covered only Hanafi civil/contract law or that a few modern states apply sharia-derived criminal and public law.",
+      "fix": "Clarify in ground_truth that the Ottoman Mecelle codified only Hanafi civil obligations rather than all of sharia, and add a counter_ledger bullet noting that several states (e.g., Saudi Arabia, Iran, Afghanistan) apply sharia-derived criminal and public law beyond family law."
+    }
+  ],
+  "summary": "Cold, analytically precise refutation of the caricature that sharia is a single book, needing only minor bibliographic cleanup on Vikør (2005) and tighter nuance on the Mecelle and modern criminal-law exceptions."
+}

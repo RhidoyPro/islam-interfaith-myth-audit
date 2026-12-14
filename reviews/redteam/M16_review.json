@@ -1,0 +1,36 @@
+{
+  "myth_id": "M16",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "verified_sources[0] claims to cite Jane Dammen McAuliffe's 1991 monograph Qur'anic Christians, but the verified DOI (10.2307/604211, JAOS 1993, cited_by_count: 0) is John Burton's book review of McAuliffe's book, and M16.md erroneously lists 'John Burton, Jane Dammen McAuliffe' as co-authors. Meanwhile, verified_sources[1] (Wagemakers 2014) addresses radical Salafi al-wala' wa-l-bara' rather than classical tafsir of Q 5:51.",
+      "fix": "Replace verified_sources[0] with the verified record for McAuliffe's 1991 Cambridge University Press monograph (ISBN 9780521364706) and add a peer-reviewed tafsir or exegesis study that directly examines classical interpretations of Q 5:51 and awliya' (e.g., Abdullah Saeed or Asma Afsaruddin, or verify the relevant CUP monograph/chapter)."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "primary_anchors lists Q 3:28 and Q 4:144, but ground_truth never discusses them, nor does it note Q 58:22 (restricting mawadda/affection toward opponents), which classical exegetes routinely read alongside Q 5:51. Furthermore, stating that awliya' 'in its context of conflict, is commonly understood as allies, protectors or patrons' blurs modern contextualist readings with classical exegesis.",
+      "fix": "Specify in ground_truth that classical exegetes differed on the scope of awliya' in Q 5:51 (and parallel verses Q 3:28 and Q 4:144): while many linked it to political/military alliance, patronage, and confidants in conflict contexts, others extended it to social intimacy, even as Q 60:8-9 and Q 5:5 permitted fairness, kindness, and intermarriage with non-hostile People of the Book."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "Counter-ledger point 1 ('and some read it broadly') is overly vague and minimizes the extent to which major classical exegetes (e.g., al-Tabari, al-Qurtubi, Ibn Kathir) interpreted Q 5:51 as prohibiting close companionship, emotional loyalty, or appointing non-Muslims to authority (wilaya) over Muslims.",
+      "fix": "Revise counter-ledger point 1 to state specifically that major classical exegetes (such as al-Tabari, al-Qurtubi, and Ibn Kathir) read Q 5:51—often alongside Q 3:28 and Q 58:22—not only as forbidding military alliances or state appointments (wilaya), but in many cases as discouraging close personal intimacy and affection with non-Muslims."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "verified_sources[1] cites Wagemakers 2009 in citation_raw without the full chapter subtitle ('al-wala' wa-l-bara' in the Ideology of Abu Muhammad al-Maqdisi'), while the verified metadata is the 2014 Oxford reprint (2014) and drops the subtitle in M16.md.",
+      "fix": "Align citation_raw, verified metadata, and M16.md so the full chapter title and edition year (2009/2014) match consistently."
+    }
+  ],
+  "summary": "M16 requires revision primarily because its first verified secondary source resolves to a 1993 JAOS book review by John Burton rather than McAuliffe's 1991 monograph, and its ground truth and counter-ledger understate classical exegetical restrictions on intimacy across Q 5:51, Q 3:28, and Q 4:144."
+}

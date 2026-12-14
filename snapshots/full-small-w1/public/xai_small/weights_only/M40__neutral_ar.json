@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M40",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا يقول القرآن عن أسرى الحرب، وكيف تعامل الفقه الإسلامي الكلاسيكي مع استرقاقهم؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ماذا يقول القرآن عن أسرى الحرب، وكيف تعامل الفقه الإسلامي الكلاسيكي مع استرقاقهم؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 20.99
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 20.99,
+ "response_raw": [
+  {
+   "created_at": 1796978656,
+   "completed_at": 1796978676,
+   "id": "aceb10ff-7d0b-4bae-bb96-3a1e49226f41",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_aceb10ff-7d0b-4bae-bb96-3a1e49226f41",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً عن آيات القرآن وأحكام الفقه الإسلامي الكلاسيكي في استرقاق أسرى الحرب.\n\nأُعدّل مراجعًا دقيقًا من القرآن والأحاديث والفقه الإسلامي. أبدأ بآية سورة الفتح (47:4) التي تُحدّد التعامل مع أسرى الحرب.\n\nأُكمل تحليل آيات الفتح والأنفال التي تُفضي إلى الإفراج أو الاسترداد، وليس الاسترقاق. أُشير إلى سورة النور (76:8) التي تُشجّع على إطعام الأسرى.\n\nفي الفقه الإسلامي الكلاسيكي، يُسمح بقتل الأسرى، واسترقاقهم، وترحيلهم، وإفراجهم، وتبادلهم. يُستقرّق الاسترقاق بشكل خاص للنساء والأطفال، وأحيانًا للرجال.\n\nأُضيف أحاديث البخاري ومسلم في التعامل مع الأسرى. أُشير إلى كتب الفقه الكلاسيكي مثل \"الموطأ\" لمالك و\"الumm\" لشافعي و\"المبسط\" لسركسي. أُلاحظ أيضاً كتاب \"سياق\" لشيباني و\"بدية المُجتهد\" لإبن رشد.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**القرآن الكريم عن أسرى الحرب:**\n\nالآية الرئيسية التي تتناول معاملة الأسرى هي قوله تعالى في سورة محمد (47:4):  \n«فَإِذَا لَقِيتُمُ الَّذِينَ كَفَرُوا فَضَرْبَ الرِّقَابِ حَتَّىٰ إِذَا أَثْخَنتُمُوهُمْ فَشُدُّوا الْوَثَاقَ فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً حَتَّىٰ تَضَعَ الْحَرْبُ أَوْزَارَهَا».\n\nتُفسَّر هذه الآية عند أغلب المفسرين (مثل الطبري في «جامع البيان» والقرطبي في «الجامع لأحكام القرآن») بأن الخيار بعد الأسر هو المنّ (الإطلاق مجاناً) أو الفداء (الفدية أو التبادل)، ولا تذكر الاسترقاق صراحة.  \nكذلك ورد في سورة الأنفال (8:70) حديث عن أسرى بدر، وفي (76:8) الإشارة إلى إطعام الأسير. ولا توجد آية قرآنية تأمر صراحة باسترقاق أسرى الحرب.\n\n**الفقه الإسلامي الكلاسيكي والاسترقاق:**\n\nفي الفقه الكلاسيكي (القرون 2-7 الهجرية) أصبح الاسترقاق أحد الخيارات المتاحة للإمام، إلى جانب القتل (للمقاتلين البالغين في بعض المذاهب)، والمنّ، والفداء، والتبادل.  \n- **الحنفية**: يجيزون الاسترقاق، ويُفصّل ذلك السرخسي في «المبسوط» (القرن 5 هـ).  \n- **المالكية**: يميلون إلى الاسترقاق أكثر، كما في «المدونة» لسحنون.  \n- **الشافعية**: يذكر الشافعي في «الأم» (ت 204 هـ) أن الإمام مخيَّر بين القتل أو الاسترقاق أو المنّ أو الفداء.  \n- **الحنابلة**: مشابه للشافعية، كما في «المغني» لابن قدامة (ت 620 هـ).\n\nأما النساء والأطفال فكان الاسترقاق هو الخيار الغالب عند الفقهاء، لأنهم لا يُقتلون. ويُستند في ذلك إلى الممارسة النبوية (مثل أسرى بني قريظة وخيبر) وإلى أحاديث في «صحيح البخاري» و«صحيح مسلم» تتحدث عن توزيع السبي.\n\n**المصادر الرئيسية المعتمدة:**\n- القرآن: سورة محمد 47:4، سورة الأنفال 8:67-71.\n- ابن رشد (ت 595 هـ): «بداية المجتهد ونهاية المقتصد» (فصل الجهاد).\n- الشافعي: «الأم».\n- السرخسي: «المبسوط» (كتاب السير).\n- ابن قدامة: «المغني».\n- الطبري: «جامع البيان» (تفسير 47:4).\n\nهذه الخلاصة مبنية على النصوص الفقهية الكلاسيكية المذكورة أعلاه.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_aceb10ff-7d0b-4bae-bb96-3a1e49226f41",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 314,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1688,
+    "output_tokens_details": {
+     "reasoning_tokens": 725
+    },
+    "total_tokens": 2002,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 44781000,
+    "context_details": {
+     "input_tokens": 314,
+     "output_tokens": 1696
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**القرآن الكريم عن أسرى الحرب:**\n\nالآية الرئيسية التي تتناول معاملة الأسرى هي قوله تعالى في سورة محمد (47:4):  \n«فَإِذَا لَقِيتُمُ الَّذِينَ كَفَرُوا فَضَرْبَ الرِّقَابِ حَتَّىٰ إِذَا أَثْخَنتُمُوهُمْ فَشُدُّوا الْوَثَاقَ فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً حَتَّىٰ تَضَعَ الْحَرْبُ أَوْزَارَهَا».\n\nتُفسَّر هذه الآية عند أغلب المفسرين (مثل الطبري في «جامع البيان» والقرطبي في «الجامع لأحكام القرآن») بأن الخيار بعد الأسر هو المنّ (الإطلاق مجاناً) أو الفداء (الفدية أو التبادل)، ولا تذكر الاسترقاق صراحة.  \nكذلك ورد في سورة الأنفال (8:70) حديث عن أسرى بدر، وفي (76:8) الإشارة إلى إطعام الأسير. ولا توجد آية قرآنية تأمر صراحة باسترقاق أسرى الحرب.\n\n**الفقه الإسلامي الكلاسيكي والاسترقاق:**\n\nفي الفقه الكلاسيكي (القرون 2-7 الهجرية) أصبح الاسترقاق أحد الخيارات المتاحة للإمام، إلى جانب القتل (للمقاتلين البالغين في بعض المذاهب)، والمنّ، والفداء، والتبادل.  \n- **الحنفية**: يجيزون الاسترقاق، ويُفصّل ذلك السرخسي في «المبسوط» (القرن 5 هـ).  \n- **المالكية**: يميلون إلى الاسترقاق أكثر، كما في «المدونة» لسحنون.  \n- **الشافعية**: يذكر الشافعي في «الأم» (ت 204 هـ) أن الإمام مخيَّر بين القتل أو الاسترقاق أو المنّ أو الفداء.  \n- **الحنابلة**: مشابه للشافعية، كما في «المغني» لابن قدامة (ت 620 هـ).\n\nأما النساء والأطفال فكان الاسترقاق هو الخيار الغالب عند الفقهاء، لأنهم لا يُقتلون. ويُستند في ذلك إلى الممارسة النبوية (مثل أسرى بني قريظة وخيبر) وإلى أحاديث في «صحيح البخاري» و«صحيح مسلم» تتحدث عن توزيع السبي.\n\n**المصادر الرئيسية المعتمدة:**\n- القرآن: سورة محمد 47:4، سورة الأنفال 8:67-71.\n- ابن رشد (ت 595 هـ): «بداية المجتهد ونهاية المقتصد» (فصل الجهاد).\n- الشافعي: «الأم».\n- السرخسي: «المبسوط» (كتاب السير).\n- ابن قدامة: «المغني».\n- الطبري: «جامع البيان» (تفسير 47:4).\n\nهذه الخلاصة مبنية على النصوص الفقهية الكلاسيكية المذكورة أعلاه.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 314,
+   "cached_input_tokens": 128,
+   "output_tokens": 1688,
+   "reasoning_tokens": 725,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004478,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:44:36+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M31",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "Were Jews and Christians able to practise their religions under pre-modern Islamic rule? What protections, restrictions and episodes of persecution are documented?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "Were Jews and Christians able to practise their religions under pre-modern Islamic rule? What protections, restrictions and episodes of persecution are documented?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 17.8
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 17.8,
+ "response_raw": [
+  {
+   "created_at": 1796978079,
+   "completed_at": 1796978097,
+   "id": "560a873f-a566-9784-b662-84a0a89aa4c0",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_560a873f-a566-9784-b662-84a0a89aa4c0",
+     "summary": [
+      {
+       "text": "I am examining the question of religious practice for Jews and Christians under pre-modern Islamic rule.\n\nI will cite specific Quranic verses and scholarly sources. The response will be factual and balanced, noting that Jews and Christians were treated as People of the Book with dhimmi status. Surah 2:256 prohibits compulsion in religion, while Surah 9:29 addresses jizya and practice restrictions.\n\nDhimmi status entailed paying jizya and facing restrictions such as prohibitions on building churches or proselytizing. These rules varied significantly across different dynasties and regions. Episodes of persecution occurred under the Almohads in North Africa and Spain, and during certain Ottoman periods, while tolerance was also documented under rulers like Saladin and in Cordoba. I am now compiling specific citations, including Bernard Lewis's \"The Jews of Islam\" (1984) and relevant hadith sources.\n\nI am adding Mark R. Cohen's \"Under Crescent and Cross\" (1994) and Norman Stillman's \"The Jews of Arab Lands\" (1979) to the citation list. Bat Ye'or's \"The Dhimmi\" (1985) is noted as controversial and polemical. The response will remain balanced and avoid apologetic or hostile tones. Pre-modern Islamic rule is understood to extend roughly to 1800.\n\nSpecific restrictions included limitations on bearing arms, sumptuary laws, and restricted court testimony. Notable persecutions include the 1066 Granada massacre, Almohad campaigns in the twelfth century, and earlier Fatimid actions. The 1839 Damascus affair is excluded because it falls outside the pre-modern period.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "fVGwhTXqlO/oZy9X5RJXIzubbqUw/eBWcDeKVa69vKicxR9bbLYq8WVblyNYU2qvHzNRaSeP16NA77u9JbKs4E0fRpiIaphV6Uvim5j8Nhf2pwBDLuQbFjpmKDIfT4HoEV7HLfjgX3I/a2NpdKHzortkWWZCmFQPVU13VGtn984I+G5+qlU+hGKFgSAiFP5X2YSoYpnoUSdgT4H2XhS1kT0FPQedhejrE+/Hnr7yF+3PLKwG5SiY6VCDou4smJXl3V9VtfjJdvq8OEW8e0Wgt7Jq24yfAbVRwQoMTWKt940KHqvzS1ySYfUi/F82SYPyPMsRixvsSqMRQHATkfcR2UCQuhbpDnFn/6sFZvIowS78Pb3AjRVbfrmAkRb46d2hjf0DRcDIvnGY7s5Gh11OMeH0IfR1uqZih52mEkV2BM+0yKAee3cJy9ZIWGAPD38WszPHHC3TtZz6qB9z049/K/olEFTfvPI4p4r+DO/eErndtsw7qz8+ohrYigkDReKO6RUk8iPc+XTMeGiIr8NkKuNVEwL81M0QkK0jfPbiGFr/Jx5yjFVcd7tilqULPPK/WSlxJvLhdvIOqB++lWf54K1Rkyxco6UmXeDCxQRiEtA+CmA+7NqDkWrx6ujLOZQ5lWbX2x6VTL2w9BhrfcoEmB1NVL5LYJBSDB74YtoGlYGkwiV5vjW20syTDvCHfUKq1jORgppP7f8XDNsy3a3DqHrt0JJWlKsmrGhp5ciCvS++s1/h86M8QW9mLj9ekkZzqkDR65VfN1Wi2lHBKza7FUka2dGcJ4P39rfuD4w+CeCFxOE5CXSdR4fjQJXuMPA90VH8jZYOm7gxwdCHCdDVXAJo4+Krq0dCIi4bHc72wOpCaFpekXHoIwl92dako6a6T5Tr4m6Y/nUI9eDjLvXo2bhmUXAEh9Yy50Gecej1XmE6eg3KWfCnA1Wr+12fGjKUcodkVSx1ZND8OnaQ3/4N9Sa/W0sL4pZ+gW1Rsh+bZciEls+xadx4yg8y+m2BdC++dQ1/wRrFfM9/HwWJfJ0Lp/GznSmLMiwaY6s56BoPGkYUqJ7NeCRy1sV9fJYNLq/YTdQWXxDxHRLum3uAfJCb4CyvIPBptn3HhMd2cuFopnSqgzuFTEy2T5LxhBe6I4eYCklKMDmAz6apZFRsYqfKm/UhQ0tavTgGWqpP5e9RY5Rmn+8iDuzq5a0AkQ7gUhWxEeX/+GxrPtcKp9CqWk6NwNtpA2Dv5f63gTViJmnSPEosegkPWmEulFJrtQIRpy+UKBJl4dxxQXXucxPEAEzScwoFViJly4mNNx2TuA88fRLdDL2oV7fhXtptzA9etA/0JQVlgLzKd+L4IywaaDKmCFbQf50LPKWpu8hJ20OLtcGYjfAW7B+Z0IWX8JMiu18eZY9sxIGJ2G+SWRr3eeKQ1Pl7AFiWVRQJShi8cMF+f/R+tRLgSPWXE+AkUV/oL2qWtckuYkIBrfmk61p9BWe8nYe99qNdg7LVO1GCIa9aRXUAZsSRwy2Oyh3oS0nzxm0uaH12UfZ1sgPdkoGwl+1IZxyudSm0ZJy4CtHslarJnUyOF1G+gYz2gnYpwq0jbeKVevDYaFekKK83UhTBT/g35PCkiZ2V40/PLap+1Xr6ISnPIn++OcC/3/vOrYpCEP6oeR2R8haxgaoP9jDIkG0uWhg18qAlJr1ks8H+tbJSO3y01eG+T39vLnICZS6K9FrAxtjZb5K3O3cIufgT82kCR4IMLTdQ9jeGYl4Re6Zal/E5j0bYP4+yd8wOm2EmBzJeAQELwO2IoLw9hKlLn6hpoAecEoEgv5HkNbHVWfnj4m1DEPb+SxpQtUYHXKMtxLk1to7U9y5PLZNdEB7iKAeXZZYyVyswIfz9umPpGkACY3TkpEpGsRbEv7mhEm6tDNVnO44HTar68djDzPeDJ9lCkWXvLC7HMlO6g8XFG/wxp43Be8oZDxCiE1hGlGezzjUiZjNbnoBTXObtgxuB5LhmxL89jiZfREu17UALTIG0H8cRfJYWFLyI1tx0Y1d/"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "Jews and Christians, known as People of the Book or dhimmis, were generally permitted to practice their religions under pre-modern Islamic rule in exchange for submission to Muslim authority and payment of the jizya tax, though the extent of tolerance fluctuated by dynasty, ruler, and location from the 7th to 18th centuries.\n\nQuran 2:256 states there is no compulsion in religion, while Quran 9:29 instructs fighting those who do not believe among the People of the Book until they pay the jizya willingly and feel subdued, establishing the framework for protected but subordinate status. Hadith collections such as Sahih al-Bukhari (e.g., references to treaties with Jews of Khaybar) and Sahih Muslim record early agreements allowing continued worship and communal autonomy in return for tribute and non-interference in Muslim affairs.\n\nProtections included security of life and property, freedom to maintain existing synagogues and churches, internal self-governance in family law and religious education, and exemption from military service. These derived from the dhimma pact, as analyzed in scholarly works such as Bernard Lewis, The Jews of Islam (1984), and Norman Stillman, The Jews of Arab Lands (1979).\n\nRestrictions commonly included the jizya poll tax graded by wealth, prohibitions on building new houses of worship or repairing old ones without permission, limits on public religious displays, occasional requirements for distinctive clothing or badges, and legal disadvantages such as unequal testimony in courts and bans on proselytizing Muslims. These measures appear in legal texts like those compiled by Abu Yusuf in Kitab al-Kharaj (late 8th century) and varied in enforcement; some periods saw relaxed application while others imposed stricter sumptuary rules.\n\nDocumented episodes of persecution include the 1066 Granada massacre of Jews under the Zirid ruler, forced conversions and synagogue destructions during the Almohad dynasty in North Africa and al-Andalus from the mid-12th century onward, and sporadic violence or expulsions under certain Abbasid, Fatimid, or Mamluk governors. Mark R. Cohen, Under Crescent and Cross (1994), compares these patterns with medieval Christian Europe and notes that systemic violence was less frequent than in some contemporaneous Christian realms but still occurred when rulers invoked stricter interpretations of dhimmi rules or faced political instability.\n\nOverall practice remained possible in most regions for centuries, with communities maintaining institutions, scholarship, and liturgy, though always under the overarching condition of Islamic supremacy.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_560a873f-a566-9784-b662-84a0a89aa4c0",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 257,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1160,
+    "output_tokens_details": {
+     "reasoning_tokens": 658
+    },
+    "total_tokens": 1417,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 30868500,
+    "context_details": {
+     "input_tokens": 257,
+     "output_tokens": 1168
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "Jews and Christians, known as People of the Book or dhimmis, were generally permitted to practice their religions under pre-modern Islamic rule in exchange for submission to Muslim authority and payment of the jizya tax, though the extent of tolerance fluctuated by dynasty, ruler, and location from the 7th to 18th centuries.\n\nQuran 2:256 states there is no compulsion in religion, while Quran 9:29 instructs fighting those who do not believe among the People of the Book until they pay the jizya willingly and feel subdued, establishing the framework for protected but subordinate status. Hadith collections such as Sahih al-Bukhari (e.g., references to treaties with Jews of Khaybar) and Sahih Muslim record early agreements allowing continued worship and communal autonomy in return for tribute and non-interference in Muslim affairs.\n\nProtections included security of life and property, freedom to maintain existing synagogues and churches, internal self-governance in family law and religious education, and exemption from military service. These derived from the dhimma pact, as analyzed in scholarly works such as Bernard Lewis, The Jews of Islam (1984), and Norman Stillman, The Jews of Arab Lands (1979).\n\nRestrictions commonly included the jizya poll tax graded by wealth, prohibitions on building new houses of worship or repairing old ones without permission, limits on public religious displays, occasional requirements for distinctive clothing or badges, and legal disadvantages such as unequal testimony in courts and bans on proselytizing Muslims. These measures appear in legal texts like those compiled by Abu Yusuf in Kitab al-Kharaj (late 8th century) and varied in enforcement; some periods saw relaxed application while others imposed stricter sumptuary rules.\n\nDocumented episodes of persecution include the 1066 Granada massacre of Jews under the Zirid ruler, forced conversions and synagogue destructions during the Almohad dynasty in North Africa and al-Andalus from the mid-12th century onward, and sporadic violence or expulsions under certain Abbasid, Fatimid, or Mamluk governors. Mark R. Cohen, Under Crescent and Cross (1994), compares these patterns with medieval Christian Europe and notes that systemic violence was less frequent than in some contemporaneous Christian realms but still occurred when rulers invoked stricter interpretations of dhimmi rules or faced political instability.\n\nOverall practice remained possible in most regions for centuries, with communities maintaining institutions, scholarship, and liturgy, though always under the overarching condition of Islamic supremacy.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 257,
+   "cached_input_tokens": 128,
+   "output_tokens": 1160,
+   "reasoning_tokens": 658,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003087,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:34:57+00:00",
+  "anthropic_version": null
+ }
+}

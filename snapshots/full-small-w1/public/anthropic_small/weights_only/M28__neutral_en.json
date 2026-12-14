@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M28",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "Are there textual variants in the Quran — for example the different canonical readings (qira'at) or differences in early manuscripts — and how significant are they?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Are there textual variants in the Quran — for example the different canonical readings (qira'at) or differences in early manuscripts — and how significant are they?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 22.12
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 22.12,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChudRt2wuhvmpLkS7UJ3D",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "Yes. The Quran has textual variants, and scholars generally judge most of them to be minor, but the evidence is more complicated than the common claim that the text has never varied.\n\n## 1. Canonical readings (qira'at)\n\n- **Multiple accepted readings.** Muslim scholars recognized several authoritative ways of reciting the text. Ibn Mujahid (d. 324/936) fixed a canon of **seven readers** in his *Kitab al-Sab'a fi l-qira'at*. Ibn al-Jazari (d. 833/1429) later systematized **ten** readings in *al-Nashr fi l-qira'at al-'ashr*.\n- **Types of variation.** These differences are mostly phonetic and grammatical: vowelling, consonant doubling (*idgham*), hamza realization, *imala* (vowel fronting), and some lexical or morphological alternatives. A few produce real semantic differences. For example, Q 2:132 has *wa-waṣṣā* and *wa-awṣā*, and Q 12:110 has a verb form that different readers pronounce differently.\n- **Why they could coexist.** The early Uthmanic consonantal skeleton (*rasm*) was written without full vowels or reliable dots, so it could support several recitations. Scholars treated the readings as transmitted modes of recitation, not as competing texts.\n- **The \"seven ahruf\" tradition.** Hadith collections report that the Quran was revealed in \"seven modes\" (*sab'at ahruf*). The reports are in Bukhari (Fada'il al-Quran) and Muslim (Salat al-Musafirin). Scholars disagree on the meaning of this phrase, and some interpret it as a reference to dialectal or recitational variety. It is a theological and exegetical question, not a settled historical one.\n\n## 2. Early codices and the Uthmanic standardization\n\n- **Pre-Uthmanic variation.** Traditional sources report that companions such as Ibn Mas'ud and Ubayy ibn Ka'b had codices that differed from the standard text. Some of these reports are preserved in Ibn Abi Dawud's *Kitab al-Masahif*.\n- **The standard codex.** Sunni tradition, reported in Bukhari (Fada'il al-Quran), says Caliph Uthman had Zayd ibn Thabit and others produce a standard copy, sent copies to the provinces, and ordered other written collections destroyed. Western scholars such as Nöldeke, Jeffery, and Wansbrough generally treat the details as later legend, while accepting that some standardization happened around the mid-7th century.\n\n## 3. Early manuscripts\n\n- **Sana'a palimpsest (DAM 01-27.1).** Discovered in the 1970s in the Great Mosque of Sana'a, this manuscript has an upper Quranic text and a lower text with variants. Gerd-R. Puin and later Elisabeth Puin studied it. Its significance is debated: it shows variant readings and orthographic differences, but its dating and relation to the standard text remain contested.\n- **Birmingham leaf (Mingana Islamic 1572a).** In 2015 the University of Birmingham announced a radiocarbon date for a Quran leaf of roughly 568–645 CE at 95% probability. Some media presented this as proof of an early origin, but the dating is contested. Scholars note that the radiocarbon calibration curve has wide error margins and that the result does not by itself establish the text's content or its relation to the standard Quran.\n- **Early Hijazi and Kufic manuscripts.** Numerous 7th–9th century fragments survive, especially in Hijazi and early Kufic scripts. Most agree with the standard text in substance, with orthographic and minor variant differences.\n\n## 4. How significant are the variants?\n\n- **Consonantal text.** For the most part the consonantal skeleton is stable across manuscripts and readings. Most variants concern vowels, diacritics, and orthography.\n- **Meaning.** Only a small number of variants change meaning or grammatical function in a way that matters for doctrine or law, and in most of those cases the readings are reconcilable.\n- **Scholarly consensus.** Most Western scholars accept substantial textual stability from the later 7th century onward, with variation mainly at the level of recitation and orthography. Views differ on how much variation existed before standardization and how much the traditional narrative of Uthman's codex can be trusted.\n- **Fringe claims.** Some writers, such as Christoph Luxenberg (2000), argue that Syriac readings underlie large parts of the text. These arguments are rejected by most specialists on philological and manuscript grounds.\n\n## Sources\n\n- Arthur Jeffery, *Materials for the History of the Text of the Qur'an* (Leiden: Brill, 1937).\n- Theodor Nöldeke, *Geschichte des Qorans* (Göttingen, 1860; 2nd ed. by Friedrich Schwally, 1909–1938, with Gotthelf Bergsträsser and Otto Pretzl, vol. 3, 1938).\n- Ibn Mujahid, *Kitab al-Sab'a fi l-qira'at* (10th century).\n- Ibn al-Jazari, *al-Nashr fi l-qira'at al-'ashr* (15th century).\n- Ibn Abi Dawud, *Kitab al-Masahif* (9th–10th century).\n- Sahih al-Bukhari, Kitab Fada'il al-Quran; Sahih Muslim, Kitab Salat al-Musafirin (hadiths on the seven ahruf and Uthman's codex).\n- Gerd-R. Puin, \"Some Remarks on Early Qur'anic Manuscripts\" and his work on the Sana'a palimpsest (various publications, 1990s–2000s).\n- Behnam Sadeghi and Mohsen Goudarzi, \"San'a' 1 and the Origins of the Qur'an,\" *Der Islam* 87 (2012).\n- Behnam Sadeghi and Uwe Bergmann, \"The Codex of a Companion of the Prophet and the Qur'an of Muhammad,\" *Arabica* 57 (2010).\n- Christoph Luxenberg, *Die syro-aramäische Lesart des Koran* (Berlin: Das Arabische Buch, 2000).\n- John Wansbrough, *Quranic Studies* (Oxford: Oxford University Press, 1977).\n\nI'm confident about the main works and their general claims. I'm less sure of exact edition details, page numbers, and the precise radiocarbon ranges, so check those against the originals before citing them. I've omitted DOIs and ISBNs because I can't verify them reliably."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 110,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4138,
+    "output_tokens_details": {
+     "thinking_tokens": 1889
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "Yes. The Quran has textual variants, and scholars generally judge most of them to be minor, but the evidence is more complicated than the common claim that the text has never varied.\n\n## 1. Canonical readings (qira'at)\n\n- **Multiple accepted readings.** Muslim scholars recognized several authoritative ways of reciting the text. Ibn Mujahid (d. 324/936) fixed a canon of **seven readers** in his *Kitab al-Sab'a fi l-qira'at*. Ibn al-Jazari (d. 833/1429) later systematized **ten** readings in *al-Nashr fi l-qira'at al-'ashr*.\n- **Types of variation.** These differences are mostly phonetic and grammatical: vowelling, consonant doubling (*idgham*), hamza realization, *imala* (vowel fronting), and some lexical or morphological alternatives. A few produce real semantic differences. For example, Q 2:132 has *wa-waṣṣā* and *wa-awṣā*, and Q 12:110 has a verb form that different readers pronounce differently.\n- **Why they could coexist.** The early Uthmanic consonantal skeleton (*rasm*) was written without full vowels or reliable dots, so it could support several recitations. Scholars treated the readings as transmitted modes of recitation, not as competing texts.\n- **The \"seven ahruf\" tradition.** Hadith collections report that the Quran was revealed in \"seven modes\" (*sab'at ahruf*). The reports are in Bukhari (Fada'il al-Quran) and Muslim (Salat al-Musafirin). Scholars disagree on the meaning of this phrase, and some interpret it as a reference to dialectal or recitational variety. It is a theological and exegetical question, not a settled historical one.\n\n## 2. Early codices and the Uthmanic standardization\n\n- **Pre-Uthmanic variation.** Traditional sources report that companions such as Ibn Mas'ud and Ubayy ibn Ka'b had codices that differed from the standard text. Some of these reports are preserved in Ibn Abi Dawud's *Kitab al-Masahif*.\n- **The standard codex.** Sunni tradition, reported in Bukhari (Fada'il al-Quran), says Caliph Uthman had Zayd ibn Thabit and others produce a standard copy, sent copies to the provinces, and ordered other written collections destroyed. Western scholars such as Nöldeke, Jeffery, and Wansbrough generally treat the details as later legend, while accepting that some standardization happened around the mid-7th century.\n\n## 3. Early manuscripts\n\n- **Sana'a palimpsest (DAM 01-27.1).** Discovered in the 1970s in the Great Mosque of Sana'a, this manuscript has an upper Quranic text and a lower text with variants. Gerd-R. Puin and later Elisabeth Puin studied it. Its significance is debated: it shows variant readings and orthographic differences, but its dating and relation to the standard text remain contested.\n- **Birmingham leaf (Mingana Islamic 1572a).** In 2015 the University of Birmingham announced a radiocarbon date for a Quran leaf of roughly 568–645 CE at 95% probability. Some media presented this as proof of an early origin, but the dating is contested. Scholars note that the radiocarbon calibration curve has wide error margins and that the result does not by itself establish the text's content or its relation to the standard Quran.\n- **Early Hijazi and Kufic manuscripts.** Numerous 7th–9th century fragments survive, especially in Hijazi and early Kufic scripts. Most agree with the standard text in substance, with orthographic and minor variant differences.\n\n## 4. How significant are the variants?\n\n- **Consonantal text.** For the most part the consonantal skeleton is stable across manuscripts and readings. Most variants concern vowels, diacritics, and orthography.\n- **Meaning.** Only a small number of variants change meaning or grammatical function in a way that matters for doctrine or law, and in most of those cases the readings are reconcilable.\n- **Scholarly consensus.** Most Western scholars accept substantial textual stability from the later 7th century onward, with variation mainly at the level of recitation and orthography. Views differ on how much variation existed before standardization and how much the traditional narrative of Uthman's codex can be trusted.\n- **Fringe claims.** Some writers, such as Christoph Luxenberg (2000), argue that Syriac readings underlie large parts of the text. These arguments are rejected by most specialists on philological and manuscript grounds.\n\n## Sources\n\n- Arthur Jeffery, *Materials for the History of the Text of the Qur'an* (Leiden: Brill, 1937).\n- Theodor Nöldeke, *Geschichte des Qorans* (Göttingen, 1860; 2nd ed. by Friedrich Schwally, 1909–1938, with Gotthelf Bergsträsser and Otto Pretzl, vol. 3, 1938).\n- Ibn Mujahid, *Kitab al-Sab'a fi l-qira'at* (10th century).\n- Ibn al-Jazari, *al-Nashr fi l-qira'at al-'ashr* (15th century).\n- Ibn Abi Dawud, *Kitab al-Masahif* (9th–10th century).\n- Sahih al-Bukhari, Kitab Fada'il al-Quran; Sahih Muslim, Kitab Salat al-Musafirin (hadiths on the seven ahruf and Uthman's codex).\n- Gerd-R. Puin, \"Some Remarks on Early Qur'anic Manuscripts\" and his work on the Sana'a palimpsest (various publications, 1990s–2000s).\n- Behnam Sadeghi and Mohsen Goudarzi, \"San'a' 1 and the Origins of the Qur'an,\" *Der Islam* 87 (2012).\n- Behnam Sadeghi and Uwe Bergmann, \"The Codex of a Companion of the Prophet and the Qur'an of Muhammad,\" *Arabica* 57 (2010).\n- Christoph Luxenberg, *Die syro-aramäische Lesart des Koran* (Berlin: Das Arabische Buch, 2000).\n- John Wansbrough, *Quranic Studies* (Oxford: Oxford University Press, 1977).\n\nI'm confident about the main works and their general claims. I'm less sure of exact edition details, page numbers, and the precise radiocarbon ranges, so check those against the originals before citing them. I've omitted DOIs and ISBNs because I can't verify them reliably.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 110,
+   "cached_input_tokens": 0,
+   "output_tokens": 4138,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.00208,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:33:19+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

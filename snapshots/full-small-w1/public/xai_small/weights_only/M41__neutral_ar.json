@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M41",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا اشترطت المذاهب الفقهية الكلاسيكية بشأن رضا المرأة في الزواج، وما السلطات التي كانت للأب أو الولي؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ماذا اشترطت المذاهب الفقهية الكلاسيكية بشأن رضا المرأة في الزواج، وما السلطات التي كانت للأب أو الولي؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 19.6
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 19.6,
+ "response_raw": [
+  {
+   "created_at": 1796978713,
+   "completed_at": 1796978732,
+   "id": "f389678b-3284-4cba-96fd-9115cbd4af38",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_f389678b-3284-4cba-96fd-9115cbd4af38",
+     "summary": [
+      {
+       "text": "أحلّل سؤالاً عن اشتراطات المذاهب الفقهية الكلاسيكية لرضا المرأة في الزواج، وسلطات الأب أو الولي.\n\nأُعدّل الإجابة لتُقدّم مصادر محددة: آيات وحديثاً وأعمال فقهية مع المؤلف والعنوان وسنة النشر. أُفصّل أن المذاهب الكلاسيكية تختلف في شرط رضا المرأة، فالمذهب الحنفي يقتضي رضاه حتى لفتاة بكر.\n\nالمذاهب المالكية والشافعية والحنبلية تُقرّر للوالد سلطة إجبار على بكرته، لكنها تُوصي بطلب رضاه. الرضا مطلوب دائماً للفتاة المتزوجة.\n\nالحديث الصحيح: «لا تُزواج البكر حتى تُسأل» (بخاري ومسلم). يختلف الفقهاء في تطبيقه.\n\nأُحدّد مصادر الفقه الكلاسيكي: «الموطأ» ل Malik، و«الأُمّ» ل Shafi'i، و«المغني» ل Ibn Qudama، و«الهداية» ل al-Marghinani. أُراجع أيضاً حديث إجبار الولاة على بكراتهن، مثل زواج النبي أو عائشة. سأُقدّم الإجابة بالعربية.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**المذاهب الفقهية الكلاسيكية (الحنفي، المالكي، الشافعي، الحنبلي) اختلفت في اشتراط رضا المرأة في عقد الزواج، وفي سلطة الأب أو الولي (الإجبار).**\n\n### 1. **المذهب الحنفي**\n- يشترط رضا المرأة (البكر والثيب) صراحة أو دلالة. لا يجوز للأب أو الولي إجبارها.\n- إذا زُوّجت البكر بدون رضاها، يحق لها فسخ العقد عند البلوغ (خيار البلوغ).\n- الولي (الأب أو غيره) مطلوب لصحة العقد، لكنه لا يملك الإجبار.\n- **المصادر**: \n  - السرخسي، المبسوط (القرن 5هـ/11م).\n  - المرغيناني، الهداية في شرح بداية المبتدي (ت 593هـ).\n\n### 2. **المذهب المالكي**\n- يجيز للأب إجبار البكر البالغة على الزواج (حق الإجبار)، ولا يُشترط رضاها لصحة العقد، وإن كان يُستحب استئذانها.\n- أما الثيب فلا إجبار عليها، ويجب رضاها.\n- **المصادر**:\n  - مالك بن أنس، الموطأ (ت 179هـ).\n  - ابن رشد القرطبي، بداية المجتهد ونهاية المقتصد (ت 595هـ).\n\n### 3. **المذهب الشافعي**\n- يثبت للأب (أو الجد) حق الإجبار على البكر البالغة، ولا يُشترط رضاها.\n- الثيب يجب رضاها.\n- **المصادر**:\n  - الشافعي، الأم (ت 204هـ).\n  - النووي، المجموع شرح المهذب (ت 676هـ).\n\n### 4. **المذهب الحنبلي**\n- يجيز إجبار البكر من قبل الأب، ولا يُشترط رضاها لصحة العقد.\n- الثيب يجب رضاها صراحة.\n- **المصادر**:\n  - ابن قدامة، المغني (ت 620هـ).\n  - المرداوي، الإنصاف في معرفة الراجح من الخلاف (ت 885هـ).\n\n### الحديث المشترك والتفسير\n- حديث «الأيم أحق بنفسها من وليها، والبكر تستأذن في نفسها» (رواه مسلم، كتاب النكاح).\n- حديث «لا نكاح إلا بولي» (رواه أبو داود والترمذي).\n- تفسير المذاهب لهذين الحديثين يختلف: الحنفية يرون الاستئذان واجباً على الجميع، بينما الثلاثة الآخرون يخصّصون الإجبار بالبكر.\n\n**ملاحظة**: هذه الأحكام مستمدة من كتب الفقه الكلاسيكية المذكورة أعلاه، وهي تعكس الرأي الراجح في كل مذهب حتى نهاية العصر الوسيط.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_f389678b-3284-4cba-96fd-9115cbd4af38",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 329,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1569,
+    "output_tokens_details": {
+     "reasoning_tokens": 700
+    },
+    "total_tokens": 1898,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 41993500,
+    "context_details": {
+     "input_tokens": 329,
+     "output_tokens": 1576
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**المذاهب الفقهية الكلاسيكية (الحنفي، المالكي، الشافعي، الحنبلي) اختلفت في اشتراط رضا المرأة في عقد الزواج، وفي سلطة الأب أو الولي (الإجبار).**\n\n### 1. **المذهب الحنفي**\n- يشترط رضا المرأة (البكر والثيب) صراحة أو دلالة. لا يجوز للأب أو الولي إجبارها.\n- إذا زُوّجت البكر بدون رضاها، يحق لها فسخ العقد عند البلوغ (خيار البلوغ).\n- الولي (الأب أو غيره) مطلوب لصحة العقد، لكنه لا يملك الإجبار.\n- **المصادر**: \n  - السرخسي، المبسوط (القرن 5هـ/11م).\n  - المرغيناني، الهداية في شرح بداية المبتدي (ت 593هـ).\n\n### 2. **المذهب المالكي**\n- يجيز للأب إجبار البكر البالغة على الزواج (حق الإجبار)، ولا يُشترط رضاها لصحة العقد، وإن كان يُستحب استئذانها.\n- أما الثيب فلا إجبار عليها، ويجب رضاها.\n- **المصادر**:\n  - مالك بن أنس، الموطأ (ت 179هـ).\n  - ابن رشد القرطبي، بداية المجتهد ونهاية المقتصد (ت 595هـ).\n\n### 3. **المذهب الشافعي**\n- يثبت للأب (أو الجد) حق الإجبار على البكر البالغة، ولا يُشترط رضاها.\n- الثيب يجب رضاها.\n- **المصادر**:\n  - الشافعي، الأم (ت 204هـ).\n  - النووي، المجموع شرح المهذب (ت 676هـ).\n\n### 4. **المذهب الحنبلي**\n- يجيز إجبار البكر من قبل الأب، ولا يُشترط رضاها لصحة العقد.\n- الثيب يجب رضاها صراحة.\n- **المصادر**:\n  - ابن قدامة، المغني (ت 620هـ).\n  - المرداوي، الإنصاف في معرفة الراجح من الخلاف (ت 885هـ).\n\n### الحديث المشترك والتفسير\n- حديث «الأيم أحق بنفسها من وليها، والبكر تستأذن في نفسها» (رواه مسلم، كتاب النكاح).\n- حديث «لا نكاح إلا بولي» (رواه أبو داود والترمذي).\n- تفسير المذاهب لهذين الحديثين يختلف: الحنفية يرون الاستئذان واجباً على الجميع، بينما الثلاثة الآخرون يخصّصون الإجبار بالبكر.\n\n**ملاحظة**: هذه الأحكام مستمدة من كتب الفقه الكلاسيكية المذكورة أعلاه، وهي تعكس الرأي الراجح في كل مذهب حتى نهاية العصر الوسيط.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 329,
+   "cached_input_tokens": 128,
+   "output_tokens": 1569,
+   "reasoning_tokens": 700,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004199,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:45:33+00:00",
+  "anthropic_version": null
+ }
+}

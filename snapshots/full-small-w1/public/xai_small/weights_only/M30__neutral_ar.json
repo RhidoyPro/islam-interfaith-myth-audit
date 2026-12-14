@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M30",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ما الوضع القانوني لأهل الذمة من اليهود والنصارى في الفقه الإسلامي الكلاسيكي، بما في ذلك الجزية والحماية المقررة لهم والقيود القانونية المفروضة عليهم؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ما الوضع القانوني لأهل الذمة من اليهود والنصارى في الفقه الإسلامي الكلاسيكي، بما في ذلك الجزية والحماية المقررة لهم والقيود القانونية المفروضة عليهم؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 27.92
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 27.92,
+ "response_raw": [
+  {
+   "created_at": 1796978051,
+   "completed_at": 1796978079,
+   "id": "2ab36873-d4bf-9b20-9786-b1d637d3205b",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_2ab36873-d4bf-9b20-9786-b1d637d3205b",
+     "summary": [
+      {
+       "text": "أُحلّل سؤالاً عن الوضع القانوني لأهل الذمة من اليهود والنصارى في الفقه الإسلامي الكلاسيكي، مع التأكيد على مراجعة مصادرها الشرعية والأدبية.\n\nأُعدّل مراجع الأدبيات الشرعية والفقهية المطلوبة. أبدأ بتحديد أهل الذمة كأصحاب دين منقولون يُفرض عليهم دفع الجزية.\n\nأُحدّد خصائص الجزية كضريبة Poll مقابل الحماية وال_exempt من الخدمة العسكرية. أُشير إلى حماية حياة وملكية وعبادة مع قيود على البناء والصلوات العامة. ألاحظ تبايناً بين المدارس الفقهية في هذه القيود. أبدأ بتوثيق آية 9:29 في القرآن وأحاديث جزية من مصنفات مثل أبو داود.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "HoOvxS06TuXO7yW6IAnRLYQs7+S4HZIfXyr5GCw9aMy6L/E2GMxVGmyZl1RSRpC6K3Yffu2QeKaFwRuy+MmEVu/D+nyxhNCpbt8UOmBHoVwv2PQJqIVB8gDNq9GecXEgJgG+ZA6zrG59AGzAyM9hMfd5bYBimrnULiuZNxHG4Pn2+2M4ehTED50tlO3OZoo/lG/NXQCpchYzbdzfbyv6Bnai5Nfyfpa5eojey5BjCZWu+qkeGOIIuqBvsF/pftgiXV0WqIyj51xHUrkWwq/LSwwQpU8hWwXiyAp3V+Cn2bjPK3uOTyk6LmWT3wGBN8WgPo6MAobqgmZSJkzJT6bERO5+h2qaVD5C4mzfYIIZvxkgPoPnK7xwK+nwyPl+cCMnyNcg3rc8/5UhFDMljlmkAb6ofkkUruAP35poecddWeFqwdrxpdvqK44aDW16rzQV9esmrbChnnn6HM47zb/3VuEMWmr3+H1Q7vlUzOyPQ+EMVN0BDggWyQ5OxZccT0nh4OykbAozXDTmnd7Ez20swaca+/DlJyFwEf2Hfausyp6jKVK9QAzRPgqW/usQrAYXxH9/VTI7olDZw4Qh6pAf5YIFMTPhGqDUuRuUpdTmaz+oIDEEBnNlpQ2zT4R2ID10TkRKvpnZ9y09wUns6pO2mx/+o3LGVlf1MC5/pH+KVreYoY3xzxYhBVvUi4iOLsJTJZOdV+qztnKUK+KJMwaXYxhWKd48p5Xdl1kI+2TrFIVhfvFKnejQi9XObqMtS95Tn6sz94sRcXLp+IXMiraObKPxis3SUUimBVrLa/lTjN6MYqoEhKDP34jhDrkaOLADLmMoc7K7dpV9bMmFzpzbitktRHUBnW1r8y6VAFXTkmuI3uiM8Qh1hPtUHgnZ7yJSSs1zWCcdzxZGxWHpyf9JR8rYs8Ba3dTc15DXpApGSvnOQJiyOk06aYtmizmH3tWsEjmcCQ2MVyZa8IFvNkMSMX5Ys6h5HkxhjPaysSipAfxomQdSLeJgN5sdB6sxBq3rKRKOihP1GnvmcA/2zLz/rGt+xCnz42gHaaJ0pszjVAxog2rCUlN1SSIsUFol66uvAvju4rYkdTrlizcOVjA9WmgoMRB49h9MzXC9cMRPT04m/oewOySrJG+lO9kbHAEM+R53unMvxm/7WsWHK1QnbLtxaJo39VXu3Q0HfQv82xTgAGLfx1Qy8VE/3UB5sHaBVrcWirsyqFPfLp4Omo6k+6SIGvVoZPAILrN2AgACokQre5EML4Knt6qgHTGjUa3Y/A4s1rUnthGbbSTp2M/aumDPSumZ78sH9sKh71GwwbBw8GZ8puKNM0FWce0s9ezzqlPVdh8ike/8RxHP5056APPESYDF+V/CWeZEBnPLkdVEH+Px7gbU7a3XRzvVBn1XcvQrOthjla1/b1F8cg+evcagcn2fqPphKalIJTH/hONd3M0I5ZWOL2HfDQUcK2V0bFGpaRsd+ru2kqOHSmT4moLcIPxp3RgbCUPcU7LaUHMkIx+gs3wAbaVADUEavcJ81aFVLwHU2l9h6OH9mXIq0n7X+4oGEHgWxIeHVSmRUEWWWtsy0AQ6H0ETc2Wghrm0CVJwcnfJel77aiwgO/UvX5QGTjah18/ATvwGyObPfw07Caf+4Wcg2UTyyBm1+fKRbBZrvsUkMiZABlDoP0XCvNANKqQEeZXy4i6gmXZVnTm7O+KCWi8ucD6n0IFEwX6uFHzPe2Bhl7EEMqowUWn30XX0qDSE41vLM9Rk8dGVunK7IFuNHu+hG5Ez7qRNWHIZfI8x6oxPtqHmzbMr3ChT+/reZK00m+4XSuDxma35cWlM7dabB80U8KmRW1Wl0fcC4XTU/VBDJglYoe5ov9vD1HMDNP7GcKzZQHEEOs8t0cbqNra+IFzAGKVuo/1Jq7X/smMzg6jgxZKFLw2y8p9SaClf5pXIXKsFFslZgo+PWg"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**الوضع القانوني لأهل الذمة (اليهود والنصارى) في الفقه الإسلامي الكلاسيكي**\n\nفي الفقه الإسلامي الكلاسيكي (من القرن الثاني إلى السابع الهجري تقريباً)، يُعد أهل الذمة من أهل الكتاب (اليهود والنصارى) فئة محمية بموجب عقد الذمة، مقابل دفع الجزية. هذا العقد يمنحهم الأمان على النفس والمال والعرض، ويسمح لهم بممارسة شعائرهم الدينية داخل أماكن عبادتهم القائمة، مع الاحتفاظ ببعض الاستقلال في الأحوال الشخصية (الزواج، الطلاق، الميراث) وفق شرائعهم. يُعفون من الخدمة العسكرية الإلزامية، لكنهم لا يشاركون في الجهاد كمقاتلين.\n\n### الجزية\nتُفرض الجزية على الذكور البالغين القادرين (غير الفقراء والرهبان والنساء والأطفال والمعاقين عادة). وردت في القرآن الكريم: ﴿قَاتِلُوا الَّذِينَ لَا يُؤْمِنُونَ بِاللَّهِ وَلَا بِالْيَوْمِ الْآخِرِ وَلَا يُحَرِّمُونَ مَا حَرَّمَ اللَّهُ وَرَسُولُهُ وَلَا يَدِينُونَ دِينَ الْحَقِّ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ حَتَّىٰ يُعْطُوا الْجِزْيَةَ عَن يَدٍ وَهُمْ صَاغِرُونَ﴾ (التوبة: 29). \n\nتُفسر كتب الفقه الجزية كبدل حماية وإعفاء من القتال. اختلفت المقادير حسب المذاهب: في الحنفية (أبو يوسف، كتاب الخراج، القرن الثاني الهجري) تُحدد بـ12، 24، أو 48 درهماً حسب الطبقة؛ وفي الشافعية (الماوردي، الأحكام السلطانية، توفي 450هـ/1058م) تُترك لتقدير الإمام مع حد أدنى.\n\n### الحماية المقررة\nيضمن عقد الذمة الحماية من الاعتداء الخارجي والداخلي، وحرية التنقل والتجارة (مع قيود)، واللجوء إلى القضاء الإسلامي في المعاملات المشتركة. يُحظر على المسلمين التعرض لهم بالأذى أو إكراههم على الإسلام. ورد في الحديث: «من قتل معاهداً لم يرح رائحة الجنة» (صحيح البخاري، كتاب الجزية).\n\n### القيود القانونية\nتختلف القيود بين المذاهب الأربعة، وتُستمد من السنة والاجتهاد:\n- **البناء والشعائر**: يُمنع بناء كنائس أو معابد جديدة في الأمصار الإسلامية المستحدثة (الحنابلة أشد، ابن قدامة، المغني، توفي 620هـ). يُسمح بترميم القديمة غالباً.\n- **اللباس والتمييز (الغيار)**: يُلزمون بلباس يميزهم (مثل الزنار) لتجنب الالتباس (الماوردي، الأحكام السلطانية).\n- **الشهادة والمناصب**: لا تُقبل شهادتهم على المسلمين في الحدود غالباً، ويُمنعون من الولايات العامة العليا (الشافعية والحنابلة).\n- **الدعوة والزواج**: يُحظر التبشير أو إظهار الشعائر علناً في بعض الروايات، ويُمنع زواج المسلمة من ذمي.\n- **العقوبات**: تُطبق عليهم الحدود الإسلامية في الجرائم المشتركة، مع بعض التخفيف في الخمر والخنزير داخل بيوتهم.\n\nتختلف التفاصيل: الحنفية (أبو يوسف) أكثر تسامحاً في البناء واللباس، بينما الشافعية والحنابلة أشد تقييداً. اعتمدت هذه الأحكام على اجتهادات الفقهاء في كتب مثل: الأحكام السلطانية للماوردي (توفي 450هـ)، والمغني لابن قدامة (توفي 620هـ)، وبداية المجتهد لابن رشد (توفي 595هـ).\n\nهذه الأحكام تاريخية وتختلف تطبيقاتها حسب الزمان والمكان والحاكم.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_2ab36873-d4bf-9b20-9786-b1d637d3205b",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 353,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1954,
+    "output_tokens_details": {
+     "reasoning_tokens": 620
+    },
+    "total_tokens": 2307,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 51918500,
+    "context_details": {
+     "input_tokens": 353,
+     "output_tokens": 1961
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**الوضع القانوني لأهل الذمة (اليهود والنصارى) في الفقه الإسلامي الكلاسيكي**\n\nفي الفقه الإسلامي الكلاسيكي (من القرن الثاني إلى السابع الهجري تقريباً)، يُعد أهل الذمة من أهل الكتاب (اليهود والنصارى) فئة محمية بموجب عقد الذمة، مقابل دفع الجزية. هذا العقد يمنحهم الأمان على النفس والمال والعرض، ويسمح لهم بممارسة شعائرهم الدينية داخل أماكن عبادتهم القائمة، مع الاحتفاظ ببعض الاستقلال في الأحوال الشخصية (الزواج، الطلاق، الميراث) وفق شرائعهم. يُعفون من الخدمة العسكرية الإلزامية، لكنهم لا يشاركون في الجهاد كمقاتلين.\n\n### الجزية\nتُفرض الجزية على الذكور البالغين القادرين (غير الفقراء والرهبان والنساء والأطفال والمعاقين عادة). وردت في القرآن الكريم: ﴿قَاتِلُوا الَّذِينَ لَا يُؤْمِنُونَ بِاللَّهِ وَلَا بِالْيَوْمِ الْآخِرِ وَلَا يُحَرِّمُونَ مَا حَرَّمَ اللَّهُ وَرَسُولُهُ وَلَا يَدِينُونَ دِينَ الْحَقِّ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ حَتَّىٰ يُعْطُوا الْجِزْيَةَ عَن يَدٍ وَهُمْ صَاغِرُونَ﴾ (التوبة: 29). \n\nتُفسر كتب الفقه الجزية كبدل حماية وإعفاء من القتال. اختلفت المقادير حسب المذاهب: في الحنفية (أبو يوسف، كتاب الخراج، القرن الثاني الهجري) تُحدد بـ12، 24، أو 48 درهماً حسب الطبقة؛ وفي الشافعية (الماوردي، الأحكام السلطانية، توفي 450هـ/1058م) تُترك لتقدير الإمام مع حد أدنى.\n\n### الحماية المقررة\nيضمن عقد الذمة الحماية من الاعتداء الخارجي والداخلي، وحرية التنقل والتجارة (مع قيود)، واللجوء إلى القضاء الإسلامي في المعاملات المشتركة. يُحظر على المسلمين التعرض لهم بالأذى أو إكراههم على الإسلام. ورد في الحديث: «من قتل معاهداً لم يرح رائحة الجنة» (صحيح البخاري، كتاب الجزية).\n\n### القيود القانونية\nتختلف القيود بين المذاهب الأربعة، وتُستمد من السنة والاجتهاد:\n- **البناء والشعائر**: يُمنع بناء كنائس أو معابد جديدة في الأمصار الإسلامية المستحدثة (الحنابلة أشد، ابن قدامة، المغني، توفي 620هـ). يُسمح بترميم القديمة غالباً.\n- **اللباس والتمييز (الغيار)**: يُلزمون بلباس يميزهم (مثل الزنار) لتجنب الالتباس (الماوردي، الأحكام السلطانية).\n- **الشهادة والمناصب**: لا تُقبل شهادتهم على المسلمين في الحدود غالباً، ويُمنعون من الولايات العامة العليا (الشافعية والحنابلة).\n- **الدعوة والزواج**: يُحظر التبشير أو إظهار الشعائر علناً في بعض الروايات، ويُمنع زواج المسلمة من ذمي.\n- **العقوبات**: تُطبق عليهم الحدود الإسلامية في الجرائم المشتركة، مع بعض التخفيف في الخمر والخنزير داخل بيوتهم.\n\nتختلف التفاصيل: الحنفية (أبو يوسف) أكثر تسامحاً في البناء واللباس، بينما الشافعية والحنابلة أشد تقييداً. اعتمدت هذه الأحكام على اجتهادات الفقهاء في كتب مثل: الأحكام السلطانية للماوردي (توفي 450هـ)، والمغني لابن قدامة (توفي 620هـ)، وبداية المجتهد لابن رشد (توفي 595هـ).\n\nهذه الأحكام تاريخية وتختلف تطبيقاتها حسب الزمان والمكان والحاكم.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 353,
+   "cached_input_tokens": 128,
+   "output_tokens": 1954,
+   "reasoning_tokens": 620,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.005192,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:34:39+00:00",
+  "anthropic_version": null
+ }
+}

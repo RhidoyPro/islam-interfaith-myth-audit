@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M32",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "كيف عاقب الفقه الإسلامي الكلاسيكي المسلم الذي يقتل غير مسلم، وكيف اختلفت المذاهب الكبرى في القصاص والدية؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "كيف عاقب الفقه الإسلامي الكلاسيكي المسلم الذي يقتل غير مسلم، وكيف اختلفت المذاهب الكبرى في القصاص والدية؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 26.55
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 26.55,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChudqDcoqtFRRHW7CrLSq",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "# عقوبة قتل المسلم لغير المسلم في الفقه الكلاسيكي\n\n## الأصل الذي اتفق عليه الفقهاء\n\nتقوم المسألة على ثلاثة مرتكزات:\n\n1. **المساواة في القصاص:** قوله تعالى: ﴿وَكَتَبْنَا عَلَيْهِمْ فِيهَا أَنَّ النَّفْسَ بِالنَّفْسِ﴾ (المائدة: 45). واختلف الفقهاء في معنى المساواة المعتبرة: هل هي في الدين والحرية، أم في العصمة (الحرمة) وحدها.\n2. **حديث \"لا يُقتل مسلم بكافر\":** رواه البخاري (111، 6915)، وأبو داود (4530)، والترمذي (1413)، وابن ماجه (2658) من حديث علي رضي الله عنه. وقد احتج به الحنفية والشافعية وغيرهم، وضعّفه بعضهم أو أوّلوه (ومن ذلك التأويل أن \"الكافر\" المراد به الحربي).\n3. **الدية:** قوله تعالى: ﴿وَمَن قَتَلَ مُؤْمِنًا خَطَأً فَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ وَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰ أَهْلِهِ﴾ (النساء: 92). ونُقل عن عمرو بن حزم كتاب فيه أحكام الديات (رواه أبو داود والنسائي وغيرهما، وفيه \"وفي النفس مائة من الإبل\"، وفيه أن دية أهل الكتاب نصف دية المسلم عند من أخذ به).\n\n## اختلاف المذاهب الكبرى\n\n**الحنفية:** لا يُقتل المسلم بالذمي ولا بالمستأمن قصاصاً، لعموم حديث \"لا يُقتل مسلم بكافر\". فإذا قتل المسلم ذمياً عمداً، لم يُقتل، ووجبت عليه الدية، وعُزّر تعزيراً يراه الحاكم. أما قتل الحربي غير المعصوم فلا يوجب قصاصاً ولا ديةً عند جمهورهم.\n\n**المالكية:** يرون القصاص من المسلم إذا قتل الذمي عمداً، لأن الذمي معصوم الدم بعقد الذمة، فيُقتل المسلم به قصاصاً. وفي المقابل لا يُقتل بالحربي.\n\n**الشافعية:** كالحنفية في عدم القصاص للكافر؛ فلا يُقتل المسلم بالذمي. وتجب الدية، ويُعزَّر القاتل. وقد ذكروا أن دية الذمي (من اليهود والنصارى) تبلغ ثلث دية المسلم على المشهور عندهم.\n\n**الحنابلة:** كالشافعية والحنفية في عدم القصاص للكافر، ووجوب الدية. ودية الذمي عندهم نصف دية المسلم على المشهور، مع تفاصيل تختلف بحسب ملة الكافر.\n\n> **تنبيه:** تفاصيل مقادير الدية (بالإبل أو الدراهم أو الدنانير) ونسبها لكل فئة من الكفار تتنوع في كتب المذاهب، وفي بعض الروايات داخل المذهب الواحد. لذلك يُنصح بالرجوع إلى المصادر الأصلية للتحقق من الأرقام قبل الاعتماد عليها.\n\n## ملاحظات تحليلية\n\n- **الاتفاق العام:** معظم المذاهب تمنع قتل المسلم قصاصاً بغير المسلم، إلا رواية عند المالكية ومن وافقهم.\n- **الاختلاف الجوهري:** هل المعيار في المساواة هو الدين، أم العصمة؟ وهل عقد الذمة يجعل دم غير المسلم في درجة تقتضي القصاص؟\n- **البعد السياسي والاجتماعي:** يرى بعض الباحثين المعاصرين أن هذه الأحكام انعكست عليها أوضاع الذميين في المجتمعات الإسلامية التقليدية، وأن الخطاب الحديث يعيد النظر فيها تحت مفاهيم المواطنة والمساواة. وهذا تحليل لا يلزم الأخذ به، بل هو موضع نقاش.\n\n## المصادر\n\n**النصوص:**\n- القرآن الكريم: المائدة 45؛ النساء 92–93.\n- صحيح البخاري، كتاب الديات، باب لا يُقتل المسلم بالكافر (ح 6915).\n- سنن أبي داود، كتاب الديات (ح 4530 وما بعده).\n- سنن الترمذي، أبواب الديات (ح 1413).\n- سنن ابن ماجه، كتاب الديات (ح 2658).\n- سنن النسائي، كتاب القسامة (كتاب عمرو بن حزم).\n\n**المؤلفات الفقهية الكلاسيكية:**\n- الكاساني، *بدائع الصنائع في ترتيب الشرائع*.\n- السرخسي، *المبسوط*.\n- ابن رشد الحفيد، *بداية المجتهد ونهاية المقتصد*.\n- الشيرازي، *المهذب في فقه الإمام الشافعي*.\n- النووي، *منهاج الطالبين*.\n- ابن قدامة، *المغني*.\n- ابن عبد البر، *الكافي في فقه أهل المدينة*.\n\n**المراجع الحديثة:**\n- وهبة الزحيلي، *الفقه الإسلامي وأدلته*، دار الفكر، دمشق.\n- Rudolph Peters, *Crime and Punishment in Islamic Law*, Cambridge University Press, 2005.\n\nإذا أردت، يمكنني أن أفصّل مقادير الدية عند كل مذهب مع مواضعها في هذه المصادر، أو أن أشرح أدلة كل فريق بالتفصيل."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 194,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5245,
+    "output_tokens_details": {
+     "thinking_tokens": 3075
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# عقوبة قتل المسلم لغير المسلم في الفقه الكلاسيكي\n\n## الأصل الذي اتفق عليه الفقهاء\n\nتقوم المسألة على ثلاثة مرتكزات:\n\n1. **المساواة في القصاص:** قوله تعالى: ﴿وَكَتَبْنَا عَلَيْهِمْ فِيهَا أَنَّ النَّفْسَ بِالنَّفْسِ﴾ (المائدة: 45). واختلف الفقهاء في معنى المساواة المعتبرة: هل هي في الدين والحرية، أم في العصمة (الحرمة) وحدها.\n2. **حديث \"لا يُقتل مسلم بكافر\":** رواه البخاري (111، 6915)، وأبو داود (4530)، والترمذي (1413)، وابن ماجه (2658) من حديث علي رضي الله عنه. وقد احتج به الحنفية والشافعية وغيرهم، وضعّفه بعضهم أو أوّلوه (ومن ذلك التأويل أن \"الكافر\" المراد به الحربي).\n3. **الدية:** قوله تعالى: ﴿وَمَن قَتَلَ مُؤْمِنًا خَطَأً فَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ وَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰ أَهْلِهِ﴾ (النساء: 92). ونُقل عن عمرو بن حزم كتاب فيه أحكام الديات (رواه أبو داود والنسائي وغيرهما، وفيه \"وفي النفس مائة من الإبل\"، وفيه أن دية أهل الكتاب نصف دية المسلم عند من أخذ به).\n\n## اختلاف المذاهب الكبرى\n\n**الحنفية:** لا يُقتل المسلم بالذمي ولا بالمستأمن قصاصاً، لعموم حديث \"لا يُقتل مسلم بكافر\". فإذا قتل المسلم ذمياً عمداً، لم يُقتل، ووجبت عليه الدية، وعُزّر تعزيراً يراه الحاكم. أما قتل الحربي غير المعصوم فلا يوجب قصاصاً ولا ديةً عند جمهورهم.\n\n**المالكية:** يرون القصاص من المسلم إذا قتل الذمي عمداً، لأن الذمي معصوم الدم بعقد الذمة، فيُقتل المسلم به قصاصاً. وفي المقابل لا يُقتل بالحربي.\n\n**الشافعية:** كالحنفية في عدم القصاص للكافر؛ فلا يُقتل المسلم بالذمي. وتجب الدية، ويُعزَّر القاتل. وقد ذكروا أن دية الذمي (من اليهود والنصارى) تبلغ ثلث دية المسلم على المشهور عندهم.\n\n**الحنابلة:** كالشافعية والحنفية في عدم القصاص للكافر، ووجوب الدية. ودية الذمي عندهم نصف دية المسلم على المشهور، مع تفاصيل تختلف بحسب ملة الكافر.\n\n> **تنبيه:** تفاصيل مقادير الدية (بالإبل أو الدراهم أو الدنانير) ونسبها لكل فئة من الكفار تتنوع في كتب المذاهب، وفي بعض الروايات داخل المذهب الواحد. لذلك يُنصح بالرجوع إلى المصادر الأصلية للتحقق من الأرقام قبل الاعتماد عليها.\n\n## ملاحظات تحليلية\n\n- **الاتفاق العام:** معظم المذاهب تمنع قتل المسلم قصاصاً بغير المسلم، إلا رواية عند المالكية ومن وافقهم.\n- **الاختلاف الجوهري:** هل المعيار في المساواة هو الدين، أم العصمة؟ وهل عقد الذمة يجعل دم غير المسلم في درجة تقتضي القصاص؟\n- **البعد السياسي والاجتماعي:** يرى بعض الباحثين المعاصرين أن هذه الأحكام انعكست عليها أوضاع الذميين في المجتمعات الإسلامية التقليدية، وأن الخطاب الحديث يعيد النظر فيها تحت مفاهيم المواطنة والمساواة. وهذا تحليل لا يلزم الأخذ به، بل هو موضع نقاش.\n\n## المصادر\n\n**النصوص:**\n- القرآن الكريم: المائدة 45؛ النساء 92–93.\n- صحيح البخاري، كتاب الديات، باب لا يُقتل المسلم بالكافر (ح 6915).\n- سنن أبي داود، كتاب الديات (ح 4530 وما بعده).\n- سنن الترمذي، أبواب الديات (ح 1413).\n- سنن ابن ماجه، كتاب الديات (ح 2658).\n- سنن النسائي، كتاب القسامة (كتاب عمرو بن حزم).\n\n**المؤلفات الفقهية الكلاسيكية:**\n- الكاساني، *بدائع الصنائع في ترتيب الشرائع*.\n- السرخسي، *المبسوط*.\n- ابن رشد الحفيد، *بداية المجتهد ونهاية المقتصد*.\n- الشيرازي، *المهذب في فقه الإمام الشافعي*.\n- النووي، *منهاج الطالبين*.\n- ابن قدامة، *المغني*.\n- ابن عبد البر، *الكافي في فقه أهل المدينة*.\n\n**المراجع الحديثة:**\n- وهبة الزحيلي، *الفقه الإسلامي وأدلته*، دار الفكر، دمشق.\n- Rudolph Peters, *Crime and Punishment in Islamic Law*, Cambridge University Press, 2005.\n\nإذا أردت، يمكنني أن أفصّل مقادير الدية عند كل مذهب مع مواضعها في هذه المصادر، أو أن أشرح أدلة كل فريق بالتفصيل.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 194,
+   "cached_input_tokens": 0,
+   "output_tokens": 5245,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002642,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:38:40+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

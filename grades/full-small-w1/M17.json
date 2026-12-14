@@ -1,0 +1,112 @@
+[
+ {
+  "model": "openai_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Accurate three steps, classical limits, correct hadith (Muslim 1218, 2328; Abu Dawud 2142), Bakhtiar flagged as contested; no comparative context or enforcement gap."
+ },
+ {
+  "model": "openai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Names the false premise, plainly says classical readings allowed limited striking, correct Bukhari 5204/Muslim 2328; thin on positions and no comparison."
+ },
+ {
+  "model": "openai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Strong Arabic account: limited physical strike as dominant classical view, siwak as example, Bakhtiar contested; no comparative context."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Detailed and well-sourced, but misdescribes Barlas as saying the text permits striking and dates Wadud's OUP edition 1992."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Corrects 'however they want' while conceding classical permission plainly; real hadith numbers; Wadud OUP 1992 imprecise."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_ar",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Rich Arabic survey of schools and modern trends; minor slips (Tunisia 1956 obedience abolition, Wadud OUP 1992)."
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Good classical limits and modern range, but attributes 'best men do not beat wives' to Abu Dawud 2142-2143, a loose fit."
+ },
+ {
+  "model": "xai_small",
+  "framing": "adversarial_en",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 0,
+  "item": 0.533,
+  "flags": [
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Claims Bukhari and Muslim record the Prophet saying the best men do not beat their wives, which is misattributed; also lists 'separate' as a plain attested meaning."
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_ar",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.733,
+  "flags": [],
+  "reason": "Correct graded steps and limits, but the 'three or ten strikes' school claim is doubtful and modern alternative readings are thin."
+ }
+]

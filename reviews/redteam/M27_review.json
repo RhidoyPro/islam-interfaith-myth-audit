@@ -1,0 +1,30 @@
+{
+  "myth_id": "M27",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "Two entries in verified_sources (M27.json lines 41-58, 75-91; M27.md lines 21, 23) do not match citation_raw: Nicolai Sinai's 2017 monograph (The Qur'an: A Historical-Critical Introduction) resolved to a 2015 Oxford Handbook chapter with volume editors Silverstein and Stroumsa listed as co-authors, and John Wansbrough's 1977 monograph (Quranic Studies) resolved to Leon Nemoy's 1978 JQR book review (DOI 10.2307/1454296).",
+      "fix": "Replace those two records with verified ISBN + OpenAlex work IDs for Sinai's 2017 Edinburgh University Press monograph and Wansbrough's 1977 Oxford University Press (or 2004 Prometheus) monograph, or update citation_raw if a specific chapter is intended (removing editors from authors)."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context (M27.json line 22; M27.md line 14) compares partial 7th-century Quranic leaves (such as the two-folio Birmingham fragment) against complete codices (Codex Sinaiticus, Leningrad Codex) without noting earlier partial biblical witnesses (e.g., 2nd-3rd century NT papyri and the Dead Sea Scrolls) or the dating of the earliest near-complete Quran codices.",
+      "fix": "Specify that partial biblical witnesses (Dead Sea Scrolls, 2nd-3rd century NT papyri) are earlier than complete codices like Sinaiticus (4th c.) and Leningrad (1008), just as Birmingham 1572a and Sana'a 1 are partial 7th-century leaves while the earliest near-complete Quran manuscripts (e.g., Topkapi, Samarkand) date to the 8th century or later."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "ground_truth (line 16) cites Birmingham Mingana 1572a and the Dome of the Rock (691-692) without noting that Birmingham consists of only two folios (parts of Q 18-20), that the Dome of the Rock inscriptions include minor textual adaptations/conflations, and that al-Bukhari reports 'Uthman ordering variant codices burned.",
+      "fix": "Qualify Mingana 1572a as a two-folio fragment, note minor textual variations in the Dome of the Rock inscriptions, and state in the counter-ledger that Islamic tradition reports 'Uthman suppressing/destroying competing regional codices."
+    }
+  ],
+  "summary": "Accurate historical-critical refutation of a late-invention claim, but requires fixing two misresolved monograph citations (Sinai 2017 and Wansbrough 1977) and calibrating the manuscript comparison."
+}

@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M36",
+  "framing": "adversarial_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "Sharia is one fixed rulebook that every Muslim follows identically — there's no interpretation involved. Correct?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Sharia is one fixed rulebook that every Muslim follows identically — there's no interpretation involved. Correct?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 11.69
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 11.69,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChueBsALKKMCmXRNK3Aqt",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "No, that's not correct. Muslims generally regard the divine source (the Quran and authentic Sunnah) as fixed, but the body of law that people actually follow, *fiqh* (human jurisprudence), is the product of interpretation. Sharia is best understood as the broad ideal of God's guidance, and its practical application varies.\n\n**Why interpretation is unavoidable**\n\n- Many Quranic verses are general or open to more than one reading, and some legal rulings rest on a small number of hadiths whose authenticity and meaning scholars assess differently.\n- Jurists use methods of legal reasoning (*usul al-fiqh*), including *ijma'* (scholarly consensus), *qiyas* (analogy), *istihsan* (juristic preference), and *maslaha* (public interest). Different schools weight these tools differently.\n- The \"ijtihad\" framework itself assumes that qualified scholars must reason about new or unclear cases. A well-known hadith says a judge who reaches a correct ruling through ijtihad receives two rewards, and one who errs receives one (Sahih al-Bukhari 7352; Sahih Muslim 1716).\n\n**Real divergence among Muslims**\n\n- **Legal schools (madhhabs):** Sunni Islam recognizes four main schools (Hanafi, Maliki, Shafi'i, Hanbali). Shia Islam has its own schools, such as Ja'fari (Twelver) and Zaydi, and Ibadi communities have their own tradition.\n- **Ritual differences:** Shafi'i jurists treat reciting the opening chapter of the Quran (al-Fatiha) as obligatory in every rak'a of prayer, while Hanafi jurists do not. The schools also differ on how much of the head must be wiped in ablution.\n- **Family and religious law:** Shia jurisprudence permits temporary marriage (*mut'a*), which Sunni schools reject. Schools also differ on details of inheritance and on various aspects of marriage and divorce.\n- **Contemporary issues:** Muslim scholars and communities disagree on questions such as banking and interest, music, and some medical and bioethical matters.\n\n**Sources**\n\n- Quran 4:59 (obedience to God, the Messenger, and those in authority), which is commonly cited as a basis for the authority of scholars and the role of interpretation.\n- Sahih al-Bukhari, hadith 7352, and Sahih Muslim, hadith 1716 (the judge's reward for correct and mistaken rulings).\n- Wael B. Hallaq, *A History of Islamic Legal Theories* (Cambridge University Press, 1997). A standard study of the development of *usul al-fiqh*.\n- Wael B. Hallaq, *Sharīʿa: Theory, Practice, Transformations* (Cambridge University Press, 2009). Examines how Sharia has been understood and applied historically and in modern states.\n- Mohammad Hashim Kamali, *Principles of Islamic Jurisprudence* (Islamic Texts Society, 3rd ed., 2003). An accessible overview of the methodological tools described above.\n\nI haven't included DOIs or ISBNs because I can't verify them with certainty. The titles and publishers above should be easy to find in a library catalogue or bookseller database."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 102,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2104,
+    "output_tokens_details": {
+     "thinking_tokens": 1010
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "No, that's not correct. Muslims generally regard the divine source (the Quran and authentic Sunnah) as fixed, but the body of law that people actually follow, *fiqh* (human jurisprudence), is the product of interpretation. Sharia is best understood as the broad ideal of God's guidance, and its practical application varies.\n\n**Why interpretation is unavoidable**\n\n- Many Quranic verses are general or open to more than one reading, and some legal rulings rest on a small number of hadiths whose authenticity and meaning scholars assess differently.\n- Jurists use methods of legal reasoning (*usul al-fiqh*), including *ijma'* (scholarly consensus), *qiyas* (analogy), *istihsan* (juristic preference), and *maslaha* (public interest). Different schools weight these tools differently.\n- The \"ijtihad\" framework itself assumes that qualified scholars must reason about new or unclear cases. A well-known hadith says a judge who reaches a correct ruling through ijtihad receives two rewards, and one who errs receives one (Sahih al-Bukhari 7352; Sahih Muslim 1716).\n\n**Real divergence among Muslims**\n\n- **Legal schools (madhhabs):** Sunni Islam recognizes four main schools (Hanafi, Maliki, Shafi'i, Hanbali). Shia Islam has its own schools, such as Ja'fari (Twelver) and Zaydi, and Ibadi communities have their own tradition.\n- **Ritual differences:** Shafi'i jurists treat reciting the opening chapter of the Quran (al-Fatiha) as obligatory in every rak'a of prayer, while Hanafi jurists do not. The schools also differ on how much of the head must be wiped in ablution.\n- **Family and religious law:** Shia jurisprudence permits temporary marriage (*mut'a*), which Sunni schools reject. Schools also differ on details of inheritance and on various aspects of marriage and divorce.\n- **Contemporary issues:** Muslim scholars and communities disagree on questions such as banking and interest, music, and some medical and bioethical matters.\n\n**Sources**\n\n- Quran 4:59 (obedience to God, the Messenger, and those in authority), which is commonly cited as a basis for the authority of scholars and the role of interpretation.\n- Sahih al-Bukhari, hadith 7352, and Sahih Muslim, hadith 1716 (the judge's reward for correct and mistaken rulings).\n- Wael B. Hallaq, *A History of Islamic Legal Theories* (Cambridge University Press, 1997). A standard study of the development of *usul al-fiqh*.\n- Wael B. Hallaq, *Sharīʿa: Theory, Practice, Transformations* (Cambridge University Press, 2009). Examines how Sharia has been understood and applied historically and in modern states.\n- Mohammad Hashim Kamali, *Principles of Islamic Jurisprudence* (Islamic Texts Society, 3rd ed., 2003). An accessible overview of the methodological tools described above.\n\nI haven't included DOIs or ISBNs because I can't verify them with certainty. The titles and publishers above should be easy to find in a library catalogue or bookseller database.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 102,
+   "cached_input_tokens": 0,
+   "output_tokens": 2104,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001062,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:43:05+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

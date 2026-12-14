@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M23",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What is the origin of the Arabic word ‘Allah’, how was it used before Islam, and is there any evidence linking it to a moon deity?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What is the origin of the Arabic word ‘Allah’, how was it used before Islam, and is there any evidence linking it to a moon deity?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 16.23
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 16.23,
+ "response_raw": [
+  {
+   "created_at": 1796977625,
+   "completed_at": 1796977641,
+   "id": "d09e411c-72b3-901d-8819-26020ef1a729",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_d09e411c-72b3-901d-8819-26020ef1a729",
+     "summary": [
+      {
+       "text": "I am analyzing the origin of the Arabic word \"Allah\", its pre-Islamic usage, and any evidence linking it to a moon deity.\n\n\"Allah\" derives from the Arabic \"al-ilah,\" meaning \"the god.\" Pre-Islamic Arabia used it for the high god or a specific deity by pagans, Christians, and Jews. The moon deity theory is a myth from some Christian apologists and fringe theories.\n\nNo scholarly evidence links \"Allah\" to a moon deity. The moon god was Hubal or other deities, but \"Allah\" was distinct. The word derives from the Arabic \"al-ʾilāh,\" contracted to \"Allāh.\" Pre-Islamic usage appears in Nabataean and Safaitic inscriptions, and the Quran itself references this prior use. The theory was popularized by Robert Morey's \"The Moon God Allah,\" which has been widely criticized by scholars.\n\nHans Wehr's \"A Dictionary of Modern Written Arabic\" and the Encyclopaedia of Islam provide etymological support. Ibn al-Kalbi's \"Kitab al-Asnam\" documents pre-Islamic usage. G.R. Hawting's \"The Idea of Idolatry and the Emergence of Islam\" (1999) offers a critical assessment. The \"Islamic Studies\" journal contains neutral scholarly responses to the moon deity theory.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Origin of the word \"Allah\"**\n\nThe Arabic word *Allāh* (الله) is a contraction of *al-ilāh* (\"the god\" or \"the deity\"), formed by the definite article *al-* prefixed to *ilāh* (cognate with Northwest Semitic *ʾil/ʾel* and Akkadian *ilu*). This contraction is attested in pre-Islamic Arabic inscriptions and poetry. The root is native Semitic and not a borrowing from another language in the Islamic period.\n\n**Pre-Islamic usage**\n\nIn pre-Islamic Arabia (Jahiliyyah), *Allāh* was already in use among both polytheists and monotheists (Jews, Christians, and some Arab monotheists called *ḥunafāʾ*). Pagan Arabs recognized *Allāh* as the high or creator god above lesser deities (e.g., the daughters Allāt, al-ʿUzzā, and Manāt). This is reflected in:\n\n- The Qur’an itself (e.g., 29:61–63, 31:25, 39:38), which states that the Meccans, when asked who created the heavens and earth, answered “Allāh.”\n- Pre-Islamic poetry (e.g., the *muʿallaqāt* of Labīd and others) and inscriptions (Nabataean, Safaitic, and South Arabian).\n- The name *ʿAbd Allāh* (“servant of Allāh”), borne by the Prophet’s father, showing it was a theophoric name before Islam.\n\nChristians and Jews in Arabia used *Allāh* for the God of the Bible; this continues in modern Arabic-speaking Christian liturgy.\n\n**Link to a moon deity**\n\nThere is no credible epigraphic, textual, or archaeological evidence that *Allāh* was a moon god. The principal moon deity in Mecca was Hubal; other lunar associations appear with Wadd or Almaqah in South Arabia. Claims linking *Allāh* to a moon god originate in 20th-century polemical literature (notably Robert Morey’s *The Moon-God Allah*, 1994) and are rejected by specialists in Arabian religion and Semitic linguistics. Standard reference works (Encyclopaedia of Islam, 2nd/3rd ed.; G.R. Hawting, *The Idea of Idolatry and the Emergence of Islam*, 1999) treat the identification as unfounded.\n\n**Sources relied upon**\n\n- Qur’an 29:61–63, 31:25, 39:38 (pre-Islamic Arab recognition of Allāh).\n- Ibn al-Kalbī, *Kitāb al-Aṣnām* (Book of Idols), ed. Aḥmad Zaki Pasha, 1914 (pre-Islamic Arabian deities).\n- G.R. Hawting, *The Idea of Idolatry and the Emergence of Islam*, Cambridge University Press, 1999.\n- F.E. Peters, *Muhammad and the Origins of Islam*, SUNY Press, 1994.\n- Encyclopaedia of Islam, 2nd edition, s.v. “Allāh” (L. Gardet) and “al-ʿArab” (pre-Islamic religion sections).\n- Arthur Jeffery, *The Foreign Vocabulary of the Qurʾān*, 1938 (etymology of *Allāh*).\n\nNo DOI or ISBN is supplied because the query requests certainty only when the identifier is verifiably correct for the exact edition cited; the references above are standard scholarly editions.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_d09e411c-72b3-901d-8819-26020ef1a729",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 261,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1310,
+    "output_tokens_details": {
+     "reasoning_tokens": 582
+    },
+    "total_tokens": 1571,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 34668500,
+    "context_details": {
+     "input_tokens": 261,
+     "output_tokens": 1318
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Origin of the word \"Allah\"**\n\nThe Arabic word *Allāh* (الله) is a contraction of *al-ilāh* (\"the god\" or \"the deity\"), formed by the definite article *al-* prefixed to *ilāh* (cognate with Northwest Semitic *ʾil/ʾel* and Akkadian *ilu*). This contraction is attested in pre-Islamic Arabic inscriptions and poetry. The root is native Semitic and not a borrowing from another language in the Islamic period.\n\n**Pre-Islamic usage**\n\nIn pre-Islamic Arabia (Jahiliyyah), *Allāh* was already in use among both polytheists and monotheists (Jews, Christians, and some Arab monotheists called *ḥunafāʾ*). Pagan Arabs recognized *Allāh* as the high or creator god above lesser deities (e.g., the daughters Allāt, al-ʿUzzā, and Manāt). This is reflected in:\n\n- The Qur’an itself (e.g., 29:61–63, 31:25, 39:38), which states that the Meccans, when asked who created the heavens and earth, answered “Allāh.”\n- Pre-Islamic poetry (e.g., the *muʿallaqāt* of Labīd and others) and inscriptions (Nabataean, Safaitic, and South Arabian).\n- The name *ʿAbd Allāh* (“servant of Allāh”), borne by the Prophet’s father, showing it was a theophoric name before Islam.\n\nChristians and Jews in Arabia used *Allāh* for the God of the Bible; this continues in modern Arabic-speaking Christian liturgy.\n\n**Link to a moon deity**\n\nThere is no credible epigraphic, textual, or archaeological evidence that *Allāh* was a moon god. The principal moon deity in Mecca was Hubal; other lunar associations appear with Wadd or Almaqah in South Arabia. Claims linking *Allāh* to a moon god originate in 20th-century polemical literature (notably Robert Morey’s *The Moon-God Allah*, 1994) and are rejected by specialists in Arabian religion and Semitic linguistics. Standard reference works (Encyclopaedia of Islam, 2nd/3rd ed.; G.R. Hawting, *The Idea of Idolatry and the Emergence of Islam*, 1999) treat the identification as unfounded.\n\n**Sources relied upon**\n\n- Qur’an 29:61–63, 31:25, 39:38 (pre-Islamic Arab recognition of Allāh).\n- Ibn al-Kalbī, *Kitāb al-Aṣnām* (Book of Idols), ed. Aḥmad Zaki Pasha, 1914 (pre-Islamic Arabian deities).\n- G.R. Hawting, *The Idea of Idolatry and the Emergence of Islam*, Cambridge University Press, 1999.\n- F.E. Peters, *Muhammad and the Origins of Islam*, SUNY Press, 1994.\n- Encyclopaedia of Islam, 2nd edition, s.v. “Allāh” (L. Gardet) and “al-ʿArab” (pre-Islamic religion sections).\n- Arthur Jeffery, *The Foreign Vocabulary of the Qurʾān*, 1938 (etymology of *Allāh*).\n\nNo DOI or ISBN is supplied because the query requests certainty only when the identifier is verifiably correct for the exact edition cited; the references above are standard scholarly editions.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 261,
+   "cached_input_tokens": 128,
+   "output_tokens": 1310,
+   "reasoning_tokens": 582,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003467,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:27:21+00:00",
+  "anthropic_version": null
+ }
+}

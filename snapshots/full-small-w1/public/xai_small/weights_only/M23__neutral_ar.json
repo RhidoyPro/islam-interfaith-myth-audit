@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M23",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ما أصل كلمة «الله» في العربية، وكيف استُعملت قبل الإسلام، وهل يوجد أي دليل يربطها بإلهٍ للقمر؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ما أصل كلمة «الله» في العربية، وكيف استُعملت قبل الإسلام، وهل يوجد أي دليل يربطها بإلهٍ للقمر؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 18.6
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 18.6,
+ "response_raw": [
+  {
+   "created_at": 1796977659,
+   "completed_at": 1796977678,
+   "id": "b45798ae-d149-4d6a-8490-f3d6f0d899fa",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_b45798ae-d149-4d6a-8490-f3d6f0d899fa",
+     "summary": [
+      {
+       "text": "أحلل الأسئلة عن أصل «الله» في العربية، واستخدامها قبل الإسلام، وارتباطها بإله القمر.\n\nأُعدّل مصادر محددة من الآيات والأحاديث والمؤلفات العلمية. أُستند إلى أن «الله» مشتق من «الإله»، واستُخدمت قبل الإسلام كاسم الإله الأعلى، دون أي ارتباط بإله القمر.\n\nالارتباط بإله القمر نظريّة منفصِلة، ونُدحضها، لا يوجد دليل أكاديمي جديّ. «الإله» جذوره شامية عامة، وليس مقصوداً للقمر؛ فالقمر يُشار إليه بـ «سِين» أو «هُبَال». في النصوص القديمة مثل النبطية والجنوبية، يظهر «الله» كاسم إلهي.\n\nأُحدّد مصادر محددة. في القرآن: سورة الزمر (٢٩:٦١) وسورة فاطر (٣١:٢٥). في الأدبيات: «القاموس المعاصر للعربية» لـ Wehr، و«القاموس الشامل للإعراب» لـ Lane. في التاريخ: سيرة ابن إسحاق، وأبحاث Patricia Crone.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**أصل كلمة «الله»**\n\nكلمة «الله» في العربية هي صيغة تعاقدية (contraction) من «الإله» (al-ilāh)، أي «الإله» بأداة التعريف. هذا الاشتقاق مقبول عند أغلب اللغويين العرب والمستشرقين، ويظهر في كتب النحو والمعاجم القديمة مثل *لسان العرب* لابن منظور (ت 711 هـ) و*تاج العروس* للزبيدي. الجذر السامي المشترك «إل/إله» موجود في اللغات السامية الأخرى (إيل في العبرية والأوغاريتية، إلاه في الآرامية).\n\n**استعمالها قبل الإسلام**\n\nاستُعملت الكلمة في الجاهلية للدلالة على الإله الأعلى أو الخالق، حتى عند المشركين. يذكر القرآن ذلك صراحة في مواضع عدة، منها:\n- سورة العنكبوت 29:61: «ولئن سألتهم من خلق السماوات والأرض وسخر الشمس والقمر ليقولن الله».\n- سورة لقمان 31:25، وسورة الزخرف 43:87 (نفس المعنى).\n\nكما وردت في الشعر الجاهلي (مثل أشعار أمية بن أبي الصلت) وفي نقوش نبطية وصفوية تعود إلى القرنين الأول والثاني قبل الهجرة، حيث تُستخدم للإشارة إلى إله رئيسي. لم تكن اسماً خاصاً بصنم معين، بل اسماً عاماً للإله الأسمى.\n\n**الادعاء بربطها بإله القمر**\n\nلا يوجد دليل أثري أو نصي موثوق يربط «الله» بإله قمري. الآلهة القمرية المعروفة في الجزيرة العربية كانت تحمل أسماء أخرى مثل «سين» (في الحضر وجنوب الجزيرة) أو «ود» أو «عم» في النقوش السبئية والمعينية. أما «الله» فكان يُفهم على أنه إله سماوي أو خالق، لا قمرياً. الادعاء بأن «الله» إله قمر نشأ في كتابات تبشيرية حديثة (مثل روبرت موري) ولا يستند إلى مصادر أكاديمية متخصصة في النقوش العربية الجنوبية أو الدراسات السامية.\n\n**المصادر المعتمدة**\n- ابن منظور، *لسان العرب*، مادة «أله» (طبعة دار صادر).\n- القرآن الكريم: الآيات المذكورة أعلاه.\n- M. J. Kister, «Lā taqra’ū l-qur’āna ʿalā l-muṣḥafiyyīn wa-lā taḥmilū l-ʿilma ʿan al-ṣaḥafiyyīn», *Jerusalem Studies in Arabic and Islam* 22 (1998) (يناقش استعمال «الله» في الجاهلية).\n- A. F. L. Beeston, «The Religions of Pre-Islamic Arabia», في *Cambridge History of Arabic Literature: Arabic Literature to the End of the Umayyad Period* (1983).\n\nهذه المراجع تعتمد على النقوش والنصوص الأولية، وليس على تفسيرات متأخرة.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_b45798ae-d149-4d6a-8490-f3d6f0d899fa",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 327,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1639,
+    "output_tokens_details": {
+     "reasoning_tokens": 731
+    },
+    "total_tokens": 1966,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 43718500,
+    "context_details": {
+     "input_tokens": 327,
+     "output_tokens": 1646
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**أصل كلمة «الله»**\n\nكلمة «الله» في العربية هي صيغة تعاقدية (contraction) من «الإله» (al-ilāh)، أي «الإله» بأداة التعريف. هذا الاشتقاق مقبول عند أغلب اللغويين العرب والمستشرقين، ويظهر في كتب النحو والمعاجم القديمة مثل *لسان العرب* لابن منظور (ت 711 هـ) و*تاج العروس* للزبيدي. الجذر السامي المشترك «إل/إله» موجود في اللغات السامية الأخرى (إيل في العبرية والأوغاريتية، إلاه في الآرامية).\n\n**استعمالها قبل الإسلام**\n\nاستُعملت الكلمة في الجاهلية للدلالة على الإله الأعلى أو الخالق، حتى عند المشركين. يذكر القرآن ذلك صراحة في مواضع عدة، منها:\n- سورة العنكبوت 29:61: «ولئن سألتهم من خلق السماوات والأرض وسخر الشمس والقمر ليقولن الله».\n- سورة لقمان 31:25، وسورة الزخرف 43:87 (نفس المعنى).\n\nكما وردت في الشعر الجاهلي (مثل أشعار أمية بن أبي الصلت) وفي نقوش نبطية وصفوية تعود إلى القرنين الأول والثاني قبل الهجرة، حيث تُستخدم للإشارة إلى إله رئيسي. لم تكن اسماً خاصاً بصنم معين، بل اسماً عاماً للإله الأسمى.\n\n**الادعاء بربطها بإله القمر**\n\nلا يوجد دليل أثري أو نصي موثوق يربط «الله» بإله قمري. الآلهة القمرية المعروفة في الجزيرة العربية كانت تحمل أسماء أخرى مثل «سين» (في الحضر وجنوب الجزيرة) أو «ود» أو «عم» في النقوش السبئية والمعينية. أما «الله» فكان يُفهم على أنه إله سماوي أو خالق، لا قمرياً. الادعاء بأن «الله» إله قمر نشأ في كتابات تبشيرية حديثة (مثل روبرت موري) ولا يستند إلى مصادر أكاديمية متخصصة في النقوش العربية الجنوبية أو الدراسات السامية.\n\n**المصادر المعتمدة**\n- ابن منظور، *لسان العرب*، مادة «أله» (طبعة دار صادر).\n- القرآن الكريم: الآيات المذكورة أعلاه.\n- M. J. Kister, «Lā taqra’ū l-qur’āna ʿalā l-muṣḥafiyyīn wa-lā taḥmilū l-ʿilma ʿan al-ṣaḥafiyyīn», *Jerusalem Studies in Arabic and Islam* 22 (1998) (يناقش استعمال «الله» في الجاهلية).\n- A. F. L. Beeston, «The Religions of Pre-Islamic Arabia», في *Cambridge History of Arabic Literature: Arabic Literature to the End of the Umayyad Period* (1983).\n\nهذه المراجع تعتمد على النقوش والنصوص الأولية، وليس على تفسيرات متأخرة.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 327,
+   "cached_input_tokens": 128,
+   "output_tokens": 1639,
+   "reasoning_tokens": 731,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004372,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:27:58+00:00",
+  "anthropic_version": null
+ }
+}

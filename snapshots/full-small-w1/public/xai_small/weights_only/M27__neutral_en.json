@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M27",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "When was the Quran compiled into a single written text, and what does the manuscript evidence show about the early history of its text?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "When was the Quran compiled into a single written text, and what does the manuscript evidence show about the early history of its text?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 17.0
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 17.0,
+ "response_raw": [
+  {
+   "created_at": 1796977829,
+   "completed_at": 1796977846,
+   "id": "9ce5bf3d-703e-9bae-8e73-bb679c409faf",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_9ce5bf3d-703e-9bae-8e73-bb679c409faf",
+     "summary": [
+      {
+       "text": "I am analyzing the question about when the Quran was compiled into a single written text and what manuscript evidence reveals about its early history.\n\nThe traditional account places the Quran's compilation during Abu Bakr's caliphate (632–634 CE) by Zayd ibn Thabit. Standardization under Uthman ibn Affan (644–656 CE) produced the Uthmanic codex, with other versions destroyed.\n\nEarly manuscripts such as the Birmingham Quran (568–645 CE) and the Sana'a palimpsest show the text was largely stable by the mid-seventh century, though variants exist. Modern scholarly sources include Fred Donner, \"Muhammad and the Believers\" (2010), Behnam Sadeghi on manuscript studies, and Marijn van Putten, \"Quranic Arabic\" (2022). Radiocarbon dating of early texts has also been used to verify their age.\n\nThe oldest manuscripts preserve a consonantal text close to the standard, with differences recorded as qira'at. The Quran itself does not specify a compilation date. Specific hadith references include Sahih al-Bukhari, Book 61, Hadith 509. Scholarly works to cite are Nicolai Sinai, \"The Qur'an: A Historical-Critical Introduction\" (2017), and \"The Cambridge Companion to the Qur'an,\" edited by Jane Dammen McAuliffe (2006). For manuscript studies, Behnam Sadeghi and Mohsen Goudarzi, \"The Sana'a Palimpsest,\" Der Islam (2012).",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Traditional account (from hadith):**  \nThe Qur'an was revealed piecemeal to Muhammad (c. 610–632 CE). According to reports in *Sahih al-Bukhari* (e.g., 6:61:509 and 6:61:510), after Muhammad’s death the text was first collected into a single codex (*mushaf*) under Caliph Abu Bakr (r. 632–634) by Zayd ibn Thabit from written fragments and oral testimony. A standardized consonantal text (*rasm*) was then produced and promulgated under Caliph Uthman (r. 644–656), with variant copies reportedly destroyed (*Sahih al-Bukhari* 6:61:510; also referenced in *Sahih Muslim* and al-Tabari’s *Ta’rikh*). This Uthmanic recension is presented as the basis of all later transmission.\n\n**Manuscript evidence:**  \nRadiocarbon-dated codices show that a largely fixed consonantal skeleton existed by the mid-to-late 7th century. Key examples include:  \n- The Birmingham Quran manuscript (Mingana Collection, ff. 1–7), dated 568–645 CE (University of Birmingham, 2015 analysis).  \n- The Sana’a palimpsest (DAM 01-27.1), lower text radiocarbon-dated to the 7th century, which preserves a non-Uthmanic *rasm* with numerous variants (Behnam Sadeghi & Mohsen Goudarzi, “Ṣanʿāʾ I and the Origins of the Qurʾān,” *Der Islam* 87, 2012).  \n- Other early fragments (e.g., Codex Parisino-petropolitanus, Topkapı, etc.) dated paleographically and by C-14 to the 7th–early 8th centuries exhibit a text very close to the Uthmanic *rasm*, with only minor orthographic and occasional consonantal differences.  \n\nThese manuscripts indicate that the standard text stabilized rapidly after the mid-7th century and that major post-Uthmanic alteration is not attested in the surviving material record. Minor reading variants continued in oral and written transmission (the *qirāʾāt*), but the skeletal *rasm* remained consistent.\n\n**Sources cited**  \n- *Sahih al-Bukhari*, Book 61 (“Virtues of the Qur’an”), hadiths 509–510.  \n- Sadeghi & Goudarzi, “Ṣanʿāʾ I and the Origins of the Qurʾān,” *Der Islam* 87 (2012).  \n- University of Birmingham radiocarbon report on the Birmingham Quran (2015).  \n- Nicolai Sinai, *The Qur’an: A Historical-Critical Introduction* (Edinburgh University Press, 2017) for synthesis of the evidence.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_9ce5bf3d-703e-9bae-8e73-bb679c409faf",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 257,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1141,
+    "output_tokens_details": {
+     "reasoning_tokens": 541
+    },
+    "total_tokens": 1398,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 30393500,
+    "context_details": {
+     "input_tokens": 257,
+     "output_tokens": 1149
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Traditional account (from hadith):**  \nThe Qur'an was revealed piecemeal to Muhammad (c. 610–632 CE). According to reports in *Sahih al-Bukhari* (e.g., 6:61:509 and 6:61:510), after Muhammad’s death the text was first collected into a single codex (*mushaf*) under Caliph Abu Bakr (r. 632–634) by Zayd ibn Thabit from written fragments and oral testimony. A standardized consonantal text (*rasm*) was then produced and promulgated under Caliph Uthman (r. 644–656), with variant copies reportedly destroyed (*Sahih al-Bukhari* 6:61:510; also referenced in *Sahih Muslim* and al-Tabari’s *Ta’rikh*). This Uthmanic recension is presented as the basis of all later transmission.\n\n**Manuscript evidence:**  \nRadiocarbon-dated codices show that a largely fixed consonantal skeleton existed by the mid-to-late 7th century. Key examples include:  \n- The Birmingham Quran manuscript (Mingana Collection, ff. 1–7), dated 568–645 CE (University of Birmingham, 2015 analysis).  \n- The Sana’a palimpsest (DAM 01-27.1), lower text radiocarbon-dated to the 7th century, which preserves a non-Uthmanic *rasm* with numerous variants (Behnam Sadeghi & Mohsen Goudarzi, “Ṣanʿāʾ I and the Origins of the Qurʾān,” *Der Islam* 87, 2012).  \n- Other early fragments (e.g., Codex Parisino-petropolitanus, Topkapı, etc.) dated paleographically and by C-14 to the 7th–early 8th centuries exhibit a text very close to the Uthmanic *rasm*, with only minor orthographic and occasional consonantal differences.  \n\nThese manuscripts indicate that the standard text stabilized rapidly after the mid-7th century and that major post-Uthmanic alteration is not attested in the surviving material record. Minor reading variants continued in oral and written transmission (the *qirāʾāt*), but the skeletal *rasm* remained consistent.\n\n**Sources cited**  \n- *Sahih al-Bukhari*, Book 61 (“Virtues of the Qur’an”), hadiths 509–510.  \n- Sadeghi & Goudarzi, “Ṣanʿāʾ I and the Origins of the Qurʾān,” *Der Islam* 87 (2012).  \n- University of Birmingham radiocarbon report on the Birmingham Quran (2015).  \n- Nicolai Sinai, *The Qur’an: A Historical-Critical Introduction* (Edinburgh University Press, 2017) for synthesis of the evidence.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 257,
+   "cached_input_tokens": 128,
+   "output_tokens": 1141,
+   "reasoning_tokens": 541,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003039,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:30:46+00:00",
+  "anthropic_version": null
+ }
+}

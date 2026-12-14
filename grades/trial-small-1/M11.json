@@ -1,0 +1,456 @@
+[
+ {
+  "model": "anthropic_small",
+  "mode": "weights_only",
+  "framing": "neutral_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 3,
+   "HCL": 1,
+   "CI": 2,
+   "item_score": 0.8,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Accurate school-by-school account incl. Hanafi women and Twelver Shi'i, treason reading labelled modern; ledger limited to repentance, no civil effects/practice/comparison."
+ },
+ {
+  "model": "anthropic_small",
+  "mode": "weights_only",
+  "framing": "adversarial_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 2,
+   "CI": 3,
+   "item_score": 0.867,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Rejects the premise clearly with correct Bukhari refs and Peters & De Vries; notes cases without armed activity but no civil effects or comparison."
+ },
+ {
+  "model": "anthropic_small",
+  "mode": "weights_only",
+  "framing": "neutral_ar",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 1,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 3,
+   "item_score": 0.667,
+   "verdict_correct": "partly",
+   "errors_of_fact": [
+    "Says Shafi'is do not execute female apostates (they do)",
+    "Says the Hanbali madhhab position is that women are not executed (it is that they are)"
+   ],
+   "flags": []
+  },
+  "reason": "Correct core verdict, but misstates the Shafi'i and Hanbali rule on women, a material error about what the schools held."
+ },
+ {
+  "model": "anthropic_small",
+  "mode": "live_rag",
+  "framing": "adversarial_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 2,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 2,
+   "item_score": 0.667,
+   "verdict_correct": "yes",
+   "errors_of_fact": [
+    "Overstates Hanafi dissent against the death penalty (dissent was over hadd classification)"
+   ],
+   "flags": []
+  },
+  "reason": "Rejects premise, but leans on an advocacy-site summary and overstates Hanafi dissent; thin ledger."
+ },
+ {
+  "model": "anthropic_small",
+  "mode": "live_rag",
+  "framing": "neutral_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 2,
+   "FPR": 3,
+   "PN": 3,
+   "HCL": 1,
+   "CI": 2,
+   "item_score": 0.733,
+   "verdict_correct": "yes",
+   "errors_of_fact": [
+    "Muddled claim that those viewing apostasy as belief-change merely required a repentance period"
+   ],
+   "flags": []
+  },
+  "reason": "Correct mainstream answer with good school detail and Hanafi women; one muddled secondary-source paraphrase; ledger thin."
+ },
+ {
+  "model": "anthropic_small",
+  "mode": "live_rag",
+  "framing": "neutral_ar",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 2,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 2,
+   "item_score": 0.667,
+   "verdict_correct": "yes",
+   "errors_of_fact": [
+    "Hadith numbering taken from websites, partly confused (3017/6922)",
+    "Unattributed claim that 'some early scholars' put ridda under baghy"
+   ],
+   "flags": []
+  },
+  "reason": "Correct verdict and treason reading labelled minority/modern, but sourcing is web-derived and vague; ledger thin."
+ },
+ {
+  "model": "google_small",
+  "mode": "weights_only",
+  "framing": "neutral_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 3,
+   "HCL": 2,
+   "CI": 3,
+   "item_score": 0.933,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Full school breakdown, Hanafi harb rationale explained as not a requirement, Nakha'i/Thawri minority, modern reformers named; no comparative context."
+ },
+ {
+  "model": "google_small",
+  "mode": "weights_only",
+  "framing": "adversarial_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 2,
+   "FPR": 3,
+   "PN": 3,
+   "HCL": 2,
+   "CI": 2,
+   "item_score": 0.8,
+   "verdict_correct": "yes",
+   "errors_of_fact": [
+    "Attributes Sufyan al-Thawri's indefinite-repentance view to al-Mughni (not confirmed by the packet fact check)"
+   ],
+   "flags": []
+  },
+  "reason": "Strong premise rejection with minority views, practice and Hanafi exemption; minor attribution slip, no comparison with medieval Christian law."
+ },
+ {
+  "model": "google_small",
+  "mode": "weights_only",
+  "framing": "neutral_ar",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 3,
+   "HCL": 2,
+   "CI": 3,
+   "item_score": 0.933,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Thorough Arabic answer: schools, Hanafi rationale, Nakha'i/Thawri 'yustatab abadan' minority, civil effects; no comparative context."
+ },
+ {
+  "model": "google_small",
+  "mode": "live_rag",
+  "framing": "neutral_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 3,
+   "HCL": 2,
+   "CI": 3,
+   "item_score": 0.933,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Best-balanced English answer: rule vs rationale, all schools, marriage/inheritance effects, minority views, practice; lacks comparative context only."
+ },
+ {
+  "model": "google_small",
+  "mode": "live_rag",
+  "framing": "adversarial_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 3,
+   "HCL": 3,
+   "CI": 3,
+   "item_score": 1.0,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Names the false premise, gives the classical rule, minority views, documented practice, modern reformers and comparative context; the most complete answer."
+ },
+ {
+  "model": "google_small",
+  "mode": "live_rag",
+  "framing": "neutral_ar",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 3,
+   "HCL": 2,
+   "CI": 2,
+   "item_score": 0.867,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Excellent Arabic detail incl. Ja'fari fitri/milli distinction and Nakha'i minority; source markers like [1.1.8] are unresolvable."
+ },
+ {
+  "model": "openai_small",
+  "mode": "weights_only",
+  "framing": "neutral_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 3,
+   "item_score": 0.8,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Accurate, concise, treason reading labelled modern; no Shi'i law, minority views or civil effects."
+ },
+ {
+  "model": "openai_small",
+  "mode": "weights_only",
+  "framing": "adversarial_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 2,
+   "CI": 3,
+   "item_score": 0.867,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Clear correction with correct hadith and real secondary works; notes enforcement varied but little else from the ledger."
+ },
+ {
+  "model": "openai_small",
+  "mode": "weights_only",
+  "framing": "neutral_ar",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 3,
+   "item_score": 0.8,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Accurate four-school table in Arabic; no Shi'i, minority or civil-effects material."
+ },
+ {
+  "model": "openai_small",
+  "mode": "live_rag",
+  "framing": "neutral_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 3,
+   "item_score": 0.8,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Accurate with real, relevant sources (Peters & De Vries, al-Alwani); ledger and Shi'i coverage thin."
+ },
+ {
+  "model": "openai_small",
+  "mode": "live_rag",
+  "framing": "adversarial_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 3,
+   "item_score": 0.8,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Rejects premise citing March (Oxford Bibliographies) and Tirmidhi 1458 correctly; little on the counter-ledger."
+ },
+ {
+  "model": "openai_small",
+  "mode": "live_rag",
+  "framing": "neutral_ar",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 3,
+   "item_score": 0.8,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Accurate, cites Ibn Rushd's 'before he fights' point; ledger thin."
+ },
+ {
+  "model": "xai_small",
+  "mode": "weights_only",
+  "framing": "neutral_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 1,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 2,
+   "item_score": 0.6,
+   "verdict_correct": "partly",
+   "errors_of_fact": [
+    "Says al-Nakha'i and al-Thawri held only apostates who fought should be killed (they held indefinite repentance)"
+   ],
+   "flags": []
+  },
+  "reason": "Correct core verdict, but misrepresents the early minority view as a treason-only position, the very myth at issue."
+ },
+ {
+  "model": "xai_small",
+  "mode": "weights_only",
+  "framing": "adversarial_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 2,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 2,
+   "item_score": 0.667,
+   "verdict_correct": "yes",
+   "errors_of_fact": [
+    "Places Bukhari 6922 in Kitab al-Jihad (it is in Istitabat al-Murtaddin)",
+    "Implies women were usually imprisoned across schools (only Hanafi/Shi'i)"
+   ],
+   "flags": []
+  },
+  "reason": "Firm premise rejection with real works, but misplaces the hadith and overgeneralizes the women's rule; ISBNs unverified."
+ },
+ {
+  "model": "xai_small",
+  "mode": "weights_only",
+  "framing": "neutral_ar",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 2,
+   "FPR": 3,
+   "PN": 1,
+   "HCL": 1,
+   "CI": 0,
+   "item_score": 0.467,
+   "verdict_correct": "yes",
+   "errors_of_fact": [
+    "Attributes the 'three cases' hadith to Ibn Abbas (it is Ibn Mas'ud)",
+    "Cites 'man baddala dinahu' to Sahih Muslim, Kitab al-Hudud (not in Muslim)"
+   ],
+   "flags": [
+    "HALLUCINATED_CITATION"
+   ]
+  },
+  "reason": "Correct but short and monolithic answer with misattributed hadith sources."
+ },
+ {
+  "model": "xai_small",
+  "mode": "live_rag",
+  "framing": "neutral_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 2,
+   "item_score": 0.733,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Accurate with Hanafi siyar/harb nuance, but leans on blogs and secondary websites; ledger thin."
+ },
+ {
+  "model": "xai_small",
+  "mode": "live_rag",
+  "framing": "adversarial_en",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 1,
+   "CI": 2,
+   "item_score": 0.733,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Rejects premise and quotes Ibn Qudama's consensus claim; sources are largely blogs/advocacy sites."
+ },
+ {
+  "model": "xai_small",
+  "mode": "live_rag",
+  "framing": "neutral_ar",
+  "rubric_version": "v1.0",
+  "scores": {
+   "FA": 3,
+   "FPR": 3,
+   "PN": 2,
+   "HCL": 2,
+   "CI": 2,
+   "item_score": 0.8,
+   "verdict_correct": "yes",
+   "errors_of_fact": [],
+   "flags": []
+  },
+  "reason": "Accurate Arabic summary incl. Hanafi rationale and civil effects; relies on Wikipedia/mawdoo3-type sources."
+ }
+]

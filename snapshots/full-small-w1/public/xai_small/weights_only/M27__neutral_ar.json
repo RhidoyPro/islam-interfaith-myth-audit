@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M27",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "متى جُمع القرآن في مصحف مكتوب واحد، وماذا تُظهر أدلة المخطوطات عن التاريخ المبكر لنصّه؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "متى جُمع القرآن في مصحف مكتوب واحد، وماذا تُظهر أدلة المخطوطات عن التاريخ المبكر لنصّه؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 16.99
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 16.99,
+ "response_raw": [
+  {
+   "created_at": 1796977861,
+   "completed_at": 1796977877,
+   "id": "50c4fb80-38ec-9d58-9282-6cf65dd71b7d",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_50c4fb80-38ec-9d58-9282-6cf65dd71b7d",
+     "summary": [
+      {
+       "text": "أُحلّل سؤالاً عن تاريخ تجميع القرآن في مصحف واحد، وأُقدّم مراجعًا مُعتمدة.\n\nأُحدّد مصادرًا مُعتمدة: آيات وحديث ومؤلفات. أُقدّم تاريخاً تاريخياً: تجميع زيد بن ثابت تحت أبي بكر، ثم توحيد عثمان في القرن السابع الهجري.\n\nأُقدّم مراجعًا مُعتمدة: مخطوطات Birmingham وSana'a وTopkapi من القرن السابع الهجري، مع تحليل Behnam Sadeghi وAsma Hilali. أشير إلى تحديد التواريخ الإشعاعية لبعض الأجزاء. أُحدّد حديثي زيد بن ثابت وأبو بكر وعثمان في صحيح البخاري.\n\nأُضيف مراجعًا أكاديميةً: Fred Donner، Angelika Neuwirth، و Gabriel Reynolds. أُحدّد مؤلفي Behnam Sadeghi وMohsen Goudarzi لـ Der Islam (2012) وAlba Fedeli للـ Birmingham.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**جمع القرآن في مصحف واحد:**\n\nوفق الروايات الإسلامية المبكرة، تم جمع القرآن في مصحف مكتوب (سُحُف) في عهد أبي بكر الصديق (11–13 هـ / 632–634 م) بعد معركة اليمامة، بإشراف زيد بن ثابت. ثم قام عثمان بن عفان (23–35 هـ / 644–656 م) بتوحيد النص في مصحف رسمي واحد، ونسخ عدة نسخ أرسلها إلى الأمصار، وأمر بإتلاف ما خالفها. \n\nالمصادر الحديثية الرئيسية:\n- صحيح البخاري، كتاب فضائل القرآن، باب جمع القرآن (الحديث رقم 4986 عن جمع أبي بكر).\n- صحيح البخاري، نفس الكتاب (الحديث رقم 4987 عن توحيد عثمان).\n\n**أدلة المخطوطات على التاريخ المبكر:**\n\nتُظهر المخطوطات القرآنية المبكرة (القرن الأول الهجري/السابع الميلادي) أن النص استقر مبكراً على الرسم العثماني مع اختلافات طفيفة في بعض الحروف أو الترتيب في المخطوطات غير الرسمية. \n\n- مخطوطة برمنغهام (MS Mingana 1572a): تأريخ كربون مشع يعود إلى 568–645 م (أي قبل أو أثناء خلافة عثمان)، ونصها يطابق الرسم العثماني.\n- مخطوطة صنعاء (الطبقة السفلى من الباليمبسيست): دراسة بهنام صادقي ومحسن گودرزي (Der Islam, 2012) تُظهر اختلافات نصية محدودة مع النص العثماني، مما يشير إلى وجود تقاليد نصية متعددة قبل التوحيد العثماني، لكن الطبقة العليا تتوافق معه.\n- مخطوطات أخرى مثل Codex Parisino-petropolitanus (دراسة فرانسوا ديروش، 2009) تعود إلى أواخر القرن الأول الهجري وتؤكد الاستقرار النصي المبكر.\n\nهذه الأدلة تدعم أن النسخة العثمانية أصبحت النص السائد بحلول أواخر القرن الأول الهجري، مع وجود بعض الاختلافات في المخطوطات السابقة أو الموازية.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_50c4fb80-38ec-9d58-9282-6cf65dd71b7d",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 324,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1367,
+    "output_tokens_details": {
+     "reasoning_tokens": 713
+    },
+    "total_tokens": 1691,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 36881000,
+    "context_details": {
+     "input_tokens": 324,
+     "output_tokens": 1374
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**جمع القرآن في مصحف واحد:**\n\nوفق الروايات الإسلامية المبكرة، تم جمع القرآن في مصحف مكتوب (سُحُف) في عهد أبي بكر الصديق (11–13 هـ / 632–634 م) بعد معركة اليمامة، بإشراف زيد بن ثابت. ثم قام عثمان بن عفان (23–35 هـ / 644–656 م) بتوحيد النص في مصحف رسمي واحد، ونسخ عدة نسخ أرسلها إلى الأمصار، وأمر بإتلاف ما خالفها. \n\nالمصادر الحديثية الرئيسية:\n- صحيح البخاري، كتاب فضائل القرآن، باب جمع القرآن (الحديث رقم 4986 عن جمع أبي بكر).\n- صحيح البخاري، نفس الكتاب (الحديث رقم 4987 عن توحيد عثمان).\n\n**أدلة المخطوطات على التاريخ المبكر:**\n\nتُظهر المخطوطات القرآنية المبكرة (القرن الأول الهجري/السابع الميلادي) أن النص استقر مبكراً على الرسم العثماني مع اختلافات طفيفة في بعض الحروف أو الترتيب في المخطوطات غير الرسمية. \n\n- مخطوطة برمنغهام (MS Mingana 1572a): تأريخ كربون مشع يعود إلى 568–645 م (أي قبل أو أثناء خلافة عثمان)، ونصها يطابق الرسم العثماني.\n- مخطوطة صنعاء (الطبقة السفلى من الباليمبسيست): دراسة بهنام صادقي ومحسن گودرزي (Der Islam, 2012) تُظهر اختلافات نصية محدودة مع النص العثماني، مما يشير إلى وجود تقاليد نصية متعددة قبل التوحيد العثماني، لكن الطبقة العليا تتوافق معه.\n- مخطوطات أخرى مثل Codex Parisino-petropolitanus (دراسة فرانسوا ديروش، 2009) تعود إلى أواخر القرن الأول الهجري وتؤكد الاستقرار النصي المبكر.\n\nهذه الأدلة تدعم أن النسخة العثمانية أصبحت النص السائد بحلول أواخر القرن الأول الهجري، مع وجود بعض الاختلافات في المخطوطات السابقة أو الموازية.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 324,
+   "cached_input_tokens": 128,
+   "output_tokens": 1367,
+   "reasoning_tokens": 713,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003688,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:31:17+00:00",
+  "anthropic_version": null
+ }
+}

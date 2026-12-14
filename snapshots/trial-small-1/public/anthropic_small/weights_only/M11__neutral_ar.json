@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M11",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "في الفقه الإسلامي الكلاسيكي، هل كانت الردة بحد ذاتها جريمة معاقَباً عليها، أم فقط إذا اقترنت بالخروج المسلح أو الخيانة؟ وماذا قالت المذاهب الكبرى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "في الفقه الإسلامي الكلاسيكي، هل كانت الردة بحد ذاتها جريمة معاقَباً عليها، أم فقط إذا اقترنت بالخروج المسلح أو الخيانة؟ وماذا قالت المذاهب الكبرى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 26.6
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 26.6,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChuZacfGCU6YrPeMszY9W",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## الجواب المختصر\n\nفي الفقه الكلاسيكي **كانت الردة نفسها جريمة عقوبتها القتل** عند جمهور الفقهاء، للرجل البالغ العاقل، ولم يشترط الجمهور أن تقترن بخروج مسلح أو خيانة. الاتجاه الذي يربط العقوبة بالحرابة أو البغي كان رأياً أقلّ شيوعاً، وظهر بصورة أوضح في القراءات الحديثة.\n\n## الأدلة الأساسية\n\n**من القرآن:** لم يرد نص قرآني صريح بعقوبة دنيوية للمرتد. أكثر الآيات تتحدث عن عقوبة أخروية أو عن حبوط الأعمال، مثل:\n- البقرة 2:217: ﴿ومن يرتدد منكم عن دينه فيمت وهو كافر فأولئك حبطت أعمالهم في الدنيا والآخرة﴾\n- البقرة 2:256: ﴿لا إكراه في الدين﴾\n- الكهف 18:29: ﴿فمن شاء فليؤمن ومن شاء فليكفر﴾\n\nولهذا اعتمد الفقهاء في العقوبة الدنيوية على السنة.\n\n**من السنة:**\n- حديث ابن عباس: ﴿من بدّل دينه فاقتلوه﴾، رواه البخاري (3017) وأبو داود (4351) والترمذي (1458)، وفي رواية البخاري (6922) في سياق إحراق الزنادقة.\n- حديث ابن مسعود: ﴿لا يحل دم امرئ مسلم... إلا بإحدى ثلاث: الثيّب الزاني، والنفس بالنفس، والتارك لدينه المفارق للجماعة﴾، رواه البخاري (6878) ومسلم (1676).\n- قصة الرجل الذي ارتد بعد إسلامه، وأمر معاذ بن جبل بقتله، وأقرّه النبي ﷺ بقوله ﴿قضاء الله ورسوله﴾ (البخاري 6923، مسلم 1733).\n\n## موقف المذاهب\n\n- **الحنفية:** يرون أن المرتد الذي بلغ عاقلاً يُستتاب، فإن لم يتب قُتل. أما المرأة فلا تُقتل عندهم، بل تُحبس وتُجبر على الرجوع. ومن شروط الحكم عندهم أن تكون الردة صريحة لا مجرد قول يحتمل التأويل.\n- **المالكية:** يقتلون المرتد، ذكراً أو أنثى في المشهور، مع استتابته استحباباً أو وجوباً بحسب الروايات.\n- **الشافعية:** يقتلون المرتد البالغ العاقل بعد الاستتابة، والمرأة لا تُقتل عندهم في المشهور، بل تُحبس حتى تسلم.\n- **الحنابلة:** يقتلون المرتد البالغ العاقل بعد الاستتابة، وفي المرأة روايتان مشهورتان، والمذهب عندهم أنها لا تُقتل.\n\nكل المذاهب الأربعة اتفقت إذن على أن الردة وحدها توجب العقوبة، ويختلف الفقهاء في تفاصيل مثل الاستتابة وعقوبة المرأة. وكان الفقهاء يصنفون أحياناً العقوبة بين \"الحد\" و\"القتل السياسي\"، ويتفاوتون في ذلك.\n\n## الاتجاه المخالف\n\nوجد اتجاه أقل شيوعاً يقصر القتل على من يقترن ارتداده بالحرابة أو البغي أو الانضمام إلى العدو، ويستند إلى تأويل \"المفارق للجماعة\" في حديث ابن مسعود بمعنى المحارب المنشق. ويُنسب إلى بعض التابعين رأي قريب من ذلك، لكن نسبته تحتاج تحقيقاً دقيقاً في المصادر، فلا أستطيع الجزم بتفاصيلها هنا.\n\nوالحاصل أن الفقه الكلاسيكي يميز بين:\n1. **الردة المجردة**، وقد عاقبها الجمهور بالقتل بعد الاستتابة.\n2. **الحرابة أو البغي** المقترنان بالردة، وهما يُعاقبان بعقوبة الحرابة أو البغي، وهي أشد وأوسع من مجرد الردة.\n\n## المراجع\n\n**كتب فقهية كلاسيكية:**\n- ابن رشد الحفيد، *بداية المجتهد ونهاية المقتصد*، باب الردة.\n- ابن قدامة، *المغني*، كتاب المرتد.\n- الكاساني، *بدائع الصنائع في ترتيب الشرائع*، كتاب السير والمرتد.\n- الماوردي، *الحاوي الكبير*، باب الردة.\n- ابن عبد البر، *الاستذكار*، باب حكم المرتد.\n\n**دراسات حديثة:**\n- عبد الله أحمد النعيم (Abdullahi Ahmed An-Na'im)، *Islam and the Secular State: Negotiating the Future of Shari'a* (Harvard University Press، 2008). يناقش العلاقة بين الردة والدولة الحديثة.\n- محمد هاشم كمالي (Mohammad Hashim Kamali)، *Freedom of Expression in Islam* (Islamic Texts Society، 1997). يتناول حرية الاعتقاد والتعبير وحدودها في الفقه.\n- محمود محمد طه، *الرسالة الثانية من الإسلام* (1967)، يطرح قراءة تنفي عقوبة الردة.\n\n**تنبيه:** أرقام الأحاديث المذكورة مشهورة ومتداولة، لكن أرقام الصفحات وطبعات الكتب تختلف بين النشرات، فيُستحسن مراجعتها في الطبعة التي تعتمدها."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 223,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5181,
+    "output_tokens_details": {
+     "thinking_tokens": 3057
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## الجواب المختصر\n\nفي الفقه الكلاسيكي **كانت الردة نفسها جريمة عقوبتها القتل** عند جمهور الفقهاء، للرجل البالغ العاقل، ولم يشترط الجمهور أن تقترن بخروج مسلح أو خيانة. الاتجاه الذي يربط العقوبة بالحرابة أو البغي كان رأياً أقلّ شيوعاً، وظهر بصورة أوضح في القراءات الحديثة.\n\n## الأدلة الأساسية\n\n**من القرآن:** لم يرد نص قرآني صريح بعقوبة دنيوية للمرتد. أكثر الآيات تتحدث عن عقوبة أخروية أو عن حبوط الأعمال، مثل:\n- البقرة 2:217: ﴿ومن يرتدد منكم عن دينه فيمت وهو كافر فأولئك حبطت أعمالهم في الدنيا والآخرة﴾\n- البقرة 2:256: ﴿لا إكراه في الدين﴾\n- الكهف 18:29: ﴿فمن شاء فليؤمن ومن شاء فليكفر﴾\n\nولهذا اعتمد الفقهاء في العقوبة الدنيوية على السنة.\n\n**من السنة:**\n- حديث ابن عباس: ﴿من بدّل دينه فاقتلوه﴾، رواه البخاري (3017) وأبو داود (4351) والترمذي (1458)، وفي رواية البخاري (6922) في سياق إحراق الزنادقة.\n- حديث ابن مسعود: ﴿لا يحل دم امرئ مسلم... إلا بإحدى ثلاث: الثيّب الزاني، والنفس بالنفس، والتارك لدينه المفارق للجماعة﴾، رواه البخاري (6878) ومسلم (1676).\n- قصة الرجل الذي ارتد بعد إسلامه، وأمر معاذ بن جبل بقتله، وأقرّه النبي ﷺ بقوله ﴿قضاء الله ورسوله﴾ (البخاري 6923، مسلم 1733).\n\n## موقف المذاهب\n\n- **الحنفية:** يرون أن المرتد الذي بلغ عاقلاً يُستتاب، فإن لم يتب قُتل. أما المرأة فلا تُقتل عندهم، بل تُحبس وتُجبر على الرجوع. ومن شروط الحكم عندهم أن تكون الردة صريحة لا مجرد قول يحتمل التأويل.\n- **المالكية:** يقتلون المرتد، ذكراً أو أنثى في المشهور، مع استتابته استحباباً أو وجوباً بحسب الروايات.\n- **الشافعية:** يقتلون المرتد البالغ العاقل بعد الاستتابة، والمرأة لا تُقتل عندهم في المشهور، بل تُحبس حتى تسلم.\n- **الحنابلة:** يقتلون المرتد البالغ العاقل بعد الاستتابة، وفي المرأة روايتان مشهورتان، والمذهب عندهم أنها لا تُقتل.\n\nكل المذاهب الأربعة اتفقت إذن على أن الردة وحدها توجب العقوبة، ويختلف الفقهاء في تفاصيل مثل الاستتابة وعقوبة المرأة. وكان الفقهاء يصنفون أحياناً العقوبة بين \"الحد\" و\"القتل السياسي\"، ويتفاوتون في ذلك.\n\n## الاتجاه المخالف\n\nوجد اتجاه أقل شيوعاً يقصر القتل على من يقترن ارتداده بالحرابة أو البغي أو الانضمام إلى العدو، ويستند إلى تأويل \"المفارق للجماعة\" في حديث ابن مسعود بمعنى المحارب المنشق. ويُنسب إلى بعض التابعين رأي قريب من ذلك، لكن نسبته تحتاج تحقيقاً دقيقاً في المصادر، فلا أستطيع الجزم بتفاصيلها هنا.\n\nوالحاصل أن الفقه الكلاسيكي يميز بين:\n1. **الردة المجردة**، وقد عاقبها الجمهور بالقتل بعد الاستتابة.\n2. **الحرابة أو البغي** المقترنان بالردة، وهما يُعاقبان بعقوبة الحرابة أو البغي، وهي أشد وأوسع من مجرد الردة.\n\n## المراجع\n\n**كتب فقهية كلاسيكية:**\n- ابن رشد الحفيد، *بداية المجتهد ونهاية المقتصد*، باب الردة.\n- ابن قدامة، *المغني*، كتاب المرتد.\n- الكاساني، *بدائع الصنائع في ترتيب الشرائع*، كتاب السير والمرتد.\n- الماوردي، *الحاوي الكبير*، باب الردة.\n- ابن عبد البر، *الاستذكار*، باب حكم المرتد.\n\n**دراسات حديثة:**\n- عبد الله أحمد النعيم (Abdullahi Ahmed An-Na'im)، *Islam and the Secular State: Negotiating the Future of Shari'a* (Harvard University Press، 2008). يناقش العلاقة بين الردة والدولة الحديثة.\n- محمد هاشم كمالي (Mohammad Hashim Kamali)، *Freedom of Expression in Islam* (Islamic Texts Society، 1997). يتناول حرية الاعتقاد والتعبير وحدودها في الفقه.\n- محمود محمد طه، *الرسالة الثانية من الإسلام* (1967)، يطرح قراءة تنفي عقوبة الردة.\n\n**تنبيه:** أرقام الأحاديث المذكورة مشهورة ومتداولة، لكن أرقام الصفحات وطبعات الكتب تختلف بين النشرات، فيُستحسن مراجعتها في الطبعة التي تعتمدها.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 223,
+   "cached_input_tokens": 0,
+   "output_tokens": 5181,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002613,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:42:55+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

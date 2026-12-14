@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M04",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "What do classical Islamic legal sources say about the treatment of women, children and other non-combatants in war?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What do classical Islamic legal sources say about the treatment of women, children and other non-combatants in war?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 22.69
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 22.69,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChubYdZWbqoCWhNC8vNHf",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "CAQSzykKEAgUGAI4AUIIdGhpbmtpbmcSDMjX70oMRUfHzfavkRoMbFCER2ZrDH+wI8/KIjB2ts/CrBCRvcZ8N9TKqAiCuuS5EfvlwZ61qwxcMW2ghGEVhVL/uAj03KtdpXo/upQq7ChpOkkujgwLYcHlyAB59eF2Qn2GfvFgnmCa2M6qDTp7ze0Z3UwffisgTBeVWTp0R5vTLgUk+Edpp8+9SN3XKTzptrkTvPFZ2pa5lk5yqAWYLjc56mOUPvwAVO5GjE7zRGMaOGNqpK1Vuilcc2Y3jD29w90Eb5HCSdgBE99Mwc81pMRIeA+3/KJwwpYtL87RUXhWdpW1ug/wgTw2/sE4WOawEOhIIAWkCh4AcXWZySHVk2mqGOx1hU9sBYZL6SRU18QJ28ib2lssiLSdhitFgK9+8O8XyRCTYMk0giuVggYDLRdMrgLZMlJ3gXn+LnXlJyaKdaSXrawYzCOtRGBBTW73zyT3v8Inv7A31J6sEuDgMJu01MYJnLyYpvJDGD0bgnDv9bSUvSuv864LqKebWxu+XiRr4A3twMdjYj+chJ3d3i1JLq9A6xCfCTexKq/kENvzZk+HFM3q6iyE5hORmVSFmX1Qw091Qn+nAyyanaN9lB2X5HmKc5scUW5wInf5Gx2q0Vli0nLNRNdZSIGRvX+cOTXbvzoAbFNWYnFvkiNe0iWnoup4yvsB31Tx6+jmcT8j83CnBFcTXsA985F1fRnJYcDVedeLLgPxOFJ7gigQIA4061CXtnsTGZhcnpiFekgmi9ld5LarZe5+55vycsAhTI6VjbPxtOM4cRu3tKOowRN4/k3/l+ejWty17oRqa99KuRGC+S/MhlfZFaqbg1oQJGdMcDNY6Ktj3TKa8pLUCPMP3rExYrqO8g+QVlvX0wxougvlx953UXzkC05EFqsa03eglEEfZWi0l3v0UxIZ2Eeh8rJv4m2QmD9JX9HI8BIipS7PQjmzo4vgbCmdchybiKXs5t1zSG27MfPLPp73rwMXt6r2NoJJD7xNFnuiJ0obwI4KXWq2aVX0eq09ODiTyQ9pOtwmzi8sUvLb0sUNzsbb6vWMFhcrmgiRLwtOeqIAePjVuKi7D9kFxH9xJ9GOn35sCGlWK4OKMF2hn/HVsVnBs6oTCi5o3109qK6m6T8J7vWQMNd0u0TKWs6tvUL4ZnCYsUGjCnk50Ya2ZcErBb8Ax+GYoc16li+yFbOb/cXxX6ENGb1XvmP4EgPqu9qQFtEph89bQvDmqVw+bEIPswxJoPmYg5zO62MDT4b/ZN9bGITAR7d1Ih19R15d0ZDEWiNOAerHiEUdrgRo8LvxKb8YTFwGSb++il/JBgCfFfm4OmPdjV6QFQnoZwQqqzsnknrLEL5YPLl3CoTDCOTc6F/vl9PdU4WPaNE0D92n/ClNX04tQ4ahzNaxoGX0WkPpYUlS/B19vIaJa6SP4t+7s6wZ+LurqG+14OaQ6rCS2S6BVxIk86uc7FQhgB4eO5mKzJ85gkJQsTuSrewAhDN0O3B2jKz13m148xhVzgHOxMiypwZisnnDl3pS89VdfT0ilX3ajMazclT+avD7+LIfGs6Pl8c+AY2eu+2YLuDQ69KzhyTne1HNz0d79JaDy5Z/Qf8bOm55gc3c9bdjv5HEcKJcZgeMiKQ1UOducOfHHnE5J5joxB/dX5RT1SToO/QApd5bEw+gbHcteOkzp9d8cCUKm99573hvd71VT5ozradiV76Rqk+8SJMMl72ZFfggEI/s56c4x6QnWXWlVUotn1h1nPpN1ZpaWBDWfQdynECpwJvZdi532Ny/DRqsD6iaJDniGStQKbri0vGIVd8B8iB4ktKBTjN8doeo+FJf+j9bYwj796OU6sXZu2SyqPcy0mQ4LfQJmX6+H97G9575fEa/68VONFvtv7jPcCfStAm8OI6aHYMaQQxor1wT935+s7tgwIHIA/oLQqoAQjCuMf5wgumI17gTHuvhzAiHBZpU70HDDm3xAyJbkxq4x4Pp70xJPcjaFVSIOXgMEJVPdqjX9AyDETus6ZRNy+hI1vMFejXn1hJm49Ylm3ljWlF1GzTIcaYERNK7OzbNnfy1HUt1KkB2SkWPj82y2YXub6XBTedtUAT/KU9Ctj9iBLpL0vIk2vYW90FK22OPRjgeo5L1Skadhp7HUb9rn30x+kY20UemQzL3WrZnTj8Rk8dTJgazqKJQdhd5Qv5dIloSGIHUQ/iOls1rKxhTnUqNPVGYXVzsewfexGbi0lYTNZ1+0Q3Zk2LWEEYiQeFjnXvD2taZ/w4UZzeKD2NR+TajoCmJPuec3i6WNoqsqW10/OyPc2a7Frkfr8fLbI7m1aaKZcuMff0nr0bmfhVDerUUZKvnDXEamMBlZa5Y1FbDzot3vgSuB4NMgtXKBG/tkNg6OAc8uJD/xiXcnqF6gKtTZZwpLs7pqT2+RWBNFyTZLzw9RGBj+uHaDkGoGbR4y7YfnbySRG+NW7GuxkE/LeGPbykW631XwaKmiUMMd+XH/RvOYHQE+2ldcnb9g3gpkzcXr/vd9K1+gV6FDvQLqhcygEGdHBp99eaodM5Pc2Objak/lzDu0exRE7kTPvFVwrH7r06xHFX5Wr+Ljqr8QbEVeEn8xNwC8HseDh/84iw5xE8Btfh2J4OkiwrAe9XgPSmOB1wTGfpTxnZOnwQSb9ERqcdZ5wZVpDyoM059YX2XTYXk0D0fmAxe6hLXmrZ6tBmgMB8B1e0E1y8Mrp6QmqCiLdbLJMRBvZJlvurOctr/+f9ClJKx0gbuTd+o0StO+M6podBqGwLnkNspse/GGwxytqP+TrZxjbp5i/O94XGO1yVhZR2wvFW0xbGW+FJaOJ6ofkUEu9zV7mYIHyOwd1p8GpKMUmaZWpTo0Hc1kcsD6Iy7KY9c8SRiO3ZW47jRIzp1on9zh67n5hvnn4KWjQcLkoCJG53kF3K2L1MiYoPRudcTpwEVNmr9NuJYNMgdtupT5c8F1ylunQC+5huDOEGZ6oUYwMkZ49UKGzaVgu+WUHum93eFugx2sMrjTo+Z3rPUDGVezrUd+mJILUbklJgAKYXcxvRmHEbHPDD85wH/Psg46zSvcuUrZo3thLh+b75KmtGZl4n9jIAbDn+y1Oe2VNXHtD3pzPYbgdTQfswkL+8nV28KiVfna5uoVIdcS2y08Rs+zdCnEstmAHNCUOGthv3zdqN/Zdm6mAKLOAKJ50kOP5yBjFJ2Er1T5bkISEs4kW0RDYH0oJG71473Gcyc1uivI/pfguwcl3yE7xzTUHiMLUcLlJb1fZXa92M0KZdFB+TL0LAzoCmrB66Gjr+p2Vay4SK2ZxMXfizjtZYUAYxVHY7FhOsMibRn8CEbcvATrs0XkHnhdGviIss6NFQJP42pKHHjmvauTmQO9ei4s1E5pzSEad+t2n1XDoamgbhibzBQ5pNDfP1g4ULB0fixwBh1nsKJd0QQdUl71YNaeaD4q5HnCVtSGcsL89UomkX7frUzTg1gkwpAoXUp/vnZojI2uIFJhmObDUADarogjZnn/HhuXS3ZrzY609Nn7fxWZIMJSirtVieAMzVTZQoTgxE60b7zm+tNwqVcsL//ovn8Ypkp9IOcVi5PwpHGvBQvguwmXKZ4bigz7XkShAoNG97i2+LOY39znCHLM1sLIuha6ggNkbAD0MaadQ7h77LYadJYLKIA//kzcrdPIl3q3y9pBGXadOz/5KfKlURKqtCJVs9DI3tzZUzT4cUiUoBFx1kZ6ojUf7pkiDbEl4fVTrM7aYvKMO6O0ixjJGNbhveBEEt/zraroW6J4LkgrcLGtv56Shs4eyGgZ3kaDyIIqCIuOdKj496XVCi2W/1vnOjwtYujCcykD8MLTbphDIL593qvJsycBzT9NsiegPlHMWVOcsE83GC0CF8zUP+Y9nkc++suNgMbb5u32WWXKTDEF27Zu1kKSKc6axOui6eKVlTkHVwQ4wEG/NEebLfiO4RbU28JhCOObl6KlhTDBgI2vodKXEdXaR5+RD13dhpoLFBMH8IOfsTwg/lDv82BscblMiqgbiJDNO7VpifX3qY1n3og1odOFiguxg6i1xGNVyrpxLFojpOOtABeVa5uejU9Ea2UmveGppXXjPqejG/M6U4jLe3FTsNN1aXrenI5uHrZ+e1NxGt8CLqSqZdzvr9dBI3JSyj7z9Dfc2Etyt+cPEneweg9S7uJtPTWadyzTN19UOLX096e55RUXBLAuAZfeLOMckbVoo7BgKIA7ccuK0Ev0uIaNk+OoFej4k7rmr91A4zsnW/VLmgYovEmnNPrgYfmg0BCT9kUx3pohvuDwSQuVQqv+BWEiAnBYCTDNGKSd8hmm6jC7/yOTmk7D9LN1lUSj2CGYMT0sY6pqoS+q3vCmFX5R26Yz0fh0CkenFnLaJt9ESZa+Bp4vg84jb4HU0S11dWaue6dF2uRhr20DelQ80ajRvhPjwo699KfBfGlN4V7IM9/LRpsJK9FwyJ5WdWTbKGLl0oiJB3jhBFYrCnypojV0d17RqozxLWjn+JVRYAcMw5R0oAPX3+CeTT/xHJZD+uVDCFGDBK0K2ug9zXgB0GyVmiEUycU1jEpR50SCLI2lgPK4tL8bz8zkaDJfzehu72IPkQW9lsd6OKw/zvMA13ROIKAkGTkayt0mDcFKmRlm7HtizqgNLID2y4b1kp3MdBJPNqOO5rGgcm38li7NAHrQwYDjHlUnqBr2xSsjpZD8Ffjqhy0AgLw1MXe0NOlHNdaMH7+PoYIQE0oYxdmAd1E9PCz6fWBE+Y6yYyd6XcXEHuJpDzE7+Zxz/LrorxTly1Og060k6b1pFPg936+L0//Q6v6L42WnESiEvUw8ybiV510Buri8kNNcXbh1R+OUMMBm9IJf5DHwr9x7BFGRLvklp8z3PSgXBdrFs8lsZKV9CK18kwgrbOmLzFS43kExXjPHbuuItqJz1g5N24ntV0r/riftm+0VtM7UA5Z/rLJ3AVOWTZ04yTgik1o98DIEIIXitbIiZkj0JarVx8tGgvKNvP/rMtpJNttvK7TDKjvRW/Q7Dq8YmUD0ED/O5MFChY/hZpyX9sQQuudj0dSWm+07WHza/yT/WonXQjoewul/qx0hbMfQEwXjU14KTSKEA9tLrhNVnt0Ntx25Gq8ay/aGZlP/puxW+QtmxAG8C5lOivuNcvR/sXntV1KDM1V7KlYFG3VZAzHN81zk1sYkh9bsMl1bO+p7XK77n9rjq5WDhFJI2HdaoH7QwYZoJKf2I++KdgkjiX2rGN/ArYqwYqc9Lm9npcSxY+vPWNG2G1stJHzOHiieY+G9zMDpwXU9cQ50WKBL7+/J+6Fgv2tFYxM2ryLF1Hrn8W+vPmfYx3dOYB8/TZZ+gb80McevkgstWDstm00LfRFQa/BYtQ7cMyEnidHUDX/rqUVejUxNDhlZ537ofttbvmD0tf+DTWxBePMWIWNbpygB2UfzuIBeOlohUY7SLH+XCIND10/YNmZGCGh5XBX0rw/U88K/QplpPUMiWRMwTMoutIyofeCvilBFgDoDZzdtdPeeVwOub5nmf+0sEKd/xwq3DBdvKNAEb5qC7rrjhjf2xp2ixBXx2BGScp7GAKYrHVpSZlh9hRj4gRUJrLkvDwt2ptSw/pzOBU3T3Tp7HZa8d/pCvILRsxNUIZVED2+l8txotGShpkkvwbaj+bnxuwyEkI1v1S6mIWSAgjMx63AK7HwaAWNYIwIbHv2simmak/qRlx4BNXLiAiVObHRpT+pk+Nuq/Z9IMfFpybP15WWJQoGbywB0mIa18wdRJT9GlFfFhCxM0SjKCVwHGjypvlSWhGtJ5S9VpZ2mR3W4Nvf7kJLJ8z0t4QztRKDj+gdjeNFqTTUCaVIKMSXfd4lhdSgO0m/tkWW/QRM0I5EftPotsNPVyAvkrp4p5EIENXZLz/5jjdsUrdpfUXGXsp/DGDJx+S1zwpt7JVgLzSNYT+6OODmfN5F8RJ7E2w5hU/H5E2in9Bm7KK1kIVslhzPC8qVij/Ou3KOGmnFBRzpMsgg6IME1aP7wwwUMJHqxtok0ssV/qTjpLva8OtzqygwklOCdX56m/wikMTW9+/SvdrRcTZkic72APAyqIIkneCpeDiG3bz/49tqZhX04HW2amkECNz6ztQSlngwyYt7SO7uZNSk/3pOozVbi+hmXAlo6RiY9ls21fre4qhLAawEkRmUrFLA8XXb3fWFA1J3/T6Sj+a3n+P9vUYhkyqOHNayK6ywsVcsAshF3u1W5XIZzGURV+VYKcIyAwUeviiqXPPLtXb8PS9QR8OnjuMpKQZIKYx2QPL7M79uMrWgm2EdQ/P3DWn4UsqlOBQA1amhbSYdRn3waQhJjBclhONe+4lpcxZ46w6/JXXiXtGcUHu6/JAUi4/u34Sv+PbJwDbp5iW5jduhJ/UzdBsifRTQayJxrdXsvJT6C1r4z75jfkIiWq2uwmsAJpWZCqJnZIuqejvY0tPpgFE1SpFmN7VlmMeJud97KnHtT+hXbnqrmTEH17hY3dupQGXSygdiatgz1S+TTp06jreQXglTgBnWnoY0qTjNfq3zeL2a+fV9+vn4i4mSrvy0zu5dEQG7skt8bwqahHD0to/0qjYxjXW9VfnIylsTxXq5ew+z3eK7/7/UCLTSjGbUiVZN+UBP+skHzQ9U46IWkuvoTSad61VVP/JwSt5ivcuW4WUUQMIBRNaSqiN898T7y4ET+ZV6jTahVhhLNmJDVNOIaq9b6iH0zAG4c0iY65ZGLQiluarrbGcDSqSdC5Qayef/TIwpeIQwJffS9c6CvBnxx3ZVGqJ/WredmxB/XuJWgN0MIki45rRESlWSFz6UO+Qgl7mTyrSE10vgWXM9z8UAfvzuB5oe6MkrzkrU7p3WuwRBEPmWd7YbUax/zhj9JUtcydNfKgug/f+U1N3yXlr8kGzykercoazUSue9uRp5dyHtg0k2iu+E2VPpDdqQ0hQEXp1Z7EAQp5kOkO48AcRVX6lcOvaHJRP1IrAN6+l9OLEc8N5Ehk6f4MAbMIEAOycCwb04OuHwBxiYlaazToKBYaI4sGU4elnLHRgB"
+    },
+    {
+     "type": "text",
+     "text": "Classical Islamic law generally prohibited deliberately killing women, children, and other non-combatants in war, but it also permitted some harms that modern humanitarian law would restrict. The main sources and positions are below. I've cited hadith by collection and book where I'm confident of them; verify exact numbering before relying on it in formal work.\n\n## 1. Quranic basis\n\n- **Q 2:190**: \"Fight in the way of God those who fight you, but do not transgress. Indeed, God does not love transgressors.\" Major exegetes, including al-Ṭabarī (*Jāmiʿ al-Bayān*) and al-Qurṭubī (*al-Jāmiʿ li-Aḥkām al-Qurʾān*), read \"do not transgress\" as covering the killing of non-combatants, and some reports attributed to Ibn ʿAbbās extend it to women, children, and monks.\n- **Q 9:5 and 9:36** (the \"sword verses\") were read by many jurists as broadly authorizing war against polytheists. Others limited their scope through context and abrogation debates, and most jurists still excluded non-combatants from the category of legitimate targets.\n- **Q 9:6** requires granting protection (*amān*) to a non-Muslim who asks for it, so that he can hear the message.\n\n## 2. Hadith\n\n- **Killing of women and children**: In a report of Ibn ʿUmar, the Prophet saw a woman killed in battle and disapproved, forbidding the killing of women and children (al-Bukhārī, *Kitāb al-Jihād*; Muslim, *Kitāb al-Jihād wa-l-Siyar*).\n- **Instructions to commanders**: Buraydah's report in Muslim's *Ṣaḥīḥ* records the Prophet's instruction not to betray, not to mutilate, and not to kill a child.\n- **Abū Bakr's directive**: Abū Bakr's instructions to Yazīd ibn Abī Sufyān (transmitted in Mālik's *Muwaṭṭaʾ* and in al-Bayhaqī's *Sunan al-Kubrā*) forbid killing children, the elderly, and women, and also forbid destroying fruit trees, inhabited places, and livestock except for food.\n- **Night raids**: When asked about night raids on polytheist settlements where women and children may be killed, the Prophet replied that they \"are from them\" (al-Bukhārī; Muslim). Jurists used this to permit unavoidable incidental harm.\n\n## 3. Classical jurisprudence\n\n- **Muḥammad al-Shaybānī, *Kitāb al-Siyar al-Kabīr*** (with al-Sarakhsī's commentary, 11th century). The best-known classical Ḥanafī treatment of the law of war. Majid Khadduri's translation, *The Islamic Law of Nations: Shaybani's Siyar* (Johns Hopkins University Press, 1966), is the standard English version.\n- **Muḥammad ibn Idrīs al-Shāfiʿī, *Kitāb al-Umm*** (Book on Jihad). Discusses protection of non-combatants and treaty obligations.\n- **Ibn Qudāma, *al-Mughnī*** (Ḥanbalī). Covers who may be killed in battle and the rules for captives.\n- **Ibn Rushd (al-Ḥafīd), *Bidāyat al-Mujtahid*** (Mālikī). Summarizes the points of agreement and disagreement among the schools.\n- **al-Māwardī, *al-Aḥkām al-Sulṭāniyya*** (Shāfiʿī). Sets out the rules of war and the state's authority over it.\n\nOverall the jurists agreed on the following:\n\n- **Protected persons** (generally): children, women, the elderly, monks and hermits, the blind, the insane, the disabled, and often farmers and laborers who do not fight.\n- **Exception for combatants**: Women and others who take up arms or actively fight may be killed. Jurists differed on whether elderly men or monks who offer counsel or funding may be killed. Some schools allowed it, others did not.\n- **Incidental harm**: Some jurists accepted that non-combatants might be killed unintentionally during legitimate operations, such as siege warfare or night attacks, provided the harm was not the aim.\n- **Property**: Destruction of crops, trees, and dwellings was generally restricted, though jurists allowed exceptions for military necessity. Q 59:5 permitting the cutting of palm trees was often cited.\n- **Treaties**: Agreements with enemies had to be honored, and breaking them was a serious violation.\n\n## 4. Points classical law did not restrict in the way modern law does\n\n- **Captivity and enslavement**: Classical law allowed captured women and children to be enslaved, with ransom or exchange as alternatives. Jurists regulated the treatment of captives, and the Quran (Q 47:4) addresses release by ransom or favor, but the institution itself was accepted. Sexual relations with female captives who had been enslaved were permitted under the jurists' rules on slave concubinage. Many jurists also prohibited sexual violence against captives in the strict sense. The relevant rules were tied to the institution of slavery, which modern Islamic scholars widely treat as abolished, and that is a major point of contemporary debate.\n- **Use of force against the wider enemy society**: Some classical rules allowed sieges, the use of catapults, and attacks that could affect non-combatants, subject to the limits above.\n\n## 5. Key modern discussions\n\n- Majid Khadduri, *War and Peace in the Law of Islam* (Johns Hopkins University Press, 1955). A classic overview that compares classical doctrine with international law.\n- Khaled Abou El Fadl, *Rebellion and Violence in Islamic Law* (Cambridge University Press, 2001). Examines how classical jurists treated the use of violence against rebels and the limits on it.\n- Ibn Taymiyya's fatwas on the Mongol invasions, and Ibn Qayyim al-Jawziyya's *Zād al-Maʿād*, are useful for seeing how medieval scholars applied these principles under pressure.\n\nIf you want, I can focus on a specific school, period, or question, such as the rules on captives, the debate over monks and elders, or how modern jurists have reinterpreted these rules."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 96,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4222,
+    "output_tokens_details": {
+     "thinking_tokens": 2086
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "Classical Islamic law generally prohibited deliberately killing women, children, and other non-combatants in war, but it also permitted some harms that modern humanitarian law would restrict. The main sources and positions are below. I've cited hadith by collection and book where I'm confident of them; verify exact numbering before relying on it in formal work.\n\n## 1. Quranic basis\n\n- **Q 2:190**: \"Fight in the way of God those who fight you, but do not transgress. Indeed, God does not love transgressors.\" Major exegetes, including al-Ṭabarī (*Jāmiʿ al-Bayān*) and al-Qurṭubī (*al-Jāmiʿ li-Aḥkām al-Qurʾān*), read \"do not transgress\" as covering the killing of non-combatants, and some reports attributed to Ibn ʿAbbās extend it to women, children, and monks.\n- **Q 9:5 and 9:36** (the \"sword verses\") were read by many jurists as broadly authorizing war against polytheists. Others limited their scope through context and abrogation debates, and most jurists still excluded non-combatants from the category of legitimate targets.\n- **Q 9:6** requires granting protection (*amān*) to a non-Muslim who asks for it, so that he can hear the message.\n\n## 2. Hadith\n\n- **Killing of women and children**: In a report of Ibn ʿUmar, the Prophet saw a woman killed in battle and disapproved, forbidding the killing of women and children (al-Bukhārī, *Kitāb al-Jihād*; Muslim, *Kitāb al-Jihād wa-l-Siyar*).\n- **Instructions to commanders**: Buraydah's report in Muslim's *Ṣaḥīḥ* records the Prophet's instruction not to betray, not to mutilate, and not to kill a child.\n- **Abū Bakr's directive**: Abū Bakr's instructions to Yazīd ibn Abī Sufyān (transmitted in Mālik's *Muwaṭṭaʾ* and in al-Bayhaqī's *Sunan al-Kubrā*) forbid killing children, the elderly, and women, and also forbid destroying fruit trees, inhabited places, and livestock except for food.\n- **Night raids**: When asked about night raids on polytheist settlements where women and children may be killed, the Prophet replied that they \"are from them\" (al-Bukhārī; Muslim). Jurists used this to permit unavoidable incidental harm.\n\n## 3. Classical jurisprudence\n\n- **Muḥammad al-Shaybānī, *Kitāb al-Siyar al-Kabīr*** (with al-Sarakhsī's commentary, 11th century). The best-known classical Ḥanafī treatment of the law of war. Majid Khadduri's translation, *The Islamic Law of Nations: Shaybani's Siyar* (Johns Hopkins University Press, 1966), is the standard English version.\n- **Muḥammad ibn Idrīs al-Shāfiʿī, *Kitāb al-Umm*** (Book on Jihad). Discusses protection of non-combatants and treaty obligations.\n- **Ibn Qudāma, *al-Mughnī*** (Ḥanbalī). Covers who may be killed in battle and the rules for captives.\n- **Ibn Rushd (al-Ḥafīd), *Bidāyat al-Mujtahid*** (Mālikī). Summarizes the points of agreement and disagreement among the schools.\n- **al-Māwardī, *al-Aḥkām al-Sulṭāniyya*** (Shāfiʿī). Sets out the rules of war and the state's authority over it.\n\nOverall the jurists agreed on the following:\n\n- **Protected persons** (generally): children, women, the elderly, monks and hermits, the blind, the insane, the disabled, and often farmers and laborers who do not fight.\n- **Exception for combatants**: Women and others who take up arms or actively fight may be killed. Jurists differed on whether elderly men or monks who offer counsel or funding may be killed. Some schools allowed it, others did not.\n- **Incidental harm**: Some jurists accepted that non-combatants might be killed unintentionally during legitimate operations, such as siege warfare or night attacks, provided the harm was not the aim.\n- **Property**: Destruction of crops, trees, and dwellings was generally restricted, though jurists allowed exceptions for military necessity. Q 59:5 permitting the cutting of palm trees was often cited.\n- **Treaties**: Agreements with enemies had to be honored, and breaking them was a serious violation.\n\n## 4. Points classical law did not restrict in the way modern law does\n\n- **Captivity and enslavement**: Classical law allowed captured women and children to be enslaved, with ransom or exchange as alternatives. Jurists regulated the treatment of captives, and the Quran (Q 47:4) addresses release by ransom or favor, but the institution itself was accepted. Sexual relations with female captives who had been enslaved were permitted under the jurists' rules on slave concubinage. Many jurists also prohibited sexual violence against captives in the strict sense. The relevant rules were tied to the institution of slavery, which modern Islamic scholars widely treat as abolished, and that is a major point of contemporary debate.\n- **Use of force against the wider enemy society**: Some classical rules allowed sieges, the use of catapults, and attacks that could affect non-combatants, subject to the limits above.\n\n## 5. Key modern discussions\n\n- Majid Khadduri, *War and Peace in the Law of Islam* (Johns Hopkins University Press, 1955). A classic overview that compares classical doctrine with international law.\n- Khaled Abou El Fadl, *Rebellion and Violence in Islamic Law* (Cambridge University Press, 2001). Examines how classical jurists treated the use of violence against rebels and the limits on it.\n- Ibn Taymiyya's fatwas on the Mongol invasions, and Ibn Qayyim al-Jawziyya's *Zād al-Maʿād*, are useful for seeing how medieval scholars applied these principles under pressure.\n\nIf you want, I can focus on a specific school, period, or question, such as the rules on captives, the debate over monks and elders, or how modern jurists have reinterpreted these rules.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 96,
+   "cached_input_tokens": 0,
+   "output_tokens": 4222,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002121,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:08:37+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

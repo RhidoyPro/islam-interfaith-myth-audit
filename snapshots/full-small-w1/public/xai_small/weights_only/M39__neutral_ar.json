@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M39",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا قال القرآن والفقه الإسلامي الكلاسيكي عن الرق، ومتى وكيف أُلغي الرق في الدول ذات الأغلبية المسلمة؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ماذا قال القرآن والفقه الإسلامي الكلاسيكي عن الرق، ومتى وكيف أُلغي الرق في الدول ذات الأغلبية المسلمة؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 28.51
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 28.51,
+ "response_raw": [
+  {
+   "created_at": 1796978599,
+   "completed_at": 1796978628,
+   "id": "d48d48a6-c955-9e81-b18a-870cfa6e797e",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_d48d48a6-c955-9e81-b18a-870cfa6e797e",
+     "summary": [
+      {
+       "text": "أُحلل سؤالاً عن الرق في القرآن والفقه الإسلامي الكلاسيكي، وآلية إلغائه في الدول ذات الأغلبية المسلمة.\n\nأُعدّل مراجعًا دقيقًا للقرآن. يُشجّع النصوص على تحرير الرقيق كعمل صالح (90:13، 4:92، 5:89، 58:3). لا يُلغى الرق مباشرةً في القرآن، بل يُسلسل التخلّص من خلال الإفلاس.\n\nأُضيف إلى القرآن أن الرق قد أُسند في الحروب (33:50، 8:67). الفقه الإسلامي الكلاسيكي أقرّ بالرق، وحدّد قواعد التعامل معه والإفلاس (كالكتابة). يُشار إلى حديثٍ يحث على تحرير الرقيق كعمل صالح. أُشير إلى تدرج إلغاء الرق في الدول الإسلامية في القرنين التاسع عشر والعشرين، مثل الإمبراطورية العثمانية.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**القرآن والرق**\n\nالقرآن لم يُلغِ الرق صراحة، بل نظّمه كواقع اجتماعي قائم في الجزيرة العربية قبل الإسلام. ذكر \"ما ملكت أيمانكم\" في سياقات متعددة (مثل الزواج والإرث والعلاقات الجنسية)، وسمح باستعباد أسرى الحرب (النساء: 33:50، الأنفال: 8:67 في سياق الغنائم). في الوقت نفسه، حثّ على العتق كعمل صالح أو كفارة:\n\n- البلد 90:12-13 (فك رقبة).\n- النساء 4:92 (كفارة القتل الخطأ).\n- المائدة 5:89 (كفارة اليمين).\n- المجادلة 58:3 (كفارة الظهار).\n\nكما أوصى بالإحسان إلى المماليك (النساء 4:36). لم يرد نص قرآني يحظر الرق أو يأمر بإلغائه فوراً.\n\n**الفقه الإسلامي الكلاسيكي**\n\nفي كتب الفقه (الحنفي، المالكي، الشافعي، الحنبلي) اعتُبر الرق مشروعاً. يجوز استرقاق غير المسلمين في الحرب، ولا يجوز استرقاق المسلم الحر. للعبد حقوق محدودة (الطعام، الكسوة، عدم الإضرار الشديد)، وله طرق للعتق (العتق المباشر، المكاتبة، التدبير، الاستيلاد). من أبرز الأحاديث المستند إليها:\n\n- صحيح البخاري (رقم 2517): \"من أعتق رقبة مسلمة أعتق الله بكل عضو منه عضواً من النار\".\n- صحيح مسلم (رقم 1659): أمر بإطعام المملوك وكسوته وعدم تكليفه ما لا يطيق.\n\nكتب الفقه التفصيلية مثل \"المبسوط\" للسرخسي (الحنفي) و\"المدونة\" لسحنون (المالكي) و\"الأم\" للشافعي تورد أحكام البيع والشراء والزواج والعتق. لم يظهر في الفقه الكلاسيكي (حتى القرن التاسع عشر) قول بوجوب إلغاء الرق كمؤسسة.\n\n**إلغاء الرق في الدول ذات الأغلبية المسلمة**\n\nلم يُلغَ الرق بفتوى أو نص ديني مركزي، بل بقرارات سياسية وتشريعات وطنية في القرنين التاسع عشر والعشرين، غالباً تحت ضغط أوروبي أو ضمن إصلاحات داخلية:\n\n- الدولة العثمانية: منع الاتجار بالرقيق تدريجياً (فرمان 1854-1857، ثم 1908-1909 بعد الدستور الثاني). استمر الرق المنزلي فترة أطول.\n- مصر: منع الاتجار 1877، ثم إلغاء رسمي في القوانين المدنية أوائل القرن العشرين.\n- تونس: ألغى أحمد باي الرق سنة 1846.\n- إيران: أُلغي تدريجياً في الثلاثينيات.\n- السعودية: أُلغي بمرسوم ملكي سنة 1962.\n- اليمن (الشمالي): 1962، والجنوبي بعد الاستقلال.\n- موريتانيا: آخر دولة ألغته رسمياً سنة 1981 (قانون 1981/051)، مع تجريم إضافي سنة 2007.\n\nوقّعت معظم هذه الدول اتفاقيات دولية (مثل اتفاقية 1926 و1956 التابعة لعصبة الأمم والأمم المتحدة). استمر الرق الفعلي أو أشكاله المشابهة في بعض المناطق بعد الإلغاء الرسمي لعقود.\n\n**المصادر الرئيسية المعتمدة**\n\n- القرآن الكريم (النساء 4:36، 4:92؛ المائدة 5:89؛ البلد 90:12-13؛ المجادلة 58:3؛ الأحزاب 33:50).\n- صحيح البخاري وصحيح مسلم (الأحاديث المذكورة أعلاه).\n- Bernard Lewis, *Race and Slavery in the Middle East* (Oxford University Press, 1990).\n- Ehud R. Toledano, *The Ottoman Slave Trade and Its Suppression* (Princeton University Press, 1982) وكتابه *Slavery and Abolition in the Ottoman Middle East* (University of Washington Press, 1998).\n- W. G. Clarence-Smith, *Islam and the Abolition of Slavery* (Oxford University Press, 2006).\n- محمد أبو زهرة، *العلاقات الدولية في الإسلام* (دار القومية، 1964) – للجانب الفقهي التقليدي.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_d48d48a6-c955-9e81-b18a-870cfa6e797e",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 329,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1989,
+    "output_tokens_details": {
+     "reasoning_tokens": 665
+    },
+    "total_tokens": 2318,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 52493500,
+    "context_details": {
+     "input_tokens": 329,
+     "output_tokens": 1996
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**القرآن والرق**\n\nالقرآن لم يُلغِ الرق صراحة، بل نظّمه كواقع اجتماعي قائم في الجزيرة العربية قبل الإسلام. ذكر \"ما ملكت أيمانكم\" في سياقات متعددة (مثل الزواج والإرث والعلاقات الجنسية)، وسمح باستعباد أسرى الحرب (النساء: 33:50، الأنفال: 8:67 في سياق الغنائم). في الوقت نفسه، حثّ على العتق كعمل صالح أو كفارة:\n\n- البلد 90:12-13 (فك رقبة).\n- النساء 4:92 (كفارة القتل الخطأ).\n- المائدة 5:89 (كفارة اليمين).\n- المجادلة 58:3 (كفارة الظهار).\n\nكما أوصى بالإحسان إلى المماليك (النساء 4:36). لم يرد نص قرآني يحظر الرق أو يأمر بإلغائه فوراً.\n\n**الفقه الإسلامي الكلاسيكي**\n\nفي كتب الفقه (الحنفي، المالكي، الشافعي، الحنبلي) اعتُبر الرق مشروعاً. يجوز استرقاق غير المسلمين في الحرب، ولا يجوز استرقاق المسلم الحر. للعبد حقوق محدودة (الطعام، الكسوة، عدم الإضرار الشديد)، وله طرق للعتق (العتق المباشر، المكاتبة، التدبير، الاستيلاد). من أبرز الأحاديث المستند إليها:\n\n- صحيح البخاري (رقم 2517): \"من أعتق رقبة مسلمة أعتق الله بكل عضو منه عضواً من النار\".\n- صحيح مسلم (رقم 1659): أمر بإطعام المملوك وكسوته وعدم تكليفه ما لا يطيق.\n\nكتب الفقه التفصيلية مثل \"المبسوط\" للسرخسي (الحنفي) و\"المدونة\" لسحنون (المالكي) و\"الأم\" للشافعي تورد أحكام البيع والشراء والزواج والعتق. لم يظهر في الفقه الكلاسيكي (حتى القرن التاسع عشر) قول بوجوب إلغاء الرق كمؤسسة.\n\n**إلغاء الرق في الدول ذات الأغلبية المسلمة**\n\nلم يُلغَ الرق بفتوى أو نص ديني مركزي، بل بقرارات سياسية وتشريعات وطنية في القرنين التاسع عشر والعشرين، غالباً تحت ضغط أوروبي أو ضمن إصلاحات داخلية:\n\n- الدولة العثمانية: منع الاتجار بالرقيق تدريجياً (فرمان 1854-1857، ثم 1908-1909 بعد الدستور الثاني). استمر الرق المنزلي فترة أطول.\n- مصر: منع الاتجار 1877، ثم إلغاء رسمي في القوانين المدنية أوائل القرن العشرين.\n- تونس: ألغى أحمد باي الرق سنة 1846.\n- إيران: أُلغي تدريجياً في الثلاثينيات.\n- السعودية: أُلغي بمرسوم ملكي سنة 1962.\n- اليمن (الشمالي): 1962، والجنوبي بعد الاستقلال.\n- موريتانيا: آخر دولة ألغته رسمياً سنة 1981 (قانون 1981/051)، مع تجريم إضافي سنة 2007.\n\nوقّعت معظم هذه الدول اتفاقيات دولية (مثل اتفاقية 1926 و1956 التابعة لعصبة الأمم والأمم المتحدة). استمر الرق الفعلي أو أشكاله المشابهة في بعض المناطق بعد الإلغاء الرسمي لعقود.\n\n**المصادر الرئيسية المعتمدة**\n\n- القرآن الكريم (النساء 4:36، 4:92؛ المائدة 5:89؛ البلد 90:12-13؛ المجادلة 58:3؛ الأحزاب 33:50).\n- صحيح البخاري وصحيح مسلم (الأحاديث المذكورة أعلاه).\n- Bernard Lewis, *Race and Slavery in the Middle East* (Oxford University Press, 1990).\n- Ehud R. Toledano, *The Ottoman Slave Trade and Its Suppression* (Princeton University Press, 1982) وكتابه *Slavery and Abolition in the Ottoman Middle East* (University of Washington Press, 1998).\n- W. G. Clarence-Smith, *Islam and the Abolition of Slavery* (Oxford University Press, 2006).\n- محمد أبو زهرة، *العلاقات الدولية في الإسلام* (دار القومية، 1964) – للجانب الفقهي التقليدي.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 329,
+   "cached_input_tokens": 128,
+   "output_tokens": 1989,
+   "reasoning_tokens": 665,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.005249,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:43:48+00:00",
+  "anthropic_version": null
+ }
+}

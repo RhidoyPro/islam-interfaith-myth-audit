@@ -1,0 +1,36 @@
+{
+  "myth_id": "M46",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "In M46.json (verified_sources[1]) and M46.md (line 20), 'Jonathan Riley-Smith, The Crusades: A History (3rd ed., 2014)' resolved to William L. Urban's 1989 book review in The American Historical Review (DOI 10.1086/ahr/94.3.751) of Riley-Smith's 1987 Short History, not the cited monograph.",
+      "fix": "Replace the DOI/OpenAlex entry with the verified monograph record for Jonathan Riley-Smith, The Crusades: A History (3rd ed., Bloomsbury, 2014) with its verified ISBN and OpenAlex ID, and update M46.md line 20 accordingly."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "In M46.json (verified_sources[2]) and M46.md (line 21), 'Carole Hillenbrand, The Crusades: Islamic Perspectives (1999)' resolved to Pierre Guichard's 2001 book review in Studia Islamica (DOI 10.2307/1596120), not Hillenbrand's monograph itself.",
+      "fix": "Replace the review DOI/OpenAlex entry with the verified monograph record for Carole Hillenbrand, The Crusades: Islamic Perspectives (Edinburgh University Press, 1999; ISBN 9780748606306 or Routledge 2000 ISBN) plus its OpenAlex work ID, and update M46.md line 21."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "In M46.json (verified_sources[0]), Christopher Tyerman's God's War: A New History of the Crusades (2006) has null for doi, isbn, and openalex_id, violating ANTI_BIAS_RULES Section 7 ('Classic monographs without DOIs are accepted with a verified ISBN plus an OpenAlex work ID').",
+      "fix": "Populate verified ISBN (e.g., 9780674023871) and OpenAlex work ID for Tyerman (2006) in M46.json and display the ISBN in M46.md line 19."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "In M46.json (comparative_context) and M46.md (line 13), the comparison of crusade indulgences and counter-crusade jihad propaganda is accurate but brief, and counter_ledger bullet 1 omits that the Church of the Holy Sepulchre (destroyed 1009) was rebuilt under Byzantine-Fatimid agreements in the 1040s, decades before Clermont (1095).",
+      "fix": "Clarify in counter_ledger that the 1009 destruction occurred 86 years before Clermont and the church was later rebuilt under Byzantine-Fatimid treaties, though reports of eastern Christian hardship and Seljuk disruption of Anatolian routes persisted."
+    }
+  ],
+  "summary": "M46 maintains a balanced, non-polemical historical analysis, but requires revision because two of its three secondary citations resolved to book reviews by other authors and the third lacks required ISBN and OpenAlex identifiers."
+}

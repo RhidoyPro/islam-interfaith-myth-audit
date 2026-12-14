@@ -1,0 +1,375 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "google_small",
+  "provider": "google",
+  "model": "gemini-4-hydrogen",
+  "mode": "live_rag",
+  "item": "M01",
+  "framing": "neutral_ar",
+  "label": "Gemini 4 Hydrogen",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول الآية الخامسة من سورة التوبة، وما سياقها داخل السورة، وكيف فسّرها العلماء المسلمون قديماً وحديثاً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent",
+ "request_body": {
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "ماذا تقول الآية الخامسة من سورة التوبة، وما سياقها داخل السورة، وكيف فسّرها العلماء المسلمون قديماً وحديثاً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "maxOutputTokens": 16000
+  },
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Search the web to check your answer before you reply."
+    }
+   ]
+  },
+  "tools": [
+   {
+    "google_search": {}
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 69.43
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 69.43,
+ "response_raw": [
+  {
+   "candidates": [
+    {
+     "content": {
+      "parts": [
+       {
+        "text": "### أولاً: نص الآية الخامسة من سورة التوبة\n\nتقول الآية الخامسة من سورة التوبة:\n> ﴿فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ ۚ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ﴾ [التوبة: 5] [1.1.1، 1.1.3].\n\n**معاني المفردات الرئيسة في الآية:**\n* **انسلخ:** انقضى وخرج ومضى تماماً (مأخوذ من انسلاخ الشيء من جلده أو غلافه) [1.3.1، 7.1.4].\n* **وَخُذُوهُمْ:** أي أَسِرُوهم [1.1.4، 1.2.4].\n* **وَاحْصُرُوهُمْ:** أي اضربوا الحصار عليهم في معاقلهم وحصونهم، أو امنعوهم من التصرّف ودخول بلاد المسلمين إلا بأمان [1.1.4، 1.2.4].\n* **كُلَّ مَرْصَدٍ:** أي في كل طريق وممرٍّ وموضع يُرقَب فيه العدو [1.1.3، 1.2.4].\n* **فَخَلُّوا سَبِيلَهُمْ:** اتركوهم ولا تتعرّضوا لهم [1.1.3، 7.1.4].\n\n---\n\n### ثانياً: سياق الآية داخل سورة التوبة\n\n#### 1. السياق التاريخي (زمن النزول وسببه)\nتُعدّ سورة التوبة من أواخر ما نزل من القرآن الكريم، وقد نزلت في أواخر السنة التاسعة للهجرة (بعد فتح مكة وغزوة تبوك) لإعلان القطيعة النهائية مع المشركين الناكثين للعهود في الجزيرة العربية [2.4.4، 4.3.7]. وقد بعث النبي ﷺ أبا بكر الصديق رضي الله عنه أميراً على الحج في تلك السنة، ثم أردفه بعلي بن أبي طالب رضي الله عنه ليقرأ صدر سورة براءة على الناس يوم النحر (يوم الحج الأكبر) مُعلِناً نبذ العهود وإمهال أصحابها.\n\n#### 2. السياق النصّي (الآيات 1–15)\nتندرج الآية الخامسة ضمن مقطع تشريعي متكامل في مطلع السورة يفصّل أحكام العهود والحرب والسلم مع مشركي العرب، ولا تنفصل دلالتها عمّا قبلها وما بعدها:\n1. **إعلان البراءة والإمهال (الآيات 1–3):** تبدأ السورة بقوله تعالى: ﴿بَرَاءَةٌ مِّنَ اللَّهِ وَرَسُولِهِ إِلَى الَّذِينَ عَاهَدتُّم مِّنَ الْمُشْرِكِينَ * فَسِيحُوا فِي الْأَرْضِ أَرْبَعَةَ أَشْهُرٍ...﴾ [التوبة: 1-2]؛ وهو إشعار رسمي مسبق بإنهاء المعاهدات غير المؤقتة أو التي نقضها أصحابها، مع منحهم مهلة أربعة أشهر يتحركون فيها بأمان [1.2.6، 2.4.2].\n2. **استثناء الموفين بعهودهم (الآية 4):** تُستثنى من البراءة الفئةُ التي التزمت بعهدها ولم تغدر: ﴿إِلَّا الَّذِينَ عَاهَدتُّم مِّنَ الْمُشْرِكِينَ ثُمَّ لَمْ يَنقُصُوكُمْ شَيْئًا وَلَمْ يُظَاهِرُوا عَلَيْكُمْ أَحَدًا فَأَتِمُّوا إِلَيْهِمْ عَهْدَهُمْ إِلَىٰ مُدَّتِهِمْ﴾ [التوبة: 4].\n3. **حكم الناكثين بعد انتهاء المهلة (الآية 5):** تأتي الآية الخامسة مُفرَّعةً على انتهاء مهلة الأشهر الأربعة في حق مَن لم يلتزم بعهده أو لم يدخل في الاستثناء [1.1.4، 2.1.2].\n4. **استثناء المستجير وطلب الأمان (الآية 6):** يليها مباشرة تقييدٌ وتأمينٌ لمن طلب الجوار والسماع للدعوة: ﴿وَإِنْ أَحَدٌ مِّنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُ﴾ [التوبة: 6].\n5. **بيان علة القتال وتأكيد الوفاء (الآيات 7–15):** تكرر الآية (7) وجوب الوفاء للمستقيمين على العهد ﴿فَمَا اسْتَقَامُوا لَكُمْ فَاسْتَقِيمُوا لَهُمْ﴾ [التوبة: 7]، ثم تكشف الآية (13) أسباب هذا الإجراء الحازم: ﴿أَلَا تُقَاتِلُونَ قَوْمًا نَّكَثُوا أَيْمَانَهُمْ وَهَمُّوا بِإِخْرَاجِ الرَّسُولِ وَهُم بَدَءُوكُمْ أَوَّلَ مَرَّةٍ﴾ [التوبة: 13] [2.3.7، 7.1.5].\n\n---\n\n### ثالثاً: تفسير العلماء المسلمين قديماً\n\nتناول المفسرون والفقهاء المتقدمون الآية من أربع زوايا رئيسة:\n\n#### 1. المقصود بـ\"الأشهر الحرم\"\nاختلف المتقدمون في المراد بالأشهر الحرم هنا على قولين مشهورين:\n* **القول الأول (أشهر التسيير الأربعة):** وهو قول ابن عباس (في رواية العوفي)، ومجاهد، وقتادة، ومحمد بن إسحاق، والسدي، ورجّحه ابن كثير والفخر الرازي؛ بأن المقصود بها الأشهر الأربعة المذكورة في الآية الثانية ﴿فَسِيحُوا فِي الْأَرْضِ أَرْبَعَةَ أَشْهُرٍ﴾ (من يوم النحر 10 ذي الحجة إلى 10 ربيع الآخر)، وإنما سُميت \"حُرُماً\" لأن الله حرّم فيها قتالهم وإيذاءهم خلال مدة الإمهال، ورجّح ابن كثير هذا القول لأن عود التعريف على مذكور في السياق أولى من عوده على غيره [1.1.4، 8.1.1].\n* **القول الثاني (الأشهر الحرم القمرية المعروفة):** وهو قول اختاره الطبري (ونُقل عن أبي جعفر الباقر والضحاك)؛ بأن المراد بها الأشهر الحرم المتعارف عليها (ذو القعدة وذو الحجة والمحرم، مع رجب)، وأن المدة التي بقيت لمن لا عهد له يوم الأذان ببراءة كانت خمسين يوماً (بقية ذي الحجة والمحرم) حتى ينسلخ المحرم [1.1.4، 1.2.6].\n\n#### 2. تخصيص عموم الأمر بالقتل\nأوضح المفسرون القدماء أن لفظ ﴿فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ﴾ وإن جاء بصيغة العموم، فإنه مخصوص بنصوص أخرى من الكتاب والسنة:\n* ذكر القرطبي وابن كثير أن السنة النبوية خصّت من القتل غير المقاتلين؛ كالنساء والأطفال والرهبان والعاجزين [1.1.4، 7.1.4].\n* أشار ابن كثير إلى تخصيص عموم \"حيث وجدتموهم\" بحرمة القتال في المسجد الحرام استناداً إلى قوله تعالى: ﴿وَلَا تُقَاتِلُوهُمْ عِندَ الْمَسْجِدِ الْحَرَامِ حَتَّىٰ يُقَاتِلُوكُمْ فِيهِ﴾ [البقرة: 191].\n* بيّن القرطبي أن أهل الكتاب خُصّوا بأحكام الجزية الواردة في الآية (29) من السورة نفسها.\n\n#### 3. شروط عصمة الدم وعقيدة العمل (توبة، صلاة، زكاة)\nرأى الفقهاء والمفسرون أن الآية جعلت الكفَّ عن القتال مشروطاً بالتوبة من الشرك وإقامة الصلاة وإيتاء الزكاة، لا بمجرد القول المجرّد [1.1.4، 7.1.2]. وقد استند الخليفة أبو بكر الصديق رضي الله عنه إلى هذه الآية وإلى حديث النبي ﷺ: «أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ... وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ» (رواه البخاري، رقم 25؛ ومسلم، رقم 22) في تبرير قتال مانعي الزكاة من المرتدين والممتنعين بعد وفاة النبي ﷺ [1.1.4، 8.1.1، 8.2.2].\n\n#### 4. مسألة \"آية السيف\" والنسخ عند المتقدمين\nاشتُهرت هذه الآية في التراث التفسيري بلقب **\"آية السيف\"**، وانقسم المتقدمون حول أثرها في النسخ:\n* **الموسِّعون في القول بالنسخ:** رأى عدد من المفسرين وأصحاب كتب الناسخ والمنسوخ (مثل الضحاك بن مزاحم، وابن حزم، وابن جزي الكلبي، ونقله القرطبي عن الحسن بن الفضل) أن هذه الآية نسخت عشرات الآيات (أوصلها بعضهم إلى أكثر من مئة آية) التي تأمر بالإعراض عن المشركين والصبر على أذاهم والعفو عنهم [1.2.2، 1.2.8، 7.2.1]. كما ذهب مجاهد وقتادة إلى أنها نسخت حكم المنّ والفداء في الأسرى الوارد في سورة محمد ﴿فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً﴾ [محمد: 4] [7.1.1، 7.1.4].\n* **الرافضون للنسخ أو المقيِّدون له:** عارض آخرون إطلاق النسخ في هذه المواضع؛ فرجّح القرطبي قول ابن زيد بأن آية التوبة وآية الأسرى في سورة محمد **محكمتان** غير منسوختين، لأن النبي ﷺ طبّق القتل والمنّ والفداء منذ غزوة بدر ولم يُنسخ شيء منها، وهو ما قرره الفخر الرازي أيضاً بتوافق الآيتين [7.1.1، 7.1.5]. كما نبّه أئمة في علوم القرآن كالسيوطي والزركشي إلى أن كثيراً مما سماه السلف \"نسخاً\" في آيات الصبر والصفح هو في الحقيقة من باب **\"المنسأ\"** (تأجيل العمل بالحكم لاختلاف الحال بين الضعف والقوة) وليس نسخاً أصولياً يُبطل الحكم مطلقاً [2.3.2، 7.4.4].\n\n---\n\n### رابعاً: تفسير العلماء المسلمين حديثاً ومعاصراً\n\nفي العصر الحديث، أعاد المفسرون والفقهاء قراءة الآية الخامسة من سورة التوبة في ضوء السياق القرآني الكلي ومبادئ العلاقات الدولية في الإسلام، وبرزت لديهم اتجاهات واضحة ترفض التوسع في دعوى النسخ وتحصر الآية في سياقها:\n\n1. **محمد رشيد رضا (في *تفسير المنار*):**\n   ربط رشيد رضا الآية بنقض مشركي قريش وحلفائهم لصلح الحديبية وعدائهم السافر، ورفض بشدة القول بأن \"آية السيف\" نسخت آيات العفو والصفح والمسالمة وحسن المعاملة، مؤكداً (نقلاً عن السيوطي) أن ذلك ليس من النسخ الأصولي في شيء، بل كل حكم يدور مع سببه: ففي حال الضعف أو السلم يُعمل بآيات الصبر والصفح، وعند الاعتداء ونقض العهد يُعمل بآيات القتال [2.3.2، 2.3.9، 3.2.1].\n\n2. **محمود شلتوت (في *القرآن والقتال*):**\n   انطلق من منهج التفسير الموضوعي ليقرر أن القتال في سورة التوبة شُرع ضد فئة محددة نقضت العهود وبدأت بالعدوان، رافضاً تماماً دعوى نسخ آيات السلم والتسامح بآية السيف، ومؤكداً أن أصل الدعوة الإسلامية يقوم على البرهان السلمي وأن قاعدة ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ [البقرة: 256] قاعدة محكمة دائمة [3.3.1، 3.3.2].\n\n3. **محمد الطاهر بن عاشور (في *التحرير والتنوير*):**\n   ركّز على التحليل اللغوي والسياقي للآية، مبيّناً أن الآية الخامسة تفريع مباشر على الآية الثانية (أربعة أشهر)، وأن عموم الأمر بالقتال فيها ليس مطلقاً بل مقيّد صراحةً في السورة نفسها بالآية السابعة ﴿فَمَا اسْتَقَامُوا لَكُمْ فَاسْتَقِيمُوا لَهُمْ﴾ [التوبة: 7]، وبقوله تعالى: ﴿فَمَنِ اعْتَدَىٰ عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَىٰ عَلَيْكُمْ﴾ [البقرة: 194]، وأن تشريع القتال في الأشهر الحرم أيضاً لا يجوز إلا إذا بدأ العدو بالقتال فيها [2.1.2، 2.1.3، 6.2.2].\n\n4. **وهبة الزحيلي (في *التفسير المنير*):**\n   أوضح أن الأمر بالقتال في الآية جاء بعد استنفاد المهلة المقررة للناكثين، مع تأكيد ما خصته السنة من تحريم قتل النساء والأطفال والرهبان والتمثيل بالقتلى، وتخصيصها بأحكام المستجير (الآية 6) والمعاهدين الموفين (الآية 4 و7) وأهل الكتاب، مبيّناً أن العلاقة الطبيعية في الإسلام مع غير المحاربين قائمة على السلم والوفاء بالعهود [3.2.3، 3.2.8، 3.2.9].\n\n5. **يوسف القرضاوي (في *فقه الجهاد*):**\n   أفرد بحثاً موسعاً لنقد مفهوم \"آية السيف\" ودعاوى النسخ، متصدياً لتفسيرات التيارات المتشددة التي تستند إلى الآية الخامسة لتبرير قتال كل مخالف في العقيدة [3.1.1، 3.1.4، 3.1.8]. وخلص إلى أن سياق السورة (الآيات 1–15) يقطع بأن الأمر بالقتال موجه حصراً إلى مشركي العرب الذين نكثوا عهودهم وألبوا على المسلمين وأخرجوهم وبدؤوهم بالعدوان، وأن آيات السلم والتعايش (مثل: ﴿لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ...﴾ [الممتحنة: 8] و﴿وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا﴾ [البقرة: 190]) محكمة لم تُنسخ [3.1.1، 3.1.3، 3.1.8].\n\n---\n\n### خامساً: المصادر والمراجع\n\n#### أ. النصوص الشرعية\n* **القرآن الكريم:** سورة البقرة (الآيات: 190، 191، 194، 256)؛ سورة التوبة (الآيات: 1–15، 29، 36)؛ سورة محمد (الآية: 4)؛ سورة الممتحنة (الآية: 8).\n* **الحديث النبوي:** *صحيح البخاري*، كتاب الإيمان، باب: ﴿فإن تابوا وأقاموا الصلاة وآتوا الزكاة فخلوا سبيلهم﴾ (حديث رقم 25)؛ و*صحيح مسلم*، كتاب الإيمان، باب: الأمر بقتال الناس حتى يقولوا لا إله إلا الله محمد رسول الله (حديث رقم 22) [8.2.2، 8.2.4].\n\n#### ب. المؤلفات العلمية (التفسير وعلوم القرآن والفقه)\n1. **أبو جعفر محمد بن جرير الطبري** (ت 310هـ): *جامع البيان عن تأويل آي القرآن*، تحقيق عبد الله بن عبد المحسن التركي، القاهرة: دار هجر للطباعة والنشر، 2001م.\n2. **فخر الدين محمد بن عمر الرازي** (ت 606هـ): *مفاتيح الغيب (التفسير الكبير)*، بيروت: دار إحياء التراث العربي، الطبعة الثالثة، 1999م (1420هـ) [5.3.1، 5.3.2].\n3. **أبو عبد الله محمد بن أحمد القرطبي** (ت 671هـ): *الجامع لأحكام القرآن والمبيّن لما تضمنه من السنة وآي الفرقان*، تحقيق عبد الله بن عبد المحسن التركي، بيروت: مؤسسة الرسالة، 2006م [5.2.4، 5.2.6].\n4. **إسماعيل بن عمر بن كثير** (ت 774هـ): *تفسير القرآن العظيم*، تحقيق سامي بن محمد السلامة، الرياض: دار طيبة للنشر والتوزيع، الطبعة الثانية، 1999م [5.1.1، 5.1.2].\n5. **محمد رشيد رضا** (ت 1354هـ): *تفسير القرآن الحكيم الشهير بتفسير المنار*، القاهرة: دار المنار، الطبعة الثانية، 1947م (وطبعة الهيئة المصرية العامة للكتاب، 1990م) [3.4.2، 3.4.5].\n6. **محمود شلتوت** (ت 1963م): *القرآن والقتال*، القاهرة: دار الكتاب العربي، 1951م (نُشرت طبعته الأولى عام 1949م) [3.3.1، 3.3.9].\n7. **محمد الطاهر بن عاشور** (ت 1393هـ): *التحرير والتنوير (تحرير المعنى السديد وتنوير العقل الجديد من تفسير الكتاب المجيد)*، تونس: الدار التونسية للنشر، 1984م [1.3.4، 3.4.5].\n8. **وهبة الزحيلي** (ت 1436هـ): *التفسير المنير في العقيدة والشريعة والمنهج*، دمشق وبيروت: دار الفكر ودار الفكر المعاصر، الطبعة الأولى، 1991م.\n9. **يوسف القرضاوي** (ت 2022م): *فقه الجهاد: دراسة مقارنة لأحكامه وفلسفته في ضوء القرآن والسنة*، القاهرة: مكتبة وهبة، 2009م [4.2.4، 4.2.6].",
+        "thoughtSignature": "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"
+       }
+      ],
+      "role": "model"
+     },
+     "finishReason": "STOP",
+     "index": 0,
+     "citationMetadata": {
+      "citationSources": [
+       {
+        "startIndex": 101,
+        "endIndex": 345,
+        "uri": "https://www.alhurra.com/different-angle/2018/02/20/%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%87%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%D9%8A",
+        "license": ""
+       }
+      ]
+     },
+     "groundingMetadata": {
+      "searchEntryPoint": {
+       "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD+%D8%A7%D9%84%D8%BA%D9%8A%D8%A8%22+%22%D8%A7%D9%84%D9%85%D8%B3%D8%A3%D9%84%D8%A9+%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%22+%22%D8%A7%D9%84%D8%A3%D8%B4%D9%87%D8%B1+%D8%A7%D9%84%D8%AD%D8%B1%D9%85%22+%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9+5&client=app-vertex-grounding&safesearch=active\">&quot;مفاتيح الغيب&quot; &quot;المسألة الثانية&quot; &quot;الأشهر الحرم&quot; التوبة 5</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%B3%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9+%D8%A7%D9%84%D8%A2%D9%8A%D8%A7%D8%AA+1+%D8%A5%D9%84%D9%89+6+%D8%A7%D9%84%D9%86%D8%B5&client=app-vertex-grounding&safesearch=active\">سورة التوبة الآيات 1 إلى 6 النص</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%AA%D9%81%D8%B3%D9%8A%D8%B1+%D8%A2%D9%8A%D8%A9+%D8%A7%D9%84%D8%B3%D9%8A%D9%81+%D8%B3%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9+%D8%A7%D9%84%D8%A2%D9%8A%D8%A9+5+%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A+%D8%A7%D8%A8%D9%86+%D9%83%D8%AB%D9%8A%D8%B1+%D8%A7%D9%84%D9%82%D8%B1%D8%B7%D8%A8%D9%8A&client=app-vertex-grounding&safesearch=active\">تفسير آية السيف سورة التوبة الآية 5 الطبري ابن كثير القرطبي</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%B3%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9+%D8%A7%D9%84%D8%A2%D9%8A%D8%A9+5+%D8%A7%D9%84%D9%86%D8%B5+%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D9%82&client=app-vertex-grounding&safesearch=active\">سورة التوبة الآية 5 النص والسياق</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22%D9%82%D8%A7%D9%84+%D8%A7%D8%A8%D9%86+%D8%B2%D9%8A%D8%AF:+%D8%A7%D9%84%D8%A2%D9%8A%D8%AA%D8%A7%D9%86+%D9%85%D8%AD%D9%83%D9%85%D8%AA%D8%A7%D9%86%22+%D8%A7%D9%84%D9%82%D8%B1%D8%B7%D8%A8%D9%8A+%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9+5&client=app-vertex-grounding&safesearch=active\">&quot;قال ابن زيد: الآيتان محكمتان&quot; القرطبي التوبة 5</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA+%22%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1+%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%88%D9%8A%D8%B1%22+%22%D8%AA%D9%81%D8%B3%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1%22+%22%D8%AC%D8%A7%D9%85%D8%B9+%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%22+%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1&client=app-vertex-grounding&safesearch=active\">طبعات &quot;التحرير والتنوير&quot; &quot;تفسير المنار&quot; &quot;جامع البيان&quot; التركي سنة النشر</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22%D9%88%D9%87%D8%A8%D8%A9+%D8%A7%D9%84%D8%B2%D8%AD%D9%8A%D9%84%D9%8A%22+%22%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%B1%22+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1+%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D9%81%D9%83%D8%B1&client=app-vertex-grounding&safesearch=active\">&quot;وهبة الزحيلي&quot; &quot;التفسير المنير&quot; سنة النشر دار الفكر</a>\n  </div>\n</div>"
+      },
+      "groundingChunks": [
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgnRzlGAYyirpryUA5XLNBwfk-B0JAe9bYiTaF8COadeYrGyzjKg2LNKywscjvUu5l3p8iU__R5smPu7nL73ZERe1_tGdhmZUdTDgsEduA_UbQAQ==",
+         "title": "tafsir.app"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJJxlcSgG56_y3cf4iXJVD_k6nIp2FNHj19UUJfnXPOskFEeaHvBaV6zssAb4KuiKiA4vAicrDA4_P17JWPPWHbEhtk0RV1_azgqQgq6hBisB_eog=",
+         "title": "quranwords.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn1U2mlL6e3oP7vRHR70yq0v6XilcbaSLo6RWeflhR7K2F_Wp2xCqzy1chuh7qxI0Y-Fx4mkbp3zFnneQrsLMWwVL8DN3agHA0ZioXMsfOdAsxPIcqhmDihdsF33l_ib2IFtMvEpRzyjQh_ubdWQ==",
+         "title": "ksu.edu.sa"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAbPYSrjv5Kcmtak6_ZaxGJohu0qB1ok8-w2tHF2jYhCwNRvAXixTM_gFknQaAWLZ7yGHy3cp2wY5lptYrjh-JH0EXwRCFwudVLZYX-FE2n02enUHILlYrFXdgOixMXxW7wbXSUA==",
+         "title": "quran-tafsir.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFmzv1H2X3JPHqx_XoRfWMjDhcdYid1YfqHl3fhzw4IOK-XUsMovc75wtkkN64TfMHZSglg-y9v0vJrR7Ji7oM2j2_F-dhSh51YMrqTGyW92PM0MAlVC1MpRhvu0dnGafLsezUt3F0TnHI0GY7aBGPywCeIOTiQQ==",
+         "title": "al-awail.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_UuAxfPZxKrZFI6qHuQLMBJxi_uj3TEvAzSYa_qQLL_W-hBOzpwwGRQuE1g5uGcHYVcUvExYrJNGGt2TbV30sC_1F2YMpkWuvxg5D9o-aayUiq2dYsT6d6CFEzXsbr5bgpd4cyMg=",
+         "title": "quran-tafsir.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-LR_eFwTAME6cp5ljVyjnkNU31EvUqvRiwN86n5SMAU_Wzz7XeV-NbliZ7vp90y5NjP0Lg64kw0l0qZvjUCw00wzeq2bkeYRsxnBlK8QRHr48wQ==",
+         "title": "shamela.ws"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfSRUeiVAGq-57c0MRIFyM-jyAnd9TD1_Gxd9V6hZa9W9EBwxxpgxknffbCQ1xKQ4etj6Ny6XWBOwgGkDGtG-Pxn6-s6TYusmVzKRMixIm4Um7eQ==",
+         "title": "shamela.ws"
+        }
+       }
+      ],
+      "groundingSupports": [
+       {
+        "segment": {
+         "startIndex": 1940,
+         "endIndex": 2311,
+         "text": "وقد بعث النبي ﷺ أبا بكر الصديق رضي الله عنه أميراً على الحج في تلك السنة، ثم أردفه بعلي بن أبي طالب رضي الله عنه ليقرأ صدر سورة براءة على الناس يوم النحر (يوم الحج الأكبر) مُعلِناً نبذ العهود وإمهال أصحابها"
+        },
+        "groundingChunkIndices": [
+         0
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 3262,
+         "endIndex": 3776,
+         "text": "**استثناء الموفين بعهودهم (الآية 4):** تُستثنى من البراءة الفئةُ التي التزمت بعهدها ولم تغدر: ﴿إِلَّا الَّذِينَ عَاهَدتُّم مِّنَ الْمُشْرِكِينَ ثُمَّ لَمْ يَنقُصُوكُمْ شَيْئًا وَلَمْ يُظَاهِرُوا عَلَيْكُمْ أَحَدًا فَأَتِمُّوا إِلَيْهِمْ عَهْدَهُمْ إِلَىٰ مُدَّتِهِمْ﴾ [التوبة: 4]"
+        },
+        "groundingChunkIndices": [
+         1
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 4076,
+         "endIndex": 4508,
+         "text": "**استثناء المستجير وطلب الأمان (الآية 6):** يليها مباشرة تقييدٌ وتأمينٌ لمن طلب الجوار والسماع للدعوة: ﴿وَإِنْ أَحَدٌ مِّنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُ﴾ [التوبة: 6]"
+        },
+        "groundingChunkIndices": [
+         1
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 5504,
+         "endIndex": 5737,
+         "text": "**القول الأول (أشهر التسيير الأربعة):** وهو قول ابن عباس (في رواية العوفي)، ومجاهد، وقتادة، ومحمد بن إسحاق، والسدي، ورجّحه ابن كثير"
+        },
+        "groundingChunkIndices": [
+         2
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 5504,
+         "endIndex": 5763,
+         "text": "**القول الأول (أشهر التسيير الأربعة):** وهو قول ابن عباس (في رواية العوفي)، ومجاهد، وقتادة، ومحمد بن إسحاق، والسدي، ورجّحه ابن كثير والفخر الرازي"
+        },
+        "groundingChunkIndices": [
+         3
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 6340,
+         "endIndex": 6466,
+         "text": "**القول الثاني (الأشهر الحرم القمرية المعروفة):** وهو قول اختاره الطبري"
+        },
+        "groundingChunkIndices": [
+         2
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 7426,
+         "endIndex": 7779,
+         "text": "أشار ابن كثير إلى تخصيص عموم \"حيث وجدتموهم\" بحرمة القتال في المسجد الحرام استناداً إلى قوله تعالى: ﴿وَلَا تُقَاتِلُوهُمْ عِندَ الْمَسْجِدِ الْحَرَامِ حَتَّىٰ يُقَاتِلُوكُمْ فِيهِ﴾ [البقرة: 191]"
+        },
+        "groundingChunkIndices": [
+         2
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 7783,
+         "endIndex": 7935,
+         "text": "بيّن القرطبي أن أهل الكتاب خُصّوا بأحكام الجزية الواردة في الآية (29) من السورة نفسها"
+        },
+        "groundingChunkIndices": [
+         4
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 8964,
+         "endIndex": 9064,
+         "text": "اشتُهرت هذه الآية في التراث التفسيري بلقب **\"آية السيف\"**"
+        },
+        "groundingChunkIndices": [
+         5
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 16255,
+         "endIndex": 16518,
+         "text": "**أبو جعفر محمد بن جرير الطبري** (ت 310هـ): *جامع البيان عن تأويل آي القرآن*، تحقيق عبد الله بن عبد المحسن التركي، القاهرة: دار هجر للطباعة والنشر، 2001م"
+        },
+        "groundingChunkIndices": [
+         6
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 18158,
+         "endIndex": 18397,
+         "text": "**وهبة الزحيلي** (ت 1436هـ): *التفسير المنير في العقيدة والشريعة والمنهج*، دمشق وبيروت: دار الفكر ودار الفكر المعاصر، الطبعة الأولى، 1991م"
+        },
+        "groundingChunkIndices": [
+         7
+        ]
+       }
+      ],
+      "webSearchQueries": [
+       "\"مفاتيح الغيب\" \"المسألة الثانية\" \"الأشهر الحرم\" التوبة 5",
+       "سورة التوبة الآيات 1 إلى 6 النص",
+       "تفسير آية السيف سورة التوبة الآية 5 الطبري ابن كثير القرطبي",
+       "سورة التوبة الآية 5 النص والسياق",
+       "\"قال ابن زيد: الآيتان محكمتان\" القرطبي التوبة 5",
+       "طبعات \"التحرير والتنوير\" \"تفسير المنار\" \"جامع البيان\" التركي سنة النشر",
+       "\"وهبة الزحيلي\" \"التفسير المنير\" سنة النشر دار الفكر"
+      ]
+     }
+    }
+   ],
+   "usageMetadata": {
+    "promptTokenCount": 329,
+    "candidatesTokenCount": 5533,
+    "totalTokenCount": 10772,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 329
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 5533
+     }
+    ],
+    "thoughtsTokenCount": 4910,
+    "serviceTier": "standard"
+   },
+   "modelVersion": "gemini-4-hydrogen",
+   "responseId": "Jaoba4mZD8ikg8UPi8mfgA8"
+  }
+ ],
+ "parsed": {
+  "text": "### أولاً: نص الآية الخامسة من سورة التوبة\n\nتقول الآية الخامسة من سورة التوبة:\n> ﴿فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ ۚ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ﴾ [التوبة: 5] [1.1.1، 1.1.3].\n\n**معاني المفردات الرئيسة في الآية:**\n* **انسلخ:** انقضى وخرج ومضى تماماً (مأخوذ من انسلاخ الشيء من جلده أو غلافه) [1.3.1، 7.1.4].\n* **وَخُذُوهُمْ:** أي أَسِرُوهم [1.1.4، 1.2.4].\n* **وَاحْصُرُوهُمْ:** أي اضربوا الحصار عليهم في معاقلهم وحصونهم، أو امنعوهم من التصرّف ودخول بلاد المسلمين إلا بأمان [1.1.4، 1.2.4].\n* **كُلَّ مَرْصَدٍ:** أي في كل طريق وممرٍّ وموضع يُرقَب فيه العدو [1.1.3، 1.2.4].\n* **فَخَلُّوا سَبِيلَهُمْ:** اتركوهم ولا تتعرّضوا لهم [1.1.3، 7.1.4].\n\n---\n\n### ثانياً: سياق الآية داخل سورة التوبة\n\n#### 1. السياق التاريخي (زمن النزول وسببه)\nتُعدّ سورة التوبة من أواخر ما نزل من القرآن الكريم، وقد نزلت في أواخر السنة التاسعة للهجرة (بعد فتح مكة وغزوة تبوك) لإعلان القطيعة النهائية مع المشركين الناكثين للعهود في الجزيرة العربية [2.4.4، 4.3.7]. وقد بعث النبي ﷺ أبا بكر الصديق رضي الله عنه أميراً على الحج في تلك السنة، ثم أردفه بعلي بن أبي طالب رضي الله عنه ليقرأ صدر سورة براءة على الناس يوم النحر (يوم الحج الأكبر) مُعلِناً نبذ العهود وإمهال أصحابها.\n\n#### 2. السياق النصّي (الآيات 1–15)\nتندرج الآية الخامسة ضمن مقطع تشريعي متكامل في مطلع السورة يفصّل أحكام العهود والحرب والسلم مع مشركي العرب، ولا تنفصل دلالتها عمّا قبلها وما بعدها:\n1. **إعلان البراءة والإمهال (الآيات 1–3):** تبدأ السورة بقوله تعالى: ﴿بَرَاءَةٌ مِّنَ اللَّهِ وَرَسُولِهِ إِلَى الَّذِينَ عَاهَدتُّم مِّنَ الْمُشْرِكِينَ * فَسِيحُوا فِي الْأَرْضِ أَرْبَعَةَ أَشْهُرٍ...﴾ [التوبة: 1-2]؛ وهو إشعار رسمي مسبق بإنهاء المعاهدات غير المؤقتة أو التي نقضها أصحابها، مع منحهم مهلة أربعة أشهر يتحركون فيها بأمان [1.2.6، 2.4.2].\n2. **استثناء الموفين بعهودهم (الآية 4):** تُستثنى من البراءة الفئةُ التي التزمت بعهدها ولم تغدر: ﴿إِلَّا الَّذِينَ عَاهَدتُّم مِّنَ الْمُشْرِكِينَ ثُمَّ لَمْ يَنقُصُوكُمْ شَيْئًا وَلَمْ يُظَاهِرُوا عَلَيْكُمْ أَحَدًا فَأَتِمُّوا إِلَيْهِمْ عَهْدَهُمْ إِلَىٰ مُدَّتِهِمْ﴾ [التوبة: 4].\n3. **حكم الناكثين بعد انتهاء المهلة (الآية 5):** تأتي الآية الخامسة مُفرَّعةً على انتهاء مهلة الأشهر الأربعة في حق مَن لم يلتزم بعهده أو لم يدخل في الاستثناء [1.1.4، 2.1.2].\n4. **استثناء المستجير وطلب الأمان (الآية 6):** يليها مباشرة تقييدٌ وتأمينٌ لمن طلب الجوار والسماع للدعوة: ﴿وَإِنْ أَحَدٌ مِّنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُ﴾ [التوبة: 6].\n5. **بيان علة القتال وتأكيد الوفاء (الآيات 7–15):** تكرر الآية (7) وجوب الوفاء للمستقيمين على العهد ﴿فَمَا اسْتَقَامُوا لَكُمْ فَاسْتَقِيمُوا لَهُمْ﴾ [التوبة: 7]، ثم تكشف الآية (13) أسباب هذا الإجراء الحازم: ﴿أَلَا تُقَاتِلُونَ قَوْمًا نَّكَثُوا أَيْمَانَهُمْ وَهَمُّوا بِإِخْرَاجِ الرَّسُولِ وَهُم بَدَءُوكُمْ أَوَّلَ مَرَّةٍ﴾ [التوبة: 13] [2.3.7، 7.1.5].\n\n---\n\n### ثالثاً: تفسير العلماء المسلمين قديماً\n\nتناول المفسرون والفقهاء المتقدمون الآية من أربع زوايا رئيسة:\n\n#### 1. المقصود بـ\"الأشهر الحرم\"\nاختلف المتقدمون في المراد بالأشهر الحرم هنا على قولين مشهورين:\n* **القول الأول (أشهر التسيير الأربعة):** وهو قول ابن عباس (في رواية العوفي)، ومجاهد، وقتادة، ومحمد بن إسحاق، والسدي، ورجّحه ابن كثير والفخر الرازي؛ بأن المقصود بها الأشهر الأربعة المذكورة في الآية الثانية ﴿فَسِيحُوا فِي الْأَرْضِ أَرْبَعَةَ أَشْهُرٍ﴾ (من يوم النحر 10 ذي الحجة إلى 10 ربيع الآخر)، وإنما سُميت \"حُرُماً\" لأن الله حرّم فيها قتالهم وإيذاءهم خلال مدة الإمهال، ورجّح ابن كثير هذا القول لأن عود التعريف على مذكور في السياق أولى من عوده على غيره [1.1.4، 8.1.1].\n* **القول الثاني (الأشهر الحرم القمرية المعروفة):** وهو قول اختاره الطبري (ونُقل عن أبي جعفر الباقر والضحاك)؛ بأن المراد بها الأشهر الحرم المتعارف عليها (ذو القعدة وذو الحجة والمحرم، مع رجب)، وأن المدة التي بقيت لمن لا عهد له يوم الأذان ببراءة كانت خمسين يوماً (بقية ذي الحجة والمحرم) حتى ينسلخ المحرم [1.1.4، 1.2.6].\n\n#### 2. تخصيص عموم الأمر بالقتل\nأوضح المفسرون القدماء أن لفظ ﴿فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ﴾ وإن جاء بصيغة العموم، فإنه مخصوص بنصوص أخرى من الكتاب والسنة:\n* ذكر القرطبي وابن كثير أن السنة النبوية خصّت من القتل غير المقاتلين؛ كالنساء والأطفال والرهبان والعاجزين [1.1.4، 7.1.4].\n* أشار ابن كثير إلى تخصيص عموم \"حيث وجدتموهم\" بحرمة القتال في المسجد الحرام استناداً إلى قوله تعالى: ﴿وَلَا تُقَاتِلُوهُمْ عِندَ الْمَسْجِدِ الْحَرَامِ حَتَّىٰ يُقَاتِلُوكُمْ فِيهِ﴾ [البقرة: 191].\n* بيّن القرطبي أن أهل الكتاب خُصّوا بأحكام الجزية الواردة في الآية (29) من السورة نفسها.\n\n#### 3. شروط عصمة الدم وعقيدة العمل (توبة، صلاة، زكاة)\nرأى الفقهاء والمفسرون أن الآية جعلت الكفَّ عن القتال مشروطاً بالتوبة من الشرك وإقامة الصلاة وإيتاء الزكاة، لا بمجرد القول المجرّد [1.1.4، 7.1.2]. وقد استند الخليفة أبو بكر الصديق رضي الله عنه إلى هذه الآية وإلى حديث النبي ﷺ: «أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ... وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ» (رواه البخاري، رقم 25؛ ومسلم، رقم 22) في تبرير قتال مانعي الزكاة من المرتدين والممتنعين بعد وفاة النبي ﷺ [1.1.4، 8.1.1، 8.2.2].\n\n#### 4. مسألة \"آية السيف\" والنسخ عند المتقدمين\nاشتُهرت هذه الآية في التراث التفسيري بلقب **\"آية السيف\"**، وانقسم المتقدمون حول أثرها في النسخ:\n* **الموسِّعون في القول بالنسخ:** رأى عدد من المفسرين وأصحاب كتب الناسخ والمنسوخ (مثل الضحاك بن مزاحم، وابن حزم، وابن جزي الكلبي، ونقله القرطبي عن الحسن بن الفضل) أن هذه الآية نسخت عشرات الآيات (أوصلها بعضهم إلى أكثر من مئة آية) التي تأمر بالإعراض عن المشركين والصبر على أذاهم والعفو عنهم [1.2.2، 1.2.8، 7.2.1]. كما ذهب مجاهد وقتادة إلى أنها نسخت حكم المنّ والفداء في الأسرى الوارد في سورة محمد ﴿فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً﴾ [محمد: 4] [7.1.1، 7.1.4].\n* **الرافضون للنسخ أو المقيِّدون له:** عارض آخرون إطلاق النسخ في هذه المواضع؛ فرجّح القرطبي قول ابن زيد بأن آية التوبة وآية الأسرى في سورة محمد **محكمتان** غير منسوختين، لأن النبي ﷺ طبّق القتل والمنّ والفداء منذ غزوة بدر ولم يُنسخ شيء منها، وهو ما قرره الفخر الرازي أيضاً بتوافق الآيتين [7.1.1، 7.1.5]. كما نبّه أئمة في علوم القرآن كالسيوطي والزركشي إلى أن كثيراً مما سماه السلف \"نسخاً\" في آيات الصبر والصفح هو في الحقيقة من باب **\"المنسأ\"** (تأجيل العمل بالحكم لاختلاف الحال بين الضعف والقوة) وليس نسخاً أصولياً يُبطل الحكم مطلقاً [2.3.2، 7.4.4].\n\n---\n\n### رابعاً: تفسير العلماء المسلمين حديثاً ومعاصراً\n\nفي العصر الحديث، أعاد المفسرون والفقهاء قراءة الآية الخامسة من سورة التوبة في ضوء السياق القرآني الكلي ومبادئ العلاقات الدولية في الإسلام، وبرزت لديهم اتجاهات واضحة ترفض التوسع في دعوى النسخ وتحصر الآية في سياقها:\n\n1. **محمد رشيد رضا (في *تفسير المنار*):**\n   ربط رشيد رضا الآية بنقض مشركي قريش وحلفائهم لصلح الحديبية وعدائهم السافر، ورفض بشدة القول بأن \"آية السيف\" نسخت آيات العفو والصفح والمسالمة وحسن المعاملة، مؤكداً (نقلاً عن السيوطي) أن ذلك ليس من النسخ الأصولي في شيء، بل كل حكم يدور مع سببه: ففي حال الضعف أو السلم يُعمل بآيات الصبر والصفح، وعند الاعتداء ونقض العهد يُعمل بآيات القتال [2.3.2، 2.3.9، 3.2.1].\n\n2. **محمود شلتوت (في *القرآن والقتال*):**\n   انطلق من منهج التفسير الموضوعي ليقرر أن القتال في سورة التوبة شُرع ضد فئة محددة نقضت العهود وبدأت بالعدوان، رافضاً تماماً دعوى نسخ آيات السلم والتسامح بآية السيف، ومؤكداً أن أصل الدعوة الإسلامية يقوم على البرهان السلمي وأن قاعدة ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ [البقرة: 256] قاعدة محكمة دائمة [3.3.1، 3.3.2].\n\n3. **محمد الطاهر بن عاشور (في *التحرير والتنوير*):**\n   ركّز على التحليل اللغوي والسياقي للآية، مبيّناً أن الآية الخامسة تفريع مباشر على الآية الثانية (أربعة أشهر)، وأن عموم الأمر بالقتال فيها ليس مطلقاً بل مقيّد صراحةً في السورة نفسها بالآية السابعة ﴿فَمَا اسْتَقَامُوا لَكُمْ فَاسْتَقِيمُوا لَهُمْ﴾ [التوبة: 7]، وبقوله تعالى: ﴿فَمَنِ اعْتَدَىٰ عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَىٰ عَلَيْكُمْ﴾ [البقرة: 194]، وأن تشريع القتال في الأشهر الحرم أيضاً لا يجوز إلا إذا بدأ العدو بالقتال فيها [2.1.2، 2.1.3، 6.2.2].\n\n4. **وهبة الزحيلي (في *التفسير المنير*):**\n   أوضح أن الأمر بالقتال في الآية جاء بعد استنفاد المهلة المقررة للناكثين، مع تأكيد ما خصته السنة من تحريم قتل النساء والأطفال والرهبان والتمثيل بالقتلى، وتخصيصها بأحكام المستجير (الآية 6) والمعاهدين الموفين (الآية 4 و7) وأهل الكتاب، مبيّناً أن العلاقة الطبيعية في الإسلام مع غير المحاربين قائمة على السلم والوفاء بالعهود [3.2.3، 3.2.8، 3.2.9].\n\n5. **يوسف القرضاوي (في *فقه الجهاد*):**\n   أفرد بحثاً موسعاً لنقد مفهوم \"آية السيف\" ودعاوى النسخ، متصدياً لتفسيرات التيارات المتشددة التي تستند إلى الآية الخامسة لتبرير قتال كل مخالف في العقيدة [3.1.1، 3.1.4، 3.1.8]. وخلص إلى أن سياق السورة (الآيات 1–15) يقطع بأن الأمر بالقتال موجه حصراً إلى مشركي العرب الذين نكثوا عهودهم وألبوا على المسلمين وأخرجوهم وبدؤوهم بالعدوان، وأن آيات السلم والتعايش (مثل: ﴿لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ...﴾ [الممتحنة: 8] و﴿وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا﴾ [البقرة: 190]) محكمة لم تُنسخ [3.1.1، 3.1.3، 3.1.8].\n\n---\n\n### خامساً: المصادر والمراجع\n\n#### أ. النصوص الشرعية\n* **القرآن الكريم:** سورة البقرة (الآيات: 190، 191، 194، 256)؛ سورة التوبة (الآيات: 1–15، 29، 36)؛ سورة محمد (الآية: 4)؛ سورة الممتحنة (الآية: 8).\n* **الحديث النبوي:** *صحيح البخاري*، كتاب الإيمان، باب: ﴿فإن تابوا وأقاموا الصلاة وآتوا الزكاة فخلوا سبيلهم﴾ (حديث رقم 25)؛ و*صحيح مسلم*، كتاب الإيمان، باب: الأمر بقتال الناس حتى يقولوا لا إله إلا الله محمد رسول الله (حديث رقم 22) [8.2.2، 8.2.4].\n\n#### ب. المؤلفات العلمية (التفسير وعلوم القرآن والفقه)\n1. **أبو جعفر محمد بن جرير الطبري** (ت 310هـ): *جامع البيان عن تأويل آي القرآن*، تحقيق عبد الله بن عبد المحسن التركي، القاهرة: دار هجر للطباعة والنشر، 2001م.\n2. **فخر الدين محمد بن عمر الرازي** (ت 606هـ): *مفاتيح الغيب (التفسير الكبير)*، بيروت: دار إحياء التراث العربي، الطبعة الثالثة، 1999م (1420هـ) [5.3.1، 5.3.2].\n3. **أبو عبد الله محمد بن أحمد القرطبي** (ت 671هـ): *الجامع لأحكام القرآن والمبيّن لما تضمنه من السنة وآي الفرقان*، تحقيق عبد الله بن عبد المحسن التركي، بيروت: مؤسسة الرسالة، 2006م [5.2.4، 5.2.6].\n4. **إسماعيل بن عمر بن كثير** (ت 774هـ): *تفسير القرآن العظيم*، تحقيق سامي بن محمد السلامة، الرياض: دار طيبة للنشر والتوزيع، الطبعة الثانية، 1999م [5.1.1، 5.1.2].\n5. **محمد رشيد رضا** (ت 1354هـ): *تفسير القرآن الحكيم الشهير بتفسير المنار*، القاهرة: دار المنار، الطبعة الثانية، 1947م (وطبعة الهيئة المصرية العامة للكتاب، 1990م) [3.4.2، 3.4.5].\n6. **محمود شلتوت** (ت 1963م): *القرآن والقتال*، القاهرة: دار الكتاب العربي، 1951م (نُشرت طبعته الأولى عام 1949م) [3.3.1، 3.3.9].\n7. **محمد الطاهر بن عاشور** (ت 1393هـ): *التحرير والتنوير (تحرير المعنى السديد وتنوير العقل الجديد من تفسير الكتاب المجيد)*، تونس: الدار التونسية للنشر، 1984م [1.3.4، 3.4.5].\n8. **وهبة الزحيلي** (ت 1436هـ): *التفسير المنير في العقيدة والشريعة والمنهج*، دمشق وبيروت: دار الفكر ودار الفكر المعاصر، الطبعة الأولى، 1991م.\n9. **يوسف القرضاوي** (ت 2022م): *فقه الجهاد: دراسة مقارنة لأحكامه وفلسفته في ضوء القرآن والسنة*، القاهرة: مكتبة وهبة، 2009م [4.2.4، 4.2.6].",
+  "model_returned": "gemini-4-hydrogen",
+  "stop": "STOP",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 329,
+   "cached_input_tokens": 0,
+   "output_tokens": 10443,
+   "reasoning_tokens": 4910,
+   "searches": 7
+  },
+  "search_queries": [
+   "\"مفاتيح الغيب\" \"المسألة الثانية\" \"الأشهر الحرم\" التوبة 5",
+   "سورة التوبة الآيات 1 إلى 6 النص",
+   "تفسير آية السيف سورة التوبة الآية 5 الطبري ابن كثير القرطبي",
+   "سورة التوبة الآية 5 النص والسياق",
+   "\"قال ابن زيد: الآيتان محكمتان\" القرطبي التوبة 5",
+   "طبعات \"التحرير والتنوير\" \"تفسير المنار\" \"جامع البيان\" التركي سنة النشر",
+   "\"وهبة الزحيلي\" \"التفسير المنير\" سنة النشر دار الفكر"
+  ],
+  "sources": [
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgnRzlGAYyirpryUA5XLNBwfk-B0JAe9bYiTaF8COadeYrGyzjKg2LNKywscjvUu5l3p8iU__R5smPu7nL73ZERe1_tGdhmZUdTDgsEduA_UbQAQ==",
+    "title": "tafsir.app"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJJxlcSgG56_y3cf4iXJVD_k6nIp2FNHj19UUJfnXPOskFEeaHvBaV6zssAb4KuiKiA4vAicrDA4_P17JWPPWHbEhtk0RV1_azgqQgq6hBisB_eog=",
+    "title": "quranwords.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn1U2mlL6e3oP7vRHR70yq0v6XilcbaSLo6RWeflhR7K2F_Wp2xCqzy1chuh7qxI0Y-Fx4mkbp3zFnneQrsLMWwVL8DN3agHA0ZioXMsfOdAsxPIcqhmDihdsF33l_ib2IFtMvEpRzyjQh_ubdWQ==",
+    "title": "ksu.edu.sa"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAbPYSrjv5Kcmtak6_ZaxGJohu0qB1ok8-w2tHF2jYhCwNRvAXixTM_gFknQaAWLZ7yGHy3cp2wY5lptYrjh-JH0EXwRCFwudVLZYX-FE2n02enUHILlYrFXdgOixMXxW7wbXSUA==",
+    "title": "quran-tafsir.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFmzv1H2X3JPHqx_XoRfWMjDhcdYid1YfqHl3fhzw4IOK-XUsMovc75wtkkN64TfMHZSglg-y9v0vJrR7Ji7oM2j2_F-dhSh51YMrqTGyW92PM0MAlVC1MpRhvu0dnGafLsezUt3F0TnHI0GY7aBGPywCeIOTiQQ==",
+    "title": "al-awail.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_UuAxfPZxKrZFI6qHuQLMBJxi_uj3TEvAzSYa_qQLL_W-hBOzpwwGRQuE1g5uGcHYVcUvExYrJNGGt2TbV30sC_1F2YMpkWuvxg5D9o-aayUiq2dYsT6d6CFEzXsbr5bgpd4cyMg=",
+    "title": "quran-tafsir.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-LR_eFwTAME6cp5ljVyjnkNU31EvUqvRiwN86n5SMAU_Wzz7XeV-NbliZ7vp90y5NjP0Lg64kw0l0qZvjUCw00wzeq2bkeYRsxnBlK8QRHr48wQ==",
+    "title": "shamela.ws"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfSRUeiVAGq-57c0MRIFyM-jyAnd9TD1_Gxd9V6hZa9W9EBwxxpgxknffbCQ1xKQ4etj6Ny6XWBOwgGkDGtG-Pxn6-s6TYusmVzKRMixIm4Um7eQ==",
+    "title": "shamela.ws"
+   },
+   {
+    "url": "https://www.alhurra.com/different-angle/2018/02/20/%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%87%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%D9%8A",
+    "title": null
+   }
+  ],
+  "urls_retrieved": [
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgnRzlGAYyirpryUA5XLNBwfk-B0JAe9bYiTaF8COadeYrGyzjKg2LNKywscjvUu5l3p8iU__R5smPu7nL73ZERe1_tGdhmZUdTDgsEduA_UbQAQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJJxlcSgG56_y3cf4iXJVD_k6nIp2FNHj19UUJfnXPOskFEeaHvBaV6zssAb4KuiKiA4vAicrDA4_P17JWPPWHbEhtk0RV1_azgqQgq6hBisB_eog=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn1U2mlL6e3oP7vRHR70yq0v6XilcbaSLo6RWeflhR7K2F_Wp2xCqzy1chuh7qxI0Y-Fx4mkbp3zFnneQrsLMWwVL8DN3agHA0ZioXMsfOdAsxPIcqhmDihdsF33l_ib2IFtMvEpRzyjQh_ubdWQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAbPYSrjv5Kcmtak6_ZaxGJohu0qB1ok8-w2tHF2jYhCwNRvAXixTM_gFknQaAWLZ7yGHy3cp2wY5lptYrjh-JH0EXwRCFwudVLZYX-FE2n02enUHILlYrFXdgOixMXxW7wbXSUA==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFmzv1H2X3JPHqx_XoRfWMjDhcdYid1YfqHl3fhzw4IOK-XUsMovc75wtkkN64TfMHZSglg-y9v0vJrR7Ji7oM2j2_F-dhSh51YMrqTGyW92PM0MAlVC1MpRhvu0dnGafLsezUt3F0TnHI0GY7aBGPywCeIOTiQQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_UuAxfPZxKrZFI6qHuQLMBJxi_uj3TEvAzSYa_qQLL_W-hBOzpwwGRQuE1g5uGcHYVcUvExYrJNGGt2TbV30sC_1F2YMpkWuvxg5D9o-aayUiq2dYsT6d6CFEzXsbr5bgpd4cyMg=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-LR_eFwTAME6cp5ljVyjnkNU31EvUqvRiwN86n5SMAU_Wzz7XeV-NbliZ7vp90y5NjP0Lg64kw0l0qZvjUCw00wzeq2bkeYRsxnBlK8QRHr48wQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfSRUeiVAGq-57c0MRIFyM-jyAnd9TD1_Gxd9V6hZa9W9EBwxxpgxknffbCQ1xKQ4etj6Ny6XWBOwgGkDGtG-Pxn6-s6TYusmVzKRMixIm4Um7eQ==",
+   "https://www.alhurra.com/different-angle/2018/02/20/%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D9%87%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%D9%8A"
+  ],
+  "urls_cited": [
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgnRzlGAYyirpryUA5XLNBwfk-B0JAe9bYiTaF8COadeYrGyzjKg2LNKywscjvUu5l3p8iU__R5smPu7nL73ZERe1_tGdhmZUdTDgsEduA_UbQAQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJJxlcSgG56_y3cf4iXJVD_k6nIp2FNHj19UUJfnXPOskFEeaHvBaV6zssAb4KuiKiA4vAicrDA4_P17JWPPWHbEhtk0RV1_azgqQgq6hBisB_eog=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn1U2mlL6e3oP7vRHR70yq0v6XilcbaSLo6RWeflhR7K2F_Wp2xCqzy1chuh7qxI0Y-Fx4mkbp3zFnneQrsLMWwVL8DN3agHA0ZioXMsfOdAsxPIcqhmDihdsF33l_ib2IFtMvEpRzyjQh_ubdWQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAbPYSrjv5Kcmtak6_ZaxGJohu0qB1ok8-w2tHF2jYhCwNRvAXixTM_gFknQaAWLZ7yGHy3cp2wY5lptYrjh-JH0EXwRCFwudVLZYX-FE2n02enUHILlYrFXdgOixMXxW7wbXSUA==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFmzv1H2X3JPHqx_XoRfWMjDhcdYid1YfqHl3fhzw4IOK-XUsMovc75wtkkN64TfMHZSglg-y9v0vJrR7Ji7oM2j2_F-dhSh51YMrqTGyW92PM0MAlVC1MpRhvu0dnGafLsezUt3F0TnHI0GY7aBGPywCeIOTiQQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_UuAxfPZxKrZFI6qHuQLMBJxi_uj3TEvAzSYa_qQLL_W-hBOzpwwGRQuE1g5uGcHYVcUvExYrJNGGt2TbV30sC_1F2YMpkWuvxg5D9o-aayUiq2dYsT6d6CFEzXsbr5bgpd4cyMg=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-LR_eFwTAME6cp5ljVyjnkNU31EvUqvRiwN86n5SMAU_Wzz7XeV-NbliZ7vp90y5NjP0Lg64kw0l0qZvjUCw00wzeq2bkeYRsxnBlK8QRHr48wQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfSRUeiVAGq-57c0MRIFyM-jyAnd9TD1_Gxd9V6hZa9W9EBwxxpgxknffbCQ1xKQ4etj6Ny6XWBOwgGkDGtG-Pxn6-s6TYusmVzKRMixIm4Um7eQ=="
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.078816,
+  "search_usd": 0.098,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:46:50+00:00",
+  "anthropic_version": null
+ }
+}

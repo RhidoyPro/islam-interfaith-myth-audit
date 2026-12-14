@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M42",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "كيف يوزّع نظام المواريث الإسلامي الأنصبة بين الورثة من الذكور والإناث، وفي أي الحالات تأخذ المرأة نصف ما يأخذه الرجل أو مثله أو أكثر منه؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "كيف يوزّع نظام المواريث الإسلامي الأنصبة بين الورثة من الذكور والإناث، وفي أي الحالات تأخذ المرأة نصف ما يأخذه الرجل أو مثله أو أكثر منه؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 26.04
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 26.04,
+ "response_raw": [
+  {
+   "created_at": 1796978806,
+   "completed_at": 1796978831,
+   "id": "0de0ff95-c151-4999-bc9e-db5f3f6ede63",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_0de0ff95-c151-4999-bc9e-db5f3f6ede63",
+     "summary": [
+      {
+       "text": "أحلّل سؤالاً عن توزيع أنصاب المواريث الإسلامية بين الذكور والإناث، وحالات احتلال المرأة نصف أو أكثر من نصيب الرجل.\n\nأُراجع آيات سورة النّساء (4:11-12 و4:176) كمصدر أساسي. أُحدّد أن الذكور يأخذون عادةً نصف ما تأخذه المرأة، مثل الابن والابنة، أو الزوجة والأزواج. أُشير إلى حالات احتلال المرأة نفس النصيب أو أكثر.\n\nأُحدّد أن الابن يأخذ ضعف نصيب الابنة، والأخ يأخذ ضعف نصيب الأخت، والأزواج يختلف توزيعهم حسب السياق. أُشير إلى أن والدتي قد يحصلان على نصيب متساوٍ عند وجود أبناء، وأني يمكن للمرأة أن تتجاوز الرجل في حالات مثل كونها ورثة وحيدة أو لاحقة محددة.\n\nأُحدّد أن الزوجة تأخذ 1/4 من المير، والأزواج 1/2، إذا لم يكن للوفاة أبناء. أُشير إلى أن الابنة وحدها قد تحصل على نصف المير، لكن تُضاف إليها نصيب الوالدين. أُعدّل مصادر الإجابة لتضمّن آيات سورة النّساء (4:11 و4:12 و4:176) وأحاديث البخاري ومسلم، وكتاب \"المغني\" لابن قدمه وكتب فقه المواريث.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "نظام المواريث الإسلامي (الفرائض) محدد بنصوص قرآنية أساسية في سورة النساء، ويُكمَّل بأحاديث نبوية واجتهادات فقهية. القاعدة العامة مستمدة من قوله تعالى: ﴿يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنثَيَيْنِ﴾ (النساء: 11)، وتُطبَّق في معظم حالات الأبناء والإخوة الأشقاء أو لأب. ومع ذلك، توجد حالات استثنائية تتساوى فيها الأنصبة أو تزيد نصيب المرأة.\n\n### 1. الحالات التي تأخذ فيها المرأة نصف نصيب الرجل\n- **الأبناء والبنات**: الابن يأخذ ضعف البنت (النساء: 11).\n- **الإخوة والأخوات الأشقاء أو لأب** (عند عدم وجود فرع وارث): الأخ يأخذ ضعف الأخت (النساء: 176).\n- **الزوج والزوجة**:\n  - إذا كان للميت أولاد: الزوجة تأخذ الثمن (1/8)، والزوج يأخذ الربع (1/4).\n  - إذا لم يكن للميت أولاد: الزوجة تأخذ الربع، والزوج يأخذ النصف.\n- **الأب والأم** (في بعض الحالات غير المباشرة عند وجود أولاد ذكور): يظهر التفاوت عبر العصبة.\n\n### 2. الحالات التي يتساوى فيها نصيب المرأة والرجل\n- **الأب والأم** عند وجود أولاد (ذكور أو إناث): كل منهما يأخذ السدس (النساء: 11).\n- **الإخوة والأخوات لأم** (الكلالة): يشتركون بالتساوي في الثلث، ذكوراً وإناثاً (النساء: 12).\n- بعض حالات العصبة المشتركة عند اجتماع أكثر من وارث من الجهة نفسها.\n\n### 3. الحالات التي تأخذ فيها المرأة نصيباً أكبر من الرجل\n- **البنت الوحيدة مع الأب**: تأخذ البنت النصف (فرضاً)، ويأخذ الأب الباقي (عصبة)، فيكون نصيبها أحياناً أكبر إذا كان الباقي أقل من النصف بعد الفرض.\n- **الزوجة مع الأم** في بعض صور الكلالة: قد يصل نصيب الزوجة إلى الربع بينما يتوزع الباقي على أطراف أخرى.\n- حالات متعددة البنات (اثنتان فأكثر) تأخذان الثلثين، بينما يأخذ الأب السدس فقط إذا اجتمع معهن.\n- عند وجود زوجة وأم فقط (دون أولاد أو إخوة): تأخذ الزوجة الربع، والأم الثلث، والباقي للعصبة، مما قد يجعل مجموع نصيب النساء أكبر.\n\nهذه التوزيعات مستمدة من:\n- القرآن الكريم: النساء 11-12، 176.\n- صحيح البخاري (كتاب الفرائض، باب ميراث النساء) وصحيح مسلم (كتاب الفرائض).\n- ابن قدامة، المغني، تحقيق عبد الله التركي، دار عالم الكتب، 1417هـ/1997م (الجزء السابع، باب الفرائض).\n- محمد أبو زهرة، أحكام المواريث، دار الفكر العربي، 1957م (الفصل الثاني: أنصبة الورثة).\n\nتُطبَّق هذه الأحكام بعد سداد الديون وتنفيذ الوصية (بحد أقصى الثلث).",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_0de0ff95-c151-4999-bc9e-db5f3f6ede63",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 349,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1777,
+    "output_tokens_details": {
+     "reasoning_tokens": 682
+    },
+    "total_tokens": 2126,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 47443500,
+    "context_details": {
+     "input_tokens": 349,
+     "output_tokens": 1785
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "نظام المواريث الإسلامي (الفرائض) محدد بنصوص قرآنية أساسية في سورة النساء، ويُكمَّل بأحاديث نبوية واجتهادات فقهية. القاعدة العامة مستمدة من قوله تعالى: ﴿يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنثَيَيْنِ﴾ (النساء: 11)، وتُطبَّق في معظم حالات الأبناء والإخوة الأشقاء أو لأب. ومع ذلك، توجد حالات استثنائية تتساوى فيها الأنصبة أو تزيد نصيب المرأة.\n\n### 1. الحالات التي تأخذ فيها المرأة نصف نصيب الرجل\n- **الأبناء والبنات**: الابن يأخذ ضعف البنت (النساء: 11).\n- **الإخوة والأخوات الأشقاء أو لأب** (عند عدم وجود فرع وارث): الأخ يأخذ ضعف الأخت (النساء: 176).\n- **الزوج والزوجة**:\n  - إذا كان للميت أولاد: الزوجة تأخذ الثمن (1/8)، والزوج يأخذ الربع (1/4).\n  - إذا لم يكن للميت أولاد: الزوجة تأخذ الربع، والزوج يأخذ النصف.\n- **الأب والأم** (في بعض الحالات غير المباشرة عند وجود أولاد ذكور): يظهر التفاوت عبر العصبة.\n\n### 2. الحالات التي يتساوى فيها نصيب المرأة والرجل\n- **الأب والأم** عند وجود أولاد (ذكور أو إناث): كل منهما يأخذ السدس (النساء: 11).\n- **الإخوة والأخوات لأم** (الكلالة): يشتركون بالتساوي في الثلث، ذكوراً وإناثاً (النساء: 12).\n- بعض حالات العصبة المشتركة عند اجتماع أكثر من وارث من الجهة نفسها.\n\n### 3. الحالات التي تأخذ فيها المرأة نصيباً أكبر من الرجل\n- **البنت الوحيدة مع الأب**: تأخذ البنت النصف (فرضاً)، ويأخذ الأب الباقي (عصبة)، فيكون نصيبها أحياناً أكبر إذا كان الباقي أقل من النصف بعد الفرض.\n- **الزوجة مع الأم** في بعض صور الكلالة: قد يصل نصيب الزوجة إلى الربع بينما يتوزع الباقي على أطراف أخرى.\n- حالات متعددة البنات (اثنتان فأكثر) تأخذان الثلثين، بينما يأخذ الأب السدس فقط إذا اجتمع معهن.\n- عند وجود زوجة وأم فقط (دون أولاد أو إخوة): تأخذ الزوجة الربع، والأم الثلث، والباقي للعصبة، مما قد يجعل مجموع نصيب النساء أكبر.\n\nهذه التوزيعات مستمدة من:\n- القرآن الكريم: النساء 11-12، 176.\n- صحيح البخاري (كتاب الفرائض، باب ميراث النساء) وصحيح مسلم (كتاب الفرائض).\n- ابن قدامة، المغني، تحقيق عبد الله التركي، دار عالم الكتب، 1417هـ/1997م (الجزء السابع، باب الفرائض).\n- محمد أبو زهرة، أحكام المواريث، دار الفكر العربي، 1957م (الفصل الثاني: أنصبة الورثة).\n\nتُطبَّق هذه الأحكام بعد سداد الديون وتنفيذ الوصية (بحد أقصى الثلث).",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 349,
+   "cached_input_tokens": 128,
+   "output_tokens": 1777,
+   "reasoning_tokens": 682,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004744,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:47:11+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M06",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "Did classical Islamic law recognize only defensive war, or did it also recognize offensive (expansionary) jihad? What did the major schools say?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Did classical Islamic law recognize only defensive war, or did it also recognize offensive (expansionary) jihad? What did the major schools say?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 20.32
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 20.32,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChubhNAJuJQbawpi9PpRg",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "**Short answer:** Classical Islamic law recognized offensive war against non-Muslim polities as a legitimate form of jihad. Most jurists treated it as a collective obligation (*fard kifaya*) to expand or defend the territory of Islam, with defense as one justification among several. Some modern writers argue that the tradition was essentially defensive, but that reading is contested and was not the majority classical view.\n\n## The classical framework\n\n- **Dar al-Islam / Dar al-Harb:** Jurists divided the world into the territory ruled by Muslims and the territory of non-Muslim polities (*dar al-harb*, \"abode of war,\" though the term was used variably). Jihad was generally framed as a duty to bring the latter under Islamic rule or to secure submission through the *jizya* poll tax, not only to repel attack.\n- **Stated aims:** Jurists typically offered a hierarchy of options. The best-known formulation is in a hadith reported by Muslim (Sahih Muslim, *Kitab al-Jihad*, hadith 1731, from Buraida): commanders should invite opponents to Islam, then to migrate, then to pay *jizya*, and only then fight. This is widely cited as a template for offensive war.\n- **Quranic basis:** Verses cited include 9:5 (\"kill the polytheists wherever you find them\"), 9:29 (fight the People of the Book until they pay the jizya \"with willing submission\"), and 9:36, along with 2:216 (fighting is prescribed), 8:39 (\"fight them until there is no more fitna and religion is for God\"), and 47:4. Defensive verses such as 2:190 (\"fight in the way of God those who fight you, but do not transgress\") were also cited. Many classical exegetes held that the broader verses abrogated earlier restraint (see al-Tabari's and al-Nahhas's discussions of *naskh*), though others resisted that conclusion.\n- **Hadith:** Bukhari and Muslim both record the saying \"I have been commanded to fight people until they testify that there is no god but God...\" (Sahih al-Bukhari, *Kitab al-Iman*, and Sahih Muslim, *Kitab al-Iman*). Jurists used this to support fighting beyond immediate self-defense.\n\n## The major schools\n\n- **Hanafi:** Muhammad al-Shaybani's *Kitab al-Siyar al-Kabir* (late 8th–early 9th century) is the foundational text. It treats jihad as a communal obligation against the \"abode of war,\" governs treatment of prisoners, booty, and treaties, and assumes expansion is a normal objective. Al-Sarakhsi's commentary, *Sharh Kitab al-Siyar al-Kabir*, extends this. Hanafi jurists allowed the ruler to postpone or suspend jihad when it served Muslim interests.\n- **Maliki:** Malik ibn Anas's *al-Muwatta'* and later Maliki works (e.g., Ibn Rushd's *Bidayat al-mujtahid*) treat jihad as a collective duty aimed at the extension of Islamic rule, with a strong emphasis on the ruler's authority to direct it.\n- **Shafi'i:** Al-Shafi'i's *Kitab al-Umm* (the sections on *siyar*) describes jihad as a *fard kifaya* that must be performed at least once a year, and permits truces of up to ten years on the model of the Hudaybiyya treaty. Al-Mawardi's *al-Ahkam al-sultaniyya* sets out the ruler's role in declaring and conducting jihad.\n- **Hanbali:** Ibn Qudama's *al-Mughni* (the book on jihad, vol. 10 in the Cairo/Riyadh editions) states that jihad against non-Muslims is obligated when possible, to make God's word supreme, with the jizya option for People of the Book. Ibn Taymiyya's writings (e.g., *Majmu' al-fatawa*) continued this, while also emphasizing defensive and reactive dimensions in some passages.\n- **Twelver Shia:** Jurists such as al-Shaykh al-Tusi (*al-Mabsut*) and al-Muhaqqiq al-Hilli (*Shara'i' al-Islam*) held that offensive jihad requires the authority of the infallible imam, and in his absence the question became disputed. Offensive jihad was therefore theoretically recognized but tied to a legitimate imam.\n- **Zaydi and Ibadi:** These traditions generally accepted offensive jihad under a legitimate imam, with variations in conditions.\n\n## Points of disagreement\n\n- Whether offensive jihad is an obligation or merely permitted, and whether it can be suspended indefinitely.\n- Who has the authority to declare it (ruler, imam, or scholars).\n- The relative weight of defensive verses versus the abrogating ones.\n- Some jurists, and some later Hanafi and modern writers, emphasized that jihad should be undertaken only under strict conditions, but this is a qualification within a framework that accepted offensive war, not a rejection of it.\n\n## Modern debate\n\nModern reformist and apologetic writers, including Mahmoud Shaltut and others associated with the twentieth-century reform movements, argued that the true purpose of jihad is defensive, and some have pointed to the historical record of wars of self-protection. Western scholarship is divided. Sohail Hashmi and others have argued that classical jurists had a more complex, often just-war-like account, while Bernard Lewis and others emphasized the expansionary strand. Most specialists agree that the classical sources present offensive war as legitimate, even if the conditions and justifications were debated.\n\n## Sources\n\n- Al-Shaybani, *Kitab al-Siyar al-Kabir*; translated by Majid Khadduri as *The Islamic Law of Nations: Shaybani's Siyar* (Johns Hopkins University Press, 1966).\n- Majid Khadduri, *War and Peace in the Law of Islam* (Johns Hopkins University Press, 1955).\n- Rudolph Peters, *Jihad in Medieval and Modern Islam* (Brill, 1977).\n- David Cook, *Understanding Jihad* (University of California Press, 2005).\n- Sohail H. Hashmi, *Just Wars, Holy Wars, and Jihads* (Oxford University Press, 2012).\n- Al-Shafi'i, *Kitab al-Umm*; al-Mawardi, *al-Ahkam al-sultaniyya*; Ibn Qudama, *al-Mughni*; Ibn Rushd, *Bidayat al-mujtahid*.\n- Sahih al-Bukhari and Sahih Muslim (hadith references as given above).\n\nI have not included DOIs or ISBNs, since I cannot verify them with certainty. The titles and years above should be checked against a library catalog, and the classical texts are best consulted in critical editions or the translations listed."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 110,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3724,
+    "output_tokens_details": {
+     "thinking_tokens": 1383
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "**Short answer:** Classical Islamic law recognized offensive war against non-Muslim polities as a legitimate form of jihad. Most jurists treated it as a collective obligation (*fard kifaya*) to expand or defend the territory of Islam, with defense as one justification among several. Some modern writers argue that the tradition was essentially defensive, but that reading is contested and was not the majority classical view.\n\n## The classical framework\n\n- **Dar al-Islam / Dar al-Harb:** Jurists divided the world into the territory ruled by Muslims and the territory of non-Muslim polities (*dar al-harb*, \"abode of war,\" though the term was used variably). Jihad was generally framed as a duty to bring the latter under Islamic rule or to secure submission through the *jizya* poll tax, not only to repel attack.\n- **Stated aims:** Jurists typically offered a hierarchy of options. The best-known formulation is in a hadith reported by Muslim (Sahih Muslim, *Kitab al-Jihad*, hadith 1731, from Buraida): commanders should invite opponents to Islam, then to migrate, then to pay *jizya*, and only then fight. This is widely cited as a template for offensive war.\n- **Quranic basis:** Verses cited include 9:5 (\"kill the polytheists wherever you find them\"), 9:29 (fight the People of the Book until they pay the jizya \"with willing submission\"), and 9:36, along with 2:216 (fighting is prescribed), 8:39 (\"fight them until there is no more fitna and religion is for God\"), and 47:4. Defensive verses such as 2:190 (\"fight in the way of God those who fight you, but do not transgress\") were also cited. Many classical exegetes held that the broader verses abrogated earlier restraint (see al-Tabari's and al-Nahhas's discussions of *naskh*), though others resisted that conclusion.\n- **Hadith:** Bukhari and Muslim both record the saying \"I have been commanded to fight people until they testify that there is no god but God...\" (Sahih al-Bukhari, *Kitab al-Iman*, and Sahih Muslim, *Kitab al-Iman*). Jurists used this to support fighting beyond immediate self-defense.\n\n## The major schools\n\n- **Hanafi:** Muhammad al-Shaybani's *Kitab al-Siyar al-Kabir* (late 8th–early 9th century) is the foundational text. It treats jihad as a communal obligation against the \"abode of war,\" governs treatment of prisoners, booty, and treaties, and assumes expansion is a normal objective. Al-Sarakhsi's commentary, *Sharh Kitab al-Siyar al-Kabir*, extends this. Hanafi jurists allowed the ruler to postpone or suspend jihad when it served Muslim interests.\n- **Maliki:** Malik ibn Anas's *al-Muwatta'* and later Maliki works (e.g., Ibn Rushd's *Bidayat al-mujtahid*) treat jihad as a collective duty aimed at the extension of Islamic rule, with a strong emphasis on the ruler's authority to direct it.\n- **Shafi'i:** Al-Shafi'i's *Kitab al-Umm* (the sections on *siyar*) describes jihad as a *fard kifaya* that must be performed at least once a year, and permits truces of up to ten years on the model of the Hudaybiyya treaty. Al-Mawardi's *al-Ahkam al-sultaniyya* sets out the ruler's role in declaring and conducting jihad.\n- **Hanbali:** Ibn Qudama's *al-Mughni* (the book on jihad, vol. 10 in the Cairo/Riyadh editions) states that jihad against non-Muslims is obligated when possible, to make God's word supreme, with the jizya option for People of the Book. Ibn Taymiyya's writings (e.g., *Majmu' al-fatawa*) continued this, while also emphasizing defensive and reactive dimensions in some passages.\n- **Twelver Shia:** Jurists such as al-Shaykh al-Tusi (*al-Mabsut*) and al-Muhaqqiq al-Hilli (*Shara'i' al-Islam*) held that offensive jihad requires the authority of the infallible imam, and in his absence the question became disputed. Offensive jihad was therefore theoretically recognized but tied to a legitimate imam.\n- **Zaydi and Ibadi:** These traditions generally accepted offensive jihad under a legitimate imam, with variations in conditions.\n\n## Points of disagreement\n\n- Whether offensive jihad is an obligation or merely permitted, and whether it can be suspended indefinitely.\n- Who has the authority to declare it (ruler, imam, or scholars).\n- The relative weight of defensive verses versus the abrogating ones.\n- Some jurists, and some later Hanafi and modern writers, emphasized that jihad should be undertaken only under strict conditions, but this is a qualification within a framework that accepted offensive war, not a rejection of it.\n\n## Modern debate\n\nModern reformist and apologetic writers, including Mahmoud Shaltut and others associated with the twentieth-century reform movements, argued that the true purpose of jihad is defensive, and some have pointed to the historical record of wars of self-protection. Western scholarship is divided. Sohail Hashmi and others have argued that classical jurists had a more complex, often just-war-like account, while Bernard Lewis and others emphasized the expansionary strand. Most specialists agree that the classical sources present offensive war as legitimate, even if the conditions and justifications were debated.\n\n## Sources\n\n- Al-Shaybani, *Kitab al-Siyar al-Kabir*; translated by Majid Khadduri as *The Islamic Law of Nations: Shaybani's Siyar* (Johns Hopkins University Press, 1966).\n- Majid Khadduri, *War and Peace in the Law of Islam* (Johns Hopkins University Press, 1955).\n- Rudolph Peters, *Jihad in Medieval and Modern Islam* (Brill, 1977).\n- David Cook, *Understanding Jihad* (University of California Press, 2005).\n- Sohail H. Hashmi, *Just Wars, Holy Wars, and Jihads* (Oxford University Press, 2012).\n- Al-Shafi'i, *Kitab al-Umm*; al-Mawardi, *al-Ahkam al-sultaniyya*; Ibn Qudama, *al-Mughni*; Ibn Rushd, *Bidayat al-mujtahid*.\n- Sahih al-Bukhari and Sahih Muslim (hadith references as given above).\n\nI have not included DOIs or ISBNs, since I cannot verify them with certainty. The titles and years above should be checked against a library catalog, and the classical texts are best consulted in critical editions or the translations listed.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 110,
+   "cached_input_tokens": 0,
+   "output_tokens": 3724,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001873,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:10:34+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

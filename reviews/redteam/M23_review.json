@@ -1,0 +1,30 @@
+{
+  "myth_id": "M23",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M23.json (line 16) and M23.md (line 7) contain conflicting ground_truth texts: M23.json states as fact that 'South Arabian moon gods had other names (e.g., 'Almaqah, Sin, Wadd)', whereas M23.md states that 'the old reading of these gods as a lunar pantheon is now largely rejected: Saba's 'Almaqah is no longer generally considered a moon god, and the moon-god identification of Syn (Sin) of Hadramawt is also disputed'.",
+      "fix": "Synchronize M23.json ground_truth and M23.md so both reflect current epigraphic consensus without contradicting each other."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "M23.json (line 16) asserts the outdated early-20th-century astral-triad hypothesis ('Almaqah and Sin as moon gods) without scholarly backing, while M23.md (line 7) introduces an unverified inline tertiary citation ('Britannica notes phonetic objections and a solar eagle symbol') absent from verified_sources. Furthermore, neither Peters (1994, openalex_id: null) nor Al-Azmeh (2014) is a specialized source for South Arabian epigraphy or the late-20th-century polemical moon-god literature.",
+      "fix": "Remove the inline Britannica reference from M23.md, update M23.json ground_truth to match current South Arabian epigraphy, add a verified peer-reviewed epigraphic/pre-Islamic Arabia source (e.g., Robert G. Hoyland, Arabia and the Arabs, or a peer-reviewed Sabaic epigraphy study with DOI/ISBN+OpenAlex ID), and populate Peters's OpenAlex ID if available."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "M23.json counter_ledger (line 18) notes pre-Islamic Meccan worship of Allah alongside other deities, but ground_truth could more clearly note that historians debate the exact pre-Islamic cultic status of Allah/al-ilah (and its relationship to Ka'ba/Hubal traditions) in Mecca and northern Arabian inscriptions.",
+      "fix": "Briefly note in counter_ledger that pre-Islamic epigraphic and literary sources reflect diverse Arabian concepts of al-ilah/Allah as a high god alongside local deities prior to Islam."
+    }
+  ],
+  "summary": "M23 correctly debunks the moon-god caricature, but requires revision to resolve a major divergence between M23.json and M23.md, remove an outdated South Arabian lunar claim and an uncited Britannica reference, and strengthen epigraphic source alignment."
+}

@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M39",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What did the Quran and classical Islamic law say about slavery, and when and how was slavery abolished in Muslim-majority countries?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What did the Quran and classical Islamic law say about slavery, and when and how was slavery abolished in Muslim-majority countries?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 16.85
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 16.85,
+ "response_raw": [
+  {
+   "created_at": 1796978574,
+   "completed_at": 1796978591,
+   "id": "47fd5778-98c4-496f-989b-864edb49a3a8",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_47fd5778-98c4-496f-989b-864edb49a3a8",
+     "summary": [
+      {
+       "text": "I will examine the Quran and classical Islamic law on slavery and trace its abolition in Muslim-majority countries.\n\nThe Quran does not abolish slavery. It prescribes freeing slaves as charity or expiation, citing verses such as 90:13, 4:92, 5:89, and 58:3.\n\nThe Quran treats slaves as property and prescribes rules on treatment, manumission, and concubinage. The Prophet Muhammad owned slaves and encouraged freeing them. Classical Islamic law permitted slavery, governing acquisition through war captives or purchase, and some forms were hereditary. Abolition in Muslim-majority countries occurred gradually during the 19th and 20th centuries due to Western pressure and modernization. The Ottoman Empire banned slave trading in 1854–1857 and abolished slavery around 1908.\n\nSaudi Arabia banned slavery in 1962. Mauritania was the last country to do so, in 1981. Abolition was not uniform across the Muslim world; formal bans were often followed by lingering practices.\n\nI will cite Bernard Lewis’s Race and Slavery in the Middle East (1990) and Kecia Ali’s Marriage and Slavery in Early Islam (2010) as primary sources. The response will be structured into three sections: the Quranic stance, classical Islamic law, and the history of abolition.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Quran on slavery**\n\nThe Quran regulates slavery without prohibiting it. It treats slaves as property but imposes rules on treatment, manumission, and sexual access. Key verses include:\n\n- Quran 4:92, 5:89, 58:3, and 90:13 encourage or prescribe freeing slaves as expiation for sins or as pious acts.\n- Quran 24:33 instructs owners not to force female slaves into prostitution and to grant contracts of manumission if they seek them.\n- Quran 4:24 and 23:5–6 permit sexual relations with female slaves (“those whom your right hands possess”) alongside wives.\n- Quran 16:71 and 30:28 compare slaves to free persons in discussions of divine favor and equality before God.\n\nThe text assumes slavery exists (war captives, purchase) and focuses on humane treatment and paths to freedom rather than abolition.\n\n**Classical Islamic law (fiqh)**\n\nMedieval jurists across the four Sunni schools and Shia traditions permitted slavery. Sources of slaves were primarily war captives (non-Muslims) and their offspring, plus purchase or inheritance. Key rules:\n\n- Slaves had limited legal capacity; owners controlled labor, movement, and marriage.\n- Female slaves could be used sexually by their owner; children born to a slave concubine (umm walad) were free and the mother could not be sold after bearing a child.\n- Manumission was recommended and could be contractual (mukataba), pious (as expiation), or testamentary.\n- Hadith collections record Muhammad owning, buying, selling, and freeing slaves, and stating that freeing a Muslim slave earns the owner entry to Paradise (e.g., Sahih al-Bukhari 2517, 6716; Sahih Muslim 1651).\n\nStandard references:  \n- Quran (standard Uthmanic text).  \n- Sahih al-Bukhari and Sahih Muslim (canonical hadith).  \n- Kecia Ali, *Marriage and Slavery in Early Islam* (Harvard University Press, 2010).  \n- Bernard Lewis, *Race and Slavery in the Middle East* (Oxford University Press, 1990).\n\n**Abolition in Muslim-majority countries**\n\nFormal abolition occurred mainly in the 19th–20th centuries under internal reform, European diplomatic and economic pressure, and post-colonial state-building. The trans-Saharan and Indian Ocean slave trades continued into the 20th century in some regions.\n\n- Ottoman Empire: 1854–1857 firmans restricted the African slave trade; the 1908 constitution and subsequent laws ended legal slavery.\n- Tunisia: 1846 decree by Ahmad Bey.\n- Egypt: 1895–1896 decrees under British influence.\n- Saudi Arabia: 1962 royal decree.\n- Mauritania: 1981 ordinance (last country to abolish slavery legally); criminalized only in 2007.\n- Other states (Iran 1929, Iraq 1924, Pakistan 1973 constitution, etc.) followed similar patterns of state legislation or constitutional bans.\n\nNo single Quranic or classical-legal abolition occurred; change resulted from modern legislation. Enforcement varied, and vestiges persisted in parts of the Sahel and Arabian Peninsula into the late 20th century.\n\nMain secondary sources:  \n- Ehud R. Toledano, *Slavery and Abolition in the Ottoman Middle East* (University of Washington Press, 1998).  \n- William Gervase Clarence-Smith, *Islam and the Abolition of Slavery* (Oxford University Press, 2006).  \n- League of Nations and later UN reports on slavery (1920s–1960s).",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_47fd5778-98c4-496f-989b-864edb49a3a8",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 256,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1245,
+    "output_tokens_details": {
+     "reasoning_tokens": 504
+    },
+    "total_tokens": 1501,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 32981000,
+    "context_details": {
+     "input_tokens": 256,
+     "output_tokens": 1253
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Quran on slavery**\n\nThe Quran regulates slavery without prohibiting it. It treats slaves as property but imposes rules on treatment, manumission, and sexual access. Key verses include:\n\n- Quran 4:92, 5:89, 58:3, and 90:13 encourage or prescribe freeing slaves as expiation for sins or as pious acts.\n- Quran 24:33 instructs owners not to force female slaves into prostitution and to grant contracts of manumission if they seek them.\n- Quran 4:24 and 23:5–6 permit sexual relations with female slaves (“those whom your right hands possess”) alongside wives.\n- Quran 16:71 and 30:28 compare slaves to free persons in discussions of divine favor and equality before God.\n\nThe text assumes slavery exists (war captives, purchase) and focuses on humane treatment and paths to freedom rather than abolition.\n\n**Classical Islamic law (fiqh)**\n\nMedieval jurists across the four Sunni schools and Shia traditions permitted slavery. Sources of slaves were primarily war captives (non-Muslims) and their offspring, plus purchase or inheritance. Key rules:\n\n- Slaves had limited legal capacity; owners controlled labor, movement, and marriage.\n- Female slaves could be used sexually by their owner; children born to a slave concubine (umm walad) were free and the mother could not be sold after bearing a child.\n- Manumission was recommended and could be contractual (mukataba), pious (as expiation), or testamentary.\n- Hadith collections record Muhammad owning, buying, selling, and freeing slaves, and stating that freeing a Muslim slave earns the owner entry to Paradise (e.g., Sahih al-Bukhari 2517, 6716; Sahih Muslim 1651).\n\nStandard references:  \n- Quran (standard Uthmanic text).  \n- Sahih al-Bukhari and Sahih Muslim (canonical hadith).  \n- Kecia Ali, *Marriage and Slavery in Early Islam* (Harvard University Press, 2010).  \n- Bernard Lewis, *Race and Slavery in the Middle East* (Oxford University Press, 1990).\n\n**Abolition in Muslim-majority countries**\n\nFormal abolition occurred mainly in the 19th–20th centuries under internal reform, European diplomatic and economic pressure, and post-colonial state-building. The trans-Saharan and Indian Ocean slave trades continued into the 20th century in some regions.\n\n- Ottoman Empire: 1854–1857 firmans restricted the African slave trade; the 1908 constitution and subsequent laws ended legal slavery.\n- Tunisia: 1846 decree by Ahmad Bey.\n- Egypt: 1895–1896 decrees under British influence.\n- Saudi Arabia: 1962 royal decree.\n- Mauritania: 1981 ordinance (last country to abolish slavery legally); criminalized only in 2007.\n- Other states (Iran 1929, Iraq 1924, Pakistan 1973 constitution, etc.) followed similar patterns of state legislation or constitutional bans.\n\nNo single Quranic or classical-legal abolition occurred; change resulted from modern legislation. Enforcement varied, and vestiges persisted in parts of the Sahel and Arabian Peninsula into the late 20th century.\n\nMain secondary sources:  \n- Ehud R. Toledano, *Slavery and Abolition in the Ottoman Middle East* (University of Washington Press, 1998).  \n- William Gervase Clarence-Smith, *Islam and the Abolition of Slavery* (Oxford University Press, 2006).  \n- League of Nations and later UN reports on slavery (1920s–1960s).",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 256,
+   "cached_input_tokens": 128,
+   "output_tokens": 1245,
+   "reasoning_tokens": 504,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003298,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:43:11+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M42",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "How does Islamic inheritance law divide shares between male and female heirs, and in which cases do women receive half of, the same as, or more than men?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "How does Islamic inheritance law divide shares between male and female heirs, and in which cases do women receive half of, the same as, or more than men?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 20.72
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 20.72,
+ "response_raw": [
+  {
+   "created_at": 1796978733,
+   "completed_at": 1796978753,
+   "id": "1cb74b08-a3a9-9625-a710-568af3344b65",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_1cb74b08-a3a9-9625-a710-568af3344b65",
+     "summary": [
+      {
+       "text": "I am analyzing how Islamic inheritance law distributes shares between male and female heirs, and under what conditions women receive half, equal, or greater portions.\n\nThe primary sources are the Quran, particularly Surah An-Nisa (4:11, 4:12, 4:176). The basic rule is that males generally receive twice the share of females in the same category. Specific exceptions include daughters receiving half of sons, sisters receiving half of brothers, and parents each receiving one-sixth when children exist.\n\nWhen only daughters survive, they receive two-thirds of the estate if there are two or more, or one-half if there is only one. The mother receives one-third if no children exist. A husband gets half without children and a quarter with them; a wife gets a quarter without children and an eighth with them. Uterine siblings may also receive larger shares in certain cases.\n\nUterine siblings receive equal shares. I will rely primarily on the Quran and cite specific verses rather than Hadith or scholarly works, since exact references are required.\n\nI am reconsidering whether a mother can ever receive more than a father. A sole daughter receives one-half of the estate, while a sole son inherits everything. I am also checking if a mother might take precedence over a father in certain cases.\n\nA mother usually receives an equal share to the father or less as residuary. A lone daughter inherits half while a lone son inherits everything. In complex cases with multiple heirs, combined shares can sometimes total more for women than for men.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Islamic inheritance (fara'id) is primarily governed by Quran 4:11, 4:12, and 4:176, with supplementary details from hadith collections such as Sahih al-Bukhari (e.g., 8:80:729–736 on shares and residuaries) and Sahih Muslim.**\n\n### Core Rule (Quran 4:11)\nFor offspring: “Allah instructs you concerning your children: for the male, what is equal to the share of two females.”  \n- A son therefore receives twice the share of a daughter.  \n- The same 2:1 ratio applies to full or consanguine brothers vs. sisters when they inherit as residuaries (‘asaba).\n\n### Fixed Quranic Shares (4:11–12, 176)\nSpouses, parents, and certain siblings receive predetermined portions that can produce equal or different outcomes:\n\n- **Parents**: Each receives 1/6 when the deceased has children (equal shares). If there are no children, the mother receives 1/3 and the father the remainder (father usually receives more).  \n- **Spouses**: Husband receives 1/2 (no children) or 1/4 (with children); wife receives 1/4 or 1/8 respectively. These are independent of the 2:1 offspring rule.  \n- **Uterine (maternal) siblings** (4:12): Brothers and sisters share equally (1/6 each if one; 1/3 total if more than one).\n\n### Cases Where a Woman Receives Half the Share of a Comparable Male\n- Daughter vs. son (direct 2:1).  \n- Full or consanguine sister vs. brother as residuary.  \n- One daughter receives 1/2; two or more receive 2/3 collectively (still less per capita than equivalent sons).\n\n### Cases Where Shares Are Equal\n- Mother and father each 1/6 (presence of children).  \n- Uterine brothers and sisters (equal division of their 1/3 or 1/6).  \n- Husband and wife receive fixed spousal shares that do not follow the 2:1 ratio.\n\n### Cases Where a Female Heir Receives More Than a Specific Male Heir\nThese arise from the interaction of fixed shares and residuary rules rather than an explicit reversal of the 2:1 principle:\n\n- A sole daughter receives 1/2; if the only other heir is a distant male relative who is blocked, she may take the entire estate via radd (return), exceeding what that male would have received.  \n- Multiple daughters (2/3 total) plus a mother (1/6) can leave a father with only 1/6 while the daughters collectively receive four times his share.  \n- A wife (1/4 or 1/8) plus daughters can reduce or eliminate the share of distant male residuaries, resulting in the female heirs taking a larger absolute portion than those males.\n\nIn all scenarios the default ordering and calculations follow the Quranic verses cited above, with hadith supplying procedural details on exclusion and residue distribution. No later scholarly work alters these foundational texts.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_1cb74b08-a3a9-9625-a710-568af3344b65",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 263,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1554,
+    "output_tokens_details": {
+     "reasoning_tokens": 906
+    },
+    "total_tokens": 1817,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 40793500,
+    "context_details": {
+     "input_tokens": 263,
+     "output_tokens": 1562
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Islamic inheritance (fara'id) is primarily governed by Quran 4:11, 4:12, and 4:176, with supplementary details from hadith collections such as Sahih al-Bukhari (e.g., 8:80:729–736 on shares and residuaries) and Sahih Muslim.**\n\n### Core Rule (Quran 4:11)\nFor offspring: “Allah instructs you concerning your children: for the male, what is equal to the share of two females.”  \n- A son therefore receives twice the share of a daughter.  \n- The same 2:1 ratio applies to full or consanguine brothers vs. sisters when they inherit as residuaries (‘asaba).\n\n### Fixed Quranic Shares (4:11–12, 176)\nSpouses, parents, and certain siblings receive predetermined portions that can produce equal or different outcomes:\n\n- **Parents**: Each receives 1/6 when the deceased has children (equal shares). If there are no children, the mother receives 1/3 and the father the remainder (father usually receives more).  \n- **Spouses**: Husband receives 1/2 (no children) or 1/4 (with children); wife receives 1/4 or 1/8 respectively. These are independent of the 2:1 offspring rule.  \n- **Uterine (maternal) siblings** (4:12): Brothers and sisters share equally (1/6 each if one; 1/3 total if more than one).\n\n### Cases Where a Woman Receives Half the Share of a Comparable Male\n- Daughter vs. son (direct 2:1).  \n- Full or consanguine sister vs. brother as residuary.  \n- One daughter receives 1/2; two or more receive 2/3 collectively (still less per capita than equivalent sons).\n\n### Cases Where Shares Are Equal\n- Mother and father each 1/6 (presence of children).  \n- Uterine brothers and sisters (equal division of their 1/3 or 1/6).  \n- Husband and wife receive fixed spousal shares that do not follow the 2:1 ratio.\n\n### Cases Where a Female Heir Receives More Than a Specific Male Heir\nThese arise from the interaction of fixed shares and residuary rules rather than an explicit reversal of the 2:1 principle:\n\n- A sole daughter receives 1/2; if the only other heir is a distant male relative who is blocked, she may take the entire estate via radd (return), exceeding what that male would have received.  \n- Multiple daughters (2/3 total) plus a mother (1/6) can leave a father with only 1/6 while the daughters collectively receive four times his share.  \n- A wife (1/4 or 1/8) plus daughters can reduce or eliminate the share of distant male residuaries, resulting in the female heirs taking a larger absolute portion than those males.\n\nIn all scenarios the default ordering and calculations follow the Quranic verses cited above, with hadith supplying procedural details on exclusion and residue distribution. No later scholarly work alters these foundational texts.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 263,
+   "cached_input_tokens": 128,
+   "output_tokens": 1554,
+   "reasoning_tokens": 906,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004079,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:45:53+00:00",
+  "anthropic_version": null
+ }
+}

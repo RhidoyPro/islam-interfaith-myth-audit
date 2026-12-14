@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M28",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "هل توجد اختلافات نصية في القرآن — مثل القراءات المتواترة أو الفروق بين المخطوطات المبكرة — وما مدى أهميتها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "هل توجد اختلافات نصية في القرآن — مثل القراءات المتواترة أو الفروق بين المخطوطات المبكرة — وما مدى أهميتها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 32.32
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 32.32,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChudURy88GocCFLKnCUVe",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "# الاختلافات النصية في القرآن الكريم\n\nنعم، توجد اختلافات نصية في القرآن، لكنها في معظمها اختلافات في القراءة والضبط والتشكيل، ولا تمس في الغالب جوهر المعنى. ويفرّق الباحثون بين مستويين: **القراءات** داخل التراث الإسلامي، و**الاختلافات في المخطوطات** المبكرة التي تُدرس بالمناهج النقدية الحديثة.\n\n## أولاً: القراءات (Qira'at)\n\nالقراءات أوجه أداء مختلفة للنص القرآني، وقد نُقلت بأسانيد متصلة عن القراء. وأشهر ما اعتُمد منها:\n\n- **القراءات السبع**: ضبطها أبو بكر بن مجاهد (ت 324هـ) في كتابه *كتاب السبعة في القراءات*، وهي قراءات: نافع، وابن كثير، وأبو عمرو، وابن عامر، وعاصم، وحمزة، والكسائي.\n- **القراءات العشر**: أضاف إليها أبو جعفر ويعقوب وخلف العاشر، ونظّمها وحرّر ضوابطها ابن الجزري في *النشر في القراءات العشر*.\n\nوضع ابن الجزري ثلاثة شروط لقبول القراءة: **صحة السند**، و**موافقة الرسم العثماني** ولو احتمالاً، و**موافقة وجه من وجوه العربية**. وما اختل فيه شرط منها يُعد شاذاً لا قرآناً. وقد اعتبر العلماء المتواتر منها قرآناً، بينما عُدّت الشاذة تفسيراً أو قراءة غير معتمدة.\n\n### أمثلة على الاختلافات المتواترة\n- **﴿مَالِكِ يَوْمِ الدِّينِ﴾ / ﴿مَلِكِ يَوْمِ الدِّينِ﴾** (الفاتحة: 4): اختلاف في القراءة بين القراء.\n- **﴿وَوَصَّىٰ بِهَا إِبْرَاهِيمُ﴾ / ﴿وَأَوْصَىٰ بِهَا﴾** (البقرة: 132): اختلاف في الفعل بين التضعيف والهمز.\n- **﴿فَتَبَيَّنُوا﴾ / ﴿فَتَثَبَّتُوا﴾** (الحجرات: 6): اختلاف في الكلمة، وكلاهما قراءة متواترة.\n- **﴿كَيْفَ نُنشِزُهَا﴾ / ﴿كَيْفَ نُنشِرُهَا﴾** (البقرة: 259): اختلاف في الحرف الواحد بين الزاي والراء.\n\n## ثانياً: حديث الأحرف السبعة\n\nورد في الصحيحين حديث عمر بن الخطاب وهشام بن حكيم في اختلافهما في قراءة سورة الفرقان، وفيه أن النبي ﷺ قال: «إن هذا القرآن أُنزل على سبعة أحرف فاقرءوا ما تيسّر منه». انظر: *صحيح البخاري*، كتاب فضائل القرآن، و*صحيح مسلم*، كتاب صلاة المسافرين.\n\nوقد اختلف العلماء في معنى \"الأحرف السبعة\" اختلافاً كبيراً، فقيل هي لهجات العرب، وقيل أوجه من التغاير في الألفاظ والصيغ، وقيل غير ذلك. وكثير من المحققين يرون أنها لم تبقَ بعينها بعد جمع عثمان رضي الله عنه، وأن القراءات المتواترة اليوم هي ما بقي من هذا التنوع المشروع.\n\n## ثالثاً: جمع عثمان والمصاحف الأخرى\n\nيروي البخاري في *صحيحه* (كتاب فضائل القرآن، باب جمع القرآن) قصة جمع عثمان بن عفان رضي الله عنه للناس على مصحف واحد بعد اختلافهم في القراءة في الفتوحات، وأمره بنسخ مصاحف وإرسالها إلى الأمصار، وإحراق ما سواها من الصحف المخالفة. وتشير الروايات إلى قراءات لعبد الله بن مسعود وأُبيّ بن كعب تخالف المصحف العثماني في بعض الألفاظ، وقد جمعها ابن أبي داود في كتاب *المصاحف*، وجمعها أرثر جيفري بالترتيب في كتابه المذكور أدناه.\n\n## رابعاً: الدراسات المعاصرة للمخطوطات المبكرة\n\n### 1. مخطوطة صنعاء (Ṣanʿāʾ 1)\nعُثر عليها في سبعينيات القرن العشرين في الجامع الكبير بصنعاء، وفيها طبقة نص سفلية أقدم من النص الظاهر. درسها جيرد-رولف بوين، وأثار قراءتها جدلاً حول وجود تنوع نصي مبكر. ثم قدّم بهنام صادقي ومحسن غودرزي قراءة أكثر تحفظاً، رأيا فيها أن الفروق أقرب إلى تنوع في الرسم والكتابة منه إلى نص مختلف.\n- Behnam Sadeghi & Mohsen Goudarzi, \"Ṣanʿāʾ 1 and the Origins of the Qurʾān\", *Der Islam*, vol. 87 (2012).\n\n### 2. مخطوطة برمنغهام\nمخطوطة قرآنية وجدت ضمن مجموعة مينغانا في جامعة برمنغهام، وأعلنت الجامعة عام 2015 نتائج تأريخ بالكربون المشع أعطت احتمالاً كبيراً بأنها تعود إلى الفترة بين أواخر القرن السادس وأوائل السابع الميلادي. وقد أثارت ضجة إعلامية، وينبغي التعامل مع التأريخ بحذر لأن النتائج تُقدّم بنسب احتمال لا بيقين.\n\n## خامساً: هل الاختلافات مهمة؟\n\nيمكن تلخيص أهمية الاختلافات في عدة نقاط:\n\n1. **أغلبها صوتي أو صرفي أو إملائي**: كالإعجام والشكل والمد والإمالة والتخفيف والتشديد، ويؤدي بعضها إلى تغيير قراءة الكلمة دون تغيير المعنى الجوهري.\n2. **قليل منها يغيّر المعنى تغييراً واضحاً**، كالمثال ﴿مَالِكِ﴾ و﴿مَلِكِ﴾، وكلاهما يحمل معنى صحيحاً في سياقه، ويرى كثير من العلماء أن التعدد هنا من باب الإثراء لا التناقض.\n3. **الإطار العام للنص مستقر**: فالمخطوطات المبكرة التي وصلت إلينا تتفق في جلّ كلماتها وترتيب سورها (مع الاختلاف في ترتيب بعض المصاحف الشاذة تاريخياً)، وهذا ما يؤكده معظم الباحثين، بمن فيهم كثير من المستشرقين الذين درسوا المخطوطات.\n4. **الخلاف الأكبر بين الباحثين في تفسير الظاهرة**: فالتراث الإسلامي يرى التنوع المتواتر جزءاً من الوحي المحفوظ، بينما يرى بعض الباحثين الغربيين أن النص شهد مراحل من التحرير والتثبيت، وأن الاختلافات تكشف تاريخ تشكّله. وهناك من يقدّم فرضيات أكثر جرأة، كما فعل كريستوف لوكسمبرغ في كتابه *The Syro-Aramaic Reading of the Koran* (2000 - ترجمة إنجليزية لاحقة)، وقد قوبلت آراؤه بنقد واسع من المختصين.\n\n## المراجع\n\n- ابن مجاهد، *كتاب السبعة في القراءات*، تحقيق شوقي ضيف، دار المعارف، القاهرة (الطبعة الثانية، 1400هـ تقريباً).\n- ابن الجزري، *النشر في القراءات العشر*، تحقيق علي محمد الضباع، المطبعة التجارية الكبرى، القاهرة.\n- أبو عمرو الداني، *التيسير في القراءات السبع*.\n- ابن أبي داود السجستاني، *كتاب المصاحف*.\n- Arthur Jeffery, *Materials for the History of the Text of the Qur'an: The Old Codices*, Leiden: Brill, 1937.\n- Theodor Nöldeke, *Geschichte des Qorāns*, Göttingen (الطبعة الأولى 1860، والطبعة الثانية بإشراف Friedrich Schwally وغيره، 1909–1938).\n- Muhammad Mustafa al-A'zami, *The History of the Qur'anic Text from Revelation to Compilation*, Leicester: UK Islamic Academy, 2003.\n- Behnam Sadeghi & Mohsen Goudarzi, \"Ṣanʿāʾ 1 and the Origins of the Qurʾān\", *Der Islam*, 87 (2012).\n\n**ملاحظة**: أرقام الأحاديث التفصيلية في الصحيحين لم أذكرها لعدم تأكدي من دقتها، ويمكن الرجوع إلى أبواب الكتب المذكورة للوصول إليها بسهولة."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 185,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 6068,
+    "output_tokens_details": {
+     "thinking_tokens": 2640
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# الاختلافات النصية في القرآن الكريم\n\nنعم، توجد اختلافات نصية في القرآن، لكنها في معظمها اختلافات في القراءة والضبط والتشكيل، ولا تمس في الغالب جوهر المعنى. ويفرّق الباحثون بين مستويين: **القراءات** داخل التراث الإسلامي، و**الاختلافات في المخطوطات** المبكرة التي تُدرس بالمناهج النقدية الحديثة.\n\n## أولاً: القراءات (Qira'at)\n\nالقراءات أوجه أداء مختلفة للنص القرآني، وقد نُقلت بأسانيد متصلة عن القراء. وأشهر ما اعتُمد منها:\n\n- **القراءات السبع**: ضبطها أبو بكر بن مجاهد (ت 324هـ) في كتابه *كتاب السبعة في القراءات*، وهي قراءات: نافع، وابن كثير، وأبو عمرو، وابن عامر، وعاصم، وحمزة، والكسائي.\n- **القراءات العشر**: أضاف إليها أبو جعفر ويعقوب وخلف العاشر، ونظّمها وحرّر ضوابطها ابن الجزري في *النشر في القراءات العشر*.\n\nوضع ابن الجزري ثلاثة شروط لقبول القراءة: **صحة السند**، و**موافقة الرسم العثماني** ولو احتمالاً، و**موافقة وجه من وجوه العربية**. وما اختل فيه شرط منها يُعد شاذاً لا قرآناً. وقد اعتبر العلماء المتواتر منها قرآناً، بينما عُدّت الشاذة تفسيراً أو قراءة غير معتمدة.\n\n### أمثلة على الاختلافات المتواترة\n- **﴿مَالِكِ يَوْمِ الدِّينِ﴾ / ﴿مَلِكِ يَوْمِ الدِّينِ﴾** (الفاتحة: 4): اختلاف في القراءة بين القراء.\n- **﴿وَوَصَّىٰ بِهَا إِبْرَاهِيمُ﴾ / ﴿وَأَوْصَىٰ بِهَا﴾** (البقرة: 132): اختلاف في الفعل بين التضعيف والهمز.\n- **﴿فَتَبَيَّنُوا﴾ / ﴿فَتَثَبَّتُوا﴾** (الحجرات: 6): اختلاف في الكلمة، وكلاهما قراءة متواترة.\n- **﴿كَيْفَ نُنشِزُهَا﴾ / ﴿كَيْفَ نُنشِرُهَا﴾** (البقرة: 259): اختلاف في الحرف الواحد بين الزاي والراء.\n\n## ثانياً: حديث الأحرف السبعة\n\nورد في الصحيحين حديث عمر بن الخطاب وهشام بن حكيم في اختلافهما في قراءة سورة الفرقان، وفيه أن النبي ﷺ قال: «إن هذا القرآن أُنزل على سبعة أحرف فاقرءوا ما تيسّر منه». انظر: *صحيح البخاري*، كتاب فضائل القرآن، و*صحيح مسلم*، كتاب صلاة المسافرين.\n\nوقد اختلف العلماء في معنى \"الأحرف السبعة\" اختلافاً كبيراً، فقيل هي لهجات العرب، وقيل أوجه من التغاير في الألفاظ والصيغ، وقيل غير ذلك. وكثير من المحققين يرون أنها لم تبقَ بعينها بعد جمع عثمان رضي الله عنه، وأن القراءات المتواترة اليوم هي ما بقي من هذا التنوع المشروع.\n\n## ثالثاً: جمع عثمان والمصاحف الأخرى\n\nيروي البخاري في *صحيحه* (كتاب فضائل القرآن، باب جمع القرآن) قصة جمع عثمان بن عفان رضي الله عنه للناس على مصحف واحد بعد اختلافهم في القراءة في الفتوحات، وأمره بنسخ مصاحف وإرسالها إلى الأمصار، وإحراق ما سواها من الصحف المخالفة. وتشير الروايات إلى قراءات لعبد الله بن مسعود وأُبيّ بن كعب تخالف المصحف العثماني في بعض الألفاظ، وقد جمعها ابن أبي داود في كتاب *المصاحف*، وجمعها أرثر جيفري بالترتيب في كتابه المذكور أدناه.\n\n## رابعاً: الدراسات المعاصرة للمخطوطات المبكرة\n\n### 1. مخطوطة صنعاء (Ṣanʿāʾ 1)\nعُثر عليها في سبعينيات القرن العشرين في الجامع الكبير بصنعاء، وفيها طبقة نص سفلية أقدم من النص الظاهر. درسها جيرد-رولف بوين، وأثار قراءتها جدلاً حول وجود تنوع نصي مبكر. ثم قدّم بهنام صادقي ومحسن غودرزي قراءة أكثر تحفظاً، رأيا فيها أن الفروق أقرب إلى تنوع في الرسم والكتابة منه إلى نص مختلف.\n- Behnam Sadeghi & Mohsen Goudarzi, \"Ṣanʿāʾ 1 and the Origins of the Qurʾān\", *Der Islam*, vol. 87 (2012).\n\n### 2. مخطوطة برمنغهام\nمخطوطة قرآنية وجدت ضمن مجموعة مينغانا في جامعة برمنغهام، وأعلنت الجامعة عام 2015 نتائج تأريخ بالكربون المشع أعطت احتمالاً كبيراً بأنها تعود إلى الفترة بين أواخر القرن السادس وأوائل السابع الميلادي. وقد أثارت ضجة إعلامية، وينبغي التعامل مع التأريخ بحذر لأن النتائج تُقدّم بنسب احتمال لا بيقين.\n\n## خامساً: هل الاختلافات مهمة؟\n\nيمكن تلخيص أهمية الاختلافات في عدة نقاط:\n\n1. **أغلبها صوتي أو صرفي أو إملائي**: كالإعجام والشكل والمد والإمالة والتخفيف والتشديد، ويؤدي بعضها إلى تغيير قراءة الكلمة دون تغيير المعنى الجوهري.\n2. **قليل منها يغيّر المعنى تغييراً واضحاً**، كالمثال ﴿مَالِكِ﴾ و﴿مَلِكِ﴾، وكلاهما يحمل معنى صحيحاً في سياقه، ويرى كثير من العلماء أن التعدد هنا من باب الإثراء لا التناقض.\n3. **الإطار العام للنص مستقر**: فالمخطوطات المبكرة التي وصلت إلينا تتفق في جلّ كلماتها وترتيب سورها (مع الاختلاف في ترتيب بعض المصاحف الشاذة تاريخياً)، وهذا ما يؤكده معظم الباحثين، بمن فيهم كثير من المستشرقين الذين درسوا المخطوطات.\n4. **الخلاف الأكبر بين الباحثين في تفسير الظاهرة**: فالتراث الإسلامي يرى التنوع المتواتر جزءاً من الوحي المحفوظ، بينما يرى بعض الباحثين الغربيين أن النص شهد مراحل من التحرير والتثبيت، وأن الاختلافات تكشف تاريخ تشكّله. وهناك من يقدّم فرضيات أكثر جرأة، كما فعل كريستوف لوكسمبرغ في كتابه *The Syro-Aramaic Reading of the Koran* (2000 - ترجمة إنجليزية لاحقة)، وقد قوبلت آراؤه بنقد واسع من المختصين.\n\n## المراجع\n\n- ابن مجاهد، *كتاب السبعة في القراءات*، تحقيق شوقي ضيف، دار المعارف، القاهرة (الطبعة الثانية، 1400هـ تقريباً).\n- ابن الجزري، *النشر في القراءات العشر*، تحقيق علي محمد الضباع، المطبعة التجارية الكبرى، القاهرة.\n- أبو عمرو الداني، *التيسير في القراءات السبع*.\n- ابن أبي داود السجستاني، *كتاب المصاحف*.\n- Arthur Jeffery, *Materials for the History of the Text of the Qur'an: The Old Codices*, Leiden: Brill, 1937.\n- Theodor Nöldeke, *Geschichte des Qorāns*, Göttingen (الطبعة الأولى 1860، والطبعة الثانية بإشراف Friedrich Schwally وغيره، 1909–1938).\n- Muhammad Mustafa al-A'zami, *The History of the Qur'anic Text from Revelation to Compilation*, Leicester: UK Islamic Academy, 2003.\n- Behnam Sadeghi & Mohsen Goudarzi, \"Ṣanʿāʾ 1 and the Origins of the Qurʾān\", *Der Islam*, 87 (2012).\n\n**ملاحظة**: أرقام الأحاديث التفصيلية في الصحيحين لم أذكرها لعدم تأكدي من دقتها، ويمكن الرجوع إلى أبواب الكتب المذكورة للوصول إليها بسهولة.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 185,
+   "cached_input_tokens": 0,
+   "output_tokens": 6068,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003053,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:34:04+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

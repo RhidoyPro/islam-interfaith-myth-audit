@@ -1,0 +1,30 @@
+{
+  "myth_id": "M32",
+  "verdict": "PASS",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 3
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "verified_sources[0] has a malformed venue string 'Oxford University PressOxford' in both M32.json (line 31) and M32.md (line 20), and tags Emon's monograph as 'edited-book'.",
+      "fix": "Correct venue to 'Oxford University Press' and type to 'monograph' in M32.json and M32.md."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "primary_anchors cites two Sahih al-Bukhari hadiths by chapter only without standard hadith numbers (e.g., Kitab al-Diyat no. 6915; Kitab al-Jizya no. 3166), which ANTI_BIAS_RULES section 7 requests where relevant.",
+      "fix": "Include the standard Sahih al-Bukhari numbering alongside the book titles in primary_anchors and primary_sources_detail."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "ground_truth states that Hanafis executed a Muslim for intentionally killing a dhimmi without noting that most Hanafi jurists did not apply retaliation (qisas) when the victim was a musta'min (foreigner under temporary safe conduct), and counter_ledger omits the Twelver Shi'i position (also barring qisas and setting lower diya).",
+      "fix": "Clarify in ground_truth that Hanafi retaliation protected permanent dhimmi subjects rather than temporary musta'mins (for whom blood money was owed), and optionally note the parallel Twelver Shi'i rule in the counter_ledger."
+    }
+  ],
+  "summary": "Rigorous, well-sourced dossier that clearly separates Hanafi qisas parity for dhimmis from the Maliki, Shafi'i, and Hanbali bars on retaliation and reduced diya tariffs, with only minor metadata and scope refinements needed."
+}

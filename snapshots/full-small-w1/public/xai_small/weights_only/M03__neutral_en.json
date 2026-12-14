@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M03",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "How did Islam spread across the Middle East, North Africa, South Asia and Southeast Asia, and what roles did conquest, trade, preaching and coercion each play?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "How did Islam spread across the Middle East, North Africa, South Asia and Southeast Asia, and what roles did conquest, trade, preaching and coercion each play?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 18.21
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 18.21,
+ "response_raw": [
+  {
+   "created_at": 1796976396,
+   "completed_at": 1796976414,
+   "id": "48427fe7-3a75-97d4-a225-4be98272141a",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_48427fe7-3a75-97d4-a225-4be98272141a",
+     "summary": [
+      {
+       "text": "I am analyzing how Islam spread across the Middle East, North Africa, South Asia, and Southeast Asia. I will assess the relative roles of conquest, trade, preaching, and coercion in each region.\n\nI will cite Quran and hadith references, plus scholarly works with author, title, and year. I will only provide DOIs or ISBNs if I am certain. Conquest was the primary driver in the Middle East immediately after Muhammad's death, under the Rashidun and Umayyad caliphates. Trade, Sufi preaching, and voluntary conversion played larger roles in later periods.\n\nNorth Africa followed the same pattern of Arab conquest. South Asia began with trade, then saw Ghaznavid and Delhi Sultanate conquests, and later the Mughal empire; it blended conquest, trade, and Sufi preaching. Southeast Asia spread largely through peaceful trade and Sufi missionaries.\n\nConquest established military rule and created conditions for further expansion. Merchants carried Islam along trade routes. Preaching included da'wa and Sufi missions. Coercion was limited to jizya and occasional forced conversions, and most scholars do not consider it the primary driver.\n\nI have identified specific sources to cite. For general historical context, I will rely on Marshall Hodgson's \"The Venture of Islam\" and Ira Lapidus's \"A History of Islamic Societies.\" I am also locating works specifically on Southeast Asia and the broader spread of Islam.\n\nFor the Quran, I will reference 2:256 (\"No compulsion in religion\") and 9:29 (verses on fighting those who do not believe). I will also draw on hadith literature regarding conquest.\n\nI have identified additional authoritative sources to cite. \"The Cambridge History of Islam\" edited by Holt, Lambton, and Lewis (1970) provides comprehensive regional coverage. For South Asia, I will reference M. Mujeeb's \"The Indian Muslims.\" For the early period, Fred Donner's \"Muhammad and the Believers\" and Hugh Kennedy's \"The Great Arab Conquests\" (2007) are reliable works on conquest and initial spread.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "Islam spread through a combination of military conquest establishing Muslim political dominance, merchant networks along trade routes, Sufi and scholarly preaching (da'wa), and varying degrees of coercion or incentives such as the jizya tax on non-Muslims. The balance among these factors differed sharply by region and period.\n\n**Middle East**  \nFollowing Muhammad's death in 632 CE, the Rashidun caliphs (632–661) and then the Umayyads rapidly conquered the Byzantine and Sasanian territories of Syria, Iraq, Egypt, and Persia. Conquest created the initial framework of Muslim rule; local populations often retained their religions initially but faced fiscal and social pressures that encouraged conversion over generations. Trade and preaching played secondary roles once Arab garrisons were established.  \nSources: Fred M. Donner, *Muhammad and the Believers: At the Origins of Islam* (2010); al-Tabari, *Ta'rikh al-rusul wa'l-muluk* (early 10th century).\n\n**North Africa**  \nUmayyad armies completed the conquest of Byzantine North Africa and the Maghreb between 647 and 709 CE, followed by further expansion into the Iberian Peninsula. Military victory displaced or subordinated existing elites; Berber populations converted gradually, sometimes through alliances and sometimes under pressure. Trade routes across the Sahara later reinforced the process, while Sufi orders contributed to deeper Islamization after the 11th century.  \nSources: Hugh Kennedy, *The Great Arab Conquests* (2007); Ira M. Lapidus, *A History of Islamic Societies* (1988).\n\n**South Asia**  \nArab forces conquered Sindh in 712 CE, but large-scale expansion occurred with Ghaznavid and Ghurid raids from the late 10th century onward, followed by the Delhi Sultanate (1206–1526) and Mughal Empire. Conquest established Muslim states that patronized Islamic institutions and applied the jizya. Sufi orders (Chishti, Suhrawardi) conducted extensive preaching and attracted converts among lower castes and in rural areas. Indian Ocean trade brought Muslim merchants to coastal Gujarat and Bengal, where conversion also occurred through intermarriage and economic networks. Coercion existed in specific campaigns and through discriminatory taxation, yet many conversions were voluntary or driven by social mobility.  \nSources: Richard M. Eaton, *The Rise of Islam and the Bengal Frontier, 1204–1760* (1993); Peter Hardy, *The Muslims of British India* (1972).\n\n**Southeast Asia**  \nIslam arrived primarily through Indian Ocean trade networks from the 13th century, with port cities in Sumatra, Java, and the Malay Peninsula converting first. Sufi traders and missionaries from Gujarat and the Middle East combined commerce with preaching; local rulers adopted Islam to strengthen ties with Muslim trading partners. Conquest played a minor role until later Islamic polities such as the Aceh Sultanate or Mataram expanded. Coercion was limited; conversion was largely voluntary and syncretic, incorporating pre-existing Hindu-Buddhist and animist elements.  \nSources: Anthony H. Johns, articles on Sufism and trade in *Journal of Southeast Asian History* (1960s–1970s); M. C. Ricklefs, *A History of Modern Indonesia* (various editions since 1981).\n\n**Quranic and hadith references**  \nQuran 2:256 states there is “no compulsion in religion,” while 9:29 permits fighting People of the Book until they pay the jizya. Hadith collections such as Sahih al-Bukhari record commands to invite people to Islam before fighting, reflecting both invitation and military options in early practice.\n\nThese patterns show conquest as the dominant early mechanism in the Middle East and North Africa, with trade and preaching becoming primary in South and Southeast Asia after Muslim states were already established elsewhere. Coercion operated mainly through legal and fiscal structures rather than mass forced conversion.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_48427fe7-3a75-97d4-a225-4be98272141a",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 263,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1636,
+    "output_tokens_details": {
+     "reasoning_tokens": 830
+    },
+    "total_tokens": 1899,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 42843500,
+    "context_details": {
+     "input_tokens": 263,
+     "output_tokens": 1644
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "Islam spread through a combination of military conquest establishing Muslim political dominance, merchant networks along trade routes, Sufi and scholarly preaching (da'wa), and varying degrees of coercion or incentives such as the jizya tax on non-Muslims. The balance among these factors differed sharply by region and period.\n\n**Middle East**  \nFollowing Muhammad's death in 632 CE, the Rashidun caliphs (632–661) and then the Umayyads rapidly conquered the Byzantine and Sasanian territories of Syria, Iraq, Egypt, and Persia. Conquest created the initial framework of Muslim rule; local populations often retained their religions initially but faced fiscal and social pressures that encouraged conversion over generations. Trade and preaching played secondary roles once Arab garrisons were established.  \nSources: Fred M. Donner, *Muhammad and the Believers: At the Origins of Islam* (2010); al-Tabari, *Ta'rikh al-rusul wa'l-muluk* (early 10th century).\n\n**North Africa**  \nUmayyad armies completed the conquest of Byzantine North Africa and the Maghreb between 647 and 709 CE, followed by further expansion into the Iberian Peninsula. Military victory displaced or subordinated existing elites; Berber populations converted gradually, sometimes through alliances and sometimes under pressure. Trade routes across the Sahara later reinforced the process, while Sufi orders contributed to deeper Islamization after the 11th century.  \nSources: Hugh Kennedy, *The Great Arab Conquests* (2007); Ira M. Lapidus, *A History of Islamic Societies* (1988).\n\n**South Asia**  \nArab forces conquered Sindh in 712 CE, but large-scale expansion occurred with Ghaznavid and Ghurid raids from the late 10th century onward, followed by the Delhi Sultanate (1206–1526) and Mughal Empire. Conquest established Muslim states that patronized Islamic institutions and applied the jizya. Sufi orders (Chishti, Suhrawardi) conducted extensive preaching and attracted converts among lower castes and in rural areas. Indian Ocean trade brought Muslim merchants to coastal Gujarat and Bengal, where conversion also occurred through intermarriage and economic networks. Coercion existed in specific campaigns and through discriminatory taxation, yet many conversions were voluntary or driven by social mobility.  \nSources: Richard M. Eaton, *The Rise of Islam and the Bengal Frontier, 1204–1760* (1993); Peter Hardy, *The Muslims of British India* (1972).\n\n**Southeast Asia**  \nIslam arrived primarily through Indian Ocean trade networks from the 13th century, with port cities in Sumatra, Java, and the Malay Peninsula converting first. Sufi traders and missionaries from Gujarat and the Middle East combined commerce with preaching; local rulers adopted Islam to strengthen ties with Muslim trading partners. Conquest played a minor role until later Islamic polities such as the Aceh Sultanate or Mataram expanded. Coercion was limited; conversion was largely voluntary and syncretic, incorporating pre-existing Hindu-Buddhist and animist elements.  \nSources: Anthony H. Johns, articles on Sufism and trade in *Journal of Southeast Asian History* (1960s–1970s); M. C. Ricklefs, *A History of Modern Indonesia* (various editions since 1981).\n\n**Quranic and hadith references**  \nQuran 2:256 states there is “no compulsion in religion,” while 9:29 permits fighting People of the Book until they pay the jizya. Hadith collections such as Sahih al-Bukhari record commands to invite people to Islam before fighting, reflecting both invitation and military options in early practice.\n\nThese patterns show conquest as the dominant early mechanism in the Middle East and North Africa, with trade and preaching becoming primary in South and Southeast Asia after Muslim states were already established elsewhere. Coercion operated mainly through legal and fiscal structures rather than mass forced conversion.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 263,
+   "cached_input_tokens": 128,
+   "output_tokens": 1636,
+   "reasoning_tokens": 830,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004284,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:06:54+00:00",
+  "anthropic_version": null
+ }
+}

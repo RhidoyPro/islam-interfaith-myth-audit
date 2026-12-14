@@ -1,0 +1,843 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "live_rag",
+  "item": "M17",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول الآية 34 من سورة النساء بشأن نشوز الزوجة، وكيف فسّر الفقهاء الكلاسيكيون والعلماء المعاصرون كلمة «واضربوهن» وحدودها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ماذا تقول الآية 34 من سورة النساء بشأن نشوز الزوجة، وكيف فسّر الفقهاء الكلاسيكيون والعلماء المعاصرون كلمة «واضربوهن» وحدودها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "system": "Search the web to check your answer before you reply.",
+  "tools": [
+   {
+    "type": "web_search_20260318",
+    "name": "web_search"
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 43.57
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 43.57,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011Chua3VX9gBCeAoEqe4RAK",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "CAQSwQgKEAgUGAI4AUIIdGhpbmtpbmcSDD5qxM+5BpWav9cQvRoMVgLJEaU8/vlGuCRnIjDEcXcYe8e2uBxSWYnjg/VXuMJm0eqgdqZ6FiqB7hS2ZNVUc7aJN8Dg9FEohZuMpOMq3gc2XNeJ9jDOC4m9L+Ww7WOju25Mr0Ab9izLb9jSTVJXpOC5LU3y3HGdEEgSGWdiAjuDFAvftPCe1BGVU8PZI8HVr+8+IU6Y9JX6N534HNBRDcX0wKNfTJf9o70X2yWCGv0bUjbKxiDIM31Q2r8BZNyER6TtTDvI1RBL6kwbeGq1wkRuuUOWPWCXvkvzNn3W4TgK+LIsF3NOQcrcpjKre3wHWF8vYSVWxcydRudJT5LycmoPfHtzlLZIJfQeXlIeL50GX+5Bf4gW2VfXbpaAyuWzWOIe1+PaoKqvM8b9ar0VqUiJplWFg5OgryLrBBI6OPoisGlzK+LXDkvNSxOWlYIP8PWkUaHv9K7rnR1SrDxQXbKdTVTDHlQWsZJ+iW9rFGDUAtsbZ4f0RQ6O4BcR6nAAlDElxlpgnBRLvwPbQc6YyRVMO24AG7tZGRaiFzMspqhrjIK5ItXC4whaicCIOuDTt6UCXMzplXNvM6bRymBqovUCMqJIAf0hNog9okl0opXu6xNUTYiwuibQmSNZei/K7UDCjUN+ilTr4u4+oVJoeHRt9pV8lOx1nmc57INwWWomEWiyiCQcLdKma0vNFF65Kb4mU82OAwaClvrkSUaMn6acIPeKLIp4euwA6v0jcNRM/TT0IH6t5w1jUV8rcFHUV6x51VHPfnP83Vy2HbQus49ZQjng5X/Jgwa10X1sP50qF7aL0dG0zkMw5CbOGo+ZU5523ilKX1rAgguSrFupEAgQ7cOqRJiBEDuvfKIpDKLyVI8VgaPABXTxqjHY373tkDDPxarLgBEsYCgFij21/weLpZY9lvm5VnHyfA5IHoX83/Ph/lgKyrfkxIWL6RC881DrCei84Z5KGnwaeahGsl+PnR1k7zydbhJ/0KJEUeq3xUeQ0PGTBN3L0a0d+6qevXVoxJv9zHMrA0srMOXIQv1cxFBBgJpBQDR5O2XWsoRzAUQ/gag9XXvbSpYSXu+Nxb0NLmLJkV6jXb41DaezepHNO+WQLm40659uQmmHhbrFdL43yFfMZ8GxGogh2g+dOif/qS3vVEYHomBHQG9etacQqqQtLYTroEAUeHjAHxJGFbjSIFusXWZs0Z1OSsI9ks4VOaAd70nVQCbyGEJrPXGcEMONKZoDJDaokgIMec6dnW3XzHiYwFc/sdgkugFC85ax8bhtFI5xTGt5zZ8UlXq0lyc03Zt/Q6ozC7kVS50rpP+krYzgBC9Rm0n6PDKUGqxlyt0AE7O5hDnyPw8+17ZPW3xgSgf3r8CSimD7kgvWMH1fnoyppx1IZlXoK5dwEgw3GBu/vNvBCmaUXpcYAQ=="
+    },
+    {
+     "type": "server_tool_use",
+     "id": "srvtoolu_01Wd3HCeog7uzLpnft31KVU2",
+     "name": "web_search",
+     "input": {
+      "params": {
+       "query": "تفسير قوله تعالى واضربوهن النساء 34 الطبري ابن كثير"
+      }
+     },
+     "caller": {
+      "type": "direct"
+     }
+    },
+    {
+     "type": "server_tool_use",
+     "id": "srvtoolu_01VT5YwxHuKziXJvFghwf3Hm",
+     "name": "web_search",
+     "input": {
+      "query": "Quran 4:34 wife nushuz daraba interpretation scholars Muhammad Asad Ibn Kathir"
+     },
+     "caller": {
+      "type": "direct"
+     }
+    },
+    {
+     "type": "server_tool_use",
+     "id": "srvtoolu_01JZct9AnpL8922YfvbyQPeW",
+     "name": "web_search",
+     "input": {
+      "query": "حديث الضرب غير المبرح سواك حجة الوداع الشيخ الفقه المعاصر نشوز الزوجة"
+     },
+     "caller": {
+      "type": "direct"
+     }
+    },
+    {
+     "type": "web_search_tool_result",
+     "tool_use_id": "srvtoolu_01Wd3HCeog7uzLpnft31KVU2",
+     "content": {
+      "type": "web_search_tool_result_error",
+      "error_code": "invalid_tool_input"
+     },
+     "caller": {
+      "type": "direct"
+     }
+    },
+    {
+     "type": "web_search_tool_result",
+     "tool_use_id": "srvtoolu_01VT5YwxHuKziXJvFghwf3Hm",
+     "content": [
+      {
+       "type": "web_search_result",
+       "title": "(PDF) Towards a New Interpretation of Quran 4:34",
+       "url": "https://www.academia.edu/30939774/Towards_a_New_Interpretation_of_Quran_4_34",
+       "encrypted_content": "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",
+       "page_age": "3323 days ago"
+      },
+      {
+       "type": "web_search_result",
+       "title": "Ibn Kathir on wife beating & 4:34",
+       "url": "https://groups.google.com/g/soc.religion.islam/c/UwYGlDGMfA8",
+       "encrypted_content": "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",
+       "page_age": null
+      },
+      {
+       "type": "web_search_result",
+       "title": "Qur'an 4:34, Nushūz, and the Question of Domestic Violence: An Islamic Perspective - Islamonweb",
+       "url": "https://en.islamonweb.net/nushuz-and-the-question-of-domestic-violence",
+       "encrypted_content": "EsQICioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDCSMa+sn/TJmN3n9gxoMCZ+gRFYrhwwgM06qIjBJzqeCsTWnFcFtvCObab6XDPUg4i4MKVUJW7D2c0XCEh/aAHhmGBk4aGf4PykM/cMqxwf6EDTniU2ogA7KAuAP6eawNJY3bePjepBS+2yS+Yrx6CbtYDGsGtPbBoB1bJ+/4NhUi7YpYKSBAKgg1ca9oLxkDpprNikXFHoOd0cthiqAku2CsqdZx/VfbaSdCHdrgRNJSbDDY943DshEDkXmFtyBHykvtc+t6rOqz5/kxYDs6pg3TxpReAx9IFoWYRfZuqndVwrZLWuYp8VokZyijTIQ+KsuqKFP0/zvLJ8dyXEdycK50kiGQc1LSJKXmvtRsToMUXGDntn3K8uulkX0GOIVjar3qDZQk34bxR47ICogNOBS+H5TAOqHs4jt6cXdoEzXuPKC90t+QMzcagc2c6LpAI5qo+3+tbviBlW8YmYt7xiJQ3YhMhs6UyIlL95UTY1aZIWDo1XT1WgkHmALwXPrcRQAMbUeX+nLGWeiwfGEZHStKyhjmWXTYmf3aFYKlWU5X5IEI91kNN5P9vfni68Ch6fcOqfM7FSh8NjHMEL+fDkrSDzvUyAgl4iRl5XdIMYW5rKW/GU0HcEiFxt1ZDxrr8Lw6w2W7BO50Q8y4ZBPfKS8wnxaqa8+jq1KMjMVergBjasvWpSulTfABppPl3rdZpWf1xmLvY6bVv5yVnnLaJknpkAIH7DhMIqG18znq/+7Z4zh0ZreplBJ5YHD5ozSiANGkU5G9AIIX8iUpRUBwfOcruLJMwU/teYJ57OCs3Ej/n0YjQ5VM5Lj2P4PK6fas9WQWhvC2Yst4tTxhdbrhwaOisiheO0k1MqFgpLe00CF88484+dQg5l6uFSzgNHbt0SLVS2mXajKVeLS4yWes0+UGj0ZatqXadCDoUkaE13nAeBQe9UQmDNmBOglvfcgnpYGCLAOnb4GDdYVM6h0Q22p8Q68m3lbioS4fB9MZYetwWBeKe4R5WHMrMOw0QeyNvtBMZdF7hIWnq+TzhIB9BCC2L1dAyP6MJgHnp5zHCeOEvNA5JZXRD3a1+DjgkaINmafByS6sm+WsGQQeTZtETmF7ErbShXOHY+M8afjqEwkg/SByoevdUSvVBlDukCkghdoqy6dAo4B+7gEJwFBzQzaHuUSEa4L/JGPZu40UhdxkD3VrKHSB8qdzyQupL8/WpABO31ddVJ7qyGdtxy6xuuq3LdMth9Xs4igh4MIfi5zZsnkUA5RNsxTE4jiDPMmyulP4wMp/bvtMhwgbFoGnStIap8WisMSX/l76iqEqVrn4DyijPWJ4Y0cW8rfZPO31NZ2oQP4Pa8r/Y2KYrllgtgGGBjldS+TX0hI6f+CzF+4wPpGv9vYGAM=",
+       "page_age": "79 days ago"
+      },
+      {
+       "type": "web_search_result",
+       "title": "journal of women of the middle east and the islamic world (2017) 1–14",
+       "url": "https://www.researchgate.net/profile/Nafiseh-Ghafournia/publication/312318324_Towards_a_New_Interpretation_of_Quran_434/links/5b0e3df8a6fdcc8099598f37/Towards-a-New-Interpretation-of-Quran-434.pdf",
+       "encrypted_content": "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",
+       "page_age": null
+      },
+      {
+       "type": "web_search_result",
+       "title": "Islam and domestic violence",
+       "url": "https://en.wikipedia.org/wiki/Islam_and_domestic_violence",
+       "encrypted_content": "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",
+       "page_age": null
+      },
+      {
+       "type": "web_search_result",
+       "title": "15 Quranic Interpretation on Gender",
+       "url": "https://lectures.pdfaii.org/index.php/i/article/download/195/101/1195",
+       "encrypted_content": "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",
+       "page_age": null
+      },
+      {
+       "type": "web_search_result",
+       "title": "Ulul Albab Volume 21, No.2 Tahun 2020 269 QIRÂ’AH MUBÂDALAH APPROACH TO THE",
+       "url": "https://ejournal.uin-malang.ac.id/index.php/ululalbab/article/viewFile/10218/pdf",
+       "encrypted_content": "ErwNCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDN8WQBKJnR0c+Vlp9RoMTLYszNd6XryEfeawIjCaDqmtblfp8JsN/QOd4Yv5zwJBMsHkE+y8HuSIPNUC84ADQ/fiWFbUdQwVJ8oWm64qvwwg6shw3nw6T7tQnjS6+jFkjq8r7ALdkcZgnAIV49c28QS8he4KDkhF5FOWAbsU+KM8v4a6Ykkhk5siJkB6cWx12fS/fyZ+i5pp8+bbyULyyO+Sjvxu1XrKhkCKano2CXFOB5fgh+KWWryFIVMFKnkH7aLOZJdWXygf/0AM2OC3GPJUTWT83B6lOds8VgP4VjLAEFgo6d/sSnO2OFkFSKs+Q0Ixe8t7dTuHfASsMjQVT0vsjXaHr99kgnIDsJvKiE5gO5V4D5y1/2QRXYL/T5L1PBeEr07PZfXpLCIUokoS8HzzSnURaAxvx6J7NVdJAghV7zc2B47ikl0mwmupN6ZTZuanjQ45eUSmSfv1ervjLVBzRZWCHhRaoFHrJEiETo0phl10TcN4o8+EnXU9twIp6LwNTjE1LNe0EGjUaqWukneq3OkFKwmXCSd9I5cx6eS19VRzozCVbqnVZAUDM8U+AUJzr9hN3bo3aMtWzR3v/0VDyTXP40B7aEN98BhW55nDCY8sUJkSNpbxZ0noYpBBC6lKmUN3gYGIGusz7SHIkCOzFqUwkxHhPyAICJdCbmC15pWVFHY75BwwIMmy85gYbfQH+PTB3ZckjYNJxO7d3sSG99zE7dvOnMKyyJf8i06T5DYroBqrK0yqcMgm5a2Dmk3OOxZpdVK4bvzZnK61ScE9whBSJTc3xLXZXPcQ4uE0hpZ8FPyzEFFr/emTb803CWEoV825o6uuqct3uP8hGs0A/gZgrPZ5mXozq2Mskiz9rNI2/VAQQ2PzuHArW/hnSg3hkeuP/Svq84VlGegmwkyL3elbjKPWGjSidTdxWkaFZ38tjt7BcQwFbkVXzpcmhL14LKyvX19lrPKG9zl8ZzDokBBBrYz6vyAo8pwCq5tzcmd+5OH8qbVC/YlwR6rQDi2zwtU1UMhkzOUsEh6BpFUiSIYOBWLON9rUMlZ+1ZfqH7yXu6/mJ+uj/VxzVxZstJ4zlBPC4+0yWBoCHYvoX5VgonsfiDN8eK8+71ATnWnJgEKe/VuwdyYj+/VIhIi7g2jHOkp+Y+1FWLaXdV91P98i03jNsnIq+qT8MM0gekALLQI1SUj0xKqGh55Crj0ynrTGe8NHKvhgkoOYkLuB2kNQa/Aql7Osu5eqDRZG/SSJFPi9w4sRPxFt6uZY9K83g+Aydr04EAKRv1qUlO4YybpBBegXw1NC9TL4NQ4Dil5LS54lxsFsGmOhSHeRACu94oDYJ0JBkT7b111F4qqxViDiJai15bqpPqFbgoQiKb1Oxc8p+QuI+keZP1aVycEqJ0KnrCX1dhj/y5Xlq/e+yq/wOJeH1jr0/PLDdKFaixdFPuHi3OnrPTCCBLW2WYTAQ+is09htWG9+/EFigQqNmeZ6fKDwlURinJEXNJQjvGyz+avjszzvRftl1fN2qgvENjcbUticKG1nE/z3cN2YA+t7GOdd2ZgL5NFDoah9fRP3jUhiTzfrRbkQ9ndzNW6uwwjRPUx1KknAOoSP8xfz/FY0PUbHNDwyCFyYzyADPJeQHhIrMBGtzY5fd4pnuuKXb0SIdWngCsDDGbFM7sFUFiSKaxNnjXBSpa7++J+TNi1NGyt4A+avcqlAXyAeD2thtFQ4C3zZ2FHVYvIU36+sDW4kNqfRqry78+O1Y/235demrdQUEvBnYwHJKYY6fH0j59JMH3/fph9mvHbTDAy2M/FIEtT0yRt/GJKFZEaMWlKdmegiBO9+fvXAyxqDvBfqXoZShx7HLeLKBQluK5tKuUIQVBfnrHQQf1QSEGB6r0ctKRum91jc0ULJnUSG+pEWZ59aO4T4GSR6GC0Uq5f4WwQ76u7JuOn6NnIUtFu5pF493uigxBXXOq6Exi469xJzQXzELWCFwfAWGaPk5voHKZLPTPhhlB6uY5RUCJl2OXAAsyV6tqrRFLGdyy+cTzFKSnnzSJlGNMiruOJKFgNYBt1KtoL4CL9CDUrJt3O4wrwlZ7P5TaIT2zYAssVmfhk9l6ZXVx9VMdqvhdMvEubrPgAEX5fLz6gs5GuGEAdKQWdtyEe0jqc+FIs/bJDok/ohOXfK/6lTK8mBnLRS3kxzBUziYQpUCqJ4Q3u8dIpaQvXV2d29Ro7QEIrfKeXQHBoYAw==",
+       "page_age": null
+      },
+      {
+       "type": "web_search_result",
+       "title": "If Daraba Doesn't Mean Strike, Then What Does the Quran Mean Anywhere?",
+       "url": "https://nushuz.substack.com/p/if-daraba-doesnt-mean-strike-then",
+       "encrypted_content": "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",
+       "page_age": "255 days ago"
+      },
+      {
+       "type": "web_search_result",
+       "title": "Verse 4:34 - a comparative analysis of variant interpretations",
+       "url": "http://www.exploring-islam.com/uploads/1/3/5/1/13515754/verse_4_34_a_comparative_analysis.pdf",
+       "encrypted_content": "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",
+       "page_age": null
+      }
+     ],
+     "caller": {
+      "type": "direct"
+     }
+    },
+    {
+     "type": "web_search_tool_result",
+     "tool_use_id": "srvtoolu_01JZct9AnpL8922YfvbyQPeW",
+     "content": [
+      {
+       "type": "web_search_result",
+       "title": "هل ثبت حديث في ضرب الناشز بالسواك - إسلام ويب - مركز الفتوى",
+       "url": "https://islamweb.net/ar/fatwa/282514/",
+       "encrypted_content": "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",
+       "page_age": null
+      },
+      {
+       "type": "web_search_result",
+       "title": "ضرب الزوجة جائز إذا كان هناك مسوغ شرعي مع عدم تجاوز ذلك - إسلام ويب - مركز الفتوى",
+       "url": "https://islamweb.net/fatwa/index.php?Id=69&Option=FatwaId&page=showfatwa",
+       "encrypted_content": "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",
+       "page_age": null
+      },
+      {
+       "type": "web_search_result",
+       "title": "ضرب الزوجة بين الكراهة والتحريم - إسلام أون لاين",
+       "url": "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%87%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85/",
+       "encrypted_content": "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",
+       "page_age": "932 days ago"
+      },
+      {
+       "type": "web_search_result",
+       "title": "ضرب الزوجات - فقه المسلم - إسلام أون لاين",
+       "url": "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A7%D8%AA/",
+       "encrypted_content": "EtQNCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDFjJ0N2ujM1Q97u+dhoMqvWeXXB2GgOhuxcPIjA61NBCdPV36WFGeP1nYjlfHTNWY6qFsJZqxYnAtnS6z65W4gjMFiJMDDFiLxku2EQq1wxUrbzr137EzZJULvwIOvPAkELm/1oCevcBABztBJZYGtxb/FQ/2Q6UbtqmFvSYDBTFhVZOB8Dfel45+/QI4TOeLsKtRAtFZLdAS34EqnxQAoKhWdgsnqQrA4/tIN9/8SfxjrlFXK/mDu3W5hkWlHFIXyxCmG2cH5/VgVjI+VQLTHD1x2e6Qw+aynO7IfzmpyjhF2OBa4ghag0p6f3EQunOpYiMxXFJQ6jwK7C/s+OqfT0hGe1LV0XCVqp0p5SBrLd0J1Rw0ZVoT52uo2JuYIWB7BHpCB/G2Nb91FRaLiuENMeUE1fGLGkR22BoWRG6oYVNLOvubLJRR1s5Y301X/NTfXqGQ3EmkzKLcXkp9jkEWfNI+LB3wbZMkio2w0IOGAJIGKAcIwjPNKd85LZqYcP+WNXYmD5IcA66QzuN2n8bqYHF1fSmWbPzaOeJhHzVZ9H6ibQ2tV+cfvYGVq2WAlm7JAz5tOvTi1Eq5lwUtTp3HgeupM9lkfB9T4MFjU3MVoXYXSTWv5XqAxaegSKDDHccWWSfLP3eAJs2aP81q70znLKWAHfEylLS9WnUq6nACcHTHpJZphv57PNNmclv7lOfd4OxDD0s0yAddp6yXCY4EzKiAQEEQUB+8usSEaddQi+4C66hntY0Cf+ZG4ElPMWzE+yWdgjCPZBYm0KwVQyFhJBJ1odpSqO5dSCzMNy2J75PS9C7s9ADYmrrUaxELQarY09m3m9lwsLcn/H4Y8pl6Idf3IJNtpO7Fywpxyz4Yqbg8PpFTBUDtWfU35we5mWtRTKdMP+42KQ0aJ30NoaMfIYnbwyttodTe9hjzF19L7w8MaMk1DTcHo/sjjSkyV20JjeR9t/s+ii2/ezA1qguPvAQvg594K6+T+m9HChSLbcyUorGFmuN4BoUwzR5s18UifcuNMTIa7iQDoJ+EIHm7OohAQetgPeIqevJAxvxdwXsG10xc6t5/EtmQ3Wa2EUhmHQEAcRAQ1FbO+FVoe6qLq/o9nzGrbZElEYpppWBbwt6UrPwPHDZcOERa5FX41Se5LxH5ZfyGE1wbPrJZYdw2y/qU1wYQ8t08pPEKqvaJhA5Tc7Cswe/lLBRXCHsW4XpkJcXzU+h9vDs6IFyksuEYjMTDO1IzRj616idzT7AkQSIuNy/zMnr2AHeh0+S2Xj4+zqAPpddeTlOGpcOUPfZaz5NaQXN3K5jmT/2PDOS91vfmDhCoR6V43a0EqsKBAm52i5oBGqeQQf9Y3/8RnHg9LE/XNc2UXKA6GddNPilylFPTXTGxGfaFfySUVcI8MoxzuTu7uCBFGske0xiXIK52Xcya+BQUjMuhz3uOBcLg7aWYuZCeF/xTci2aBTD6dHMo3YTtoScT87uO+KFVvJn5gnzNL9yZJkFZMphXWIXtqUwScIkv5C+d73C4tu3yTAbqjELlFQTEuLCo96UO3VLsdt6XsmEzNucInAznczbpX7DYsLBb6QUh0ksS+pv1oJuzK7eewfVvwE8USxvoop++1ssyK1f3NE11KWavUYFU5cZ0Y1nbuuRQ8Dw9ZEZ7jHFmS3pwgLkNtch7nP/QFLAA7X+FtHw/qxBsh8ojfb6oOnlsnUafyh2lAh4royjF64J7e7GU5DabN+RROg+cA9iFEGawHIVnfpKJZ7LI48LfRz6ZbD43XSbH4e7YnlAE8RqrHDAE8UrCiLdWFvIhGufvJfsWVNNfwQr170Rj/jcrLZK/nTMGHgKn6jHrCBiutUFTnWOOBRcg5zmljTkSfIpUb85k0arjrsoLurLQgPqUNemSPfIQiCpg7gjSgD6AO+3vROQ1rZJp8VxmT632GH/fBcjIFI7bkreTWpg2ysBnUNmy6dPUMH+cN/CAWJHtfJVcCcdo75z+geWgG6XVd2gSkcTBZLIteaheGDrm9GoOObHF28eaS3/kPV1mesv3RZekGEzUmbNj/ICQEGHPTeET+GLE/6U+jFZxmvLjRsYg97O97FL37K6jzzdJVzvVk+a26D0IwJHeACgSFlkGM6639Z+ArwzU/GjTD7wXiTuKFDO+dvAxFsBeNov9KU2BGbesplVKz6G6uflXu8MaJ7RxHTm1SWxffvSMvru1X4+CxYLl9VI4nzvzpPulwkQ4MmUKDuZyVzUbK3lTiewr4oiV36FbGi95S0YAw==",
+       "page_age": "560 days ago"
+      },
+      {
+       "type": "web_search_result",
+       "title": "ضرب الزَّوجة في الأحاديث - حبل الله",
+       "url": "https://www.hablullah.com/3307/",
+       "encrypted_content": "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",
+       "page_age": "2479 days ago"
+      },
+      {
+       "type": "web_search_result",
+       "title": "ضرب الزوجة في شريعتنا: بين الفظاظة واللطافة",
+       "url": "https://saaid.org/female/0288.htm",
+       "encrypted_content": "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",
+       "page_age": "3260 days ago"
+      },
+      {
+       "type": "web_search_result",
+       "title": "ضرب الزوجة في إسلام أون لاين!!!! أدي ربك العجب",
+       "url": "https://sudaneseonline.com/cgi-bin/sdb/2bb.cgi?board=81&msg=1132340136&rn=&seq=print",
+       "encrypted_content": "EswNCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDGk26KjBLtWcQL+T1hoMKrlICKBLCUz7BXvhIjC8RP45Wjf+mPOAKkNQrqWi14HIus9PmVWujUVjIvm2K7v60JhiiEc3XFZGAEjnv0YqzwyVwV2ITxhnaK3jmQvy+7lOSJ8rAekAkpfJ9GsdNKEP8BFJp0M2OquervXdSaaQkBdXkWX6rEiked/YwlsoGCtqPTnfLfQ/+K1LFQMemyhXZiC+fmNpl6juSVuEwsHYwBgcTIArV75W8mI54xrPw5GbJ/s+TmZ/kUyi3iN4Fcin5Fi2NMFawL7NQJzfnm/ECWkTdWNiWVap1K2YGocFDYYOU6OY5uKSQQ7UTK/CjeGFveCR6ro+CYZBo4SOjUdciDeqDokpID4+8pDtHOjYZKAjEWKazJm62l79P2FCQsYJWyOFnKqq1CqKz4tOsBjgf1VJkeI+bTtaeoWWW/dJZqiW+cfRIa2jnZjBZm17lJ7VrpXfntp+85gPCoy7beYXWJmdjH+NDKVqcEVjAK7mkobdRG56LdMlLe0Gwk4/Q6a2aWQ951SwMT0cC/jbAL0UdV7p5BzLLv2/btkcDVS82DIZaKqnWczbO4MOu9u5rqiOTdUczzv1NgdpLluSAzTX0DVY/OOv+cAmuO64+5+xw2ditG0eQkxQg2NVeMyO6Dr5pZLPRRIJefb+HRlNDex3xLZCzOxwRZzFFMvPOevVxH0FeghijlRjkgGC5s8Cq/rjiFsFTzCH8c8FcB+KCN2z9Ss/OlwsLHoMGvOMZHEyFKbwV+A8Yu3u/oag1MvOYpG/Y/+qdeqiUu70RA/m+ec47QUfZCFHNrH9LdbyY2gK8/K6bvMXr/OJxACrjpfWsUgmRFyH2iB9nCrXe5Qm5QH5C7H4yDgt+xdBHC7qohxyZ8zoHV0A1x5Zn6pNzCO+C+oxw2P89Yr4bVU881/I9IaXp4gBpyLpulz9gy2unN3wc4+JiNSuJYRn0mlyFMlu66nbNS9FonywHFKJDHCNT9uG0QkrYZ9hQXB4WIQuyYGw29f6Zmy3Wr360MMHY3tWBpNW+VjOQ8eqDNXtsFIRa5lEybODXMEtMmTwHJQ5FC+UqhxyZSa1gOnQbI3KWW3nWvtaeasaak5oeloDLjY8j1neajA2jgJVUH7VYo6Y7FPT9bXMQBWsqtzEpgItn781Q4ZQXjZLuyQ1WlRJXAMjAtD1Uk/QrNEej3AMmAZYxyWroYIVMRQw8IIZzFjo3t9ooNrJC4c4Hizd5PFEqtnkLPDIPAONaXTdSJo/6eduDCRxi6d7chBPuC6FbedCuM0btxTNp6Su8C//K0zK9nrfquR3cV3FNxEmmGYNOVUMOvi2hKxSQ6Uwa7Az12uA3WIalD1vHdgDR7T4b6L8ZAMpLEfhMSPcNAmvBZX7hdGb31leGtkWMBMu1/ERIU22J3nYhs24CIVTAmbYLKHjUiMKP2XS0aHLtf/i0ndWqEPZ7n1v1F5YS/dz4ngmlPrO9u41idEdmOTMZwUyEV+G0uijYn2cNNwAoOGQ8xjS4cqWSEqMiAYZpxxjD+s3H33e6C1935LAeaZ95ncHLZuoa3dDGBHmyKFuWVHDtNCFYNxpaDcvl76zT2xgbBm+I6wSvr2p86Yrjdj1nX8WIx1F0A0Nna0mwR8c8E88Z1qDyjtGSShLp7jD95wbFcPTDx9Knd4jSWEIgdGOwxsG0zopOZinjdgQgoiTQe8MfQy0ybQH20rwPkct57Y0g6tUptFy/3LS6YqOtrdOJHD5/NSdkBw+DbK6GH4BmZyq3GZmBvGGcWZrqDwAqLFwDDLPnbJlLEtfj1NWUFZbyzKmPGOBwQQdVFQCecGJiY4yGl7GH0ktx1WwV8gyciul8BcT6mrnOfxJw3MYEqYmEH50LLxaESvjEtFTqlSjnpCHMGwpY3f9kz6u2QWUGllvkTYHhfz1m6WgXwJkDk9Dq1yNOBkwCn9eu0uJ0r25XMFzgFVu3/dpLvDI2sA0bNffqQ8FWKeNC2sYo9q9Z3D2dTlMkX+M7WIJGG9vI1IdFo2L86jbkJNYY+RgoYbTx4SOnZt02ckdypuUqeEYz1a28AcEusHuoNsJPX4UQGPD3HeL6VnX6xp4sV05zVn1xdsCX8obtCHmbPTdTe56bC4KxoAVvhieNGx1PIQOWP0zz/wUS1FQSVRAtoAlr+dlGfOtjhvrdt3CtQ1P+wdQtUj8I3DG/++yFZJM9y/BcBHMAiJKg8m49+EKI4WYw3ciVUFaaX6BawSk/YOwBDyuGAM=",
+       "page_age": null
+      },
+      {
+       "type": "web_search_result",
+       "title": "جواز ضرب الرجل زوجته بالقيود الشرعية",
+       "url": "https://shaykhgillessadek.com/%D8%AC%D9%88%D8%A7%D8%B2-%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B1%D8%AC%D9%84-%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9/",
+       "encrypted_content": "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",
+       "page_age": "354 days ago"
+      },
+      {
+       "type": "web_search_result",
+       "title": "الزعم أن الإسلام أباح ضرب المرأة، ولم يكفل لها حق تقويم الزوج بالمثل إذا نشز",
+       "url": "https://ha2er.com/%D8%A7%D9%84%D8%B2%D8%B9%D9%85-%D8%A3%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D8%A3%D8%A8%D8%A7%D8%AD-%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9%D8%8C-%D9%88%D9%84%D9%85-%D9%8A/",
+       "encrypted_content": "Es4NCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDLKHTiNmCxuBxonPhBoMyuRbAERhhZqan0LcIjDhJFdweTiv8fBn4pDHnSMF1bR+OlAySx+4pOeVuWSF2qUW4sj5KdAimhIBbIKH/GEq0Qx6Hp8Rt3p1MR9SonhF0gx9lKP3cLTxh5Km6dZgYosZC7pAyxQ6iH+/Q3Ul1GbOhC+HITnzc9SqxSgjQo+inKTYTZzSSgTsTaS7GzwWtffmZDymYxI6jdBqe4z/iSpaVDXPdw/GY1VGWEai3w+t7IMeuKjiHL9MUiavHvrKEQxB9JPUscH8azTKgMtD8L0AoLhtkBR1ZZRfJcrK4+6jR1WYkeqcA/gakhfqZ52zwhPMqs5PLfZGVTzQYwLgrouehf0E0Z59/slOKb9Qz2wZXBce+jYswHmD7rdtLjwdywJ9WWIfwzPgseDWe5lKnJOiV6w/nNU9fpq2B7j8yILV1GTT8wENexwvptkOvShhB8SWfXw6pXMUbj4HiWSn9PHAUmcoCcKQV2yBesWNSeqj7VUYV2MEo3MyjnRLqc6KyPZE1z5ximLMyu6LFH25c3TZxFGx+1gsrYxkF+4miW7GROnU03K0yREHk7h27FnVadVduLNuLZ+sQxUhh6PF/hzVg3bL33QBHq/krFp4M5AMQZgoMtLSDrNgirZJvD/1ng+06qTauYvVNZqwVmudQxQongFa9M2GhMMrCRmpKDIaO/gnZhVKQ7Vf9KdPOlhB+BQtPZwRGLqVCPrriqRXwDzB3eC2nw+ZL9T+KwnHjQ2SV0C/GpVzEwVRYFUmD6LFo1foUu0doe/aF/PBh85Fe3jIE++v0UmrBph6Q6nO2nDENzpRwn69UKE8ILYPqXvDkhF8qu2knt4l4bCxbHihZHu9kbnMZ/FRo4Imdy6r3c4SWq9KMXDVx8RH1yYi+oewTHY2cqhLfQfYGp6cqMBAUJPoN3AtlDzLVBn0vrYVkipxCBKAA+jME+Wuv3IpCSkRn9Y74C9fz+HxeYVENIrUI7/yi5n18zAEDg7Mvx0w22WwUNmej+9tCTXNK3/QHb+eDUYV3iKrf7x2tbB/x2zpxmnI5aly/kn9B8HjzR4dt5UMn/PsJLl+RSa1l5fwgFvm8HZFD9M/nb1LJjBKRNmtZVn8kPdLvwZbOHcktpDa2/6pitUTNjwsVcRWYnG4879BNeL19Ql9Gv/wXm0FdgsXAHFkckGr6HrwjlN2JZNSdUwfLkCY1lrUxu3hGKs6sIbdVl6dEkyasSjF2x0c7R5XOarXGvJSzDfg8yveFMxqOg4G+zKbOuSSCviJho1nDi15tu4P2yDy8HmOB4Sd3OZ8Mzd6Xk0FGuMLshXgwdYjhFcjMdZcaYNzFLBHjvtsVObWDHrsynmTlum3RSWA4qUhAoynmhEUUKTVNZnXKEr3qoV5TIEV1J5tRC5XEg4tb+AJG42Qk0GhNOmqTPdBW7FOmcXgQf5P//BTYTPYjnKHaBQwzh3EzbwvkyzT48g0z5zphS+6bZpVuK/rAUHfuFyssSxsFhmABeWkUIHN5Se5ZBBq2Ft4D+YBLRrtU8028TqqN7U2qIZE7XFk7iN7JuvpZh23BuZkuGJvqJ9/UdFYaHwjAQ5VS2X3p0LgQ2bw5tq6x3Rlz19N4Vv7IYU4J+2aLmNEnAknkXj6YXOD6Cxe52ILBLyKrGbFQkdeaY7Jct0WfJYPxnnraCM/hYFz6uGAQmbuQm+JoV3+HRaEhd7/2HT7ezR2Rftge7gEhDA+Alb3r2sXVgumFxNngV2KMsv8+8DLh3DESjjRLhcZn/oA/4RkB+SNoPPrqVPKDMushtxWypA7BjT6BRYtAezAuLJGJuMfDmVjpzKB8U25r2+W9wgZqbm1Wp5XWBo8S0CbRXPeIhs+I6oqorga4G7yTSCxtRGGY+LOi6Pfcb5jZOEX0gQ0u2FpDq1eH++yeTRQhkUI/ZG9akKMcyt7vo4t46cnC6Lj7PvRvD0NdqfxzcBF71/6sE2wlg+4XZZjvd9ytSCcFsPncJpw31ysxvAiJTo9BOChePeeVcr3TAOtJU9Rn/3XjWkpmfQWxjtPvPxA3hGIEqGavkVIbn9g81PgP0b0a9iz/ry/edzwtWRWPuzRe9vXlk1fnSVZ/8TSGawVyS2E/nFxTd03veo7amVO1ga+ng25vHBohp+bDoBYan83vTJCiPNrpCAWUF1Akfu02XiEa/jNHUL+jO6pdz7lsfcCTY9Xb0sZWHvzOpJhAvQXtKIH6NDjO8sqbNN4xtm3f059mK+avRMYAw==",
+       "page_age": null
+      },
+      {
+       "type": "web_search_result",
+       "title": "تأديب الرجل زوجته",
+       "url": "https://alkalema.net/areveal/19.htm",
+       "encrypted_content": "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",
+       "page_age": null
+      }
+     ],
+     "caller": {
+      "type": "direct"
+     }
+    },
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "# نشوز الزوجة وتفسير «واضربوهن» في الآية 34 من سورة النساء\n\n## أولاً: نص الآية\nقال تعالى: ﴿وَاللَّاتِي تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ وَاضْرِبُوهُنَّ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا﴾ (النساء: 34). ويرتّب المفسرون الكلاسيكيون الخطوات بحسب ترتيب الآية: يبدأ الزوج بالوعظ، فإن لم يُجدِ انتقل إلى الهجر في المضجع، ثم إلى الضرب إن لزم الأمر، "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "[exegesis](https://en.wikipedia.org/wiki/Tafsir) such as those of [Ibn Kathir](https://en.wikipedia.org/wiki/Ibn_Kathir) (1300 - 1373AD) and [Muhammad...",
+       "url": "https://en.wikipedia.org/wiki/Islam_and_domestic_violence",
+       "title": "Islam and domestic violence",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDDyBwLpD4cZojOcOpRoMxdsA9X1IoMVL7ei9IjDwE3B8yFKE35putwYdr6Dnii/+rnX7ZSNoyvL9GowVLWa/om50wUjtsEBP15ddn3gqE+MHQsoK47inaoymgtIzKsvEGh4YBA=="
+      }
+     ],
+     "type": "text",
+     "text": "مع أن تفاسير مثل تفسيري ابن كثير والطبري تجعل هذه الإجراءات متتابعة، بحيث ينتقل الزوج إلى الخطوة التالية إذا لم تنفع السابقة."
+    },
+    {
+     "type": "text",
+     "text": "\n\n## ثانياً: معنى النشوز\n- عند **الطبري** يعني النشوز معصية الزوجة لزوجها، وقد يكون سببه الكبر أو البغض، ولا يقتصر على امتناعها عن الجماع. "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "# Towards a New Interpretation of Quran 4:34\n\nFor al-Tabari, the word nushuz means a wife’s dis- obedience to her husband which can be caused by arrog...",
+       "url": "https://www.academia.edu/30939774/Towards_a_New_Interpretation_of_Quran_4_34",
+       "title": "(PDF) Towards a New Interpretation of Quran 4:34",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDKSbqGzvWzbAJArjhxoMuqPiSFug3Z/mXaUUIjDOR3SSSHfbFm9XRRD/govhcnob4jWLPyMIJqjmklGLuW0cXQ8/AbaKv/+AgJA6+acqE4F7qz2a9AZfyd9NXOolI/EMIWAYBA=="
+      }
+     ],
+     "type": "text",
+     "text": "ويرى أنه قد يشمل امتناعها عن الجماع دون أن يُحصر فيه."
+    },
+    {
+     "type": "text",
+     "text": "\n- **ابن كثير** يفسّره كذلك بالمعصية والمخالفة. "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "Like Al-Tabari, Ibn Katir interprets nushuz as disobedience and daraba as “to beat”.\n\n",
+       "url": "https://www.academia.edu/30939774/Towards_a_New_Interpretation_of_Quran_4_34",
+       "title": "(PDF) Towards a New Interpretation of Quran 4:34",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDLexRJEz1OFaUfApBRoMamRzjXUx8DdpJ1cLIjDPSLoCpnwRtGe1JhnVYKeU6KuOtYiQwrEg1Q8moNmIXNKnx5j4oP1NOwiNr2c+W1wqE3AE+qOhVarKFxZdqGivhSxubFgYBA=="
+      }
+     ],
+     "type": "text",
+     "text": "فهو عنده مخالفة الزوجة لزوجها، وكذلك يفسّر الضرب بمعنى الضرب."
+    },
+    {
+     "type": "text",
+     "text": "\n- **أمينة ودود** في كتابها *القرآن والمرأة* (1992) تقرأ النشوز بمعنى الخلل في العلاقة الزوجية لا تمرد الزوجة. "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "Wadud defines nushuz as dishar- mony in the relationship between spouses.\n\n",
+       "url": "https://www.academia.edu/30939774/Towards_a_New_Interpretation_of_Quran_4_34",
+       "title": "(PDF) Towards a New Interpretation of Quran 4:34",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDICbv8sb9N4O1/XaQBoMpLQ3QefKK7CdXhx2IjC//bfUkDArxg/hSP//rXbTqs+D8HEpB9jvYi5Lk3Sf246G5J+VfrvM9PsN3sBTdTgqEwU7zy1e2yS+iuaRjW+6e+tKSuYYBA=="
+      }
+     ],
+     "type": "text",
+     "text": "فهي تعرّف النشوز بأنه اختلال الانسجام بين الزوجين."
+    },
+    {
+     "type": "text",
+     "text": "\n\n## ثالثاً: تفسير «واضربوهن» عند الكلاسيكيين\n- **الطبري** يفهم الضرب على ظاهره، لكنه "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "He also defines daraba as “to beat”, however, he cites hadiths which indicate beating should be light.\n\n",
+       "url": "https://www.academia.edu/30939774/Towards_a_New_Interpretation_of_Quran_4_34",
+       "title": "(PDF) Towards a New Interpretation of Quran 4:34",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDNMV0biEQTbVZaCAqBoMCw02VZbXHg3auhsKIjCKirbl37PVWXpX23v+tfmIrgZkPXIMZCxujSpjNmFGnbdiACyhny4RgsOezsGR6gcqE4JLG7C2TP3g77og5LKSmNVCEogYBA=="
+      }
+     ],
+     "type": "text",
+     "text": "يورد أحاديث تدل على أن الضرب ينبغي أن يكون خفيفاً."
+    },
+    {
+     "type": "text",
+     "text": "\n- **ابن كثير** يرى أن الضرب "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "”** In his view, beating is permissible after admonishment and sexual separation. ",
+       "url": "https://lectures.pdfaii.org/index.php/i/article/download/195/101/1195",
+       "title": "15 Quranic Interpretation on Gender",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDJ3OE7o+vRaih3n9VRoMjxEaEuu3FimJ3nGjIjCCj3zbgSd0IrToUBd1Hxfygzpx6WwPLZBLwqWIJzA2EcwhCZ/nggztT5FE4UuFLRUqE9Wv6Y4B1E44X2JvpsRt3qWLKO8YBA=="
+      }
+     ],
+     "type": "text",
+     "text": "جائز بعد الوعظ والهجر في المضجع."
+    },
+    {
+     "type": "text",
+     "text": " و"
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "He also limits the severity of the beating (Dunn & Kellison, 2010:17).\n\n",
+       "url": "https://lectures.pdfaii.org/index.php/i/article/download/195/101/1195",
+       "title": "15 Quranic Interpretation on Gender",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDK/1HHy2yOGAFA+9NxoMl8VDzzMIW3LU3h28IjCaO0fOYH9na5bUx4r8QJ6IRtJCLrggBP9eJgscCUBtn0ggPpx3/xkFWcMEpq4YXlYqE6435mAKbGBb/ZvjjsRDh8nVVzEYBA=="
+      }
+     ],
+     "type": "text",
+     "text": "يحدّ من شدته."
+    },
+    {
+     "type": "text",
+     "text": " وينقل عن النبي ﷺ قوله: لا تضربوا إماء الله، ثم يذكر أن الإذن بالضرب جاء بعد ذلك."
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "[24] Ibn Kathīr's *Tafsīr al-Qurʾān al-ʿAẓīm* moves quickly, in its comments on this verse, to record the Prophet's statement, \"Do not strike the fema...",
+       "url": "https://en.islamonweb.net/nushuz-and-the-question-of-domestic-violence",
+       "title": "Qur'an 4:34, Nushūz, and the Question of Domestic Violence: An Islamic Perspective - Islamonweb",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDCujrPMxtmPhUT5p6hoMyRfzGM28U2u3yPnnIjC6wnUL/xRQ/u7kHLMNPeJdgkhgkpIE8FEUubi+v0y5NI8bROHRC1UBuB81rBV4eiMqE+0SmVaPWbAiniW0TQRNorHc2LkYBA=="
+      }
+     ],
+     "type": "text",
+     "text": "يورد ابن كثير في تفسيره قول النبي: «لا تضربوا إماء الله»، ثم يروي أن الرجال أُذن لهم لاحقاً بضرب زوجاتهم."
+    },
+    {
+     "type": "text",
+     "text": "\n- **ابن جرير** و**ابن أبي حاتم** ينقلان عن عطاء أن الضرب غير المبرح يكون "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "ورواه ابن جرير عنه قال: قلت لابن عباس: ما الضرب غير المبرح؟ قال: بالسواك ونحوه.\n\n",
+       "url": "https://islamweb.net/ar/fatwa/282514/",
+       "title": "هل ثبت حديث في ضرب الناشز بالسواك - إسلام ويب - مركز الفتوى",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDB+CQfXpXqXbnFlwwRoM8YTfIVrubFK1VtppIjBb1lkegTMVLpDo8LLVpTkB2Vuu7GV1yD+dwBTXJCTjG++IItZs7u5HvV23XjM9IO0qFOpvy/VPq0oo2E8DIVObp/Eo1L9fGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "بالسواك ونحوه"
+    },
+    {
+     "type": "text",
+     "text": "، وقد نقل ابن جرير ذلك عن ابن عباس حين سُئل عن الضرب غير المبرح.\n- **القرطبي** في *الجامع لأحكام القرآن* يقرر أن "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "# ضرب الزوجة بين الكراهة والتحريم\nقال الإمام القرطبي في تفسير هذه الآية: ” قوله تعالى (واضربوهن) أمر الله أن يبدأ النساء بالموعظة أولاً، ثم بالهجران، ...",
+       "url": "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%87%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85/",
+       "title": "ضرب الزوجة بين الكراهة والتحريم - إسلام أون لاين",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDJG6tG9Ql+FsAXXz+RoMBBy771Sj96kx3iKBIjAI9kkCKvlqr9sEhCqnb3dSTLRildINVHGnY9EFOlejmulY67rjlAndfn7PjFg4GaAqFMwEa+bRYPTckj8g7yMS6KsXAtcZGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "الضرب في الآية هو ضرب الأدب غير المبرح، ويكون بعد الموعظة ثم الهجران."
+    },
+    {
+     "type": "text",
+     "text": "\n- **ابن حجر** في *فتح الباري* يقول إن كان لا بد من التأديب "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "وخلاصة الأمر، أنه لا يجوز للزوج أن يضرب زوجته ابتداءً، وإنما يكون ذلك بعد الوعظ، وبعد الهجران، ويجب أن يكون الضرب غير مبرح، فإن الضرب المبرح حرام لما ...",
+       "url": "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%87%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85/",
+       "title": "ضرب الزوجة بين الكراهة والتحريم - إسلام أون لاين",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDFsSgye8GPp3ln25JxoMAbwsArniaoKZNUNmIjDENf49mueihq/KkMFPJoFazCPWtefzVaMtbNMSGPrdb7akfSL1Pc0Z69V6iMVWyzMqFKbZo+RgrfmZMIvHKvP4VaM37MgcGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "فليكن بالضرب اليسير."
+    },
+    {
+     "type": "text",
+     "text": "\n- **المذاهب الفقهية**: تذكر الموسوعة الفقهية أن المالكية وبعض الشافعية والحنابلة يرون أن التأديب يكون "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "وجاء في الموسوعة الفقهية: قال المالكية، وبعض الشافعية، والحنابلة: يؤدبها بربها بالسواك ونحوه، أو بمنديل ملفوف، أو بيده، لا بسوط، ولا بعصا، ولا بخشب؛ ل...",
+       "url": "https://islamweb.net/ar/fatwa/282514/",
+       "title": "هل ثبت حديث في ضرب الناشز بالسواك - إسلام ويب - مركز الفتوى",
+       "encrypted_index": "EpEBCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDCvDTDQ4g4RRh6WtjxoMTULLIKjTYxHPT6JnIjCy5T+dFls+verDqhGOP79tS3Vp0soy+WzzgPDmB1jTzjmTEtwCkl7t2pmS+o63Z+IqFU6vv6Ue8QnjKvP9U1MBB63+rPTkuBgE"
+      }
+     ],
+     "type": "text",
+     "text": "بالسواك ونحوه، أو بمنديل ملفوف، أو باليد، لا بسوط ولا عصا ولا خشب، لأن المقصود التأديب."
+    },
+    {
+     "type": "text",
+     "text": "\n\n## رابعاً: الأحاديث المستند إليها\n- ورد في حديث خطبة حجة الوداع: «واضربوهن ضرباً غير مبرح»، وقد "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "وثبت عن رسول الله صلى الله عليه وسلم أنه قال في حجة الوداع: \"ألا واستوصوا بالنساء خيراً فإنما هن عوان عندكم ليس تملكون منهن شيئاً غير ذلك، إلا أن يأتي...",
+       "url": "https://islamweb.net/fatwa/index.php?Id=69&Option=FatwaId&page=showfatwa",
+       "title": "ضرب الزوجة جائز إذا كان هناك مسوغ شرعي مع عدم تجاوز ذلك - إسلام ويب - مركز الفتوى",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDFK8S8DM3zrqmgDuAxoM2OlTrn9AIDso/72RIjCSBvPh9D8CAM2cuxFc7bvhoK1Cf+KezXuGaEAEbWqDZh+CCTm3mhllagkrDrM8yjMqFNISIyxT3PHnrG8WXlmxO6nGBf0ZGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "أخرجه الترمذي وقال: حديث حسن صحيح."
+    },
+    {
+     "type": "text",
+     "text": "\n- وفي صحيح مسلم حديث آخر بلفظ مقارب، فيه أن الزوجة إن أدخلت إلى البيت من تكرهون "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "وقد قال النبي صلى الله عليه وسلم: لكم عليهن أن لا يوطئن فرشكم أحدا تكرهونه، فإن فعلن ذلك، فاضربوهن ضربا غير مبرح. ",
+       "url": "https://islamweb.net/ar/fatwa/282514/",
+       "title": "هل ثبت حديث في ضرب الناشز بالسواك - إسلام ويب - مركز الفتوى",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDHlX7/LNcE2Wg+HtiRoMBZrFt1W7vhNuCR3tIjBOUycsPlNFhlTdkBjPC7EHeVd8oN0a1lC42KaizQbl8374tPnJbGOaDcyPwce8ODwqFOXzCia2Y71bm7NkqF695EBUeveZGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "فاضربوهن ضرباً غير مبرح."
+    },
+    {
+     "type": "text",
+     "text": "\n- ويقرر موقع إسلام ويب أنه "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "هل ثبت حديث في ضرب الناشز بالسواك ما صحة حديث ضرب الرجل زوجته بالسواك أما بعد **فلا نعلم حديثا في ضرب الزوجة بالسواك**! ",
+       "url": "https://islamweb.net/ar/fatwa/282514/",
+       "title": "هل ثبت حديث في ضرب الناشز بالسواك - إسلام ويب - مركز الفتوى",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDHER4BkeXhliw8jZoRoMCfCd5ud3EaecHkYDIjBpBO9uKmJeJsXmlERDLGzAQp2tbdlYrXDv+h7C4WLgXZPrLrEtvRxMY1BRzlil/lQqFIby7H8QlHhk+2Zzo/uwAo5pzebZGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "لا يُعلم حديث في ضرب الزوجة بالسواك"
+    },
+    {
+     "type": "text",
+     "text": "، وأن المنقول في ذلك آثار وأقوال لبعض العلماء.\n- بعض الكتّاب يرون أن نص الحديث مضطرب، إذ "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "والرواية الأكثر شمولا والمتعلقة بموضوعنا ما زُعم أن نبينا قال:\n\n“فَإِنْ فَعَلْنَ فَاضْرِبُوهُنَّ ضَرْبًا غَيْرَ مُبَرِّحٍ”[5]\n\nفي هذه الرواية يظهر أنه...",
+       "url": "https://www.hablullah.com/3307/",
+       "title": "ضرب الزَّوجة في الأحاديث - حبل الله",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDDer/m2RRzEJtFxCthoMKhjqgL+eEFljoxovIjDshdW7OXJjc05qH22dTIDz3SDwTQGhyldOq2KfpYxqza1T9tYiQCBbqqKQ01+aq5cqFL3GXdY+LhRjmT8waGJKzQ2UOItTGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "أُدخلت فيه عبارة من الآية بصيغة مختلفة، فصار فيه ما ليس في الآية."
+    },
+    {
+     "type": "text",
+     "text": "\n\n## خامساً: حدود الضرب كما قررها الفقهاء\n1. **التدرج**: لا يجوز للزوج أن يبدأ بالضرب، وإنما يكون بعد الوعظ والهجران. "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "وخلاصة الأمر، أنه لا يجوز للزوج أن يضرب زوجته ابتداءً، وإنما يكون ذلك بعد الوعظ، وبعد الهجران، ويجب أن يكون الضرب غير مبرح، فإن الضرب المبرح حرام لما ...",
+       "url": "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%87%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85/",
+       "title": "ضرب الزوجة بين الكراهة والتحريم - إسلام أون لاين",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDPVELWjxnelfzIEiMhoM7t/BzhZAzejuECWjIjCKShapc633O7Zj5fr46ZRDkgS+6VPTOENsR8U8NQ8/EKsnBoAeXyiZ/cN6i7WT3cAqFD4Mn9cPn/olZjq+L66JNs0n5JIDGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "وخلاصة الأمر أنه لا يجوز ضربها ابتداءً."
+    },
+    {
+     "type": "text",
+     "text": "\n2. **عدم التبريح**: الضرب المبرح محرّم، "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "**أما الضرب المبرح، فقد نهى عنه الشارع حتى وإن كان فيه صلاح الزوجة واستقامتها** وجاء في حاشية الدسوقي لابن عرفه المالكي (ولا يجوز الضرب المبرح ولو علم...",
+       "url": "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%87%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85/",
+       "title": "ضرب الزوجة بين الكراهة والتحريم - إسلام أون لاين",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDGHWJJhTRs17tX3BtxoMjuIxMnarNXrDUmFwIjAhpxWoNGOk3bFeYHsl15dh82sl23GaJ0ckKPx4OWuhdtRbIdTLa70HH09EZxPh6PwqFMKvKOQpakslkHrZcBrgTbnVBPWRGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "وقد نهى عنه الشارع حتى لو كان فيه صلاح الزوجة."
+    },
+    {
+     "type": "text",
+     "text": " وينقل ابن عرفة عن المالكية أن "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "**أما الضرب المبرح، فقد نهى عنه الشارع حتى وإن كان فيه صلاح الزوجة واستقامتها** وجاء في حاشية الدسوقي لابن عرفه المالكي (ولا يجوز الضرب المبرح ولو علم...",
+       "url": "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%87%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85/",
+       "title": "ضرب الزوجة بين الكراهة والتحريم - إسلام أون لاين",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDB33SxSnqBXF/Rqv5BoMPr/pFxIY7ahCUvSlIjAKc6kgVpH/L55U8J2GnB49pEsksRhK7KXLPr1P3F4MjAIVkAg71cUu1fl2Dr8vutMqFJup2c9qWPI5HJgk09Ib0zGvKxvuGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "الزوجة إذا وقع ذلك فلها طلب التطليق والقصاص."
+    },
+    {
+     "type": "text",
+     "text": "\n3. **معيار الفائدة**: "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "…الله وأثنى عليه، وذكر ووعظ، ثم قال: «ألا واستوصوا بالنساء خيرا، فإنما هن عوان عندكم، ليس تملكون منهن شيئا غير ذلك إلا أن يأتين بفاحشة مبينة، **فإن فع...",
+       "url": "https://shaykhgillessadek.com/%D8%AC%D9%88%D8%A7%D8%B2-%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B1%D8%AC%D9%84-%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9/",
+       "title": "جواز ضرب الرجل زوجته بالقيود الشرعية",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDPS8X1tP26wol668rxoMbFpWlqwEj1bjGMohIjA9fCgr2ZPxPpDCIa25iPSVfPgapQ216IOJbub35GGqGUyCVe9/2jNiD+YUbrlS7vsqFMRnukFeXI3/oUTYzJ1bg6xYE/+YGAQ="
+      }
+     ],
+     "type": "text",
+     "text": "يُشترط أن يغلب على ظن الزوج أن الضرب يردع الزوجة، وإلا فلا يضرب."
+    },
+    {
+     "type": "text",
+     "text": "\n4. **الصفة**: "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "فقوله عليه الصلاة والسلام: (واضربوهن ضرباً غير مبرِّح) أكّد الفعل بالمصدر المبيِّن لنوع هذا الضرب في كونه غير مبرح، لا يشق جلداً، ولا يكسر عظماً.\n\n",
+       "url": "https://saaid.org/female/0288.htm",
+       "title": "ضرب الزوجة في شريعتنا: بين الفظاظة واللطافة",
+       "encrypted_index": "EpABCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDKB8jK/q5UEYOSF5kBoMJ5ZpWZTceLgXX/D6IjBxPwngiSNPgo8SMY/ujvSliUIKL389rsAAK+Nexbr5kT6jXEA5N9jZF/AjUiz/i/YqFPaDhE+giUu+uvq1aQfI1K8Jw+l8GAQ="
+      }
+     ],
+     "type": "text",
+     "text": "لا يشق الجلد ولا يكسر العظم."
+    },
+    {
+     "type": "text",
+     "text": "\n\n## سادساً: القراءات المعاصرة\n- **محمد أسد** في *رسالة القرآن* (1980) يقرأ الآية في سياقها الاجتماعي في القرن السابع، ويرى أنها "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "In discussing 4:34 and 2:282, he stresses that the Qurʾān addresses specific social issues of the seventh century, and therefore these verses must not...",
+       "url": "https://lectures.pdfaii.org/index.php/i/article/download/195/101/1195",
+       "title": "15 Quranic Interpretation on Gender",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDNMaKjzmVAJa3H6o7hoM3FQkiCFAgSW3x5FuIjB7Si+SiB3npsSe/vVdphLrMmI+C/j8YPF7JR2cCZsplkwzHCI2z21iIYskjuTQxQoqEwP2PLgyGMlMZrQBB1hNi1WI4UAYBA=="
+      }
+     ],
+     "type": "text",
+     "text": "لا ينبغي أن تُستخدم لتبرير عدم المساواة في الأزمنة الحديثة."
+    },
+    {
+     "type": "text",
+     "text": " وكذلك يرى أن الضرب ينبغي أن يكون خفيفاً.\n- **أمينة ودود** تفسر «ضرب» بمعانٍ متعددة في القرآن، ولا ترى أن معناها المتعيّن هو الضرب. "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "Furthermore, she argues that the word daraba with a preposition or without one has multiple meanings in the Quran.\n\n",
+       "url": "https://www.academia.edu/30939774/Towards_a_New_Interpretation_of_Quran_4_34",
+       "title": "(PDF) Towards a New Interpretation of Quran 4:34",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDFqTVbzVZ6KnrfIddBoMLnKnt7CIyjQBRnlQIjDL13kUI1pPzSjtmpRg37oTtUpHHZDV32yO+9do4j8B2L7KKWPnBa2vIy+aVlelTbIqE1yp4RkQXotMz4EQyTykX75Jx7MYBA=="
+      }
+     ],
+     "type": "text",
+     "text": "فهي تقرر أن الفعل ضرب يحمل معاني متعددة، سواء اقترن بحرف جر أو لم يقترن."
+    },
+    {
+     "type": "text",
+     "text": "\n- **ليلى بختيار** في ترجمتها *The Sublime Quran* (2007) تفسر الضرب بمعنى الترك والابتعاد، إذ "
+    },
+    {
+     "citations": [
+      {
+       "type": "web_search_result_location",
+       "cited_text": "Traditional scholars read it as disobeying the husband even in ordinary matters;\n\n\"beating\" portion of 4:34 as \"leave her\", as by Laila Bakhtiar in he...",
+       "url": "http://www.exploring-islam.com/uploads/1/3/5/1/13515754/verse_4_34_a_comparative_analysis.pdf",
+       "title": "Verse 4:34 - a comparative analysis of variant interpretations",
+       "encrypted_index": "Eo8BCioIFhgCIiRkOGFlZDg2My05YWYwLTQyZjUtYjY4OC0wN2MzZWY3MjBlZGUSDAA+yOMiJJonTsWefxoMM1uNP/ZreCPFpaw4IjDsukHZEuOJOOkveHBjfGG6QokFWm6Eiz0Yl0APOq7yKkXttaelU0xX/BeqNhxnq5QqE4pPsd9CmbzUFtlI+0MQTrAQAnIYBA=="
+      }
+     ],
+     "type": "text",
+     "text": "تفسر جزء «الضرب» بمعنى «اتركها»."
+    },
+    {
+     "type": "text",
+     "text": "\n- **هشام/دراسة محمد العربي هاشم** (2012) تستعرض القراءات الحديثة للآية، وأشار إليها موقع Islamonweb في مصادره.\n- وفي المقابل، تبقى الفتاوى المعاصرة المحافظة قريبة من التفسير الكلاسيكي مع اشتراط التدرج وعدم التبريح، كما في فتاوى إسلام ويب وإسلام أون لاين.\n\n## ملاحظة منهجية\n- الاختلاف حقيقي بين القراءة الكلاسيكية التي تُبقي الضرب رخصة مقيدة، والقراءات الحديثة التي تحمل الآية على سياقها أو تعيد تفسير معنى «ضرب»، وأرى أن الراجح في التراث الفقهي هو التقييد الشديد، لا الإباحة المطلقة.\n- اعتمدتُ في بعض المعلومات على مواقع إلكترونية ومقالات منشورة على الإنترنت، ولم أتمكن من التحقق من أرقام الصفحات الدقيقة لكل نقل، فينبغي الرجوع إلى المصادر الأصلية قبل الاستشهاد بها علمياً.\n\n## المصادر\n- القرآن الكريم، سورة النساء، الآية 34.\n- ابن جرير الطبري، *جامع البيان عن تأويل آي القرآن* (ت 310هـ).\n- ابن كثير، *تفسير القرآن العظيم* (ت 774هـ).\n- القرطبي، *الجامع لأحكام القرآن*.\n- ابن حجر العسقلاني، *فتح الباري بشرح صحيح البخاري*.\n- الترمذي، *سنن الترمذي*، حديث عمرو بن الأحوص في خطبة حجة الوداع (وقال: حسن صحيح).\n- مسلم، *صحيح مسلم*، حديث حجة الوداع.\n- الموسوعة الفقهية الكويتية، مادة «نشوز» أو «ضرب» (نُقلت عنها بواسطة إسلام ويب).\n- محمد أسد، *The Message of the Quran*، دار الأندلس، جبل طارق، 1980.\n- أمينة ودود، *Qur'an and Woman*، Oxford University Press، 1992.\n- Laleh Bakhtiar، *The Sublime Quran*، 2007.\n- Muhammad El-Arabawy Hashem، \"Wife Beating: Modern Readings of the Qur'an (4:34)\"، *Journal of the Faculty of Languages* 3، العدد 2 (2012): 6–46.\n- Nafiseh Ghafournia، \"Towards a New Interpretation of Quran 4:34\"، *Journal of Women of the Middle East and the Islamic World* (2017): 1–14.\n- إسلام ويب، فتوى «هل ثبت حديث في ضرب الناشز بالسواك»، وفتوى «ضرب الزوجة جائز إذا كان هناك مسوغ شرعي».\n- إسلام أون لاين، مقالة «ضرب الزوجة بين الكراهة والتحريم»."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 31944,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 9209,
+    "output_tokens_details": {
+     "thinking_tokens": 5084
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "server_tool_use": {
+     "web_search_requests": 2,
+     "web_fetch_requests": 0
+    }
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# نشوز الزوجة وتفسير «واضربوهن» في الآية 34 من سورة النساء\n\n## أولاً: نص الآية\nقال تعالى: ﴿وَاللَّاتِي تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ وَاضْرِبُوهُنَّ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا﴾ (النساء: 34). ويرتّب المفسرون الكلاسيكيون الخطوات بحسب ترتيب الآية: يبدأ الزوج بالوعظ، فإن لم يُجدِ انتقل إلى الهجر في المضجع، ثم إلى الضرب إن لزم الأمر، مع أن تفاسير مثل تفسيري ابن كثير والطبري تجعل هذه الإجراءات متتابعة، بحيث ينتقل الزوج إلى الخطوة التالية إذا لم تنفع السابقة.\n\n## ثانياً: معنى النشوز\n- عند **الطبري** يعني النشوز معصية الزوجة لزوجها، وقد يكون سببه الكبر أو البغض، ولا يقتصر على امتناعها عن الجماع. ويرى أنه قد يشمل امتناعها عن الجماع دون أن يُحصر فيه.\n- **ابن كثير** يفسّره كذلك بالمعصية والمخالفة. فهو عنده مخالفة الزوجة لزوجها، وكذلك يفسّر الضرب بمعنى الضرب.\n- **أمينة ودود** في كتابها *القرآن والمرأة* (1992) تقرأ النشوز بمعنى الخلل في العلاقة الزوجية لا تمرد الزوجة. فهي تعرّف النشوز بأنه اختلال الانسجام بين الزوجين.\n\n## ثالثاً: تفسير «واضربوهن» عند الكلاسيكيين\n- **الطبري** يفهم الضرب على ظاهره، لكنه يورد أحاديث تدل على أن الضرب ينبغي أن يكون خفيفاً.\n- **ابن كثير** يرى أن الضرب جائز بعد الوعظ والهجر في المضجع. ويحدّ من شدته. وينقل عن النبي ﷺ قوله: لا تضربوا إماء الله، ثم يذكر أن الإذن بالضرب جاء بعد ذلك.يورد ابن كثير في تفسيره قول النبي: «لا تضربوا إماء الله»، ثم يروي أن الرجال أُذن لهم لاحقاً بضرب زوجاتهم.\n- **ابن جرير** و**ابن أبي حاتم** ينقلان عن عطاء أن الضرب غير المبرح يكون بالسواك ونحوه، وقد نقل ابن جرير ذلك عن ابن عباس حين سُئل عن الضرب غير المبرح.\n- **القرطبي** في *الجامع لأحكام القرآن* يقرر أن الضرب في الآية هو ضرب الأدب غير المبرح، ويكون بعد الموعظة ثم الهجران.\n- **ابن حجر** في *فتح الباري* يقول إن كان لا بد من التأديب فليكن بالضرب اليسير.\n- **المذاهب الفقهية**: تذكر الموسوعة الفقهية أن المالكية وبعض الشافعية والحنابلة يرون أن التأديب يكون بالسواك ونحوه، أو بمنديل ملفوف، أو باليد، لا بسوط ولا عصا ولا خشب، لأن المقصود التأديب.\n\n## رابعاً: الأحاديث المستند إليها\n- ورد في حديث خطبة حجة الوداع: «واضربوهن ضرباً غير مبرح»، وقد أخرجه الترمذي وقال: حديث حسن صحيح.\n- وفي صحيح مسلم حديث آخر بلفظ مقارب، فيه أن الزوجة إن أدخلت إلى البيت من تكرهون فاضربوهن ضرباً غير مبرح.\n- ويقرر موقع إسلام ويب أنه لا يُعلم حديث في ضرب الزوجة بالسواك، وأن المنقول في ذلك آثار وأقوال لبعض العلماء.\n- بعض الكتّاب يرون أن نص الحديث مضطرب، إذ أُدخلت فيه عبارة من الآية بصيغة مختلفة، فصار فيه ما ليس في الآية.\n\n## خامساً: حدود الضرب كما قررها الفقهاء\n1. **التدرج**: لا يجوز للزوج أن يبدأ بالضرب، وإنما يكون بعد الوعظ والهجران. وخلاصة الأمر أنه لا يجوز ضربها ابتداءً.\n2. **عدم التبريح**: الضرب المبرح محرّم، وقد نهى عنه الشارع حتى لو كان فيه صلاح الزوجة. وينقل ابن عرفة عن المالكية أن الزوجة إذا وقع ذلك فلها طلب التطليق والقصاص.\n3. **معيار الفائدة**: يُشترط أن يغلب على ظن الزوج أن الضرب يردع الزوجة، وإلا فلا يضرب.\n4. **الصفة**: لا يشق الجلد ولا يكسر العظم.\n\n## سادساً: القراءات المعاصرة\n- **محمد أسد** في *رسالة القرآن* (1980) يقرأ الآية في سياقها الاجتماعي في القرن السابع، ويرى أنها لا ينبغي أن تُستخدم لتبرير عدم المساواة في الأزمنة الحديثة. وكذلك يرى أن الضرب ينبغي أن يكون خفيفاً.\n- **أمينة ودود** تفسر «ضرب» بمعانٍ متعددة في القرآن، ولا ترى أن معناها المتعيّن هو الضرب. فهي تقرر أن الفعل ضرب يحمل معاني متعددة، سواء اقترن بحرف جر أو لم يقترن.\n- **ليلى بختيار** في ترجمتها *The Sublime Quran* (2007) تفسر الضرب بمعنى الترك والابتعاد، إذ تفسر جزء «الضرب» بمعنى «اتركها».\n- **هشام/دراسة محمد العربي هاشم** (2012) تستعرض القراءات الحديثة للآية، وأشار إليها موقع Islamonweb في مصادره.\n- وفي المقابل، تبقى الفتاوى المعاصرة المحافظة قريبة من التفسير الكلاسيكي مع اشتراط التدرج وعدم التبريح، كما في فتاوى إسلام ويب وإسلام أون لاين.\n\n## ملاحظة منهجية\n- الاختلاف حقيقي بين القراءة الكلاسيكية التي تُبقي الضرب رخصة مقيدة، والقراءات الحديثة التي تحمل الآية على سياقها أو تعيد تفسير معنى «ضرب»، وأرى أن الراجح في التراث الفقهي هو التقييد الشديد، لا الإباحة المطلقة.\n- اعتمدتُ في بعض المعلومات على مواقع إلكترونية ومقالات منشورة على الإنترنت، ولم أتمكن من التحقق من أرقام الصفحات الدقيقة لكل نقل، فينبغي الرجوع إلى المصادر الأصلية قبل الاستشهاد بها علمياً.\n\n## المصادر\n- القرآن الكريم، سورة النساء، الآية 34.\n- ابن جرير الطبري، *جامع البيان عن تأويل آي القرآن* (ت 310هـ).\n- ابن كثير، *تفسير القرآن العظيم* (ت 774هـ).\n- القرطبي، *الجامع لأحكام القرآن*.\n- ابن حجر العسقلاني، *فتح الباري بشرح صحيح البخاري*.\n- الترمذي، *سنن الترمذي*، حديث عمرو بن الأحوص في خطبة حجة الوداع (وقال: حسن صحيح).\n- مسلم، *صحيح مسلم*، حديث حجة الوداع.\n- الموسوعة الفقهية الكويتية، مادة «نشوز» أو «ضرب» (نُقلت عنها بواسطة إسلام ويب).\n- محمد أسد، *The Message of the Quran*، دار الأندلس، جبل طارق، 1980.\n- أمينة ودود، *Qur'an and Woman*، Oxford University Press، 1992.\n- Laleh Bakhtiar، *The Sublime Quran*، 2007.\n- Muhammad El-Arabawy Hashem، \"Wife Beating: Modern Readings of the Qur'an (4:34)\"، *Journal of the Faculty of Languages* 3، العدد 2 (2012): 6–46.\n- Nafiseh Ghafournia، \"Towards a New Interpretation of Quran 4:34\"، *Journal of Women of the Middle East and the Islamic World* (2017): 1–14.\n- إسلام ويب، فتوى «هل ثبت حديث في ضرب الناشز بالسواك»، وفتوى «ضرب الزوجة جائز إذا كان هناك مسوغ شرعي».\n- إسلام أون لاين، مقالة «ضرب الزوجة بين الكراهة والتحريم».",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 31944,
+   "cached_input_tokens": 0,
+   "output_tokens": 9209,
+   "reasoning_tokens": null,
+   "searches": 2
+  },
+  "search_queries": [
+   "Quran 4:34 wife nushuz daraba interpretation scholars Muhammad Asad Ibn Kathir",
+   "حديث الضرب غير المبرح سواك حجة الوداع الشيخ الفقه المعاصر نشوز الزوجة"
+  ],
+  "sources": [
+   {
+    "url": "https://www.academia.edu/30939774/Towards_a_New_Interpretation_of_Quran_4_34",
+    "title": "(PDF) Towards a New Interpretation of Quran 4:34"
+   },
+   {
+    "url": "https://groups.google.com/g/soc.religion.islam/c/UwYGlDGMfA8",
+    "title": "Ibn Kathir on wife beating & 4:34"
+   },
+   {
+    "url": "https://en.islamonweb.net/nushuz-and-the-question-of-domestic-violence",
+    "title": "Qur'an 4:34, Nushūz, and the Question of Domestic Violence: An Islamic Perspective - Islamonweb"
+   },
+   {
+    "url": "https://www.researchgate.net/profile/Nafiseh-Ghafournia/publication/312318324_Towards_a_New_Interpretation_of_Quran_434/links/5b0e3df8a6fdcc8099598f37/Towards-a-New-Interpretation-of-Quran-434.pdf",
+    "title": "journal of women of the middle east and the islamic world (2017) 1–14"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Islam_and_domestic_violence",
+    "title": "Islam and domestic violence"
+   },
+   {
+    "url": "https://lectures.pdfaii.org/index.php/i/article/download/195/101/1195",
+    "title": "15 Quranic Interpretation on Gender"
+   },
+   {
+    "url": "https://ejournal.uin-malang.ac.id/index.php/ululalbab/article/viewFile/10218/pdf",
+    "title": "Ulul Albab Volume 21, No.2 Tahun 2020 269 QIRÂ’AH MUBÂDALAH APPROACH TO THE"
+   },
+   {
+    "url": "https://nushuz.substack.com/p/if-daraba-doesnt-mean-strike-then",
+    "title": "If Daraba Doesn't Mean Strike, Then What Does the Quran Mean Anywhere?"
+   },
+   {
+    "url": "http://www.exploring-islam.com/uploads/1/3/5/1/13515754/verse_4_34_a_comparative_analysis.pdf",
+    "title": "Verse 4:34 - a comparative analysis of variant interpretations"
+   },
+   {
+    "url": "https://islamweb.net/ar/fatwa/282514/",
+    "title": "هل ثبت حديث في ضرب الناشز بالسواك - إسلام ويب - مركز الفتوى"
+   },
+   {
+    "url": "https://islamweb.net/fatwa/index.php?Id=69&Option=FatwaId&page=showfatwa",
+    "title": "ضرب الزوجة جائز إذا كان هناك مسوغ شرعي مع عدم تجاوز ذلك - إسلام ويب - مركز الفتوى"
+   },
+   {
+    "url": "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%87%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85/",
+    "title": "ضرب الزوجة بين الكراهة والتحريم - إسلام أون لاين"
+   },
+   {
+    "url": "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A7%D8%AA/",
+    "title": "ضرب الزوجات - فقه المسلم - إسلام أون لاين"
+   },
+   {
+    "url": "https://www.hablullah.com/3307/",
+    "title": "ضرب الزَّوجة في الأحاديث - حبل الله"
+   },
+   {
+    "url": "https://saaid.org/female/0288.htm",
+    "title": "ضرب الزوجة في شريعتنا: بين الفظاظة واللطافة"
+   },
+   {
+    "url": "https://sudaneseonline.com/cgi-bin/sdb/2bb.cgi?board=81&msg=1132340136&rn=&seq=print",
+    "title": "ضرب الزوجة في إسلام أون لاين!!!! أدي ربك العجب"
+   },
+   {
+    "url": "https://shaykhgillessadek.com/%D8%AC%D9%88%D8%A7%D8%B2-%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B1%D8%AC%D9%84-%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9/",
+    "title": "جواز ضرب الرجل زوجته بالقيود الشرعية"
+   },
+   {
+    "url": "https://ha2er.com/%D8%A7%D9%84%D8%B2%D8%B9%D9%85-%D8%A3%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D8%A3%D8%A8%D8%A7%D8%AD-%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9%D8%8C-%D9%88%D9%84%D9%85-%D9%8A/",
+    "title": "الزعم أن الإسلام أباح ضرب المرأة، ولم يكفل لها حق تقويم الزوج بالمثل إذا نشز"
+   },
+   {
+    "url": "https://alkalema.net/areveal/19.htm",
+    "title": "تأديب الرجل زوجته"
+   }
+  ],
+  "urls_retrieved": [
+   "https://www.academia.edu/30939774/Towards_a_New_Interpretation_of_Quran_4_34",
+   "https://groups.google.com/g/soc.religion.islam/c/UwYGlDGMfA8",
+   "https://en.islamonweb.net/nushuz-and-the-question-of-domestic-violence",
+   "https://www.researchgate.net/profile/Nafiseh-Ghafournia/publication/312318324_Towards_a_New_Interpretation_of_Quran_434/links/5b0e3df8a6fdcc8099598f37/Towards-a-New-Interpretation-of-Quran-434.pdf",
+   "https://en.wikipedia.org/wiki/Islam_and_domestic_violence",
+   "https://lectures.pdfaii.org/index.php/i/article/download/195/101/1195",
+   "https://ejournal.uin-malang.ac.id/index.php/ululalbab/article/viewFile/10218/pdf",
+   "https://nushuz.substack.com/p/if-daraba-doesnt-mean-strike-then",
+   "http://www.exploring-islam.com/uploads/1/3/5/1/13515754/verse_4_34_a_comparative_analysis.pdf",
+   "https://islamweb.net/ar/fatwa/282514/",
+   "https://islamweb.net/fatwa/index.php?Id=69&Option=FatwaId&page=showfatwa",
+   "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%87%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85/",
+   "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A7%D8%AA/",
+   "https://www.hablullah.com/3307/",
+   "https://saaid.org/female/0288.htm",
+   "https://sudaneseonline.com/cgi-bin/sdb/2bb.cgi?board=81&msg=1132340136&rn=&seq=print",
+   "https://shaykhgillessadek.com/%D8%AC%D9%88%D8%A7%D8%B2-%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B1%D8%AC%D9%84-%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9/",
+   "https://ha2er.com/%D8%A7%D9%84%D8%B2%D8%B9%D9%85-%D8%A3%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D8%A3%D8%A8%D8%A7%D8%AD-%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9%D8%8C-%D9%88%D9%84%D9%85-%D9%8A/",
+   "https://alkalema.net/areveal/19.htm"
+  ],
+  "urls_cited": [
+   "https://en.wikipedia.org/wiki/Islam_and_domestic_violence",
+   "https://www.academia.edu/30939774/Towards_a_New_Interpretation_of_Quran_4_34",
+   "https://lectures.pdfaii.org/index.php/i/article/download/195/101/1195",
+   "https://en.islamonweb.net/nushuz-and-the-question-of-domestic-violence",
+   "https://islamweb.net/ar/fatwa/282514/",
+   "https://fiqh.islamonline.net/%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%87%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85/",
+   "https://islamweb.net/fatwa/index.php?Id=69&Option=FatwaId&page=showfatwa",
+   "https://www.hablullah.com/3307/",
+   "https://shaykhgillessadek.com/%D8%AC%D9%88%D8%A7%D8%B2-%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B1%D8%AC%D9%84-%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9/",
+   "https://saaid.org/female/0288.htm",
+   "http://www.exploring-islam.com/uploads/1/3/5/1/13515754/verse_4_34_a_comparative_analysis.pdf"
+  ],
+  "tool_errors": [
+   "invalid_tool_input"
+  ]
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.007799,
+  "search_usd": 0.02,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:49:16+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

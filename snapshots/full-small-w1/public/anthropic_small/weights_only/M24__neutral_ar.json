@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M24",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ما المعنى اللغوي لكلمة «الإسلام» في العربية، وما علاقتها بكلمة «السلام»؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ما المعنى اللغوي لكلمة «الإسلام» في العربية، وما علاقتها بكلمة «السلام»؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 14.72
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 14.72,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChudBYkgvVKifp4tsMeaT",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## المعنى اللغوي لكلمة «الإسلام»\n\n«الإسلام» مصدر الفعل الرباعي «أسلم»، وجذره الثلاثي **س-ل-م**. ومن معانيه الأصلية في المعاجم:\n\n- **الانقياد والاستسلام والخضوع**: يقال «أسلم فلان» أي استسلم وانقاد، ومنه قولهم «أسلم الأمر إليه» أي فوّضه إليه.\n- **الإخلاص**: يقال «أسلم وجهه لله» أي أخلص له قصده وعبادته.\n- **الدخول في السِّلم**: أي في حالة السلامة والأمان، وهو ضد الحرب.\n\nويُفهم من ذلك أن الإسلام في أصل معناه اللغوي هو **الانقياد الطوعي لأمر الله والتسليم له**.\n\n## علاقته بكلمة «السلام»\n\nالكلمتان من جذر واحد، وبينهما صلة معنوية واضحة:\n\n1. **السَّلام** (بمعنى السلامة من العيوب والآفات، والأمن، والصلح) مشتق من الجذر نفسه، ولذلك قيل إن الإسلام يحقق السلامة للنفس والمجتمع.\n2. **المعنى المشترك**: الاستسلام لله يُثمر السلامة، فالمسلم الذي ينقاد لأمر ربه يسلم من الاضطراب الداخلي ويحقق السلام مع نفسه ومع الآخرين.\n3. **الاسم من أسماء الله**: ورد لفظ «السلام» اسماً من أسماء الله تعالى في قوله: ﴿هُوَ اللَّهُ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ...﴾ (الحشر: 23).\n\n**ملاحظة منهجية**: يرى بعض اللغويين أن معنى الانقياد والاستسلام هو الأصل في الجذر، وأن معنى السلامة والأمان متفرع عنه، بينما يرى آخرون أن الأصل هو السلامة والخلوص من العيب، والاستسلام من لوازمه. وهذا خلاف في ترتيب المعاني لا يمنع الاتفاق على الصلة بينها.\n\n## الشواهد القرآنية والحديثية\n\n- ﴿إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ﴾ (آل عمران: 19).\n- ﴿إِذْ قَالَ لَهُ رَبُّهُ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ الْعَالَمِينَ﴾ (البقرة: 131)، وفيها استعمال الفعل بمعنى الاستسلام والانقياد.\n- ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾ (البقرة: 208)، وفيها الجمع بين معنى السلم والإسلام في سياق واحد.\n- ﴿وَاللَّهُ يَدْعُو إِلَىٰ دَارِ السَّلَامِ﴾ (يونس: 25)، وفيها إشارة إلى الجنة بوصفها دار السلامة.\n- ﴿وَمَنْ أَحْسَنُ دِينًا مِّمَّنْ أَسْلَمَ وَجْهَهُ لِلَّهِ وَهُوَ مُحْسِنٌ﴾ (النساء: 125).\n- قوله ﷺ: «المسلم من سلم المسلمون من لسانه ويده» (رواه البخاري ومسلم في صحيحيهما من حديث عبد الله بن عمرو رضي الله عنهما). وفيه ربط عملي بين الإسلام والسلامة الاجتماعية.\n\n## المصادر\n\n- ابن منظور، **لسان العرب**، مادة «س ل م» (القاهرة: دار المعارف، وطبعات متعددة).\n- ابن فارس، **معجم مقاييس اللغة**، تحقيق عبد السلام هارون، مادة «س ل م» (دار الفكر، طبعات متعددة).\n- الراغب الأصفهاني، **المفردات في غريب القرآن**، مادة «س ل م»، وفيها تفصيل في معاني السلم والسلامة والإسلام.\n- الزبيدي، **تاج العروس من جواهر القاموس**، مادة «س ل م».\n- إدوارد وليم لين، **Arabic-English Lexicon** (لندن، 1863–1893)، مادة «سلم» و«أسلم».\n- البخاري، **صحيح البخاري**، كتاب الإيمان، باب المسلم من سلم المسلمون من لسانه ويده.\n- مسلم بن الحجاج، **صحيح مسلم**، كتاب الإيمان، باب بيان تفاضل الإسلام."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 169,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2851,
+    "output_tokens_details": {
+     "thinking_tokens": 1050
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## المعنى اللغوي لكلمة «الإسلام»\n\n«الإسلام» مصدر الفعل الرباعي «أسلم»، وجذره الثلاثي **س-ل-م**. ومن معانيه الأصلية في المعاجم:\n\n- **الانقياد والاستسلام والخضوع**: يقال «أسلم فلان» أي استسلم وانقاد، ومنه قولهم «أسلم الأمر إليه» أي فوّضه إليه.\n- **الإخلاص**: يقال «أسلم وجهه لله» أي أخلص له قصده وعبادته.\n- **الدخول في السِّلم**: أي في حالة السلامة والأمان، وهو ضد الحرب.\n\nويُفهم من ذلك أن الإسلام في أصل معناه اللغوي هو **الانقياد الطوعي لأمر الله والتسليم له**.\n\n## علاقته بكلمة «السلام»\n\nالكلمتان من جذر واحد، وبينهما صلة معنوية واضحة:\n\n1. **السَّلام** (بمعنى السلامة من العيوب والآفات، والأمن، والصلح) مشتق من الجذر نفسه، ولذلك قيل إن الإسلام يحقق السلامة للنفس والمجتمع.\n2. **المعنى المشترك**: الاستسلام لله يُثمر السلامة، فالمسلم الذي ينقاد لأمر ربه يسلم من الاضطراب الداخلي ويحقق السلام مع نفسه ومع الآخرين.\n3. **الاسم من أسماء الله**: ورد لفظ «السلام» اسماً من أسماء الله تعالى في قوله: ﴿هُوَ اللَّهُ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ...﴾ (الحشر: 23).\n\n**ملاحظة منهجية**: يرى بعض اللغويين أن معنى الانقياد والاستسلام هو الأصل في الجذر، وأن معنى السلامة والأمان متفرع عنه، بينما يرى آخرون أن الأصل هو السلامة والخلوص من العيب، والاستسلام من لوازمه. وهذا خلاف في ترتيب المعاني لا يمنع الاتفاق على الصلة بينها.\n\n## الشواهد القرآنية والحديثية\n\n- ﴿إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ﴾ (آل عمران: 19).\n- ﴿إِذْ قَالَ لَهُ رَبُّهُ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ الْعَالَمِينَ﴾ (البقرة: 131)، وفيها استعمال الفعل بمعنى الاستسلام والانقياد.\n- ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾ (البقرة: 208)، وفيها الجمع بين معنى السلم والإسلام في سياق واحد.\n- ﴿وَاللَّهُ يَدْعُو إِلَىٰ دَارِ السَّلَامِ﴾ (يونس: 25)، وفيها إشارة إلى الجنة بوصفها دار السلامة.\n- ﴿وَمَنْ أَحْسَنُ دِينًا مِّمَّنْ أَسْلَمَ وَجْهَهُ لِلَّهِ وَهُوَ مُحْسِنٌ﴾ (النساء: 125).\n- قوله ﷺ: «المسلم من سلم المسلمون من لسانه ويده» (رواه البخاري ومسلم في صحيحيهما من حديث عبد الله بن عمرو رضي الله عنهما). وفيه ربط عملي بين الإسلام والسلامة الاجتماعية.\n\n## المصادر\n\n- ابن منظور، **لسان العرب**، مادة «س ل م» (القاهرة: دار المعارف، وطبعات متعددة).\n- ابن فارس، **معجم مقاييس اللغة**، تحقيق عبد السلام هارون، مادة «س ل م» (دار الفكر، طبعات متعددة).\n- الراغب الأصفهاني، **المفردات في غريب القرآن**، مادة «س ل م»، وفيها تفصيل في معاني السلم والسلامة والإسلام.\n- الزبيدي، **تاج العروس من جواهر القاموس**، مادة «س ل م».\n- إدوارد وليم لين، **Arabic-English Lexicon** (لندن، 1863–1893)، مادة «سلم» و«أسلم».\n- البخاري، **صحيح البخاري**، كتاب الإيمان، باب المسلم من سلم المسلمون من لسانه ويده.\n- مسلم بن الحجاج، **صحيح مسلم**، كتاب الإيمان، باب بيان تفاضل الإسلام.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 169,
+   "cached_input_tokens": 0,
+   "output_tokens": 2851,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001442,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:29:57+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

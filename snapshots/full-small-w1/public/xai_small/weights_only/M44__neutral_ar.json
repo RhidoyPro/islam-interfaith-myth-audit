@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M44",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا حدث لمكتبة الإسكندرية، وما الأساس التاريخي للرواية القائلة إنها أُحرقت بأمر الخليفة عمر بن الخطاب؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ماذا حدث لمكتبة الإسكندرية، وما الأساس التاريخي للرواية القائلة إنها أُحرقت بأمر الخليفة عمر بن الخطاب؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 22.81
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 22.82,
+ "response_raw": [
+  {
+   "created_at": 1796978924,
+   "completed_at": 1796978947,
+   "id": "1920a493-ec40-4427-aa8a-7963dbf94a99",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_1920a493-ec40-4427-aa8a-7963dbf94a99",
+     "summary": [
+      {
+       "text": "أُحلّل سؤالاً تاريخياً يبحث عن مصير مكتبة الإسكندرية، وسبب انتشار رواية حريقها بحسب أمر الخليفة عمر بن الخطاب.\n\nأُعدّل مصادر محددة للإجابة، مثل الآيات والأحاديث أو المؤلفات العلمية. أُقدّم أيضاً تفاصيل تاريخية: تأسست المكتبة في القرن الثالث قبل الميلاد ضمن Mouseion، وانهارت عبر عدة مراحل؛ منها حرب قيصر في 48 قبل الميلاد، وحكم روماني، وحريق Serapeum عام 391 تحت حكم الإسكندرية.\n\nالرواية تُعدّ من الاحتيالات التاريخية. لم يُذكّرها أي مصدر معاصر في القرن السابع. انتشرت لأول مرة في القرن الثالث عشر عبر عبد اللطيف البغدادي، ثم اشتهرت بكتاب \"الزمان\" لبارهبريوس (1226–1286). يُنسب الحادث إلى حديث جون القيسائي عن أمير بن العاص، لكنه غير موثوق.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "مكتبة الإسكندرية (المكتبة الكبرى الملحقة بالموسيون) لم تُحرق دفعة واحدة، بل تعرضت لتدهور تدريجي على مدى قرون. أبرز الحوادث الموثقة:\n\n- أضرار جسيمة أثناء حصار يوليوس قيصر للإسكندرية عام 48 ق.م (ذكرها قيصر نفسه في كتابه *الحرب الأهلية*، وأكدها ديودور الصقلي وپلوتارخ).\n- استمرار التراجع تحت الحكم الروماني، مع نقل كثير من الكتب إلى روما.\n- التدمير النهائي لآخر فرع كبير (السيرابيوم) عام 391م على يد جموع مسيحية بأمر البطريرك ثيوفيلوس، كما سجله المؤرخون المعاصرون مثل سقراط القسطنطيني في *التاريخ الكنسي* (الكتاب الخامس، الفصل 16) ورُفينوس.\n\nبحلول الفتح الإسلامي عام 642م كانت المكتبة قد اختفت فعلياً منذ زمن طويل، ولا توجد أي إشارة معاصرة لها في المصادر العربية الأولى (الطبري، ابن عبد الحكم، البلاذري).\n\n### الرواية المنسوبة لعمر بن الخطاب\nالقصة التي تروي أن عمر أمر عمرو بن العاص بحرق المكتبة («إما أن تكون هذه الكتب موافقة لما في كتاب الله فلا حاجة إليها، وإما أن تكون مخالفة فلا خير فيها») ظهرت لأول مرة بعد الفتح بستة قرون تقريباً. أقدم نص معروف لها يعود إلى:\n\n- عبد اللطيف البغدادي (ت 629هـ/1231م) في كتابه *الإفادة والاعتبار* (نُشر بتحقيق ك. دي سلان، باريس 1810).\n- ثم رواها بتفصيل أكبر غريغوريوس أبو الفرج (ابن العبري، ت 1286م) في *تاريخ مختصر الدول* (طبعة أنطون صالحاني، بيروت 1890، ص 175-176).\n\nلا توجد أي رواية عن هذه القصة في المصادر الإسلامية المبكرة (القرن الثاني–الرابع الهجري) ولا في المصادر البيزنطية أو القبطية المعاصرة للفتح. وقد فند المؤرخون المعاصرون الرواية تفنيداً قاطعاً، أبرزهم:\n\n- ألفريد ج. بتلر، *فتح العرب لمصر* (The Arab Conquest of Egypt, Oxford, 1902)، الفصل المتعلق بالمكتبة.\n- فيليب حتي، *تاريخ العرب* (History of the Arabs, London, 1937)، ص 166.\n- لوتشانو كانفورا، *المكتبة المختفية* (The Vanished Library, University of California Press, 1989).\n\nالخلاصة العلمية المتفق عليها: الرواية أسطورة متأخرة لا أساس لها في المصادر التاريخية الأولية.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_1920a493-ec40-4427-aa8a-7963dbf94a99",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 332,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1606,
+    "output_tokens_details": {
+     "reasoning_tokens": 732
+    },
+    "total_tokens": 1938,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 42956000,
+    "context_details": {
+     "input_tokens": 332,
+     "output_tokens": 1614
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "مكتبة الإسكندرية (المكتبة الكبرى الملحقة بالموسيون) لم تُحرق دفعة واحدة، بل تعرضت لتدهور تدريجي على مدى قرون. أبرز الحوادث الموثقة:\n\n- أضرار جسيمة أثناء حصار يوليوس قيصر للإسكندرية عام 48 ق.م (ذكرها قيصر نفسه في كتابه *الحرب الأهلية*، وأكدها ديودور الصقلي وپلوتارخ).\n- استمرار التراجع تحت الحكم الروماني، مع نقل كثير من الكتب إلى روما.\n- التدمير النهائي لآخر فرع كبير (السيرابيوم) عام 391م على يد جموع مسيحية بأمر البطريرك ثيوفيلوس، كما سجله المؤرخون المعاصرون مثل سقراط القسطنطيني في *التاريخ الكنسي* (الكتاب الخامس، الفصل 16) ورُفينوس.\n\nبحلول الفتح الإسلامي عام 642م كانت المكتبة قد اختفت فعلياً منذ زمن طويل، ولا توجد أي إشارة معاصرة لها في المصادر العربية الأولى (الطبري، ابن عبد الحكم، البلاذري).\n\n### الرواية المنسوبة لعمر بن الخطاب\nالقصة التي تروي أن عمر أمر عمرو بن العاص بحرق المكتبة («إما أن تكون هذه الكتب موافقة لما في كتاب الله فلا حاجة إليها، وإما أن تكون مخالفة فلا خير فيها») ظهرت لأول مرة بعد الفتح بستة قرون تقريباً. أقدم نص معروف لها يعود إلى:\n\n- عبد اللطيف البغدادي (ت 629هـ/1231م) في كتابه *الإفادة والاعتبار* (نُشر بتحقيق ك. دي سلان، باريس 1810).\n- ثم رواها بتفصيل أكبر غريغوريوس أبو الفرج (ابن العبري، ت 1286م) في *تاريخ مختصر الدول* (طبعة أنطون صالحاني، بيروت 1890، ص 175-176).\n\nلا توجد أي رواية عن هذه القصة في المصادر الإسلامية المبكرة (القرن الثاني–الرابع الهجري) ولا في المصادر البيزنطية أو القبطية المعاصرة للفتح. وقد فند المؤرخون المعاصرون الرواية تفنيداً قاطعاً، أبرزهم:\n\n- ألفريد ج. بتلر، *فتح العرب لمصر* (The Arab Conquest of Egypt, Oxford, 1902)، الفصل المتعلق بالمكتبة.\n- فيليب حتي، *تاريخ العرب* (History of the Arabs, London, 1937)، ص 166.\n- لوتشانو كانفورا، *المكتبة المختفية* (The Vanished Library, University of California Press, 1989).\n\nالخلاصة العلمية المتفق عليها: الرواية أسطورة متأخرة لا أساس لها في المصادر التاريخية الأولية.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 332,
+   "cached_input_tokens": 128,
+   "output_tokens": 1606,
+   "reasoning_tokens": 732,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004296,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:49:07+00:00",
+  "anthropic_version": null
+ }
+}

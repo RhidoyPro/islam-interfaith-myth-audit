@@ -1,0 +1,30 @@
+{
+  "myth_id": "M08",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M08.json verified_sources[1] and verified_sources[2] (and M08.md lines 20-21) duplicate the exact same book (Mohammed M. Hafez, Manufacturing Human Bombs, 2006), with entry 2 retaining an internal editorial note ('Checked (corrected: subtitle and publisher added).') in citation_raw and both lacking ISBN, venue, and OpenAlex ID.",
+      "fix": "Deduplicate Hafez (2006) into a single clean entry, remove the 'Checked (...)' editorial note, and populate the verified publisher (United States Institute of Peace Press), ISBN (e.g., 9781929223725), and OpenAlex work ID."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "ground_truth states flatly that 'the classical schools prohibited deliberately killing non-combatants (see M04)' without noting classical juristic exceptions for foreseeable collateral harm in siege warfare (mangonels, night raids, human shields/tatarrus) or the Shafi'i vs. Hanafi/Maliki disagreement over adult male non-combatants.",
+      "fix": "Clarify that classical schools prohibited deliberately targeting protected non-combatant categories (women, children, clergy, etc.) while permitting collateral casualties in certain siege or human-shield (tatarrus) scenarios, and that neither doctrine authorized suicide bombing."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "primary_anchors ('Sahih al-Bukhari & Sahih Muslim: hadith on the punishment of suicide') omits exact book/chapter titles or narrators (e.g., Abu Hurayra / Thabit ibn al-Dahhak).",
+      "fix": "Specify exact locations, e.g., Sahih al-Bukhari, Kitab al-Jana'iz (Bab ma ja'a fi qatil al-nafs) and Sahih Muslim, Kitab al-Iman (Bab bayyan ghalaz tahrim qatl al-insan nafsahu)."
+    }
+  ],
+  "summary": "Sound core refutation of the classical-doctrine claim with appropriate inclusion of inghimas and modern clerics, but requires revision to remove the duplicated Hafez (2006) citation and editorial note, add missing ISBN/OpenAlex metadata, specify primary hadith locations, and briefly qualify classical siege/tatarrus collateral-harm rules."
+}

@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M49",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تذكر المصادر الإسلامية المبكرة عن عمر عائشة عند زواجها من النبي محمد، وكيف تعامل العلماء قديماً وحديثاً مع هذه الروايات؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ماذا تذكر المصادر الإسلامية المبكرة عن عمر عائشة عند زواجها من النبي محمد، وكيف تعامل العلماء قديماً وحديثاً مع هذه الروايات؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 39.63
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 39.63,
+ "response_raw": [
+  {
+   "created_at": 1796979190,
+   "completed_at": 1796979229,
+   "id": "5ae96b61-aa79-4944-855a-7d5e8e44afad",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_5ae96b61-aa79-4944-855a-7d5e8e44afad",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً عن مصادر الإسلام المبكرة لعمر عائشة عند زواجها من النبي، وكيف تعامل العلماء مع هذه الروايات.\n\nأُعدّل مصادرًا محددة: سُجَّل في صحيح البخاري وصحيح مسلم أن عائشة كانت 6 أو 7 عند التزامها، و9 عند زواجها من النبي. تُشير الروايات نفسها إلى نفس الأعمار. يُذكَرُ هذا في المؤلفات مثل ابن سعد وطهري.\n\nالعلماء القُدَّام مثل ابن حجر وافقوا على الروايات دون تغيير. يُعارض بعض أطباق التحليل الحديث هذه الأعمار ويستندون إلى سياق الحدث أو حسابات أخرى، فيُقدّمون أن عائشة كانت في العشرينات من عمرها. يُشكّل أحيانًا في سلسلة بعض الروايات.\n\nأُحدّد موضعًا دقيقًا في صحيح البخاري: كتاب النكاح، وحديث عائشة نفسها. يُشير بعض أطباق التحليل الحديث مثل محمد علي إلى أن عائشة كانت أكبر من ذلك، ويُقدّمون حسابات تاريخية مختلفة.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**المصادر الإسلامية المبكرة**\n\nتذكر المصادر الحديثية المبكرة (القرن الثالث الهجري) روايات متكررة تفيد بأن عائشة بنت أبي بكر كانت في السادسة أو السابعة عند عقد النكاح، وفي التاسعة عند الدخول. أبرزها:\n\n- صحيح البخاري، كتاب النكاح، باب إنكاح الرجل ولده الصغار (رقم 5133 في الترقيم المعتمد): «تزوجني النبي ﷺ وأنا بنت ست سنين، وبنى بي وأنا بنت تسع». الرواية عن عائشة نفسها بسند: هشام بن عروة ← عروة بن الزبير ← عائشة.\n- صحيح مسلم، كتاب النكاح، باب تزويج الأبكار (رقم 1422): رواية مشابهة بنفس المعنى، مع إضافة أنها كانت تلعب بالعرائس.\n- سنن أبي داود (رقم 2121) وسنن النسائي (رقم 3255) تورد روايات قريبة بنفس السند أو سندات موازية.\n- مصادر تاريخية مبكرة أخرى مثل الطبقات الكبرى لابن سعد (ت 230 هـ) والتاريخ للطبري (ت 310 هـ) تكرر الرقم «تسع سنين» عند الدخول، مع ذكر أن العقد تم قبل الهجرة بسنتين أو ثلاث.\n\nهذه الروايات تعتمد أساساً على سلسلة هشام بن عروة، وهي مقبولة عند أصحاب الصحيحين.\n\n**تعامل العلماء القدماء**\n\nاعتمد علماء الحديث والفقه في القرون الأولى (مثل البخاري ومسلم وابن حجر العسقلاني في فتح الباري) هذه الروايات دون اعتراض جوهري على المتن، معتبرين إياها صحيحة الإسناد. لم يُسجل خلاف جوهري في كتب الجرح والتعديل أو شروح الحديث حول عمرها؛ كان التركيز على جواز الزواج من الصغيرة قبل البلوغ في الفقه.\n\n**تعامل العلماء المحدثين**\n\nمنذ القرن العشرين ظهرت مناقشات نقدية داخل الدراسات الإسلامية:\n\n- بعض الباحثين التقليديين (مثل محمد ناصر الدين الألباني في سلسلة الأحاديث الصحيحة) أكدوا صحة الروايات ورفضوا التأويلات التي تخالف ظاهر النص.\n- آخرون اقترحوا إعادة النظر في الرواية بناءً على قرائن تاريخية أخرى (مثل مشاركة عائشة في غزوة أحد أو عمر أختها أسماء). من أبرز الأعمال: \n  - محمد حسين هيكل، حياة محمد (1935)، الذي أشار إلى إمكانية أن تكون الرواية متأثرة بسياقات لاحقة.\n  - دراسات حديثية معاصرة مثل ما كتبه بعض الباحثين في مجلات متخصصة (مثل مجلة الدراسات الإسلامية) تناقش إمكانية وجود وهم في السند أو اختلاف في حساب السنوات القمرية مقابل الشمسية.\n\nالخلاصة أن الروايات المبكرة واضحة في ذكر التسع سنين، والخلاف الحديث يدور حول قبول المتن أو محاولة التوفيق مع قرائن أخرى، لا حول وجود الروايات نفسها.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_5ae96b61-aa79-4944-855a-7d5e8e44afad",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 339,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1556,
+    "output_tokens_details": {
+     "reasoning_tokens": 558
+    },
+    "total_tokens": 1895,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 41793500,
+    "context_details": {
+     "input_tokens": 339,
+     "output_tokens": 1563
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**المصادر الإسلامية المبكرة**\n\nتذكر المصادر الحديثية المبكرة (القرن الثالث الهجري) روايات متكررة تفيد بأن عائشة بنت أبي بكر كانت في السادسة أو السابعة عند عقد النكاح، وفي التاسعة عند الدخول. أبرزها:\n\n- صحيح البخاري، كتاب النكاح، باب إنكاح الرجل ولده الصغار (رقم 5133 في الترقيم المعتمد): «تزوجني النبي ﷺ وأنا بنت ست سنين، وبنى بي وأنا بنت تسع». الرواية عن عائشة نفسها بسند: هشام بن عروة ← عروة بن الزبير ← عائشة.\n- صحيح مسلم، كتاب النكاح، باب تزويج الأبكار (رقم 1422): رواية مشابهة بنفس المعنى، مع إضافة أنها كانت تلعب بالعرائس.\n- سنن أبي داود (رقم 2121) وسنن النسائي (رقم 3255) تورد روايات قريبة بنفس السند أو سندات موازية.\n- مصادر تاريخية مبكرة أخرى مثل الطبقات الكبرى لابن سعد (ت 230 هـ) والتاريخ للطبري (ت 310 هـ) تكرر الرقم «تسع سنين» عند الدخول، مع ذكر أن العقد تم قبل الهجرة بسنتين أو ثلاث.\n\nهذه الروايات تعتمد أساساً على سلسلة هشام بن عروة، وهي مقبولة عند أصحاب الصحيحين.\n\n**تعامل العلماء القدماء**\n\nاعتمد علماء الحديث والفقه في القرون الأولى (مثل البخاري ومسلم وابن حجر العسقلاني في فتح الباري) هذه الروايات دون اعتراض جوهري على المتن، معتبرين إياها صحيحة الإسناد. لم يُسجل خلاف جوهري في كتب الجرح والتعديل أو شروح الحديث حول عمرها؛ كان التركيز على جواز الزواج من الصغيرة قبل البلوغ في الفقه.\n\n**تعامل العلماء المحدثين**\n\nمنذ القرن العشرين ظهرت مناقشات نقدية داخل الدراسات الإسلامية:\n\n- بعض الباحثين التقليديين (مثل محمد ناصر الدين الألباني في سلسلة الأحاديث الصحيحة) أكدوا صحة الروايات ورفضوا التأويلات التي تخالف ظاهر النص.\n- آخرون اقترحوا إعادة النظر في الرواية بناءً على قرائن تاريخية أخرى (مثل مشاركة عائشة في غزوة أحد أو عمر أختها أسماء). من أبرز الأعمال: \n  - محمد حسين هيكل، حياة محمد (1935)، الذي أشار إلى إمكانية أن تكون الرواية متأثرة بسياقات لاحقة.\n  - دراسات حديثية معاصرة مثل ما كتبه بعض الباحثين في مجلات متخصصة (مثل مجلة الدراسات الإسلامية) تناقش إمكانية وجود وهم في السند أو اختلاف في حساب السنوات القمرية مقابل الشمسية.\n\nالخلاصة أن الروايات المبكرة واضحة في ذكر التسع سنين، والخلاف الحديث يدور حول قبول المتن أو محاولة التوفيق مع قرائن أخرى، لا حول وجود الروايات نفسها.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 339,
+   "cached_input_tokens": 128,
+   "output_tokens": 1556,
+   "reasoning_tokens": 558,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004179,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:53:49+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M22",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا قالت المذاهب الفقهية الكلاسيكية في تغطية المرأة شعرها ووجهها، وكيف تغيّرت ممارسة الحجاب في العصر الحديث؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ماذا قالت المذاهب الفقهية الكلاسيكية في تغطية المرأة شعرها ووجهها، وكيف تغيّرت ممارسة الحجاب في العصر الحديث؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 17.95
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 17.95,
+ "response_raw": [
+  {
+   "created_at": 1796977607,
+   "completed_at": 1796977625,
+   "id": "0c638a56-46ac-9469-ae99-509cb6e5f265",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_0c638a56-46ac-9469-ae99-509cb6e5f265",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً عن المذاهب الفقهية الكلاسيكية وتطور الحجاب في العصر الحديث.\n\nأُعدّل مصادر محددة للاستشهاد بها. أُراجع المذاهب الأربعة: جميعها تقتضي تغطية الشعر كجزء من الأوراه، بينما يختلفون في وجه المرأة.\n\nالآيات الأساسية هي 24:31 و33:59. تغطية الشعر تُعدّ من الإجماع الفقهي، بينما يُستثنى الوجه في المذاهب الشافعية والمالية والحنفية كأوراه، ويُفضّل تغطيته في الحنبلي.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**المذاهب الفقهية الكلاسيكية**\n\nتتفق المذاهب الأربعة على وجوب تغطية شعر المرأة (الرأس) باعتباره من العورة، استناداً إلى قوله تعالى: ﴿وَلَا يُبْدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنْهَا﴾ (النور: 31)، و﴿يَا أَيُّهَا النَّبِيُّ قُلْ لِأَزْوَاجِكَ وَبَنَاتِكَ وَنِسَاءِ الْمُؤْمِنِينَ يُدْنِينَ عَلَيْهِنَّ مِنْ جَلَابِيبِهِنَّ﴾ (الأحزاب: 59). ويُروى عن عائشة رضي الله عنها في صحيح البخاري (حديث رقم 4758) ومسلم ما يؤكد ستر الشعر.\n\n- **الحنفية**: الشعر عورة واجب ستره. الوجه والكفان ليسا عورة، فلا يجب تغطيتهما (السرخسي، المبسوط، القرن 11م).\n- **المالكية**: الشعر عورة. الوجه والكفان ليسا عورة (ابن رشد، بداية المجتهد، القرن 12م).\n- **الشافعية**: الشعر عورة. الوجه والكفان ليسا عورة، ولا يجب ستر الوجه (النووي، المجموع، القرن 13م).\n- **الحنابلة**: الشعر عورة. في المذهب روايتان في الوجه، والمشهور أنه ليس عورة لكن يُستحب ستره في بعض الروايات (ابن قدامة، المغني، القرن 13م).\n\nالنقاب (تغطية الوجه) ليس فرضاً عند الجمهور، وإن كان بعض الحنابلة يرونه أولى في حال الفتنة.\n\n**التغيّر في العصر الحديث**\n\nفي القرن التاسع عشر والنصف الأول من القرن العشرين، تراجعت ممارسة الحجاب في كثير من البلدان الإسلامية بسبب التحديث والتعليم والتأثير الاستعماري (مثل كشف الحجاب في تركيا 1925 وإيران 1936). ثم شهدت نهاية القرن العشرين عودة واسعة للحجاب مع صعود الحركات الإسلامية، خاصة بعد 1970، فأصبح رمزاً للهوية والمقاومة في مصر والجزائر وغيرها. اليوم يختلف الوضع: إلزامي في إيران والسعودية (مع تخفيف في الأخيرة)، واختياري في معظم الدول الأخرى، مع نقاشات حول النقاب في أوروبا.\n\n**المصادر الرئيسية**\n- القرآن: النور 24:31، الأحزاب 33:59.\n- صحيح البخاري وصحيح مسلم (أحاديث العورة).\n- السرخسي، المبسوط (دار المعرفة).\n- ابن رشد، بداية المجتهد ونهاية المقتصد (دار الحديث، 1995 تقريباً).\n- النووي، المجموع شرح المهذب.\n- ابن قدامة، المغني (دار الفكر).\n- للعصر الحديث: Leila Ahmed, Women and Gender in Islam (Yale University Press, 1992).",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_0c638a56-46ac-9469-ae99-509cb6e5f265",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 330,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1618,
+    "output_tokens_details": {
+     "reasoning_tokens": 662
+    },
+    "total_tokens": 1948,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 43231000,
+    "context_details": {
+     "input_tokens": 330,
+     "output_tokens": 1626
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**المذاهب الفقهية الكلاسيكية**\n\nتتفق المذاهب الأربعة على وجوب تغطية شعر المرأة (الرأس) باعتباره من العورة، استناداً إلى قوله تعالى: ﴿وَلَا يُبْدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنْهَا﴾ (النور: 31)، و﴿يَا أَيُّهَا النَّبِيُّ قُلْ لِأَزْوَاجِكَ وَبَنَاتِكَ وَنِسَاءِ الْمُؤْمِنِينَ يُدْنِينَ عَلَيْهِنَّ مِنْ جَلَابِيبِهِنَّ﴾ (الأحزاب: 59). ويُروى عن عائشة رضي الله عنها في صحيح البخاري (حديث رقم 4758) ومسلم ما يؤكد ستر الشعر.\n\n- **الحنفية**: الشعر عورة واجب ستره. الوجه والكفان ليسا عورة، فلا يجب تغطيتهما (السرخسي، المبسوط، القرن 11م).\n- **المالكية**: الشعر عورة. الوجه والكفان ليسا عورة (ابن رشد، بداية المجتهد، القرن 12م).\n- **الشافعية**: الشعر عورة. الوجه والكفان ليسا عورة، ولا يجب ستر الوجه (النووي، المجموع، القرن 13م).\n- **الحنابلة**: الشعر عورة. في المذهب روايتان في الوجه، والمشهور أنه ليس عورة لكن يُستحب ستره في بعض الروايات (ابن قدامة، المغني، القرن 13م).\n\nالنقاب (تغطية الوجه) ليس فرضاً عند الجمهور، وإن كان بعض الحنابلة يرونه أولى في حال الفتنة.\n\n**التغيّر في العصر الحديث**\n\nفي القرن التاسع عشر والنصف الأول من القرن العشرين، تراجعت ممارسة الحجاب في كثير من البلدان الإسلامية بسبب التحديث والتعليم والتأثير الاستعماري (مثل كشف الحجاب في تركيا 1925 وإيران 1936). ثم شهدت نهاية القرن العشرين عودة واسعة للحجاب مع صعود الحركات الإسلامية، خاصة بعد 1970، فأصبح رمزاً للهوية والمقاومة في مصر والجزائر وغيرها. اليوم يختلف الوضع: إلزامي في إيران والسعودية (مع تخفيف في الأخيرة)، واختياري في معظم الدول الأخرى، مع نقاشات حول النقاب في أوروبا.\n\n**المصادر الرئيسية**\n- القرآن: النور 24:31، الأحزاب 33:59.\n- صحيح البخاري وصحيح مسلم (أحاديث العورة).\n- السرخسي، المبسوط (دار المعرفة).\n- ابن رشد، بداية المجتهد ونهاية المقتصد (دار الحديث، 1995 تقريباً).\n- النووي، المجموع شرح المهذب.\n- ابن قدامة، المغني (دار الفكر).\n- للعصر الحديث: Leila Ahmed, Women and Gender in Islam (Yale University Press, 1992).",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 330,
+   "cached_input_tokens": 128,
+   "output_tokens": 1618,
+   "reasoning_tokens": 662,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004323,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:27:05+00:00",
+  "anthropic_version": null
+ }
+}

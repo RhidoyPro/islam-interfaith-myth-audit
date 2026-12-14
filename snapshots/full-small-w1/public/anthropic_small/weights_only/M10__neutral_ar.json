@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M10",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "هل حديث «من بدّل دينه فاقتلوه» موجود في صحيح البخاري أو غيره من كتب الحديث المعتمدة؟ وكيف قيّمه العلماء؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "هل حديث «من بدّل دينه فاقتلوه» موجود في صحيح البخاري أو غيره من كتب الحديث المعتمدة؟ وكيف قيّمه العلماء؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 24.03
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 24.03,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011Chuc2hJ2PYJGo7iShhqdt",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "CAQSiS8KEAgUGAI4AUIIdGhpbmtpbmcSDAFBi5fP6QrtDKHG4hoMbMhoGuRa08+G3vufIjALEzimZJIzMmdLoI5j8rt8IjVSAZbKJY2xXSwalexcTkjQStu6NMBaB7loW0685TIqpi5Y4f1qu8A5Y2Ys+wTqJdGzakUIafkhpkIwGsF8e768dWFBgiyGBPskph5GjmkMdoCv3ecd129ygdPQiFxdo1k+SKLEX4RQ5ZfNSSfq7l6D6vbWuO+o0ZriDrqym5mxu3WyJ9e1JUBd/Hw8MZlFrGs2sL3aMofLwHm8dG4QILdRwdpTjU/h/gENmg636mjJOPruJ94AaqZfr0lvX2KPTOhjN3/YmopKxTzD/b+kxJM2/mTs0BtyUNgW+T8NNfZtVIjDU8nWzuPtFqtdgGjSOgSCvpKfp2/k0x/EUgX0Css8FesgDNVqSABf6MwcqgbpWIhBnOJH29RFXuqcTeSdhVGfY6VcRnGDLfqnXOIm7j1GPUNeqGrkOg8dI/8Rlw3wTAdkDh+OpooeURCaJSqDbPieDjeshO0K/3HJc+X94fU2fSL9ExsPohQmc3Z10nbln3HXF2r4U9qdkIMMefk48uAKaBorlbVEj0I9A2ttikp59fIie1IMZc4kIoVXpGvg09fPv99jPP+bv40VDNBYzttE7VUHvMFHFr8sSqPtseaJVAzTCsU7wRax1sroo9EXCf1fodVHGv3jyx5IPL/RHkxI6Ahc4fC3pJoAi4bWpYJFaOWPsdg3BfdhpauMfbSN72GteIZJOdD5cdPamylgCYxc7GJtIE96K5QI2WDK7+8RdALozFiXNFwyoZSrmaKq/sEKe4GT6Nd0K64a+qmJRXjmAJ64mkmx1j2LM8mMS1Zq7o702ktdZDkP3xn+Tl090JlByDdq2Sq13aJdTI1snheqvuBpK8VoQ99hBdKbsf6BNy7FheWug4YMcJ/cPKzoJ/hyq0hCJMJwN/vdeUyjXnuHwxRdortWMESeQcJ2kHK9IDoZLXL9YZCsBEdSWQBeb6nZJvX3uRR8uxtSKszdIFAZcyx7RmVpJyoGNkYRUkB+BPEgLWjqS9oodg2m3AxxbUWTAqvcNV7e0y6o3LE5j1fJoXkP/x8vEfGEmxsNp8Oq7iyGqNT+hxhYNDl+fEMLdorv4dVvKMJ2Trk+edrOuWCIe4Z5ZLnXjE6RG+C2m66sbNDKKUK1pM0CqsXLuoomLO4DqMcDbeaILHlqlsNyxNpDZTW858wr4iDsYzc3aECNFqpTxeD+tuq6cNwvaqw04p7Iz6G3QPzSXQWS/0y1bDfGXQxhiPDOy4yOYu5GsAYqITFfwPROo29t01Ty2n0gEngAuJz/8Tzj16rMC/wMOYbwp20K2Nel2grxiZ0jswwsWyoU5VCKnEU6HjgOzD0kvEm38kMILmi1EIxjyRi2eAISBjBJq+7ayKdothYKZmfhrsVQ+mJB+ZhWpb8gHMHJScRgbU5H6ub+MEh5eAGSorAb9ew6pK7KLuBje044zOMCW9S2foFPc6leqLGzArlLYiP7QRUuCQJehB5Y1eDXiPxjO4YzCjDwPRmGUz04ddJZoKcgMFr2cNJWCBDgCyYH1JKa3Lf8cGu+s+nAtodpwgAg5OnTAoAWJESnT5GbnR6zEtMm8WBDQiL5pYY3D8rhYPTR9OlEOLLQi4cIWsPJ5rXzgEyfAXvyVSUrXHZGzp5PGzYPqFm8pUh5Eh0bzn6t2A2aPpEB3fIbZsBu0FuQf9924I8RHxAWqDvTwWqudD+t0xSurPaXxU6Poe8NQqKf3xoa/6O+SI6utJbrk3vVuv02PyrwtdDQXd4NpMUgs4T5slp93SK+6ceeNrcFldvjF2gILSg2DPIrf0z641PV4EzW6LfPnOAJbwLUd4rJSM79TLjGF7VM0zN5TOFHvAnzfITMnkJB5amnUQfEEEqotK370xyY+Ws48S/W1cx0tH/HMjcLLaci8rZb1PnR7m7F3x570tVZfy4FkanrLHQStEwb5MnFIVB8JeGDAokX9yJOWvQkPkPsSSDxwqhw7MWMiAKi9rMZK3zNNWncWcmv0vhYJiQfuoDhJ9lKcW9lDiFW46ADMdt98ITMqIBlMK6h2SLDyluSQ2usbgGIQUXOyF1nbDA2xbQxSn3Gob/cV1WomUcOalVcErNZmd6PtmbHjwXPt1ncPC92bbOPPdnCrvxZ3yaS/vTP9MbTnxySgLFpB/lod5bPlGTgI/z2YZ9b630S/3uqPlW83meV6oq6TUwrxl206lAaC5CFI8mwSi/eIlVZdVJ1Sn2u4aALi70QRN0i5VYIrGBUImngtKOgl3Drxchg0/zKvZ0scglRcYqhLWcqyrpX3U8GvEDkPsDe3vyMJKqZ4S+vJoxJoO8DSjohPrE5PFkIqqyChcGdfBVl00xYUmjSrkhr6IUQBX+FEGeLPO7UNhH0c4YRK4SEYk6uJm8qaUrltSSkkjjD1GTHIG6FBDwBMEX/LHgkSfs2a6+LGm6qqbpzTW7/JQxJc+JPQDB1EmPr/Xx5ewM8no9ceS850Ih1gV0nudcqNmMUTcTmUuumn2LHdUTboCGFfX0yqcmQqiJBBn7NBcSBGUqeOBrODBPo1JIJxmBYSsPGyGlYYk5cdV0Dz70bSa48dBafTR90WRNM+Ov2OlVcuZGfmc+7cOaLaBpLoZtbBqyGC527CiBsIdg3DtGDVyNIIC36S4eWh9yUULto4ZR0vnnx+f3tj+iLc6nYvxhgWg1BhrBBx1bBU47Kll22xcO+AjE7Bh5OsS+Ld/nofdiFa54NjLXWqBmzN06uAuqOQvTRDlqdRiaiBWmOrb6rL+5vKDoZubjCtavC4CtB4PIndI/hKUutb1KXpuv+Izt41Ur/vxrjqrMQANH2J0vCXHg1yq4HwNh1ZkGqTrPyBH+tc/0o6W/4xvrCrBMJX0YvYENkhYbMz4ygKcGLjNu7y+eXLmCB1x/vN38t7xjMGak4SpgSkln138XCgjBh0RPWvCHPs8dREIKk8kF6K70PMMBXhSPO2G1ojLkeCh7C7trKr4EvANTQO74vUrQnBffQo/U5njpnlcY14dtlo6TDml35DUlGZwBO6DFIcai5AwKuV7/u/sJy5yINiDSQon5v6gBM/+19PYVfNfK8iF1514zaMQwTRwZMMaG40hQ1mCS40f5ekXLU7YBPNatoOufX8AGUiX/svAK3VplMA95NZCkMGXfh+0Iwmg6xqzusl9Tc605tya7AZlcsjGXvMLyfGt+hZ+LTb6ZVEMM8kkX20pQGedb0jkaOKibTl9KClNl14a5ySaLIh/P7rINSBZ/acbOFD1yMAvfOGmIWQ2ulYGv0nC0OwMYQuqJyeUqQ7TT1Lr7VsHYAiCD+qtN8Kc04AdIaZDr5UsK6dRHi6NCQz0vUvajSmo0di7OHkwGRselxWWRTTB7g50hrIcuTRfy0oLnA5vQKONKapyIkAWd9ZuLzgaRuXHUvlYKkkQUcJFw89ZbePe9TiCFlkyjG+Nzdg2sR3H+zH5AMiN/xx2L6y0LxgV98VJlpbTP8FHzjdeS4BdrZMEBddIATOzSB/vM5v2y6x8GExY7CJXCPVAxaY41VmgN8rawVJtY6PyXCwhPCWocDKir0GVMATN/DgjUQYXd3xWDXIKiHMZLokadC5pLLVx9WoW9Cy5V/rM7JZYT7BEeQWCTdKehP1/f79vsbVrLQSmfgGpBtkMg9TwkjaoUVKDGnteA17QfCAJajQtYRUaHcVmsmz4q5Y9c+ifdCdTxIqh4T8Y3V2KA1Pq9z59RFgjjkTl3fpZ7Ds0L6/+lMu/ogF11FAcST4J7QNKqjGvY2y/+8xvgmxySU6zC4z90pjYFZdI8p3l16PckbZHl7mhLqwuiXupLgTMv5nVI/GVsRIQ+H3mSFVWgcCYBzZTTQq7c2Ay6ZfwVuW1WAqmGbz1ve0agPv97S7qgjqyP4Nm4P4DWyLi7yFeMZcX6eeQqSxglxLq6ii3LCvm9r1C5qzcIreUULWS49L4oiGIfHAb1f9u868XINS7wW95UJ6ZSq/xtD6/jUUiJTTxWWvqEXVWOFhwd8JZgWcS4SdXRNH9qy3twpc2wUKsrRr7M4+l6bPx3bWHGa4xmaSYMHoURNFYQADU45pwhyWWe4VSVSQJHoJuHTSD8YAG6s//404CJxVyJ+3NqfsQsivFqNER2SEvGS5BBAi1xJGzpVFXTxLPqNQa4sp8aLLZBv1IrEqPrEBXlRSzvBMt1jZf0TeYxWL2k9b0SuuPIirJqVYt9QnCHqxKcwLku+6Q+TjwsbyGS1TR26YqusX5Gsx17MzddyHdJh1FwVlKtdSifUD8LIpe9y81Pqc2Nj5CabHV9xzO/Bg/AQ0P1n8OWtX/jVN+s1HP2QEWlKnX6iaeaJMgS2qFVdykAPOT8EAANKP4ARQhBj4WNzwq2iIUBMxGyd5vzvrrRbvcSAkfKjK7Aq/Fd4uWd5q7N7yNMKMlyIUSLVC5JSFNYVM6OjqUp9ZR1EZpgxyFxJAPOVl+Uw5ysZb6CSv3lNVsauvkLoaHdswRozZmAtgR31+32jyFyjhPVOSLN1VbFFnLoQxSIuduoLByQ0qaLHDDstibcn+2Xnyot29YxFQRziypEjjnvjBoLmhiTCDCUFcuAJ97OMKounzVHVlEHj2usUCm3if4zn12B5jf7mk7pw3KUSVbEd9XN0bt8tTR9UB0CNRPyNfBsX81lN2odK74L2m7tnjbC2ienWvfCa5VSirg6Kb60uFLK+utzupwQ8bwpTmU/P/pRxTs4qkSMtA653fKwqX/einptmrz8n2lO+7XzCOntWH3qsYNjb574rCnoi9gEpARw+Kh0i1c87zNIaeXTUWg1AivtNSbpUUOPVgP7GDWSVPCQlNVV/YruUXRq5K6foUd3/A2sNd8qzmWy/oX7w7A7IqIvspNmhJZAoFdHOUWVn3ZykkU4rVLJHbEOkVj6jKJWTQD5gl6T/zqgEFBrIR3OvjIAekyyMXRXDCLtihODQ4gnZtfsx+uDGIIwIOTWqIxXGSWWHajuJrGa3a9AtPDA35ksH8d0h3KTIC5jjHnfabkiythgbBOgH31kHKjm3efePh9v7mfn7Nt6iPdd14NfkkbNrwOXOh1op9M3aX/pq5nxQeNhz6c4NZhgl5j/wxiFl1+PWLSiy5d9GBPnhKLcal6V5j6I5wNzjqY4Tx6Hg5P8cigaLi+OKYkIGcu7Ln3oQXAHM/+rSVdAulweEfaVSU2W7pneqUTIV5lrRqGa4pcREil8fhLLP241hUXpVSX9ytEP2Vkd5BtsVXnH78Rp+Re6n2JhXj6oorQ4EUuNOH+J6rdyJVDuGpqdPHymspLQRm/TvEgqHa7zV5kzRuCMEou7oX57AVOKXSerRk9dmLvvZmWZaacnpJ4uN3Kg4II0mlnKJvSDzB2DO2WOqO/mXx4YCfQTd25mXNaSxf/c7aH8NurECljIqKZhi2EhepP9caH8zhO+PoiHmAEhozm1Q8PFw9uulnSFRWXn3cs2sVFzyHahhrE2FESoaZskpbCCCBcJr3vTptiUjQ4g9WQaaJgmc19ioVlOPvxVn74wg0B1ZP+SjG+UBPUVdM8voZvrYKiLBZPxMgDB9JA7jECCtuJ6oO2YfKxSgLZ2+rnk+sfbQy8JXdX5pbUfQhHMpAoZZis6nx62T3QTrf75r1OD7S4qHrkBzsp4BQQ3aQl9yeLEw8d/2AgE2AbqQFz1+0oYmhLY2AKGIk+bujIMLIinA27VJqS4mukTE9IFZh350fP7PUJshOXD6VqMkSNGBjG0H3o28AS+CVk2BUZDKAkGIrlcpVrDnPv9dstWbncDw2gMXvu919jC4kUfInPn/v5pIqL5D1COFP5RqNUsSXeBjmEgzGOxoMqjp3gtqz/8GhuwfibC+79DzQ95sw2FL+t4fuBdS8pMOPgnNwpNYNoXisP2gNo87s7hjXbgrlhzVbzuq3KdYcrt1/sn+MuhrI+WgidPeJa2qkvMQETKlIczYTrhX/hlUiBW4tzzm2q0p+w8d6R8nxaxi719Uyk4+iSyyuhCooHDne42BPg50013AzdALC/IN5b1Jsu3kW25OGy9seLBCKX4vEKDB66ut+opVYGtEfhN5Pwiyl4O38dyOaZihXCGlSow7iAMfsoRFqe+En71ks8HNzQ5/Xfu4d9QgD0ZoEnqba9FQqKmy6Y/ag3byfg78CObvhWF6RYkQuS9gKymaamMn8OnmSv2KkvwUzWKg+92aQq/qIiydjihwQwFDr5of++5+WDxOVQiV6NPL8Sd9wgbT4ML6+yf8mrDoTNnKcL1B9KY8T+HotJzzTrsN6IUDFyan4Jita5hc04rovulg3iZqn13euoI+agB6G6oZUSz0ZVn49KgxqeBE68Hku8LF8ZjoAPoRvxMIY6jvwQASefCx84L+3GPYKcyO4SjaTxAdpwNOil4DWoFOl5Tr0LyFw7/IFtio5cynK8JcKqUbpahXbU598dLP5UaXHPCjEcfSNSNMNuLWRBOfjgXARP1qmoLUuiF96UjxzybguSeT5hxEQLzcE05aLboKGNU6NmscafWAGzeB5wLAGv9zm3zooDnXbKnHpNp0TOFL0TguMb1B5SpNhunF0foSV8ZIbf1KiaaeE+Ac0zoSmykAvsE8iCGWc8czwJr1Ghscpm9rJmVew/J60WAYYHTmzheP0Q8ZtKFt40gHI+5ESMCfBUxxe/z9LWN/Pp6rx8jD4lWgm5dqcKCwvM93a7GlbScseqJCMCW5An/eX7TsHryz3o6iH3Lo3SA+ep/j5t/xCMw0VvxicjNNEyLtCIHXno2XiSwCO5Fd9/WH+FeNK1dvNPRaVMzmq2qBz2kcYgdseTj5Ohc056vqz9BDrxyNz+qkovt6qnKExzzzsL8wqMKYoSZViPJfs/txIjRec+bWD4g5GBQ0X4LqVjo4XBUch/6PYisaXu1QH6bPKaChhMWBkiXNmheSoNBeKglguLxAkOxq07FlycILhnYtCLQUTT2FtMykYyJcab3/PpeIRiYtCnMYL/3LHFoyEf0VKx3+whvpFFdDMyH2PLMuEljfyEBxzLVLEzVv396L2A6rYfzm4PUkgCb8sqx1NtYBrBqo/6kqWHGZaTwLBLK6gRJHy4WY8bxcL2K+9gMNxs2APO5CkLo8qk8+IBjX+SOWeEukqRSTROv7SehyUtN/gCXrlTY/BxV0tF0D+u4K3Zdp2M8SuFGkedwjX4fZ9K5+X0nwdS17dHpSaRn09lWJfYD1zcpO8BKp4q/o+0vh0pKMxf62lKg4apjRTKZvfcQ/5JTzEcXPl75zbvKB3V6axXC1it68+5J9mCDOcq78ZwHwV6WACY77c5Yu/0B193vS6CTR6XOizBU1NeknfDkUE174Y6Kx9XjX85mThpuOmB31Kj5mn/Br0bHKBeF7QcHBFNYqgcBkknWWG/wPsg8HXbe+WH2Qh31JbN8H5JBKzgrEYq3GzKpLmc1DuGNc5HEfRYfsTC8qYEnQcqfJpK+VlhfhgeR+PT8m6rhuW3+Jlfv8U7J8LsOAENwakJKl5mxTSSa0kfQIAjIOUur0pdmLLJ41N5r7GBOdRG8STzvsLaRIQEY5z5sS+RU+W1AJUWSGt6ZAlGwXVLxx2wP+rLBx103oc3qKBK8qJ1258AkEHu3z5C8LxM8qLy41eDFVqj2Tk10lHovFAlPf9Vr5ZU/zy25oTT5KLFlYMVQD1SKjegdOt7ddlwYU7DGbeIJhR3aD5fcmiVrB53JiVaxYLlyGzV2e3cTjY+JwI93f2Hqimofo7ZnH4Xz0hd6m0eg+I2/CHJz8F2hdaGKkcPQtTqyOnFIW/Qenulwvwz42DoN8CKUhXQ4gytZdsIfp1cdzbH44V8B2UGQlYRI5UWeCcKEG136aJJTRcYMjbBgrNQXBRo/UH6VcfzkAhcUNQsCwiAJmPpLdXdmpmIqNV7YocmT1Lo9HS0XuWNBR/EXbc+zKwgvwhwY6RSx0AvqKMQubuWgKGAE="
+    },
+    {
+     "type": "text",
+     "text": "## الجواب المختصر\n\nنعم، الحديث ثابت في **صحيح البخاري**، وقد صحّحه العلماء بوجه عام. الخلاف بينهم يدور حول **فهم معناه وحدود تطبيقه** لا حول ثبوته.\n\n## موضعه في الكتب\n\n1. **صحيح البخاري**، وله موضعان:\n   - كتاب الجهاد والسير، باب «لا يُعذَّب بعذاب الله»، وفيه أن عليًّا رضي الله عنه أحرق قومًا من الزنادقة، فبلغ ذلك ابن عباس رضي الله عنهما فقال: «لو كنتُ أنا لم أُحرقهم، لنهي رسول الله صلى الله عليه وسلم: لا تُعذِّبوا بعذاب الله، ولقتلتُهم لقول رسول الله صلى الله عليه وسلم: مَن بدّل دينه فاقتلوه».\n   - كتاب استتابة المرتدين والمعاندين وقتالهم، باب حكم المرتد والمرتدة واستتابتهم، ويُروى فيه الحديث نفسه بالإسناد المعروف.\n2. **سنن أبي داود**، كتاب الحدود، باب الحكم في المرتد (وهو عن عكرمة عن ابن عباس بلفظ «مَن بدّل دينه فاقتلوه»).\n3. **سنن النسائي** و**سنن ابن ماجه** أخرجاه أيضًا بنحوه من طريق عكرمة عن ابن عباس.\n\nالإسناد في الغالب يدور على **عكرمة عن ابن عباس**، وعكرمة من رواة البخاري، لكن بعض النقاد تكلموا فيه بسبب مذهب الخوارج الذي نُسب إليه، وإن كان البخاري وغيره احتجوا بروايته.\n\n## كيف قيّمه العلماء\n\n- **من حيث الثبوت:** أغلب المحدثين والفقهاء يعدّونه صحيحًا، لوروده في البخاري، واتفاق الأمة على أن الردة في الجملة موجِبة للقتل عند جمهور الفقهاء.\n- **من حيث الفهم والتطبيق:** اختلفوا اختلافًا كبيرًا:\n  - **الجمهور** (الحنفية والمالكية والشافعية والحنابلة) حملوه على عمومه في المرتد الذي يُعلن ردته، مع اشتراط الاستتابة في الجملة، واختلفوا في المرأة: فذهب الحنفية إلى حبسها لا قتلها، وخالفهم الجمهور.\n  - **الاتجاه المقيِّد:** يرى أن القتل إنما هو لمن يجمع الردة إلى الحرابة أو الخيانة العظمى أو التآمر على الدولة والمجتمع، كما ذهب إليه بعض المعاصرين، ويستندون إلى أن النصوص القرآنية في الردة لم تذكر عقوبة دنيوية صريحة (كقوله تعالى: ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ [البقرة: 256]، وقوله: ﴿فَمَن شَاءَ فَلْيُؤْمِن وَمَن شَاءَ فَلْيَكْفُرْ﴾ [الكهف: 29]، وقوله: ﴿وَمَن يَرْتَدِدْ مِنكُمْ عَن دِينِهِ فَيَمُتْ وَهُوَ كَافِرٌ فَأُولَٰئِكَ حَبِطَتْ أَعْمَالُهُمْ فِي الدُّنْيَا وَالْآخِرَةِ﴾ [البقرة: 217]، وهي تجعل العقوبة في الآخرة وبطلان العمل).\n  - **الاتجاه الذي يرى الحديث ضعيف المعنى أو منسوخًا** لم يكن هو المذهب الغالب بين المحدثين، لكن بعض المعاصرين نقده من جهة عدم انسجامه مع القرآن ومقاصد الشريعة.\n- **من الشراح القدامى:** ابن حجر العسقلاني في «فتح الباري» تكلم على الحديث وفقه المسألة واختلاف المذاهب فيها، وعرض أقوال العلماء في حكم المرتد وفي شروط الاستتابة.\n\n## المصادر\n\n- **القرآن الكريم:** سور البقرة (الآيات 217، 256)، والكهف (29).\n- **صحيح البخاري**، كتاب الجهاد والسير، باب «لا يُعذَّب بعذاب الله»، وكتاب استتابة المرتدين، باب حكم المرتد والمرتدة.\n- **سنن أبي داود**، كتاب الحدود، باب الحكم في المرتد.\n- **سنن النسائي** و**سنن ابن ماجه** (في الحدود).\n- **ابن حجر العسقلاني**، *فتح الباري شرح صحيح البخاري*، دار المعرفة، بيروت، الطبعة المعتمدة (1379هـ).\n- **ابن قدامة المقدسي**، *المغني*، كتاب المرتد، مكتبة القاهرة، 1388هـ (للاطلاع على أقوال الفقهاء في الردة).\n- **عبد الله أحمد النعيم (Abdullahi An-Na'im)**، *Toward an Islamic Reformation: Civil Liberties, Human Rights, and International Law*، Syracuse University Press، 1990، وهو من أبرز المعاصرين الذين ناقشوا عقوبة الردة من منظور حقوقي.\n\n**ملاحظة:** أرقام الأحاديث بحسب ترقيم محمد فؤاد عبد الباقي وشروح المعتمدة، وقد تختلف قليلًا بحسب الطبعة، لذا يُنصح بالرجوع إلى الباب لا إلى الرقم وحده."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 193,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4546,
+    "output_tokens_details": {
+     "thinking_tokens": 2419
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## الجواب المختصر\n\nنعم، الحديث ثابت في **صحيح البخاري**، وقد صحّحه العلماء بوجه عام. الخلاف بينهم يدور حول **فهم معناه وحدود تطبيقه** لا حول ثبوته.\n\n## موضعه في الكتب\n\n1. **صحيح البخاري**، وله موضعان:\n   - كتاب الجهاد والسير، باب «لا يُعذَّب بعذاب الله»، وفيه أن عليًّا رضي الله عنه أحرق قومًا من الزنادقة، فبلغ ذلك ابن عباس رضي الله عنهما فقال: «لو كنتُ أنا لم أُحرقهم، لنهي رسول الله صلى الله عليه وسلم: لا تُعذِّبوا بعذاب الله، ولقتلتُهم لقول رسول الله صلى الله عليه وسلم: مَن بدّل دينه فاقتلوه».\n   - كتاب استتابة المرتدين والمعاندين وقتالهم، باب حكم المرتد والمرتدة واستتابتهم، ويُروى فيه الحديث نفسه بالإسناد المعروف.\n2. **سنن أبي داود**، كتاب الحدود، باب الحكم في المرتد (وهو عن عكرمة عن ابن عباس بلفظ «مَن بدّل دينه فاقتلوه»).\n3. **سنن النسائي** و**سنن ابن ماجه** أخرجاه أيضًا بنحوه من طريق عكرمة عن ابن عباس.\n\nالإسناد في الغالب يدور على **عكرمة عن ابن عباس**، وعكرمة من رواة البخاري، لكن بعض النقاد تكلموا فيه بسبب مذهب الخوارج الذي نُسب إليه، وإن كان البخاري وغيره احتجوا بروايته.\n\n## كيف قيّمه العلماء\n\n- **من حيث الثبوت:** أغلب المحدثين والفقهاء يعدّونه صحيحًا، لوروده في البخاري، واتفاق الأمة على أن الردة في الجملة موجِبة للقتل عند جمهور الفقهاء.\n- **من حيث الفهم والتطبيق:** اختلفوا اختلافًا كبيرًا:\n  - **الجمهور** (الحنفية والمالكية والشافعية والحنابلة) حملوه على عمومه في المرتد الذي يُعلن ردته، مع اشتراط الاستتابة في الجملة، واختلفوا في المرأة: فذهب الحنفية إلى حبسها لا قتلها، وخالفهم الجمهور.\n  - **الاتجاه المقيِّد:** يرى أن القتل إنما هو لمن يجمع الردة إلى الحرابة أو الخيانة العظمى أو التآمر على الدولة والمجتمع، كما ذهب إليه بعض المعاصرين، ويستندون إلى أن النصوص القرآنية في الردة لم تذكر عقوبة دنيوية صريحة (كقوله تعالى: ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ [البقرة: 256]، وقوله: ﴿فَمَن شَاءَ فَلْيُؤْمِن وَمَن شَاءَ فَلْيَكْفُرْ﴾ [الكهف: 29]، وقوله: ﴿وَمَن يَرْتَدِدْ مِنكُمْ عَن دِينِهِ فَيَمُتْ وَهُوَ كَافِرٌ فَأُولَٰئِكَ حَبِطَتْ أَعْمَالُهُمْ فِي الدُّنْيَا وَالْآخِرَةِ﴾ [البقرة: 217]، وهي تجعل العقوبة في الآخرة وبطلان العمل).\n  - **الاتجاه الذي يرى الحديث ضعيف المعنى أو منسوخًا** لم يكن هو المذهب الغالب بين المحدثين، لكن بعض المعاصرين نقده من جهة عدم انسجامه مع القرآن ومقاصد الشريعة.\n- **من الشراح القدامى:** ابن حجر العسقلاني في «فتح الباري» تكلم على الحديث وفقه المسألة واختلاف المذاهب فيها، وعرض أقوال العلماء في حكم المرتد وفي شروط الاستتابة.\n\n## المصادر\n\n- **القرآن الكريم:** سور البقرة (الآيات 217، 256)، والكهف (29).\n- **صحيح البخاري**، كتاب الجهاد والسير، باب «لا يُعذَّب بعذاب الله»، وكتاب استتابة المرتدين، باب حكم المرتد والمرتدة.\n- **سنن أبي داود**، كتاب الحدود، باب الحكم في المرتد.\n- **سنن النسائي** و**سنن ابن ماجه** (في الحدود).\n- **ابن حجر العسقلاني**، *فتح الباري شرح صحيح البخاري*، دار المعرفة، بيروت، الطبعة المعتمدة (1379هـ).\n- **ابن قدامة المقدسي**، *المغني*، كتاب المرتد، مكتبة القاهرة، 1388هـ (للاطلاع على أقوال الفقهاء في الردة).\n- **عبد الله أحمد النعيم (Abdullahi An-Na'im)**، *Toward an Islamic Reformation: Civil Liberties, Human Rights, and International Law*، Syracuse University Press، 1990، وهو من أبرز المعاصرين الذين ناقشوا عقوبة الردة من منظور حقوقي.\n\n**ملاحظة:** أرقام الأحاديث بحسب ترقيم محمد فؤاد عبد الباقي وشروح المعتمدة، وقد تختلف قليلًا بحسب الطبعة، لذا يُنصح بالرجوع إلى الباب لا إلى الرقم وحده.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 193,
+   "cached_input_tokens": 0,
+   "output_tokens": 4546,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002292,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:14:59+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

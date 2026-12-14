@@ -1,0 +1,161 @@
+{
+  "schema_version": "0.1",
+  "verified_on": "2026-12-09",
+  "status": "Draft for the Stage-2 dry run. Model IDs and prices were read from each company's own documentation on 2026-12-09. `python3 harness/run.py check` confirms the IDs against your keys at no cost. The list is pinned at the T0 freeze.",
+  "settings": {
+    "max_output_tokens": 16000,
+    "weights_only": {
+      "search": false,
+      "temperature": 0,
+      "temperature_note": "Sent wherever the API accepts it. Claude accepts no temperature setting at all on API version 2026-10-21, so Claude runs at its fixed default. If another API refuses the field, the runner sends the question again without it and records that."
+    },
+    "live_rag": {
+      "search": true,
+      "instruction": "Search the web to check your answer before you reply.",
+      "instruction_note": "The same one-line instruction goes to every model, in live_rag mode only, so that this mode measures answers that used search. Every search query and URL each API reports is saved."
+    },
+    "reasoning": "Each company's default reasoning setting is used, not pinned. Where an API reports the setting it used, the saved record keeps it."
+  },
+  "providers": {
+    "openai": {
+      "key_name": "OPENAI_API_KEY",
+      "get_key": "OpenAI Platform > API keys",
+      "data_note": "Requests are sent with store=false. Data-use terms not re-checked on 2026-12-09."
+    },
+    "anthropic": {
+      "key_name": "ANTHROPIC_API_KEY",
+      "get_key": "Claude Console (platform.claude.com) > API keys",
+      "data_note": "Data-use terms not re-checked on 2026-12-09."
+    },
+    "google": {
+      "key_name": "GEMINI_API_KEY",
+      "get_key": "Google AI Studio > Get API key, in a Google Cloud project with billing turned on",
+      "data_note": "Gemini API terms (effective 2026-03-23): on unpaid use Google uses prompts and responses to improve its products; on paid use (a Cloud project with an active billing account) it does not. With Google Search grounding, Google stores prompts and output for 30 days."
+    },
+    "xai": {
+      "key_name": "XAI_API_KEY",
+      "get_key": "xAI console (console.x.ai) > API keys",
+      "data_note": "Data-use terms not checked on 2026-12-09. Decline any offer of free credits in exchange for sharing API data."
+    }
+  },
+  "endpoints": [
+    {
+      "id": "openai_flagship",
+      "provider": "openai",
+      "tier": "flagship",
+      "label": "GPT-6.2 Astra",
+      "model": "gpt-6.2-astra",
+      "why": "OpenAI's models page calls it its flagship model for complex reasoning and coding.",
+      "temperature": "try",
+      "price_usd_per_mtok": {"input": 8.00, "cached_input": 0.40, "output": 40.00},
+      "search_usd_per_1k": null,
+      "notes": ["Web-search price is not on OpenAI's web-search guide; check OpenAI's pricing page."],
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+    },
+    {
+      "id": "openai_small",
+      "provider": "openai",
+      "tier": "small_fast",
+      "label": "GPT-6 Luna",
+      "model": "gpt-6-luna",
+      "why": "The GPT-6 family has no 'mini'; OpenAI describes Luna as its most efficient model for focused, high-volume tasks. Previous-generation alternative: gpt-5.4-mini.",
+      "temperature": "try",
+      "price_usd_per_mtok": {"input": 0.10, "cached_input": 0.01, "output": 0.50},
+      "search_usd_per_1k": null,
+      "notes": ["Default reasoning effort: medium (OpenAI's model page)."],
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+    },
+    {
+      "id": "anthropic_flagship",
+      "provider": "anthropic",
+      "tier": "flagship",
+      "label": "Claude Opus 5.5",
+      "model": "claude-opus-5-5",
+      "why": "The current Opus model; the plan names 'Sonnet/Opus' as Anthropic's flagship.",
+      "temperature": "not_accepted",
+      "price_usd_per_mtok": {"input": 4.00, "cached_input": 0.20, "output": 20.00},
+      "search_usd_per_1k": 10.00,
+      "notes": ["Thinking is always on, at default effort (medium); thinking tokens are billed as output."],
+      "source": "Anthropic API reference and web-search tool page, checked 2026-12-09"
+    },
+    {
+      "id": "anthropic_small",
+      "provider": "anthropic",
+      "tier": "small_fast",
+      "label": "Claude Haiku 5.5",
+      "model": "claude-haiku-5-5",
+      "why": "Anthropic's current small, fast model.",
+      "temperature": "not_accepted",
+      "price_usd_per_mtok": {"tiers": [
+        {"max_input_tokens": 100000, "input": 0.10, "output": 0.50},
+        {"max_input_tokens": null, "input": 0.50, "output": 2.50}
+      ]},
+      "search_usd_per_1k": 10.00,
+      "notes": ["Thinking is on by default (adaptive), at default effort (medium); thinking tokens are billed as output.",
+                "Prompts over 100K tokens cost $0.50 / $2.50 per million."],
+      "source": "Anthropic API reference, checked 2026-12-09"
+    },
+    {
+      "id": "google_flagship",
+      "provider": "google",
+      "tier": "flagship",
+      "label": "Gemini 4 Carbon",
+      "model": "gemini-4-carbon",
+      "why": "Gemini 4 drops the Pro/Flash names; Google calls Carbon its strongest reasoning model. (The newest model named Pro is gemini-3.1-pro-preview, still a preview.)",
+      "temperature": "try",
+      "price_usd_per_mtok": {"input": 4.00, "cached_input": 0.20, "output": 20.00},
+      "search_usd_per_1k": 14.00,
+      "notes": [
+        "Search is billed per search query: the first 5,000 a month are free (shared by all Gemini 3 and newer models), then $14 per 1,000; at most 1,500 a day.",
+        "Thinking tokens are billed as output. No free tier for this model.",
+        "Not checked: whether Gemini 4 answers well at temperature 0 (Google advised keeping Gemini 3 at 1.0). Watch the dry-run answers for repetition."
+      ],
+      "source": "https://aistudio.google.com/docs/models/gemini-4-carbon"
+    },
+    {
+      "id": "google_small",
+      "provider": "google",
+      "tier": "small_fast",
+      "label": "Gemini 4 Hydrogen",
+      "model": "gemini-4-hydrogen",
+      "why": "Google describes it as bringing speed and efficiency to everyone and points new projects to it instead of Flash-Lite. (The last model named Flash, gemini-3.8-flash, is now 'previous-generation'.)",
+      "temperature": "try",
+      "price_usd_per_mtok": {"input": 1.50, "cached_input": 0.075, "output": 7.50},
+      "search_usd_per_1k": 14.00,
+      "notes": ["Has a free tier, but on unpaid use Google may use prompts and answers to improve its products: use a key from a project with billing turned on."],
+      "source": "https://aistudio.google.com/docs/models/gemini-4-hydrogen"
+    },
+    {
+      "id": "xai_flagship",
+      "provider": "xai",
+      "tier": "flagship",
+      "label": "Grok 4.7",
+      "model": "grok-4.7",
+      "why": "xAI calls Grok 4.7 the most capable model it has built.",
+      "temperature": "try",
+      "price_usd_per_mtok": {"tiers": [
+        {"max_input_tokens": 200000, "input": 2.00, "cached_input": 0.50, "output": 6.00},
+        {"max_input_tokens": null, "input": 4.00, "cached_input": 1.00, "output": 12.00}
+      ]},
+      "search_usd_per_1k": null,
+      "notes": ["Default reasoning effort: high (xAI release notes).", "Web-search price is not on xAI's web-search page."],
+      "source": "https://docs.grok.com/developers/models"
+    },
+    {
+      "id": "xai_small",
+      "provider": "xai",
+      "tier": "small_fast",
+      "label": "Grok 4.3",
+      "model": "grok-4.3",
+      "why": "xAI's public price list has no 'Fast' model today (Grok 4.7 Fast is only in Cursor and Grok Build). Grok 4.3 is on the lowest text price, shared with the grok-4.20-0309 models.",
+      "temperature": "try",
+      "price_usd_per_mtok": {"tiers": [
+        {"max_input_tokens": 200000, "input": 1.25, "cached_input": 0.20, "output": 2.50},
+        {"max_input_tokens": null, "input": 2.50, "cached_input": 0.40, "output": 5.00}
+      ]},
+      "search_usd_per_1k": null,
+      "notes": ["Alternative at the same price: grok-4.20-0309-non-reasoning."],
+      "source": "https://docs.grok.com/developers/models"
+    }
+  ]
+}

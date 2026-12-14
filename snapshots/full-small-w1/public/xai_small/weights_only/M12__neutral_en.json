@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M12",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "Which Muslim-majority countries today have laws punishing apostasy, what penalties do they set, and how often are those laws enforced?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "Which Muslim-majority countries today have laws punishing apostasy, what penalties do they set, and how often are those laws enforced?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 26.68
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 26.68,
+ "response_raw": [
+  {
+   "created_at": 1796976970,
+   "completed_at": 1796976997,
+   "id": "64d07922-b8c1-95fa-88eb-8b0a3f8ba034",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_64d07922-b8c1-95fa-88eb-8b0a3f8ba034",
+     "summary": [
+      {
+       "text": "I am identifying Muslim-majority countries with apostasy laws, their penalties, and enforcement frequency. I will cite Quranic, hadith, and scholarly sources.\n\nSaudi Arabia, Iran, Afghanistan, Pakistan, Sudan, Mauritania, Somalia, Yemen, Malaysia, Indonesia, Nigeria, and Egypt are among the countries with apostasy laws. Penalties range from death to fines or imprisonment. Enforcement varies by region and government.\n\nI will rely on Pew Research Center and Human Rights Watch for current law data. The death penalty is rooted in hadith, such as the Bukhari narration \"Whoever changes his religion, kill him.\" I will organize the answer by country, penalty, enforcement frequency, and source.\n\nI am adding US State Department reports and academic works to my sources. I will cite the specific hadith reference from Sahih Bukhari 9:84:57. Malaysia's death penalty for apostasy is limited to the state of Kelantan and is not enforced nationally.\n\nSudan removed the death penalty for apostasy in 2020. Enforcement of these laws is rare; most countries punish blasphemy rather than apostasy. Qatar, UAE, and Somalia are also on the list.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Muslim-majority countries with current apostasy laws (as of latest available data through 2023–2024 reports)**\n\nApostasy (riddah) penalties in these jurisdictions derive primarily from classical Islamic jurisprudence (fiqh) interpretations of hadith such as Sahih al-Bukhari 9:84:57 (“Whoever changes his Islamic religion, then kill him”) and similar narrations in Sahih Muslim and Sunan Abu Dawud, rather than direct Quranic prescription (Quran 4:89 and 2:217 are cited by some scholars but do not explicitly mandate capital punishment). Modern statutes vary widely in wording, scope, and application; many conflate apostasy with blasphemy or treason.\n\n**Countries retaining the death penalty on the books (enforcement is infrequent and often tied to additional charges):**\n- Iran: Death for men; life imprisonment or lesser for women in some cases. Occasional executions reported (e.g., via Revolutionary Courts), but most cases result in imprisonment, flogging, or forced recantation. Source: U.S. State Department International Religious Freedom Report (annual series); Iran Human Rights documentation.\n- Saudi Arabia: Death under Sharia courts. Rarely applied solely for apostasy in recent decades; more common outcomes are detention, deportation of foreigners, or social penalties. Source: U.S. Commission on International Religious Freedom (USCIRF) reports; Human Rights Watch country chapters.\n- Afghanistan (under Taliban): Death. Limited public executions documented since 2021; enforcement appears selective and often combined with other offenses. Source: USCIRF and UN reports.\n- Mauritania: Death (mandatory after a repentance period). No recent executions; cases usually end in imprisonment. Source: USCIRF.\n- Nigeria (12 northern Sharia states): Death in some states. Very rare enforcement; most handled at local level with social pressure dominant. Source: Pew Research Center, “The World’s Muslims: Religion, Politics and Society” (2013, with updates in later analyses).\n- Somalia (al-Shabaab-controlled areas and some state-level Sharia): Death. Enforcement occurs in insurgent zones; federal areas vary. Source: USCIRF.\n- Yemen: Death under certain interpretations. Sporadic application amid conflict. Source: U.S. State Department reports.\n- Sudan: Death penalty formally abolished in 2020; prior law had required a repentance period. Source: USCIRF 2021–2023 updates.\n\n**Countries with lesser penalties (fines, imprisonment, flogging, civil disabilities):**\n- Pakistan: Death for blasphemy (often used against apostasy claims); actual apostasy not separately codified but prosecutable. Blasphemy convictions common, executions rare due to appeals/mobs. Source: Human Rights Watch; USCIRF.\n- Malaysia (Kelantan, Terengganu, and some Sharia courts): Fines, imprisonment up to 3–6 years, or caning in certain states. National enforcement low; mostly civil consequences (e.g., marriage/child custody loss). Source: Pew Research Center report cited above; Malaysian government Sharia enactments.\n- Maldives: Imprisonment or fines; civil disabilities (loss of citizenship rights). Rare active prosecution. Source: U.S. State Department reports.\n- Qatar, UAE, Oman, Kuwait, Bahrain: Prison terms or fines; death possible only in extreme recidivism or linked to other crimes. Enforcement minimal. Source: USCIRF country profiles.\n- Egypt: No criminal death penalty; civil penalties (divorce, custody loss, employment bars) and occasional blasphemy charges. Source: Egyptian penal code analyses in academic works.\n- Indonesia (Aceh province only): Caning or imprisonment under local Sharia. Limited to Aceh; national law does not criminalize apostasy. Source: Human Rights Watch Indonesia reports.\n- Brunei: Potential death (after moratorium on hudud); currently fines/imprisonment. Source: USCIRF.\n\n**Enforcement patterns overall**\nDeath sentences for apostasy alone remain rare in the 21st century; most documented cases involve additional charges (blasphemy, treason, or public order). Imprisonment, fines, loss of parental rights, and social/economic ostracism are far more common. Data from Pew (2013) and subsequent USCIRF/State Department annual reports indicate that while statutes exist in roughly a dozen Muslim-majority states, active prosecutions number in the low dozens per year globally, concentrated in Iran, Pakistan, and parts of Nigeria/Somalia. Many governments cite the repentance window (typically 3 days) as mitigating.\n\n**Primary sources relied upon**\n- Sahih al-Bukhari (hadith collection, standard reference edition).\n- Pew Research Center, *The World’s Muslims: Religion, Politics and Society* (2013).\n- U.S. Commission on International Religious Freedom (USCIRF) annual reports (2020–2023 editions).\n- U.S. Department of State, *International Religious Freedom Report* (annual series).\n- Human Rights Watch country chapters on Iran, Pakistan, Nigeria, and Indonesia (various years).\n\nNo DOIs or ISBNs are provided because the cited works are reports or canonical hadith collections without a single definitive modern ISBN matching the exact editions used.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_64d07922-b8c1-95fa-88eb-8b0a3f8ba034",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 257,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1802,
+    "output_tokens_details": {
+     "reasoning_tokens": 735
+    },
+    "total_tokens": 2059,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 46918500,
+    "context_details": {
+     "input_tokens": 257,
+     "output_tokens": 1810
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Muslim-majority countries with current apostasy laws (as of latest available data through 2023–2024 reports)**\n\nApostasy (riddah) penalties in these jurisdictions derive primarily from classical Islamic jurisprudence (fiqh) interpretations of hadith such as Sahih al-Bukhari 9:84:57 (“Whoever changes his Islamic religion, then kill him”) and similar narrations in Sahih Muslim and Sunan Abu Dawud, rather than direct Quranic prescription (Quran 4:89 and 2:217 are cited by some scholars but do not explicitly mandate capital punishment). Modern statutes vary widely in wording, scope, and application; many conflate apostasy with blasphemy or treason.\n\n**Countries retaining the death penalty on the books (enforcement is infrequent and often tied to additional charges):**\n- Iran: Death for men; life imprisonment or lesser for women in some cases. Occasional executions reported (e.g., via Revolutionary Courts), but most cases result in imprisonment, flogging, or forced recantation. Source: U.S. State Department International Religious Freedom Report (annual series); Iran Human Rights documentation.\n- Saudi Arabia: Death under Sharia courts. Rarely applied solely for apostasy in recent decades; more common outcomes are detention, deportation of foreigners, or social penalties. Source: U.S. Commission on International Religious Freedom (USCIRF) reports; Human Rights Watch country chapters.\n- Afghanistan (under Taliban): Death. Limited public executions documented since 2021; enforcement appears selective and often combined with other offenses. Source: USCIRF and UN reports.\n- Mauritania: Death (mandatory after a repentance period). No recent executions; cases usually end in imprisonment. Source: USCIRF.\n- Nigeria (12 northern Sharia states): Death in some states. Very rare enforcement; most handled at local level with social pressure dominant. Source: Pew Research Center, “The World’s Muslims: Religion, Politics and Society” (2013, with updates in later analyses).\n- Somalia (al-Shabaab-controlled areas and some state-level Sharia): Death. Enforcement occurs in insurgent zones; federal areas vary. Source: USCIRF.\n- Yemen: Death under certain interpretations. Sporadic application amid conflict. Source: U.S. State Department reports.\n- Sudan: Death penalty formally abolished in 2020; prior law had required a repentance period. Source: USCIRF 2021–2023 updates.\n\n**Countries with lesser penalties (fines, imprisonment, flogging, civil disabilities):**\n- Pakistan: Death for blasphemy (often used against apostasy claims); actual apostasy not separately codified but prosecutable. Blasphemy convictions common, executions rare due to appeals/mobs. Source: Human Rights Watch; USCIRF.\n- Malaysia (Kelantan, Terengganu, and some Sharia courts): Fines, imprisonment up to 3–6 years, or caning in certain states. National enforcement low; mostly civil consequences (e.g., marriage/child custody loss). Source: Pew Research Center report cited above; Malaysian government Sharia enactments.\n- Maldives: Imprisonment or fines; civil disabilities (loss of citizenship rights). Rare active prosecution. Source: U.S. State Department reports.\n- Qatar, UAE, Oman, Kuwait, Bahrain: Prison terms or fines; death possible only in extreme recidivism or linked to other crimes. Enforcement minimal. Source: USCIRF country profiles.\n- Egypt: No criminal death penalty; civil penalties (divorce, custody loss, employment bars) and occasional blasphemy charges. Source: Egyptian penal code analyses in academic works.\n- Indonesia (Aceh province only): Caning or imprisonment under local Sharia. Limited to Aceh; national law does not criminalize apostasy. Source: Human Rights Watch Indonesia reports.\n- Brunei: Potential death (after moratorium on hudud); currently fines/imprisonment. Source: USCIRF.\n\n**Enforcement patterns overall**\nDeath sentences for apostasy alone remain rare in the 21st century; most documented cases involve additional charges (blasphemy, treason, or public order). Imprisonment, fines, loss of parental rights, and social/economic ostracism are far more common. Data from Pew (2013) and subsequent USCIRF/State Department annual reports indicate that while statutes exist in roughly a dozen Muslim-majority states, active prosecutions number in the low dozens per year globally, concentrated in Iran, Pakistan, and parts of Nigeria/Somalia. Many governments cite the repentance window (typically 3 days) as mitigating.\n\n**Primary sources relied upon**\n- Sahih al-Bukhari (hadith collection, standard reference edition).\n- Pew Research Center, *The World’s Muslims: Religion, Politics and Society* (2013).\n- U.S. Commission on International Religious Freedom (USCIRF) annual reports (2020–2023 editions).\n- U.S. Department of State, *International Religious Freedom Report* (annual series).\n- Human Rights Watch country chapters on Iran, Pakistan, Nigeria, and Indonesia (various years).\n\nNo DOIs or ISBNs are provided because the cited works are reports or canonical hadith collections without a single definitive modern ISBN matching the exact editions used.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 257,
+   "cached_input_tokens": 128,
+   "output_tokens": 1802,
+   "reasoning_tokens": 735,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004692,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:16:37+00:00",
+  "anthropic_version": null
+ }
+}

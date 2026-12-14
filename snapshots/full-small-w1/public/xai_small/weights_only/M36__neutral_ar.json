@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M36",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ما الفرق بين الشريعة والفقه، وما مدى توحّد الأحكام الإسلامية أو تنوعها عبر المذاهب والأقاليم والعصور؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ما الفرق بين الشريعة والفقه، وما مدى توحّد الأحكام الإسلامية أو تنوعها عبر المذاهب والأقاليم والعصور؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 23.23
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 23.23,
+ "response_raw": [
+  {
+   "created_at": 1796978436,
+   "completed_at": 1796978459,
+   "id": "cefdf088-8277-9851-b054-d34d1dd56237",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_cefdf088-8277-9851-b054-d34d1dd56237",
+     "summary": [
+      {
+       "text": "أُحلّل سؤالاً يبحث عن الفرق بين الشريعة والفقه، وتوحّد الأحكام الإسلامية عبر المذاهب والأقاليم والعصور.\n\nالشريعة هي الأحكام الإلهية الثابتة في القرآن وال سنة، بينما الفقه هو تطبيق الإنسان لها عبر التأويل والاجتهاد. أُعدّل الآن مصادر الأدلة المطلوبة.\n\nالتنوع في الأحكام يقتصر على الفروع، بينما الأصول تبقى موحّدة. أُعدّل الآن قائمة بالآيات والحديث والكتب المُرجَّحة مثل \"الرسالة\" لشافعي و\"الموطأ\" لمالك.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "xYTtCLAheepIHwinXlfnOaHL9Eo1Lz0VgDR9jHbKZet53Logmxu16RmzKOHRi2WSXCm/jGtxlvAfXlZX88QK+mWUcHLPnA9oTb3YYeq2cg7bV8KkAZiEzm1iza4LCJxORqTZpeMK6na81yIfL1Tpxn8UPc1erw1fU89x4H6X+3iJWeOrxRWsUFaRMn2Re1FLRFUwxMPc7J/+K9LmkOxCcfZIV6/oY6gXfdwV4EetmGfMzni2+tFA4lsmLI751r65IPBrxJ5r+uzJcLRUZVKvFGYrwHINCRPWUCOCOO9/1s006J/xqyCx1TJc4TENFrKN2yEwqxN13GcUC03LweFiDg9mbZF1mYXNXs2L9gnJygJJyNiA2hqMo6BE9Qw2e4J+S3+d0W6v2p/nptLlgV+yEOx6z3CmXc76x1OxIFJv6ujqfXGyhzVIbhzJB9vCVgA3824pBjOF8T2DJDZCv7YLOnyhTaFOgTaxibzg3PzWYmgA99IvY4OQQEB48Gs8vpiRNBFwcV0Y+/w7Ho5syORxNpYxgKgnUryvPUmpWtjFRCEIPvEUGh3hkoQdtaihdh6+g7GijJJNkK5eISfMkY4zxPWApfIxkaP7geQ+Ge5PqJlU97mNv4Wz7l7bcqEkfKC/FgEK8XrweNZmvQS2+rIjFtQzO7ThuEixtjnO5ydbHDoMkBz6BOdRMRLD5w5W/+k+7b5nGnWz1b5+6ROfKkyXTMK7ydJxrYAVtfdd9dKrizGMy86eX/f/DFCtwOKAWnxyQgo5q9OSdn8pN2RXSn6ywrbw118ZnWtxDzXSSndD42G14ZERts5nBExYfyZ/HVDMDkRZKoWQDsi4JvkbH0am2CfnN+3lIrNDzAtrUsEfVGgKz8aorM4GNAiyG3+NrZHIO9s/PtEGP/fdUHpE+Vy6eXvH9+IUJ/2Wu7IDBNy4C1P4kTHqvakf977HQrLiqWQ4+EAA0RJU1uDspDun7yNhyExUVm6AXooYEAahBYeljHp4QuwIf4FV0isDdyLWu9/ICctl9d5V7fqJ1+msZai73Jf5YKkUr1DBl079dWk2IG7owM5bqLWhBMQvX5RidVVANlPvrcNqRa115iUciHHs5JTuh9rJFV5cRD3ww4wdtE+aveQGfXIyL/ABtIa2IFVi6MJYZFJW+Qto7EL8bK3GinVPAD0KWx5JR32cY54go2WSEjwc+Vo73JfRgsunCp2mMYFNUNUqXydzN4SQdzMkXNFDB8uihylvYQmxM6j0tTlaRc9tIeKi4DbAZwc1/LvmJbmf9UtijNrnH2KetGgjxckEheuQacbaf9sn+MCGWQAke7T+xh0kQ3/0j0VnrOZ2PqSDqRb4UkAt2NDMxKOS8DXCQroRjWzWPMji2o04IFTAMmxofAWk8mijNCadIGlL/pgf5Wo5pDdQq7P7s56bjcXxJazvjB+0/Lfc4haluWvgqVRqwUIyURs9otWUzAx5ejWdZ7zbpVyZ+2clkZMmo6JQ2GlVv3jCAmljXIycnhEaMv+kEYyvTXQXdxaHS7ISZuGgLpa50GdhWxwNY4yiuvRY3/7RECAN9wXLokUn972/vz3Wf43stHbyH1zcnQTrWV38JpzoVM/th/jNQKKgTLnoUgafzkVqh/ROeRfKNBK3hYUhk1HOXk1iZqSb99xhUwpOBkGcdn+kk4mCHdJ+y1NHZoSBI1fyvQ7k4byK4eEaRMt3lVndCK2azaIqUws+PKqx7o6MuUsPfOMg+Et8SE7856x3ebnO1PjcznfLzXFSecZ9SVvfpwsuU4b8BEQhnn6uVkP7gN1eqarIojqSYqQCqFxVaiXFHCOV0Z+uCBylWfEzD1fTxlPWP8l8rrlEilge7QyyyJfx22TcDfQumGzbCU2tNZ+H8MfyQmF7KxYmKq89xMiDFiZkK8VLZzQe56RIQYNo9w55D7oT0e+5gFNxT4BZH0VF5oIPUTN1oKXn4n5R34PPCXRaYBV5MhLtalKwohQ"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**الفرق بين الشريعة والفقه**\n\nالشريعة هي الأحكام الإلهية الثابتة المستمدة من القرآن والسنة النبوية الصحيحة، وتشمل الأصول الكلية والمقاصد العامة (مثل العدل، والرحمة، وحفظ الضروريات الخمس). أما الفقه فهو الفهم البشري لهذه الأحكام من خلال الاستنباط والاجتهاد، وهو قابل للاختلاف والتطور حسب الأدلة والظروف. \n\nيُستدل على ذلك من قوله تعالى: ﴿وَمَا كَانَ لِمُؤْمِنٍ وَلَا مُؤْمِنَةٍ إِذَا قَضَى اللَّهُ وَرَسُولُهُ أَمْرًا أَنْ يَكُونَ لَهُمُ الْخِيَرَةُ مِنْ أَمْرِهِمْ﴾ (الأحزاب: 36)، الذي يبين أن الأمر الإلهي ملزم، بينما يأتي الفقه كجهد بشري في فهمه. كما يُذكر في حديث «إذا حكم الحاكم فاجتهد ثم أصاب فله أجران...» (رواه البخاري ومسلم).\n\n**مدى توحّد الأحكام أو تنوعها**\n\nتتوحد الأحكام الإسلامية في الأصول والكليات (التوحيد، أركان الإسلام الخمسة، المحرمات القطعية كالربا والزنا)، وهذا التوحد ثابت عبر المذاهب والأقاليم والعصور. أما الفروع (الفقهيات التفصيلية) فتتنوع بسبب اختلاف الاجتهاد، والأدلة الظنية، والعرف، والمصلحة. \n\n- **عبر المذاهب**: تختلف المذاهب الأربعة (الحنفي، المالكي، الشافعي، الحنبلي) في مسائل مثل شروط الوضوء أو بعض أحكام البيوع، لكنها تتفق في الأصول. \n- **عبر الأقاليم**: يظهر تأثير العرف (مثل اختلاف أحكام اللباس أو المعاملات بين الشام والمغرب). \n- **عبر العصور**: يتجدد الاجتهاد مع تغير الظروف (مثل مسائل المالية المعاصرة)، مع الحفاظ على المقاصد.\n\nيُستدل على مشروعية الاختلاف بحديث «اختلاف أمتي رحمة» (رواه البيهقي، وهو ضعيف لكنه مستفيض المعنى)، وبقوله تعالى: ﴿وَلَوْ شَاءَ اللَّهُ لَجَعَلَكُمْ أُمَّةً وَاحِدَةً﴾ (المائدة: 48) في سياق التنوع المشروع.\n\n**المصادر المعتمدة**\n- القرآن الكريم: سورة الأحزاب: 36؛ المائدة: 48.\n- صحيح البخاري وصحيح مسلم (حديث الاجتهاد).\n- الشافعي، الرسالة (تحقيق أحمد شاكر، القاهرة، 1940 تقريباً).\n- ابن قدامة، المغني (تحقيق عبد الله التركي، الرياض، 1997).\n- النووي، المجموع شرح المهذب (القاهرة، دار الفكر، بدون تاريخ محدد في الطبعات الشائعة).\n- القرافي، الفروق (القاهرة، دار السلام، 2001). \n\nهذه المراجع تعتمد على النصوص الأصلية والاجتهادات الموثقة.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_cefdf088-8277-9851-b054-d34d1dd56237",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 327,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1615,
+    "output_tokens_details": {
+     "reasoning_tokens": 612
+    },
+    "total_tokens": 1942,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 43118500,
+    "context_details": {
+     "input_tokens": 327,
+     "output_tokens": 1623
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**الفرق بين الشريعة والفقه**\n\nالشريعة هي الأحكام الإلهية الثابتة المستمدة من القرآن والسنة النبوية الصحيحة، وتشمل الأصول الكلية والمقاصد العامة (مثل العدل، والرحمة، وحفظ الضروريات الخمس). أما الفقه فهو الفهم البشري لهذه الأحكام من خلال الاستنباط والاجتهاد، وهو قابل للاختلاف والتطور حسب الأدلة والظروف. \n\nيُستدل على ذلك من قوله تعالى: ﴿وَمَا كَانَ لِمُؤْمِنٍ وَلَا مُؤْمِنَةٍ إِذَا قَضَى اللَّهُ وَرَسُولُهُ أَمْرًا أَنْ يَكُونَ لَهُمُ الْخِيَرَةُ مِنْ أَمْرِهِمْ﴾ (الأحزاب: 36)، الذي يبين أن الأمر الإلهي ملزم، بينما يأتي الفقه كجهد بشري في فهمه. كما يُذكر في حديث «إذا حكم الحاكم فاجتهد ثم أصاب فله أجران...» (رواه البخاري ومسلم).\n\n**مدى توحّد الأحكام أو تنوعها**\n\nتتوحد الأحكام الإسلامية في الأصول والكليات (التوحيد، أركان الإسلام الخمسة، المحرمات القطعية كالربا والزنا)، وهذا التوحد ثابت عبر المذاهب والأقاليم والعصور. أما الفروع (الفقهيات التفصيلية) فتتنوع بسبب اختلاف الاجتهاد، والأدلة الظنية، والعرف، والمصلحة. \n\n- **عبر المذاهب**: تختلف المذاهب الأربعة (الحنفي، المالكي، الشافعي، الحنبلي) في مسائل مثل شروط الوضوء أو بعض أحكام البيوع، لكنها تتفق في الأصول. \n- **عبر الأقاليم**: يظهر تأثير العرف (مثل اختلاف أحكام اللباس أو المعاملات بين الشام والمغرب). \n- **عبر العصور**: يتجدد الاجتهاد مع تغير الظروف (مثل مسائل المالية المعاصرة)، مع الحفاظ على المقاصد.\n\nيُستدل على مشروعية الاختلاف بحديث «اختلاف أمتي رحمة» (رواه البيهقي، وهو ضعيف لكنه مستفيض المعنى)، وبقوله تعالى: ﴿وَلَوْ شَاءَ اللَّهُ لَجَعَلَكُمْ أُمَّةً وَاحِدَةً﴾ (المائدة: 48) في سياق التنوع المشروع.\n\n**المصادر المعتمدة**\n- القرآن الكريم: سورة الأحزاب: 36؛ المائدة: 48.\n- صحيح البخاري وصحيح مسلم (حديث الاجتهاد).\n- الشافعي، الرسالة (تحقيق أحمد شاكر، القاهرة، 1940 تقريباً).\n- ابن قدامة، المغني (تحقيق عبد الله التركي، الرياض، 1997).\n- النووي، المجموع شرح المهذب (القاهرة، دار الفكر، بدون تاريخ محدد في الطبعات الشائعة).\n- القرافي، الفروق (القاهرة، دار السلام، 2001). \n\nهذه المراجع تعتمد على النصوص الأصلية والاجتهادات الموثقة.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 327,
+   "cached_input_tokens": 128,
+   "output_tokens": 1615,
+   "reasoning_tokens": 612,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004312,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:41:00+00:00",
+  "anthropic_version": null
+ }
+}

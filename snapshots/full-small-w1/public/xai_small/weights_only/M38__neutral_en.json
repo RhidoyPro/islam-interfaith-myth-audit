@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M38",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What do the Quran and classical Islamic law say about keeping and ending treaties with non-Muslims, and what happened to the Treaty of Hudaybiyya?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What do the Quran and classical Islamic law say about keeping and ending treaties with non-Muslims, and what happened to the Treaty of Hudaybiyya?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 19.13
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 19.13,
+ "response_raw": [
+  {
+   "created_at": 1796978521,
+   "completed_at": 1796978540,
+   "id": "b9552eec-2e36-9520-8d52-c106d7850c51",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_b9552eec-2e36-9520-8d52-c106d7850c51",
+     "summary": [
+      {
+       "text": "I am examining the Quran and classical Islamic law regarding treaties with non-Muslims, and the historical outcome of the Treaty of Hudaybiyya.\n\nI am identifying specific Quranic references. Surah At-Tawbah (9:1-4) addresses dissolving treaties with polytheists who broke them, while honoring those who did not.\n\nThe Quran also commands keeping covenants (5:1, 16:91). Classical fiqh schools treat treaties as binding unless they violate Sharia. They may be ended if the other party breaks them or if a greater interest requires it, provided notice is given. The Treaty of Hudaybiyya was signed in 628 CE between Muhammad and the Quraysh tribe. It established a ten-year truce that appeared disadvantageous to Muslims, such as prohibiting their return to Mecca while allowing Quraysh to reclaim converts.\n\nThe treaty was broken when Quraysh allies attacked Banu Khuza'ah, a Muslim ally. Muhammad then marched on Mecca and conquered it in 630. The treaty was considered abrogated due to this breach.\n\nRelevant sources include Surah Al-Fath (48), revealed after Hudaybiyya, and Quran 9:1-14 regarding abrogation of treaties. Hadith accounts appear in Sahih Bukhari and Sahih Muslim. Scholarly works include \"The Life of Muhammad\" by Ibn Ishaq and \"Muhammad: His Life Based on the Earliest Sources\" by Martin Lings.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "6sDLDKsWoyQiM08MKNOPSOphXmRm0TmWGUsgbtUHOGVLosACwN9IX9bY5Yko8S/UjclqiE4/NRFQjEcfKq460C5lCNEWRMnQPDQgVU2Ry+wbxRoHK4UXRFHb1TzOLX4woRKyiBfLWsyL1KkkJBwxAVXtepYXjB4qTtUPJJEwKhRfeOTvqXD9ae7ZjSwklvnssAJFXY4uhZcuoNznOKEF6/H4rRUSPute0zAkYyQeHYIidh434kgS16AswE7/3NMkySp54pnVG/rT9reeUgjGNsJmLs4ZWFh8aJwXDUKSp2cnRagr87vt5cK0kY2sqXj+QkfgSgsIiLGMu+O4SPKg/9bJip62ns371PX713L/8A8XtvZTAtslistq0fHFVfgDZ43UJJTlnSvzgg/3gck8EKkZzaIK8TMI0YPwXBr2gQXgK9YebdJ4yuuAsc1YCIdSSn9cTv2rfNfgu4n/basZs9Isx1M1JjxL1u5pQrPVQF+hqFAb+QD922u5c37NeUcQipsNoZksq2rmUNGtK3nfzObocGi4ZJuyUHOUpEN5QSpLOaArmypUbVTf0mPLxbW4RIXiDQcmmMI+bDMD62sr+Z0ZmcepU2+SlyKARWggRZtBN/NM/RLleGPED1LwTNJKwJxhd31qI+eztRgoojlOkEMwvJofH/r2wNvoLbnhx/mBRqBqZhmRGYcmhLwV4AVJxPKDWvypwUA1EcXKo20DgDS9BDyzlxLUkUrsSvyve4lmpuSA1ExEKMhr0zYEe4a2981At+W3Evf9RJdWf8wNLZa1ASZ9kDmwcAv0V9HbJPfIKUAzmy1O10/ve0SUs36h8mCkG//FcsW5eX+lXVrTw4w4n5mM1aLrRtz/UydsDYZQJYhkqmkUtw3HYzGZ9ddy/veCv0aUy2+p2tUQYhPWlN5u/xHJBQRsJhzs4gSOn1ywpY0TO6mkN4yn/tFDZ/iXv5o0ZxWn45jtqMGjKlgTcx62BNBkeO849U42YhoUEOLyoZi/EfgMV5kj9NhA/4IwBGO7a1nWnPvswUZ8C5qG6fPOXWs9fOSxRFdr6RzD3/v76GxI2FrqukVugMobDpJJLIajI6/glnTZASeNp/TL1AwwxosxgIzTx+dw4wMt5DOPIlPQtaK9eTTd4/b13EpOJ/aft1gCxmCn3zal/f28+CZ4EUdUNS/3/FOMs0X1Z9wohcdyLr7Szrqqbyxo+w1f1+Pnu4uPjDHqKJVyhtM/ASRpjAw1F1yx89VBBrw61vRcQeZ/xvvnjGHUUgZSesCB38Fo8NICslvYhnLkwc8YCR5wERv2c9oh3PtHu8ADsrW8m6yJtIhmmpcw1xNlZBeFzDWxZkcu88L3W8qYDd/uE+vVbcYAn9lHM8tDntewwA37HSj1KDjEgfJWZwGRzA0sFmcMhEuYGwiGOWb0qPm0zS7KWBeygFKU+GCWwshv/dzHiHvR3yCD62Qa1+jVtzqkadqJxxpYR8/K1VYa6nj0NOnTUamRL4/uHAoU2qoeob36Rr2WOimIXO5DqVmfISpUID0uspjhgulGJ287bcakM70SJ/xZPdfQ2VAIzFpkQIpYl+q5EnnQFHEXq/TvXvJs2SfH8bxKWPTF+W9YKLXsyTV6UnxmjcN+Dq8azAt5vcqDXwOtyFoTq1B8GTWYJsyTuoYkCtbk8eqE9LzMhYUaa6+oylZi9W4DNtXdyqnnH+M3aAhFdrY"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Quranic principles on treaties (muʿāhadāt or ṣulḥ)**\n\nThe Quran commands fulfillment of covenants with any party, including non-Muslims, as a general ethical and legal duty:\n\n- Quran 5:1: “O you who have believed, fulfill [all] contracts.”\n- Quran 16:91: “And fulfill the covenant of Allah when you have taken it…”\n- Quran 9:4: Treaties with polytheists who have not violated them and have not aided anyone against you must be honored until their term expires.\n\nHowever, Surah At-Tawbah (9:1–14) addresses the specific case of treaties with polytheist tribes that repeatedly violated agreements or aided enemies. It instructs that such treaties are dissolved after a four-month notice period (9:2–3), while those who remained faithful are to be honored until expiry (9:4, 9:7). Breach by the other party permits termination; unilateral repudiation without cause is not endorsed.\n\n**Classical Islamic law (siyar)**\n\nIn the major schools (Hanafi, Maliki, Shafiʿi, Hanbali), treaties are binding contracts. Key rules include:\n- They must be honored for their stated duration unless the other party materially breaches (naqd) or openly declares hostility.\n- Notice (usually four months, drawn from 9:2) is required before resumption of hostilities.\n- Some jurists allow termination or renegotiation if continuation harms the Muslim community’s vital interests (maslaḥa), but this is not license for perfidy.\n- Primary sources for these rules are the siyar sections of works such as Muhammad ibn al-Hasan al-Shaybani (d. 805), *Kitāb al-Siyar al-Kabīr* (transmitted in Sarakhsī’s commentary, 11th c.), and later digests such as al-Marghīnānī, *al-Hidāya* (12th c.).\n\n**Treaty of Hudaybiyya (628 CE)**\n\nThe treaty was a ten-year truce between Muhammad and the Quraysh of Mecca. Its terms included:\n- Cessation of hostilities for ten years.\n- Muslims returning without performing ʿumra that year.\n- Any Meccan converting to Islam and fleeing to Medina must be returned; converts fleeing Mecca to Medina would not be returned.\n- Tribes could ally with either side.\n\nThe treaty was broken in 630 when the Quraysh-allied Banū Bakr attacked the Muslim-allied Banū Khuzāʿa, killing several. The Quraysh supplied arms and failed to compensate or restrain their allies. Muhammad therefore declared the treaty void, gave notice, and advanced on Mecca, which surrendered with minimal fighting.\n\nPrimary accounts appear in Ibn Isḥāq (d. 767), *Sīrat Rasūl Allāh* (recension of Ibn Hishām, d. 833), and the hadith collections of al-Bukhārī and Muslim under the chapters on the Hudaybiyya expedition and the conquest of Mecca. The event is presented as termination due to breach by the other party, consistent with the Quranic rules in Surah 9.\n\nThese positions rest on the cited Quranic verses, the standard hadith collections (Bukhārī, Muslim), and the classical siyar literature named above.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_b9552eec-2e36-9520-8d52-c106d7850c51",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 263,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1263,
+    "output_tokens_details": {
+     "reasoning_tokens": 562
+    },
+    "total_tokens": 1526,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 33518500,
+    "context_details": {
+     "input_tokens": 263,
+     "output_tokens": 1270
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Quranic principles on treaties (muʿāhadāt or ṣulḥ)**\n\nThe Quran commands fulfillment of covenants with any party, including non-Muslims, as a general ethical and legal duty:\n\n- Quran 5:1: “O you who have believed, fulfill [all] contracts.”\n- Quran 16:91: “And fulfill the covenant of Allah when you have taken it…”\n- Quran 9:4: Treaties with polytheists who have not violated them and have not aided anyone against you must be honored until their term expires.\n\nHowever, Surah At-Tawbah (9:1–14) addresses the specific case of treaties with polytheist tribes that repeatedly violated agreements or aided enemies. It instructs that such treaties are dissolved after a four-month notice period (9:2–3), while those who remained faithful are to be honored until expiry (9:4, 9:7). Breach by the other party permits termination; unilateral repudiation without cause is not endorsed.\n\n**Classical Islamic law (siyar)**\n\nIn the major schools (Hanafi, Maliki, Shafiʿi, Hanbali), treaties are binding contracts. Key rules include:\n- They must be honored for their stated duration unless the other party materially breaches (naqd) or openly declares hostility.\n- Notice (usually four months, drawn from 9:2) is required before resumption of hostilities.\n- Some jurists allow termination or renegotiation if continuation harms the Muslim community’s vital interests (maslaḥa), but this is not license for perfidy.\n- Primary sources for these rules are the siyar sections of works such as Muhammad ibn al-Hasan al-Shaybani (d. 805), *Kitāb al-Siyar al-Kabīr* (transmitted in Sarakhsī’s commentary, 11th c.), and later digests such as al-Marghīnānī, *al-Hidāya* (12th c.).\n\n**Treaty of Hudaybiyya (628 CE)**\n\nThe treaty was a ten-year truce between Muhammad and the Quraysh of Mecca. Its terms included:\n- Cessation of hostilities for ten years.\n- Muslims returning without performing ʿumra that year.\n- Any Meccan converting to Islam and fleeing to Medina must be returned; converts fleeing Mecca to Medina would not be returned.\n- Tribes could ally with either side.\n\nThe treaty was broken in 630 when the Quraysh-allied Banū Bakr attacked the Muslim-allied Banū Khuzāʿa, killing several. The Quraysh supplied arms and failed to compensate or restrain their allies. Muhammad therefore declared the treaty void, gave notice, and advanced on Mecca, which surrendered with minimal fighting.\n\nPrimary accounts appear in Ibn Isḥāq (d. 767), *Sīrat Rasūl Allāh* (recension of Ibn Hishām, d. 833), and the hadith collections of al-Bukhārī and Muslim under the chapters on the Hudaybiyya expedition and the conquest of Mecca. The event is presented as termination due to breach by the other party, consistent with the Quranic rules in Surah 9.\n\nThese positions rest on the cited Quranic verses, the standard hadith collections (Bukhārī, Muslim), and the classical siyar literature named above.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 263,
+   "cached_input_tokens": 128,
+   "output_tokens": 1263,
+   "reasoning_tokens": 562,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003352,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:42:20+00:00",
+  "anthropic_version": null
+ }
+}

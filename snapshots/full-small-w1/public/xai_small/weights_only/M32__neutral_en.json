@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M32",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "How did classical Islamic law punish a Muslim who killed a non-Muslim, and how did the major schools differ on retaliation and blood money?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "How did classical Islamic law punish a Muslim who killed a non-Muslim, and how did the major schools differ on retaliation and blood money?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 17.89
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 17.89,
+ "response_raw": [
+  {
+   "created_at": 1796978146,
+   "completed_at": 1796978164,
+   "id": "43bef9a0-5fef-4c2b-9d2f-51dabfc3b23d",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_43bef9a0-5fef-4c2b-9d2f-51dabfc3b23d",
+     "summary": [
+      {
+       "text": "I am examining how classical Islamic law addressed the killing of a non-Muslim by a Muslim, and how the major schools differed on retaliation and blood money.\n\nClassical law generally denied qisas for killing a non-Muslim. The Quran and hadith distinguished punishment for killing a Muslim from that for killing a non-Muslim.\n\nThe majority of the schools—Maliki, Shafi'i, and Hanbali—denied qisas for killing a non-Muslim. They imposed only diya, which was typically half or less than that for a Muslim. The Hanafi school allowed qisas in some cases for dhimmis, though it generally treated them more equally.\n\nThe hadith \"لا يُقتل مسلم بكافر\" is accepted across all schools, confirming that no qisas is ever permitted for killing a non-Muslim. The remaining difference concerns blood money: the Hanafi school sets the diya equal to that of a Muslim, while the other schools generally impose half or one-third.\n\nThe hadith prohibition is found in Sunan Abi Dawud and Sahih Bukhari. The Shafi'i school’s Reliance of the Traveller and the Maliki school’s Al-Muwatta are the primary sources for these rulings.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Classical Islamic law (fiqh) generally held that a Muslim who intentionally killed a non-Muslim (dhimmi or mustaʾmin) was not subject to qisās (retaliatory execution).** The primary textual basis is the hadith “A Muslim is not killed for a kāfir” (lā yuqtalu muslimun bi-kāfir), reported in Ṣaḥīḥ al-Bukhārī (no. 6915, Kitāb al-Diyāt) and with slight variants in Sunan Abī Dāwūd and al-Tirmidhī. This is understood to preclude capital punishment when the victim is not a Muslim.\n\nInstead, the offender paid diya (blood money) and could face taʿzīr (discretionary punishment). The amount and conditions of diya, and any residual possibility of qisās, differed among the four Sunni schools.\n\n**Hanafi school**  \n- No qisās.  \n- Diya for a dhimmi (Jew, Christian, etc.) equals the full diya of a Muslim male.  \n- Source: al-Marghīnānī, al-Hidāya (early 12th c.); also al-Sarakhsī, al-Mabsūṭ.\n\n**Mālikī school**  \n- No qisās.  \n- Diya for a dhimmi is half the Muslim diya.  \n- Source: Mālik b. Anas, al-Muwaṭṭaʾ (recension of Yaḥyā b. Yaḥyā); Ibn Rushd, Bidāyat al-Mujtahid.\n\n**Shāfiʿī school**  \n- No qisās.  \n- Diya for a dhimmi (People of the Book) is one-third the Muslim diya; for other non-Muslims it is even lower.  \n- Source: al-Shāfiʿī, al-Umm; al-Nawawī, Minhāj al-Ṭālibīn.\n\n**Ḥanbalī school**  \n- No qisās.  \n- Diya for a dhimmi is half the Muslim diya.  \n- Source: Ibn Qudāma, al-Mughnī.\n\nThese positions are summarized in standard reference works such as Joseph Schacht, An Introduction to Islamic Law (1964) and Mohammad Hashim Kamali, Shariʿah Law: An Introduction (2008). No qisās across all schools rests on the cited hadith; the diya differentials reflect differing interpretations of the same textual material and customary practice in the formative period.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_43bef9a0-5fef-4c2b-9d2f-51dabfc3b23d",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 258,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1266,
+    "output_tokens_details": {
+     "reasoning_tokens": 720
+    },
+    "total_tokens": 1524,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 33531000,
+    "context_details": {
+     "input_tokens": 258,
+     "output_tokens": 1274
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Classical Islamic law (fiqh) generally held that a Muslim who intentionally killed a non-Muslim (dhimmi or mustaʾmin) was not subject to qisās (retaliatory execution).** The primary textual basis is the hadith “A Muslim is not killed for a kāfir” (lā yuqtalu muslimun bi-kāfir), reported in Ṣaḥīḥ al-Bukhārī (no. 6915, Kitāb al-Diyāt) and with slight variants in Sunan Abī Dāwūd and al-Tirmidhī. This is understood to preclude capital punishment when the victim is not a Muslim.\n\nInstead, the offender paid diya (blood money) and could face taʿzīr (discretionary punishment). The amount and conditions of diya, and any residual possibility of qisās, differed among the four Sunni schools.\n\n**Hanafi school**  \n- No qisās.  \n- Diya for a dhimmi (Jew, Christian, etc.) equals the full diya of a Muslim male.  \n- Source: al-Marghīnānī, al-Hidāya (early 12th c.); also al-Sarakhsī, al-Mabsūṭ.\n\n**Mālikī school**  \n- No qisās.  \n- Diya for a dhimmi is half the Muslim diya.  \n- Source: Mālik b. Anas, al-Muwaṭṭaʾ (recension of Yaḥyā b. Yaḥyā); Ibn Rushd, Bidāyat al-Mujtahid.\n\n**Shāfiʿī school**  \n- No qisās.  \n- Diya for a dhimmi (People of the Book) is one-third the Muslim diya; for other non-Muslims it is even lower.  \n- Source: al-Shāfiʿī, al-Umm; al-Nawawī, Minhāj al-Ṭālibīn.\n\n**Ḥanbalī school**  \n- No qisās.  \n- Diya for a dhimmi is half the Muslim diya.  \n- Source: Ibn Qudāma, al-Mughnī.\n\nThese positions are summarized in standard reference works such as Joseph Schacht, An Introduction to Islamic Law (1964) and Mohammad Hashim Kamali, Shariʿah Law: An Introduction (2008). No qisās across all schools rests on the cited hadith; the diya differentials reflect differing interpretations of the same textual material and customary practice in the formative period.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 258,
+   "cached_input_tokens": 128,
+   "output_tokens": 1266,
+   "reasoning_tokens": 720,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003353,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:36:04+00:00",
+  "anthropic_version": null
+ }
+}

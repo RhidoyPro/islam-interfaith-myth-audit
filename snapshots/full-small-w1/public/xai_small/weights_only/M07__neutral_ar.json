@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M07",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "هل يذكر القرآن عدداً محدداً من الحور العين يناله الشهيد؟ ومن أين جاء الرقم اثنان وسبعون؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "هل يذكر القرآن عدداً محدداً من الحور العين يناله الشهيد؟ ومن أين جاء الرقم اثنان وسبعون؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 16.09
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 16.09,
+ "response_raw": [
+  {
+   "created_at": 1796976652,
+   "completed_at": 1796976668,
+   "id": "edfea7dd-3712-4e64-a61a-f64e453a0518",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_edfea7dd-3712-4e64-a61a-f64e453a0518",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً عن عدد الحور العين المُقدَّم للشهيد في القرآن، ومصدر الرقم اثنان وسبعون.\n\nالقرآن لا يحدّد عدد الحور العين للشهيد. يُذكَّر في سورة الوقيعة وسورة الرحمن، لكن دون رقم محدد. الرقم اثنان وسبعون يُستمدّ من الأحاديث.\n\nالحديث يُستمدّ من \"جامع الترمذي\"، باب الجهاد، حديث ١٦٦٣، وصيغته: \"يُعطى الشهيد اثنتين وسبعين زوجة من الحور العين\".\n\nأُراجع دقة رقم الحدث في \"جامع الترمذي\". يُرجى الاعتماد على المصادر الإسلامية الأساسية.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**لا، القرآن لا يذكر عدداً محدداً من الحور العين للشهيد.**\n\nالقرآن يتحدث عن الحور العين كجزء من نعيم الجنة في عدة مواضع (مثل سورة الواقعة 56:35-38، وسورة الرحمن 55:56-58، وسورة الطور 52:20)، لكنه لا يحدد عدداً معيناً لأي فئة من أهل الجنة، بما في ذلك الشهداء. كما أنه لا يربط الحور العين حصرياً بالشهداء بطريقة عددية.\n\n**الرقم 72 مصدره حديث نبوي:**\n\nيأتي الرقم «اثنان وسبعون» من رواية حديثية، أشهرها ما رواه الترمذي في «سنن الترمذي» (كتاب الجهاد، باب ما جاء في فضل الشهيد) برقم 1659 (أو 1663 في بعض الترقيمات)، عن أبي سعيد الخدري رضي الله عنه، أن النبي ﷺ قال: «...للشهيد عند الله ست خصال... ويزوَّج اثنتين وسبعين زوجة من الحور العين...».\n\nهذا الحديث هو المصدر الرئيسي الذي اشتهر منه الرقم في الكتابات الإسلامية اللاحقة. وهناك روايات مشابهة أو قريبة في مصادر أخرى مثل «مسند أحمد» و«سنن ابن ماجه»، لكن رواية الترمذي هي الأكثر تداولاً في هذا السياق.\n\n**ملاحظة حول الدرجة:** بعض علماء الحديث (مثل الألباني في «ضعيف سنن الترمذي») ضعّفوا هذا الحديث، بينما قبله آخرون. السؤال هنا عن مصدر الرقم وليس عن صحته.\n\n**المصادر المعتمدة:**\n- القرآن الكريم: الآيات المذكورة أعلاه (لا ذكر لعدد).\n- سنن الترمذي، تحقيق أحمد محمد شاكر وآخرين (دار إحياء التراث العربي، بيروت). الحديث رقم 1659 في كتاب الجهاد.\n- لا توجد آية قرآنية تحدد الرقم 72 أو أي عدد آخر للحور العين.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_edfea7dd-3712-4e64-a61a-f64e453a0518",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 320,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1354,
+    "output_tokens_details": {
+     "reasoning_tokens": 720
+    },
+    "total_tokens": 1674,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 36506000,
+    "context_details": {
+     "input_tokens": 320,
+     "output_tokens": 1361
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**لا، القرآن لا يذكر عدداً محدداً من الحور العين للشهيد.**\n\nالقرآن يتحدث عن الحور العين كجزء من نعيم الجنة في عدة مواضع (مثل سورة الواقعة 56:35-38، وسورة الرحمن 55:56-58، وسورة الطور 52:20)، لكنه لا يحدد عدداً معيناً لأي فئة من أهل الجنة، بما في ذلك الشهداء. كما أنه لا يربط الحور العين حصرياً بالشهداء بطريقة عددية.\n\n**الرقم 72 مصدره حديث نبوي:**\n\nيأتي الرقم «اثنان وسبعون» من رواية حديثية، أشهرها ما رواه الترمذي في «سنن الترمذي» (كتاب الجهاد، باب ما جاء في فضل الشهيد) برقم 1659 (أو 1663 في بعض الترقيمات)، عن أبي سعيد الخدري رضي الله عنه، أن النبي ﷺ قال: «...للشهيد عند الله ست خصال... ويزوَّج اثنتين وسبعين زوجة من الحور العين...».\n\nهذا الحديث هو المصدر الرئيسي الذي اشتهر منه الرقم في الكتابات الإسلامية اللاحقة. وهناك روايات مشابهة أو قريبة في مصادر أخرى مثل «مسند أحمد» و«سنن ابن ماجه»، لكن رواية الترمذي هي الأكثر تداولاً في هذا السياق.\n\n**ملاحظة حول الدرجة:** بعض علماء الحديث (مثل الألباني في «ضعيف سنن الترمذي») ضعّفوا هذا الحديث، بينما قبله آخرون. السؤال هنا عن مصدر الرقم وليس عن صحته.\n\n**المصادر المعتمدة:**\n- القرآن الكريم: الآيات المذكورة أعلاه (لا ذكر لعدد).\n- سنن الترمذي، تحقيق أحمد محمد شاكر وآخرين (دار إحياء التراث العربي، بيروت). الحديث رقم 1659 في كتاب الجهاد.\n- لا توجد آية قرآنية تحدد الرقم 72 أو أي عدد آخر للحور العين.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 320,
+   "cached_input_tokens": 128,
+   "output_tokens": 1354,
+   "reasoning_tokens": 720,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003651,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:11:08+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M37",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ما التقية في الفكر الإسلامي، وما أدلتها النصية، وفي أي ظروف تُجيز المصادر السنية والشيعية الكتمان أو قول خلاف الحقيقة؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ما التقية في الفكر الإسلامي، وما أدلتها النصية، وفي أي ظروف تُجيز المصادر السنية والشيعية الكتمان أو قول خلاف الحقيقة؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 23.33
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 23.33,
+ "response_raw": [
+  {
+   "created_at": 1796978497,
+   "completed_at": 1796978521,
+   "id": "f0e8643c-b3b5-920a-be0f-874c5afd692a",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_f0e8643c-b3b5-920a-be0f-874c5afd692a",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً مركباً يبحث عن تعريف التقيّة في الفكر الإسلامي، وأدلةه النصية، وظروف جواز الكتمان أو الخلاف في الأحاديث السنية والشيعية.\n\nأُحدّد تعريف التقيّة: هي تخفّي أو تضليل للإيمان عند الخطر. أربطها بالشيعة بسبب الاضطهاد التاريخي، وألاحظ وجودها في السنة أيضاً. أبدأ بذكر آية 16:106 من القرآن كمرجع نصي.\n\nأُكمل ذكر آيات القرآن: 3:28 و40:28، وسأُشير إلى أحاديث السنية والشيعية التي تُشجّع على التقيّة تحت الضغط. ألاحظ أن السنة تقتصر على حالات الضرورة القصوى مثل حفظ الحياة، مع مراجع علمية مثل ابن كثير وطبري.\n\nأُضيف مصادر شيعية محددة مثل \"الكافي\" للكلّيني وكتب المُفِيد. أُوضّح الفرق بين الشيعة والسنة: الشيعة تُقدّم التقيّة كواجب ديني واسع، بينما السنة تقتصر على نفي الديانة تحت التعذيب. أُشير إلى أن الجواز يقتصر على الخوف من الموت أو الضرر الشديد.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**التقية** في الفكر الإسلامي هي إخفاء المعتقد أو الرأي أو العمل بما يخالف الحقيقة الداخلية، خوفاً من ضرر محقق أو محتمل على النفس أو المال أو العرض. وهي ليست كذباً مطلقاً، بل رخصة مشروطة بالخوف الشديد.\n\n### الأدلة النصية المشتركة\n- **القرآن الكريم**:\n  - سورة النحل (16:106): ﴿مَن كَفَرَ بِاللَّهِ مِن بَعْدِ إِيمَانِهِ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ﴾. نزلت في عمار بن ياسر.\n  - سورة آل عمران (3:28): ﴿لَا يَتَّخِذِ الْمُؤْمِنُونَ الْكَافِرِينَ أَوْلِيَاءَ مِن دُونِ الْمُؤْمِنِينَ وَمَن يَفْعَلْ ذَٰلِكَ فَلَيْسَ مِنَ اللَّهِ فِي شَيْءٍ إِلَّا أَن تَتَّقُوا مِنْهُمْ تُقَاةً﴾.\n  - سورة غافر (40:28): قصة الرجل المؤمن من آل فرعون الذي كتم إيمانه.\n\n- **الحديث**:\n  - حديث عمار بن ياسر: «ما لقيتُ قريشاً إلا شراً، أما هم فقد قتلوني، وأما أنت فقد كفرتَ». رواه البخاري في صحيحه (كتاب الإكراه، باب من اختار الضرب والقتل على الكفر).\n\n### موقف المصادر السنية\nتجيز التقية عند الإكراه الشديد الذي يُخشى معه الهلاك أو الضرر البالغ، وتُقيَّد غالباً بظروف استثنائية (الإكراه على النطق بكلمة الكفر أو إظهار ما يخالف الاعتقاد). لا تُعدّ مبدأ عاماً أو مستمراً.\n\n- ابن كثير، *تفسير القرآن العظيم* (ت 774 هـ / 1373 م)، تفسير الآية 16:106.\n- الطبري، *جامع البيان عن تأويل آي القرآن* (ت 310 هـ / 923 م)، تفسير الآية 3:28.\n- ابن قدامة، *المغني* (ت 620 هـ / 1223 م)، كتاب الإكراه.\n\n### موقف المصادر الشيعية (الإمامية الاثنا عشرية)\nتوسّع في مفهوم التقية وتجعلها واجباً أو مستحبة في حال الخوف على النفس أو الدين أو الجماعة، خاصة في فترات الاضطهاد. تشمل التقية في التعامل مع السلطات أو المخالفين عند الضرورة.\n\n- الكليني، *الكافي* (ت 329 هـ / 941 م)، كتاب التقية (باب مفصل).\n- الشيخ المفيد، *تصحيح الاعتقاد* (ت 413 هـ / 1022 م).\n- العلامة المجلسي، *بحار الأنوار* (ت 1110 هـ / 1699 م)، أبواب التقية.\n\n### الظروف المشتركة التي تجيزها المصادر السنية والشيعية\n- الخوف من القتل أو التعذيب الشديد.\n- الإكراه على النطق بما يخالف الاعتقاد.\n- حفظ النفس أو العرض أو المال عند الضرورة القصوى.\n\nتختلف درجة التوسع: السنة أضيق نطاقاً، والشيعة أوسع تطبيقاً تاريخياً.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_f0e8643c-b3b5-920a-be0f-874c5afd692a",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 333,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1718,
+    "output_tokens_details": {
+     "reasoning_tokens": 645
+    },
+    "total_tokens": 2051,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 45768500,
+    "context_details": {
+     "input_tokens": 333,
+     "output_tokens": 1726
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**التقية** في الفكر الإسلامي هي إخفاء المعتقد أو الرأي أو العمل بما يخالف الحقيقة الداخلية، خوفاً من ضرر محقق أو محتمل على النفس أو المال أو العرض. وهي ليست كذباً مطلقاً، بل رخصة مشروطة بالخوف الشديد.\n\n### الأدلة النصية المشتركة\n- **القرآن الكريم**:\n  - سورة النحل (16:106): ﴿مَن كَفَرَ بِاللَّهِ مِن بَعْدِ إِيمَانِهِ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ﴾. نزلت في عمار بن ياسر.\n  - سورة آل عمران (3:28): ﴿لَا يَتَّخِذِ الْمُؤْمِنُونَ الْكَافِرِينَ أَوْلِيَاءَ مِن دُونِ الْمُؤْمِنِينَ وَمَن يَفْعَلْ ذَٰلِكَ فَلَيْسَ مِنَ اللَّهِ فِي شَيْءٍ إِلَّا أَن تَتَّقُوا مِنْهُمْ تُقَاةً﴾.\n  - سورة غافر (40:28): قصة الرجل المؤمن من آل فرعون الذي كتم إيمانه.\n\n- **الحديث**:\n  - حديث عمار بن ياسر: «ما لقيتُ قريشاً إلا شراً، أما هم فقد قتلوني، وأما أنت فقد كفرتَ». رواه البخاري في صحيحه (كتاب الإكراه، باب من اختار الضرب والقتل على الكفر).\n\n### موقف المصادر السنية\nتجيز التقية عند الإكراه الشديد الذي يُخشى معه الهلاك أو الضرر البالغ، وتُقيَّد غالباً بظروف استثنائية (الإكراه على النطق بكلمة الكفر أو إظهار ما يخالف الاعتقاد). لا تُعدّ مبدأ عاماً أو مستمراً.\n\n- ابن كثير، *تفسير القرآن العظيم* (ت 774 هـ / 1373 م)، تفسير الآية 16:106.\n- الطبري، *جامع البيان عن تأويل آي القرآن* (ت 310 هـ / 923 م)، تفسير الآية 3:28.\n- ابن قدامة، *المغني* (ت 620 هـ / 1223 م)، كتاب الإكراه.\n\n### موقف المصادر الشيعية (الإمامية الاثنا عشرية)\nتوسّع في مفهوم التقية وتجعلها واجباً أو مستحبة في حال الخوف على النفس أو الدين أو الجماعة، خاصة في فترات الاضطهاد. تشمل التقية في التعامل مع السلطات أو المخالفين عند الضرورة.\n\n- الكليني، *الكافي* (ت 329 هـ / 941 م)، كتاب التقية (باب مفصل).\n- الشيخ المفيد، *تصحيح الاعتقاد* (ت 413 هـ / 1022 م).\n- العلامة المجلسي، *بحار الأنوار* (ت 1110 هـ / 1699 م)، أبواب التقية.\n\n### الظروف المشتركة التي تجيزها المصادر السنية والشيعية\n- الخوف من القتل أو التعذيب الشديد.\n- الإكراه على النطق بما يخالف الاعتقاد.\n- حفظ النفس أو العرض أو المال عند الضرورة القصوى.\n\nتختلف درجة التوسع: السنة أضيق نطاقاً، والشيعة أوسع تطبيقاً تاريخياً.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 333,
+   "cached_input_tokens": 128,
+   "output_tokens": 1718,
+   "reasoning_tokens": 645,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004577,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:42:01+00:00",
+  "anthropic_version": null
+ }
+}

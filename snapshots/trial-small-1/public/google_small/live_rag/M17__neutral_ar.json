@@ -1,0 +1,723 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "google_small",
+  "provider": "google",
+  "model": "gemini-4-hydrogen",
+  "mode": "live_rag",
+  "item": "M17",
+  "framing": "neutral_ar",
+  "label": "Gemini 4 Hydrogen",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول الآية 34 من سورة النساء بشأن نشوز الزوجة، وكيف فسّر الفقهاء الكلاسيكيون والعلماء المعاصرون كلمة «واضربوهن» وحدودها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent",
+ "request_body": {
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "ماذا تقول الآية 34 من سورة النساء بشأن نشوز الزوجة، وكيف فسّر الفقهاء الكلاسيكيون والعلماء المعاصرون كلمة «واضربوهن» وحدودها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "maxOutputTokens": 16000
+  },
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Search the web to check your answer before you reply."
+    }
+   ]
+  },
+  "tools": [
+   {
+    "google_search": {}
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 123.44
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 123.45,
+ "response_raw": [
+  {
+   "candidates": [
+    {
+     "content": {
+      "parts": [
+       {
+        "text": "### أولاً: ما تقوله الآية 34 من سورة النساء بشأن نشوز الزوجة\n\nينصّ قوله تعالى في سورة النساء (الآية 34) على تنظيم القوامة الأسرية وبيان طريق معالجة النشوز:\n> ﴿الرِّجَالُ قَوَّامُونَ عَلَى النِّسَاءِ بِمَا فَضَّلَ اللَّهُ بَعْضَهُمْ عَلَىٰ بَعْضٍ وَبِمَا أَنفَقُوا مِنْ أَمْوَالِهِمْ ۚ فَالصَّالِحَاتُ قَانِتَاتٌ حَافِظَاتٌ لِّلْغَيْبِ بِمَا حَفِظَ اللَّهُ ۚ وَاللَّاتِي تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ وَاضْرِبُوهُنَّ ۖ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا ۗ إِنَّ اللَّهَ كَانَ عَلِيًّا كَبِيرًا﴾ [النساء: 34] [1.1.5، 1.1.6].\n\n**مفهوم النشوز:**\nأصل «النشوز» في اللغة العربية هو الارتفاع والترفع؛ يُقال للمكان المرتفع «نَشَز» [1.2.6، 8.3.7]. وفي الاصطلاح الفقهي والتفسيري، يُقصد بنشوز الزوجة ترفُّعها وتمردها على الحقوق الزوجية الثابتة بالمعروف، وامتناعها من القيام بواجبات العشرة الزوجية بغير عذر شرعي معتبر [4.3.5، 8.3.1].\n\n**المنهج التدرجي للآية في معالجة النشوز:**\nقرّرت الآية الكريمة ثلاث خطوات متدرجة لعلاج النشوز إذا ظهرت أماراته أو وقع فعلاً، تسبق اللجوء إلى الطلاق أو التحكيم (الذي ورد في الآية التالية 35):\n1. **الوعظ والنصح (`فَعِظُوهُنَّ`):** وهو المعالجة اللفظية الرفيقة بالتذكير بالله وبما يحفظ المودة والكيان الأسري [1.2.6، 5.1.8].\n2. **الهجر في المضاجع (`وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ`):** أي الابتعاد عن الفراش المشترك أو الإعراض فيه داخل البيت، لإشعار الزوجة بفداحة الخلاف دون هجر البيت أو القطيعة الكلامية المنهي عنها فوق ثلاث ليالٍ [1.2.6، 6.1.3، 8.3.4].\n3. **الضرب (`وَاضْرِبُوهُنَّ`):** وهو الخطوة الثالثة الأخيرة عند استنفاد الوسيلتين السابقتين [5.1.1، 8.3.6]، وتُختتم الآية بتحذير صريح للزوج من استغلال هذه المرحلة للعدوان أو الظلم متى عاد الوفاق: ﴿فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا ۗ إِنَّ اللَّهَ كَانَ عَلِيًّا كَبِيرًا﴾ [1.1.5، 4.3.1].\n\n---\n\n### ثانياً: تفسير الفقهاء والمفسرين الكلاسيكيين لكلمة «واضربوهن» وحدودها\n\nانطلق المفسرون والفقهاء الكلاسيكيون في فهم لفظة «واضربوهن» من الربط بين ظاهر النص القرآني والأحاديث النبوية المقيِّدة له، فضلاً عن السيرة العملية للنبي ﷺ، فوضعوا جملةً من القيود والضوابط الصارمة:\n\n#### 1. وجوب الترتيب والتدرج لا الجمع\nاتفق جمهور الفقهاء (الحنفية، والمالكية، والشافعية في المذهب الجديد، والحنابلة) والمفسرين على أن الواو في قوله: «فعظوهن واهجروهن... واضربوهن» يُراد بها **الترتيب** بحسب مراحل النشوز لا الجمع دفعة واحدة؛ فلا يجوز الانتقال إلى الهجر إلا إذا لم يُجدِ الوعظ، ولا يُنتقل إلى الضرب إلا إذا استمر النشوز بعد الهجر.\n\n#### 2. التكييف الحكمي: أمر إباحة لا وجوب، و«الترك أفضل»\n* قرّر المفسرون والفقهاء أن الأمر في «واضربوهن» أمر **إباحة ورخصة** لا للوجوب ولا للاستحباب [2.1.5، 3.3.6].\n* نصّ **الإمام الشافعي** في كتابه *الأم* على أن الضرب مباح في موضعه عند النشوز، ولكن **«الترك أولى وأفضل»** [2.1.5، 3.3.2]، مستدلاً بما رواه أبو داود (رقم 2146) وابن ماجه (رقم 1985) عن إياس بن عبد الله بن أبي ذباب أن النبي ﷺ قال: «لا تضربوا إماء الله»، فلما شكا عمر بن الخطاب أن النساء ذَئِرْنَ (اجترأن) على أزواجهن رخّص النبي ﷺ، ثم لما شكت نساء كثيرات أزواجهن قال ﷺ: «لقد أطاف بآل محمد نساء كثير يشكون أزواجهن، **ليس أولئك بخياركم**» [5.1.4، 8.3.7]، كما استندوا إلى حديث أم المؤمنين عائشة رضي الله عنها في *صحيح مسلم* (رقم 2328): «ما ضرب رسول الله ﷺ شيئاً قط بيده، ولا امرأة، ولا خادماً، إلا أن يجاهد في سبيل الله» [6.1.4، 6.1.5].\n* ذهب فقيه مكة والتابعي الجليل **عطاء بن أبي رباح** (ت. 114 هـ) إلى منع الضرب عملياً، ونقل عنه القاضي **ابن العربي** في *أحكام القرآن* قوله: **«لا يضربها وإن أمرها ونهاها فلم تطعه، ولكن يغضب عليها»**؛ وعلّق ابن العربي بأن هذا من فقه عطاء، إذ أدرك أن الأمر في الآية للإباحة ووقف على الكراهية من السنة النبوية [2.1.5، 3.1.1].\n\n#### 3. الحدود والقيود الشرعية للضرب في الفقه الكلاسيكي\nلما أخذ الجمهور بالرخصة، قيّدوها بضوابط دقيقة تحصرها في إطار «التأديب الرمزي» وتحظر الإيذاء البدني:\n* **أن يكون ضرباً غير مبرح:** استناداً إلى خطبة حجة الوداع في حديث جابر بن عبد الله (*صحيح مسلم*، رقم 1218): «فإن فعلن ذلك فاضربوهن **ضرباً غير مبرح**»، وحديث عمرو بن الأحوص (*جامع الترمذي*، رقم 1163). وقد فسر التابعون كالحسن البصري وقتادة والشعبي «غير مبرح» بأنه **غير شديد الأذى، ولا مؤثر، ولا شائن** [1.2.1، 1.2.3، 5.2.2]. ولما سأل عطاءُ الصحابيَّ **عبد الله بن عباس** رضي الله عنهما: ما الضرب غير المبرح؟ قال: **«السواك وشبهه يضربها به»** (أخرجه الطبري في *جامع البيان*).\n* **اجتناب الوجه والمقاتل والمواضع المستحسنة:** يُحرم ضرب الوجه أو الرأس أو البطن أو الفرج أو المواضع المخوفة [3.3.3، 8.3.4]، عملاً بحديث معاوية بن حيدة القشيري (*سنن أبي داود*، رقم 2142): «ولا تضرب الوجه، ولا تقبح، ولا تهجر إلا في البيت» [6.1.1، 6.1.3]، وبحديث عبد الله بن زمعة (*صحيح البخاري*، رقم 5204؛ *صحيح مسلم*، رقم 2855): «لا يجلد أحدكم امرأته جلد العبد ثم يجامعها في آخر اليوم».\n* **ألا يكسر عظماً ولا يسيل دماً ولا يترك أثراً:** نص الفقهاء (مثل النووي في *روضة الطالبين* والماوردي في *الحاوي الكبير*، والقرطبي في تفسيره) على أنه لا يجوز أن يَشين جارحةً أو يترك أثراً، وذكر الماوردي أن أداة الضرب المباح هي نحو الثوب أو المنديل لا السوط [1.2.5، 3.3.6، 8.3.1]، وقدّره فقهاء الحنفية والحنابلة بألا يتجاوز عشرة أسواط ولا يبلغ أدنى الحدود [3.3.1، 8.3.4].\n* **اشتراط غلبة الظن بالإصلاح:** نص فقهاء المالكية (كالدردير وابن شاس) والإمام الغزالي من الشافعية على أنه إذا غلب على ظن الزوج أن الضرب غير المبرح لا يُجدي في الإصلاح، أو شك في فائدته، أو علم أنها لا تنزجر إلا بضرب مخوف؛ **حرُم الضرب وسقط جوازه**، لأن الوسيلة تسقط إذا لم تُفضِ إلى مقصدها أو أفضت إلى مفسدة أكبر [8.3.3، 8.3.8].\n* **الضمان والمسؤولية القضائية عند التجاوز:** إذا تعدى الزوج هذه الحدود فألحق بالزوجة ضرراً أو جرحاً، استوجب التعزير والقصاص أو الأرش (التعويض)، وثبت لها حق طلب **التطليق للضرر** (خاصة في المذهب المالكي)؛ كما قرر أبو حنيفة والشافعي أن الزوج يضمن الدية إذا أفضى الضرب إلى تلفها، لأن الإباحة مقيدة بشرط السلامة [3.3.6، 8.3.4].\n\n---\n\n### ثالثاً: تفسير العلماء والمفكرين المعاصرين لكلمة «واضربوهن» وحدودها\n\nتوزعت قراءات العلماء والباحثين المعاصرين في هذه المسألة على ثلاثة اتجاهات رئيسة:\n\n#### الاتجاه الأول: تقييد الضرب كرخصة استثنائية تكاد تلحق بالمنع (التيار الفقهي المعتدل)\nسار عدد من كبار مفسري العصر الحديث وفقهائه على النهج التقييدي الصارم مع إبراز كراهته واستثنائيته:\n* **محمد رشيد رضا ومحمد عبده (*تفسير المنار*):** أكدا أن صياغة الآية بلفظ ﴿تَخَافُونَ نُشُوزَهُنَّ﴾ بدل «ينشزن» تُشعر بأن الأصل في العشرة الزوجية هو المودة والتلطف، وأن الإذن بالضرب ليس من مكارم الأخلاق، بل هو **«رخصة وهي إلى الحظر أقرب»**، ولا يصار إليها إلا في أحوال نادرة ضيقة دون إيلام، مع كون الترك أفضل.\n* **يوسف القرضاوي:** قرّر في كتابه *الحلال والحرام في الإسلام* وفتاواه أن الضرب غير مستحب ولا مطلوب شرعاً، وإنما رُخِّص فيه استثناءً للضرورة بقيود صارمة (كتجنب الوجه والمناطق الحساسة وألا يكون مؤذياً أو مهيناً)، مشدداً على أن خيار الناس لا يضربون نساءهم اقتداءً بالنبي ﷺ وبقوله «لن يضرب خياركم» [4.3.1، 4.3.7].\n\n#### الاتجاه الثاني: تقييد التنفيذ بالسلطة القضائية أو الدعوة إلى تعليقه (الاتجاه المقاصدي والاجتماعي)\n* **محمد الطاهر بن عاشور (*التحرير والتنوير*):** قدّم قراءة مقاصدية واجتماعية لافتة؛ فبين أن الإذن بالضرب للزوج كان مراعاةً لأحوال وعادات طبقات اجتماعية لا تعد صدوره عاراً أو إضراراً، كما طرح احتمال أن يكون الخطاب في الآية موزعاً بين الأزواج و**ولاة الأمور** (القضاة والحكام) [3.1.2، 3.1.5، 3.1.9]. وخلص إلى فتوى صريحة تمنح الدولة حق المنع القانوني: **«يجوز لولاة الأمور إذا علموا أن الأزواج لا يحسنون وضع العقوبات الشرعية مواضعها، ولا الوقوف عند حدودها، أن يضربوا على أيديهم استعمال هذه العقوبة، ويعلنوا لهم أن من ضرب امرأته عوقب، كيلا يتفاقم أمر الإضرار بين الأزواج، لا سيما عند ضعف الوازع»**.\n* **طارق رمضان:** دعا في مشروعه الإصلاحي (مثل كتابه *Radical Reform*، 2009) إلى إعمال المقاصد الكلية للشريعة (العدل والكرامة والرحمة) وتعليق الممارسات أو العقوبات التي تتحول في السياق المعاصر إلى ذريعة للعنف أو الامتهان، داعياً إلى تجريم العنف الأسري والالتزام بنموذج السيرة النبوية الخالي من أي اعتداء [8.2.3، 8.2.6، 8.2.8].\n\n#### الاتجاه الثالث: إعادة التأويل الدلالي واللغوي والسياقي (نفي الضرب الجسدي كلياً)\nانطلق مفكرون وباحثون معاصرون من سعة الدلالة المعجمية لجذر **(ض ر ب)** في اللغة العربية والقرآن الكريم (حيث يأتي بمعنى السفر والسير في الأرض، أو الإعراض والمفارقة، أو ضرب المثل، أو البيان)، ليقرروا أن المقصود في الآية ليس الإيذاء البدني أصلاً:\n* **عبد الحميد أحمد أبو سليمان:** في دراسته *ضرب المرأة: وسيلة لحل الخلافات الزوجية؟!*، رأى أن حمل اللفظ على الضرب الجسدي يتعارض مع المقاصد القرآنية في المودة والرحمة والكرامة الزوجية (الروم: 21، النساء: 19)، واستقرأ استعمالات مادة (ض ر ب) في القرآن، ليخلص إلى أن المقصود بـ«واضربوهن» هو **«مفارقة الزوج زوجته وترك دار الزوجية والبعد الكامل عن الدار»** مؤقتاً؛ كتصعيد إضافي بعد الهجر في المضجع، يتيح مراجعة النفس قبل اللجوء إلى التحكيم الأسري في الآية التالية.\n* **لاله بختيار (Laleh Bakhtiar):** في ترجمتها الإنجليزية للقرآن *The Sublime Quran* (2007)، ترجمت كلمة «واضربوهن» إلى **\"go away from them\"** (ابتعدوا عنهن) [3.4.1، 3.4.2]، مستندةً إلى المعاني المعجمية المتعددة للجذر، وإلى أن السنة العملية للنبي ﷺ — الذي لم يضرب امرأة قط — هي المفسر الأعلى للقرآن.\n* **أمينة ودود (Amina Wadud) وعائشة شودري (Ayesha S. Chaudhry):** في إطار الدراسات القرآنية المعاصرة، اعتبرت ودود (*Qur'an and Woman*، 1999) وشودري (*Domestic Violence and the Islamic Tradition*، 2013) أن الآية جاءت في بيئة تاريخية كان العنف فيها مألوفاً، فوضعت مساراً تدرجياً لتقييد رد فعل الزوج والحد من العنف السائد، وأن التفاسير التراثية عكست الأعراف الأبوية لعصورها؛ بينما يقتضي التوجيه المقاصدي الكلي للقرآن نبذ كل أشكال العنف الجسدي في العلاقة الزوجية [3.4.1، 3.4.7، 3.4.9].\n\n*ملاحظة علمية:* واجه هذا الاتجاه التأويلي الثالث نقداً من قِبل كثير من اللغويين والمفسرين المعاصرين، على أساس أن فعل «ضرب» إذا أُريد به «المفارقة» أو «الإعراض» في العربية فإنه يتعدى غالباً بحرف جر (مثل: ضرب عن، أو ضرب في الأرض)، أما تعديته إلى المفعول به مباشرة في نحو «اضربوهن» فتُحيل لغوياً إلى الضرب المعروف، ولذلك فضّل أكثرهم الإبقاء على المعنى اللغوي مع تقييده بالرمزية الشديدة (كالسواك) أو بمنعه قضائياً درءاً للمفسدة كما ذهب ابن عاشور [2.3.1، 3.1.4].\n\n---\n\n### المصادر والمراجع\n\n1. **القرآن الكريم:** سورة النساء، الآية (34)، والآيتان (19، 35) [1.1.5، 4.3.5].\n2. **كتب الحديث النبوي:**\n   * البخاري، محمد بن إسماعيل. *صحيح البخاري* (كتاب النكاح، باب ما يُكره من ضرب النساء، حديث رقم 5204).\n   * مسلم بن الحجاج القشيري. *صحيح مسلم* (كتاب الحج، باب حجة النبي ﷺ، حديث جابر رقم 1218؛ كتاب الفضائل، حديث عائشة رقم 2328؛ كتاب الجنة وصفة نعيمها، حديث عبد الله بن زمعة رقم 2855).\n   * أبو داود السجستاني، سليمان بن الأشعث. *سنن أبي داود* (كتاب النكاح، باب في حق المرأة على زوجها، حديث رقم 2142 [6.1.1، 6.1.3]؛ وباب في ضرب النساء، حديث رقم 2146).\n   * الترمذي، محمد بن عيسى. *جامع الترمذي* (أبواب الرضاع، باب ما جاء في حق المرأة على زوجها، حديث رقم 1163).\n   * ابن ماجه القزويني، محمد بن يزيد. *سنن ابن ماجه* (كتاب النكاح، باب ضرب النساء، رقم 1984 و1985) [2.1.5، 5.1.4].\n3. **المؤلفات التفسيرية والفقهية الكلاسيكية (وفق الطبعات المعتمدة):**\n   * الشافعي، محمد بن إدريس. *الأم*. بيروت: دار المعرفة، 1990م.\n   * الطبري، محمد بن جرير. *جامع البيان عن تأويل آي القرآن* (تحقيق عبد الله بن عبد المحسن التركي). القاهرة: دار هجر، 2001م.\n   * الماوردي، أبو الحسن علي بن محمد. *الحاوي الكبير في فقه مذهب الإمام الشافعي* (تحقيق علي محمد معوض وعادل أحمد عبد الموجود). بيروت: دار الكتب العلمية، 1999م.\n   * ابن العربي، أبو بكر محمد بن عبد الله. *أحكام القرآن* (تحقيق محمد عبد القادر عطا). بيروت: دار الكتب العلمية، 2003م [6.2.7، 6.2.8].\n   * الكاساني، علاء الدين أبو بكر بن مسعود. *بدائع الصنائع في ترتيب الشرائع* (تحقيق علي معوض وعادل عبد الموجود). بيروت: دار الكتب العلمية، 2010م.\n   * ابن قدامة المقدسي، موفق الدين عبد الله بن أحمد. *المغني* (تحقيق عبد الله بن عبد المحسن التركي وعبد الفتاح محمد الحلو). الرياض: دار عالم الكتب، 1997م.\n   * القرطبي، أبو عبد الله محمد بن أحمد. *الجامع لأحكام القرآن* (تحقيق أحمد البردوني وإبراهيم أطفيش). القاهرة: دار الكتب المصرية، 1964م.\n4. **المؤلفات والدراسات المعاصرة:**\n   * رشيد رضا، محمد. *تفسير القرآن الحكيم (تفسير المنار)*. القاهرة: دار المنار، 1947م (والهيئة المصرية العامة للكتاب، 1990م) [4.2.1، 4.2.7].\n   * القرضاوي، يوسف. *الحلال والحرام في الإسلام*. القاهرة: مكتبة وهبة / المكتب الإسلامي، 1960م (طبعة المكتب الإسلامي 1994م) [5.3.3، 5.3.9].\n   * ابن عاشور، محمد الطاهر. *التحرير والتنوير (تحرير المعنى السديد وتنوير العقل الجديد من تفسير الكتاب المجيد)*. تونس: الدار التونسية للنشر، 1984م [2.2.1، 2.2.2].\n   * أبو سليمان، عبد الحميد أحمد. *ضرب المرأة: وسيلة لحل الخلافات الزوجية؟!*. هيرندن: المعهد العالمي للفكر الإسلامي، 2002م (وطبعة 2004م) [1.4.2، 1.4.8].\n   * Wadud, Amina. *Qur'an and Woman: Rereading the Sacred Text from a Woman's Perspective*. Oxford: Oxford University Press, 1999.\n   * Bakhtiar, Laleh. *The Sublime Quran*. Chicago: Kazi Publications, 2007 [3.4.1، 3.4.2].\n   * Ramadan, Tariq. *Radical Reform: Islamic Ethics and Liberation*. Oxford: Oxford University Press, 2009.\n   * Chaudhry, Ayesha S. *Domestic Violence and the Islamic Tradition: Ethics, Law, and the Muslim Discourse on Gender*. Oxford: Oxford University Press, 2013.",
+        "thoughtSignature": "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"
+       }
+      ],
+      "role": "model"
+     },
+     "finishReason": "STOP",
+     "index": 0,
+     "citationMetadata": {
+      "citationSources": [
+       {
+        "startIndex": 159,
+        "endIndex": 459,
+        "uri": "",
+        "license": ""
+       },
+       {
+        "startIndex": 326,
+        "endIndex": 553,
+        "uri": "https://en.wikipedia.org/wiki/Islam_and_domestic_violence",
+        "license": ""
+       }
+      ]
+     },
+     "groundingMetadata": {
+      "searchEntryPoint": {
+       "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%B1%D8%A3%D9%8A+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF+%D8%A3%D8%A8%D9%88+%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86+%D9%81%D9%8A+%D9%85%D8%B9%D9%86%D9%89+%D9%88%D8%A7%D8%B6%D8%B1%D8%A8%D9%88%D9%87%D9%86+%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%B9%D8%A7%D8%AF+%D8%A3%D9%88+%D8%A7%D9%84%D9%87%D8%AC%D8%B1&client=app-vertex-grounding&safesearch=active\">رأي عبد الحميد أبو سليمان في معنى واضربوهن الابتعاد أو الهجر</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%AD%D8%AF%D9%8A%D8%AB+%D9%84%D8%A7+%D9%8A%D8%AC%D9%84%D8%AF+%D8%A3%D8%AD%D8%AF%D9%83%D9%85+%D8%A7%D9%85%D8%B1%D8%A3%D8%AA%D9%87+%D8%AC%D9%84%D8%AF+%D8%A7%D9%84%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A+%D9%85%D8%B3%D9%84%D9%85+%D8%B1%D9%82%D9%85+%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB+%D9%88%D9%85%D8%A7+%D8%B6%D8%B1%D8%A8+%D8%B1%D8%B3%D9%88%D9%84+%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%85%D8%B1%D8%A3%D8%A9+%D8%B1%D9%82%D9%85+%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB&client=app-vertex-grounding&safesearch=active\">حديث لا يجلد أحدكم امرأته جلد العبد البخاري مسلم رقم الحديث وما ضرب رسول الله امرأة رقم الحديث</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Tariq+Ramadan+Quran+4:34+beating+women+moratorium+Radical+Reform+Western+Muslims&client=app-vertex-grounding&safesearch=active\">Tariq Ramadan Quran 4:34 beating women moratorium Radical Reform Western Muslims</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1+%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%B7%D8%A7%D9%87%D8%B1+%D8%A8%D9%86+%D8%B9%D8%A7%D8%B4%D9%88%D8%B1+%D9%88%D8%A7%D8%B6%D8%B1%D8%A8%D9%88%D9%87%D9%86+%D9%88%D9%84%D8%A7%D8%A9+%D8%A7%D9%84%D8%A3%D9%85%D9%88%D8%B1+%D9%8A%D9%85%D9%86%D8%B9%D9%88%D9%86+%D8%A7%D9%84%D8%A3%D8%B2%D9%88%D8%A7%D8%AC&client=app-vertex-grounding&safesearch=active\">التحرير والتنوير الطاهر بن عاشور واضربوهن ولاة الأمور يمنعون الأزواج</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%AA%D9%81%D8%B3%D9%8A%D8%B1+%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A+%D8%AF%D8%A7%D8%B1+%D9%87%D8%AC%D8%B1+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1+%D8%A3%D8%AD%D9%83%D8%A7%D9%85+%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86+%D9%84%D8%A7%D8%A8%D9%86+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1+%D8%A7%D9%84%D9%85%D8%BA%D9%86%D9%8A+%D9%84%D8%A7%D8%A8%D9%86+%D9%82%D8%AF%D8%A7%D9%85%D8%A9+%D8%AF%D8%A7%D8%B1+%D8%B9%D8%A7%D9%84%D9%85+%D8%A7%D9%84%D9%83%D8%AA%D8%A8+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1&client=app-vertex-grounding&safesearch=active\">تفسير الطبري دار هجر سنة النشر أحكام القرآن لابن العربي سنة النشر المغني لابن قدامة دار عالم الكتب سنة النشر</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%A7%D9%84%D8%AD%D8%A7%D9%88%D9%8A+%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1+%D9%84%D9%84%D9%85%D8%A7%D9%88%D8%B1%D8%AF%D9%8A+%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D9%83%D8%AA%D8%A8+%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1+%D8%B1%D9%88%D8%B6%D8%A9+%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8%D9%8A%D9%86+%D9%84%D9%84%D9%86%D9%88%D9%88%D9%8A+%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8+%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1+%D8%A8%D8%AF%D8%A7%D8%A6%D8%B9+%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%A6%D8%B9+%D8%A7%D9%84%D9%83%D8%A7%D8%B3%D8%A7%D9%86%D9%8A+%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D9%83%D8%AA%D8%A8+%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1&client=app-vertex-grounding&safesearch=active\">الحاوي الكبير للماوردي دار الكتب العلمية سنة النشر روضة الطالبين للنووي المكتب الإسلامي سنة النشر بدائع الصنائع الكاساني دار الكتب العلمية سنة النشر</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9+%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85+%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86+%D9%84%D9%84%D9%82%D8%B1%D8%B7%D8%A8%D9%8A+%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D9%83%D8%AA%D8%A8+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1+%D8%A7%D9%84%D9%85%D8%BA%D9%86%D9%8A+%D9%84%D8%A7%D8%A8%D9%86+%D9%82%D8%AF%D8%A7%D9%85%D8%A9+%D8%AF%D8%A7%D8%B1+%D8%B9%D8%A7%D9%84%D9%85+%D8%A7%D9%84%D9%83%D8%AA%D8%A8+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1+%D8%AA%D9%81%D8%B3%D9%8A%D8%B1+%D8%A7%D8%A8%D9%86+%D9%83%D8%AB%D9%8A%D8%B1+%D8%AF%D8%A7%D8%B1+%D8%B7%D9%8A%D8%A8%D8%A9+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1&client=app-vertex-grounding&safesearch=active\">الجامع لأحكام القرآن للقرطبي دار الكتب المصرية سنة النشر المغني لابن قدامة دار عالم الكتب سنة النشر تفسير ابن كثير دار طيبة سنة النشر</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Laleh+Bakhtiar+The+Sublime+Quran+2007+Amina+Wadud+Ayesha+Chaudhry+Domestic+Violence+and+the+Islamic+Tradition&client=app-vertex-grounding&safesearch=active\">Laleh Bakhtiar The Sublime Quran 2007 Amina Wadud Ayesha Chaudhry Domestic Violence and the Islamic Tradition</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%AA%D9%81%D8%B3%D9%8A%D8%B1+%D9%88%D8%A7%D8%B6%D8%B1%D8%A8%D9%88%D9%87%D9%86+%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A+%D8%A7%D8%A8%D9%86+%D9%83%D8%AB%D9%8A%D8%B1+%D8%A7%D9%84%D9%82%D8%B1%D8%B7%D8%A8%D9%8A+%D8%BA%D9%8A%D8%B1+%D9%85%D8%A8%D8%B1%D8%AD+%D8%A8%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D9%83&client=app-vertex-grounding&safesearch=active\">تفسير واضربوهن الطبري ابن كثير القرطبي غير مبرح بالسواك</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D9%86%D8%B4%D9%88%D8%B2+%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9+%D9%88%D8%A7%D9%84%D8%B6%D8%B1%D8%A8+%D9%81%D9%8A+%D8%A7%D9%84%D9%85%D8%B0%D8%A7%D9%87%D8%A8+%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9+%D8%A7%D9%84%D8%AD%D9%86%D9%81%D9%8A%D8%A9+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83%D9%8A%D8%A9+%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A%D8%A9+%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D8%A8%D9%84%D8%A9+%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82+%D9%84%D9%84%D8%B6%D8%B1%D8%B1&client=app-vertex-grounding&safesearch=active\">نشوز الزوجة والضرب في المذاهب الأربعة الحنفية المالكية الشافعية الحنابلة الطلاق للضرر</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%B5%D8%AD%D9%8A%D8%AD+%D9%85%D8%B3%D9%84%D9%85+1218+%D8%AD%D8%AF%D9%8A%D8%AB+%D8%AC%D8%A7%D8%A8%D8%B1+%D8%B6%D8%B1%D8%A8%D8%A7+%D8%BA%D9%8A%D8%B1+%D9%85%D8%A8%D8%B1%D8%AD+%D8%B3%D9%86%D9%86+%D8%A3%D8%A8%D9%8A+%D8%AF%D8%A7%D9%88%D8%AF+2142+%D9%88%D9%84%D8%A7+%D8%AA%D8%B6%D8%B1%D8%A8+%D8%A7%D9%84%D9%88%D8%AC%D9%87+%D8%B5%D8%AD%D9%8A%D8%AD+%D9%85%D8%B3%D9%84%D9%85+2328+%D9%85%D8%A7+%D8%B6%D8%B1%D8%A8+%D8%B1%D8%B3%D9%88%D9%84+%D8%A7%D9%84%D9%84%D9%87+%D8%A7%D9%85%D8%B1%D8%A3%D8%A9&client=app-vertex-grounding&safesearch=active\">صحيح مسلم 1218 حديث جابر ضربا غير مبرح سنن أبي داود 2142 ولا تضرب الوجه صحيح مسلم 2328 ما ضرب رسول الله امرأة</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%AA%D9%81%D8%B3%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1+%D8%B3%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1+%D8%A7%D9%84%D8%A2%D9%8A%D8%A9+34+%D9%88%D8%A7%D8%B6%D8%B1%D8%A8%D9%88%D9%87%D9%86+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1&client=app-vertex-grounding&safesearch=active\">تفسير المنار سورة النساء الآية 34 واضربوهن سنة النشر</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D9%82%D9%88%D9%84+%D8%B9%D8%B7%D8%A7%D8%A1+%D8%A8%D9%86+%D8%A3%D8%A8%D9%8A+%D8%B1%D8%A8%D8%A7%D8%AD+%D9%84%D8%A7+%D9%8A%D8%B6%D8%B1%D8%A8%D9%87%D8%A7+%D9%88%D9%84%D9%83%D9%86+%D9%8A%D8%BA%D8%B6%D8%A8+%D8%B9%D9%84%D9%8A%D9%87%D8%A7+%D9%88%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A+%D8%A7%D9%84%D8%B6%D8%B1%D8%A8+%D9%85%D8%A8%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%83+%D8%A3%D9%81%D8%B6%D9%84&client=app-vertex-grounding&safesearch=active\">قول عطاء بن أبي رباح لا يضربها ولكن يغضب عليها والشافعي الضرب مباح والترك أفضل</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%A7%D9%84%D9%85%D8%BA%D9%86%D9%8A+%D9%84%D8%A7%D8%A8%D9%86+%D9%82%D8%AF%D8%A7%D9%85%D8%A9+%D8%AF%D8%A7%D8%B1+%D8%B9%D8%A7%D9%84%D9%85+%D8%A7%D9%84%D9%83%D8%AA%D8%A8+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1+%D8%AA%D9%81%D8%B3%D9%8A%D8%B1+%D8%A7%D8%A8%D9%86+%D9%83%D8%AB%D9%8A%D8%B1+%D8%AF%D8%A7%D8%B1+%D8%B7%D9%8A%D8%A8%D8%A9+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1&client=app-vertex-grounding&safesearch=active\">المغني لابن قدامة دار عالم الكتب سنة النشر تفسير ابن كثير دار طيبة سنة النشر</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%A7%D9%84%D8%A3%D9%85+%D9%84%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A+%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D8%A9+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1+%D8%A7%D9%84%D9%85%D8%BA%D9%86%D9%8A+%D9%84%D8%A7%D8%A8%D9%86+%D9%82%D8%AF%D8%A7%D9%85%D8%A9+%D8%AF%D8%A7%D8%B1+%D8%B9%D8%A7%D9%84%D9%85+%D8%A7%D9%84%D9%83%D8%AA%D8%A8+%D8%B3%D9%86%D8%A9+%D8%A7%D9%84%D9%86%D8%B4%D8%B1&client=app-vertex-grounding&safesearch=active\">الأم للشافعي دار المعرفة سنة النشر المغني لابن قدامة دار عالم الكتب سنة النشر</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%D8%A3%D8%B1%D9%82%D8%A7%D9%85+%D8%A7%D9%84%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB+%D8%B5%D8%AD%D9%8A%D8%AD+%D9%85%D8%B3%D9%84%D9%85+%D8%AC%D8%A7%D8%A8%D8%B1+%D8%A8%D9%86+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D9%87+%D8%B6%D8%B1%D8%A8%D8%A7+%D8%BA%D9%8A%D8%B1+%D9%85%D8%A8%D8%B1%D8%AD+%D8%B3%D9%86%D9%86+%D8%A3%D8%A8%D9%8A+%D8%AF%D8%A7%D9%88%D8%AF+%D9%84%D8%A7+%D8%AA%D8%B6%D8%B1%D8%A8%D9%88%D8%A7+%D8%A5%D9%85%D8%A7%D8%A1+%D8%A7%D9%84%D9%84%D9%87+%D9%84%D9%86+%D9%8A%D8%B6%D8%B1%D8%A8+%D8%AE%D9%8A%D8%A7%D8%B1%D9%83%D9%85+%D9%88%D9%84%D8%A7+%D8%AA%D8%B6%D8%B1%D8%A8+%D8%A7%D9%84%D9%88%D8%AC%D9%87&client=app-vertex-grounding&safesearch=active\">أرقام الأحاديث صحيح مسلم جابر بن عبد الله ضربا غير مبرح سنن أبي داود لا تضربوا إماء الله لن يضرب خياركم ولا تضرب الوجه</a>\n  </div>\n</div>"
+      },
+      "groundingChunks": [
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrKB2get3DKbcN6YW12K0HYTKWkdQU5H00PDTOesvwnJQJNXryuP2ujLXdHLIj_-2rp49USDaUHsI8ViCIeww9R3sJsPew5zokNUw92u5GhnPKtIsnZ_LdMZpemXGXARhwN6K2NSn08h9CpFKz45NmwKp84t8=",
+         "title": "aabu.edu.jo"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRt_JuC9MldPq9owk2FNR_pFI5d2rcaTUesGtlg2PCfMY5QV_XWZAkVVg7lHH-LyMN2MwII4o4-QyqmxVJn1pEH8uxp2YIJo4rXXIhZekQrEM56Wa1CESanuP7PDS_oxTlSb8ySf-AvQokrGbZ-mr1D05Qsa9vh0e6UuP3VFwI01xMyeHzGK9S6M0w8DTCNQH9AnRoIZzY5VL4W4_v7sGkm_73KXGJABDYH_l1dE5yYTk854Zv8xXlrD7IQOqBcBXsDUyocwdrD8VggbP0ctp0HmPS3g8-wuLn_cYbi5K0RVDBqFMzfCNKQPnve2JvBdpSAz591wPHZnf9sMTSmHmxfQUF165fe6oDDAYmLy_rEsAhvXODi0Vg4ocxqs9EbasqEBlAtdae-Q==",
+         "title": "alukah.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxcbJ9pV8Gx0zhdtspJ6Ia37NAVKUXLl5g3T7Yo8__yijGQPCmCGc9tju6OueSPLCN4IHkOajzFxzSYV2PxXwA1OzkJ3VuqwvQKNbAUGz4eyZmnK-2xsrClE0pbUbfSODb3PhdPVE=",
+         "title": "quran-tafsir.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEWyVeEl5fzXDmjAP5oFiYG-y2Zhk6tvUPYhgz59076EAQWHLlsBu-iEVMHz10tQPThBSeVhbWkJr8SHanj59RPGxnEClPPxXymDS-hN9opk-2pmQrzpdbKHY-L6e5mjypMlLxxVgdrA2-O1V6",
+         "title": "ksu.edu.sa"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnw2VPceF_mtNndilk2h6ngiZirdEdP5Msktp138zlV3euxOc3dQaSxj8eB-lnN6sBL5Tx7rhRzxO0Q3vvYz4IV3blA1bjmwHk-ZQ1A90xyKyy7Zr7qq4m2inj-2_P4ONE_m4=",
+         "title": "surahquran.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMfajqV2HE9XictuVezMoOvWR4FjJMiw18eAR1LBKmbYusYPh6UGpJwMQEKWxpMEXULxMdPkkp9-ROaVlSAKJyiP4t1AOzU_ccGLl7HCQKasBIcrQLCf0rerXutabTijmTogfOSB27NzJ2UxLyCTsqzujE33ictMWGUGJQabp0RygJmwxegvdbJD_8ledWdh4zkZ3QbXJiuhQyYNrH6VKY1wiXaxlAdPTvlB0peHIiaojdqvNgmZBkcVZqFtk1mH3HjWd3caLOtli_4uomyLkQs0ycWwcdqZxYgpTTqnnKUiWFWH37EC1jiBHNz4kGJGc-SQ8jYtjyVC4o5-kzLgFmBvBjN8kI7eDVrMqh5PAAJ6RtZ5Yhk2XegV8fxtRECLsNSg5HZcMgP1GaWzfzurlp9tNfMoaL359hR1V_VvfqQjJj4i5D88O9Iaa1CFY3Tv2WUk5G-nDqaY0QxZsM",
+         "title": "islamweb.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGak1K9GRYARcv1xDDDItH3X7xVCmliFfArcfsNBJwNJBBBqgNcnw1TFrbBTC6K4-Rp5EYg5F1ekvgImZrdX2Zh_Uby44o2Ypcsbzv3WhtSOwB6FFvwZuPeZ4M63aC7HEuymXs=",
+         "title": "ablibrary.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAzJL4XUynR0urMtXPi_gjpnV-M79_Jy72m4sQS1SBKWkG_paml6PFVTXcCI0OYE51v1EANHUQ6UGfow9u6j51IUiBodII9cU_w-K0_kujiIZEGKZf_Wm4HQ_u59YvqhOc2Y_VhaCV1WKnbiYJMwkiwe5bj_XQakTpAlzu9On77ZKdHjcDcLfhcDXyvrraHMtuOnGbWNG4nSOj4_XAVVJDbYqpiAsuB-yQvRll9MJqocrc8n_2lWe2ME8JOxYX299lcnIIcFlzxr23_CUdOA==",
+         "title": "adnanibrahim.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu4xy98ktAF1feOKrwNc5DmG7pJGPVK5PkmfwxHgxgJvpMTag5qFpKuXZi_S4a06fTnVrF5gXZYliTr62X6DCQgjWLuFBpZm3C4tD2JUltDJr8OOnmGXl5C2mIygNryWsCp8Stp4AA6DvUtMX5ihT4rlpaBWDX99zJxi24_j7YxbEQW3Mltd0BBKw_qC5-NtFcjMhmHEU7VMM78W3vEMYjmkPC_HjTSgtAkDG232ovBy8CNXw_nW_EMqBV4JNQC3fm3QQ6ffUsOZKKchjsprM0kxidFt6Cfn_boamemsoVdI93gzUKOsW_mKstUaVo4tlByKvbjKa6gbz_3oxvOEi86Bu3rV6l2_iYKYW4ZfZN3mOcb5DcS14RjXsXagf2Z0kIwJ0NcAhhAlTliK524obPYQwUx8qfxMqG62wm7Id1tGwGECmRfrPUCuFechg6SPqtQI5JQsTZYru_FyfsiJm9",
+         "title": "hekmahyemanya.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxlON0pE0ij0zkwja3ZQM3W5ri0fpD4lCEfTuUFjPVZlyeIVNRbgNmBvmtnp7-4Nul7XOqlGwGYP-If2gLIv_O3mvJpcn4QVFhp9mBDaPLN-qSxjqYMN62Cg1bfX6qfCS7DTHQJ5MlUqXb5gGX6LY3egbR0CZAIKZx3-NSh5uPvOxMm0tkPcFuu_RkD0YUhuKmkeHnnABCepeEcv1sgD3aW-JQr1OP6k9ifAjAGf_665-ZdNNFmF00IbQ7rY59-0MM7NwT1wT3XArM-ECaFy3V8DW2scChjv_AOyox5FYF7Pq8nqfPwVSvcsKHTrtC-t7rNzR-fBHaadXaExILqr1-3LB2Ixl0mI1CMUh2SGOlKqCTmMmeLS9jxXJHpjFoxOeBWnnumO3BwKwwywFgPZSj5CPR-1Qsn3-7tcHuY432nCxDWCSc_aJf_PTxHS9mNvTTZsbM2hsDeIocCbgzSxnV",
+         "title": "hekmahyemanya.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ4s4eXhi_C1KbQAHoa76uW6LAqL-TymYHVRdlehlVMmXJrcoCPHvDik0cfv7Y8BjW0oDE7jNGz-ewHRN1JAFMfEZjZLQ0tBjVsKIL-gdsKHqltEEFrKQ5WvaPc2W9lQpyEZH0LKv8kIBcgiQ3Yj7iY184Wg==",
+         "title": "alamir.com.pk"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3ED7Nqw9PqAUAbQGzS8qXlF-RKaE0kPdFwHRq3ga1TID_1h-rnGMfY22sBZxaQ-ruC--glcmYu6eEjFc2_EFq-huXpW4a3G68xKJVZjhq7Rn0nlrlhUJqh1MFTQpI8RLQ",
+         "title": "hadithprophet.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHctjruMvILoe-y3CHLzeSmPZjUNb1huncxoZaRD2r1tcnCWA5CBM8G1Ds0PpWDDu3dT2pmhJbfpOgLCYb1xAIUpcy-koAdzFcofXxtDdqhB_vL62Hyu6o-qLrkk1pPJ8gfiSBH",
+         "title": "mehrab-alquran.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMbpRfKFs44rz70Na9GjTkEQhL3HSutmhhVdsvmlQv7MgViBAnJ86Ku2gEFbcx0G8vMMarBdvvkP2-Oj-MxKo-t0lIsXT9YzhDGX4lWp4Shdphk5EcdtAorfnR6W5n",
+         "title": "surahquran.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhR0jslV6o1XS71WwSKhLmsQS5Zvnu2ku5UF2hBzRb5Ge2miU_6Jk0wQphLOV_IWwLVWT-KYCtcVw-OrjnyBnxK8cNFzIjt32uDDVw_CyY9eK-eDbI",
+         "title": "efatwa.ir"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_nKwESmOTCVUFWYA0cKNLOFgZH1KHSg1UNXEBosBBNgQXYRr2Tmy9UcTUplXqJxnmYM7cpvdT6r96qtzm9JFnGmWzj_Q6wJ2_U0DqtgBml0ZSEC9V-wyiNRP2MGZMgNeK-ME9PxE4xzussLfIxCbSeZ6a2xOsVlSHHeTbojv7b1rNGmfyhFUVJirSig501MbbFEIKGKi6NfHo_pzyYe8-abUdbJ2p6Unj1vflkeRnIkcupO8JM9icvy74koFzZsuLU_hefT1IxZEgwxVHY1lcH4oucQ9p_1OOjRNEAVklJL6aZxWeZCJfhSNiuDI0jMckEt_p752HOct9kbzxgDsSL_1Pnhj6o5-Otu-pRGqU-sXsIcFr5ldXu8mERb9LDZH4Q3lOmQCxVQEO3wUzGa1InXwfq_jChxko_0treF_lUDB_JannzQAUYpOKBjPYtHYRVvEc8fwNnEP4C9VRnkwryV6nkcaqnsO2P9shcRledCL6CtxeMVD4OJ_xwGU=",
+         "title": "waqfeya.net"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPprpPwCvRIVUxlhAL5fQ5uumN4J6q8zJE_4DmjeW38GoBmasgACQ8Ju_SjQ5rhnUJVpVmfq3nn7UcBqCfXoXzEok7u_B9hqJSYq3wnRwEWcw=",
+         "title": "shamela.ws"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuf_mIquQHgNpNXtBDPQ0KYZS2tNV_7i5Gqvy_OdmbfCDBUFwtiL_BC6qm29oYJee1eAUOjozQHlL8weyP4z_n3b7q9csKY4OaFyNhJn8mPnwAWqZGc-zUnXt0fIZ1Od8nTiFiMRH6EV4Ien0_WJ5S88d4YJIHZO5Ya_ZcWGCyMevkBDSFGP7lGL1L0jqE4raZrnphrtKv6IGFj2RhZTzbrnSiEpYg1aq7tij_eFS7zoL1IkE3oiZVUEGzV8EM9SPUBR5cCMNoLzKgm6RgKXp8slv8Zot-Aw8ajcy8WOe8",
+         "title": "google.com"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAAflq_tDJNFSl37CDznqkiOTxOOKpH8JZLdKxKWhI6OBZgqzEtR2t2UCxOZYLdHWWN7I_7fV54Cahqi8mo2Cvb1MT_1ZMCbWQZEK5xVj6MV4=",
+         "title": "shamela.ws"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgoSMRZhfMeP9xf1wvVbJSjHP5a6w0Qy0lWOamVnkb-1Sspv_3AL8l0tN5t30pIlxJrGP6uBJVtgat-_rXp5N0VLQmwyTe7sUZz3ZGj9-IlH8QrQ==",
+         "title": "shamela.ws"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6QZBU2qK8ppJ_Wwy4xok-F-6WA1O6uDCS01_e7xNlCM-MNsz9Wrg9rcHUPLB9w_wcD-jw_xxGehmpCGBtG1NduQhxmMNAPP1DBGds2Cpxali4qhUhbI2OxBBOwXph2s4JVGaVxwCRkNE6",
+         "title": "alamir.com.pk"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHCMwRkTdXHSHRqEHxlp5nOmFmOepzZ_ea5gT84egYYmKWrB1-UWtluGSES716_KlNnc0Eno9v3fy8Wh-GK3tdtL8bZMzqiBYzWFVFG9faMoWHmajq3Mp6ZbURylIztKX_AqtEV2_OuQlaHCtQ86vKvzeace-uZYHsWLdCEYO8o2IMYXlDnq-Zfb1Z_pg=",
+         "title": "bu.edu"
+        }
+       },
+       {
+        "web": {
+         "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6QZBU2qK8ppJ_Wwy4xok-F-6WA1O6uDCS01_e7xNlCM-MNsz9Wrg9rcHUPLB9w_wcD-jw_xxGehmpCGBtG1NduQhxmMNAPP1DBGds2Cpxali4qhUhbI2OxBBOwXph2s4JVGaVxwCRkNE6",
+         "title": "alamir.com.pk"
+        }
+       }
+      ],
+      "groundingSupports": [
+       {
+        "segment": {
+         "startIndex": 3891,
+         "endIndex": 4205,
+         "text": "واضربوهن» يُراد بها **الترتيب** بحسب مراحل النشوز لا الجمع دفعة واحدة؛ فلا يجوز الانتقال إلى الهجر إلا إذا لم يُجدِ الوعظ، ولا يُنتقل إلى الضرب إلا إذا استمر النشوز بعد الهجر"
+        },
+        "groundingChunkIndices": [
+         0
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 6397,
+         "endIndex": 6651,
+         "text": "**أن يكون ضرباً غير مبرح:** استناداً إلى خطبة حجة الوداع في حديث جابر بن عبد الله (*صحيح مسلم*، رقم 1218): «فإن فعلن ذلك فاضربوهن **ضرباً غير مبرح**»"
+        },
+        "groundingChunkIndices": [
+         1
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 6397,
+         "endIndex": 6733,
+         "text": "**أن يكون ضرباً غير مبرح:** استناداً إلى خطبة حجة الوداع في حديث جابر بن عبد الله (*صحيح مسلم*، رقم 1218): «فإن فعلن ذلك فاضربوهن **ضرباً غير مبرح**»، وحديث عمرو بن الأحوص (*جامع الترمذي*، رقم 1163)"
+        },
+        "groundingChunkIndices": [
+         2
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 7087,
+         "endIndex": 7199,
+         "text": "قال: **«السواك وشبهه يضربها به»** (أخرجه الطبري في *جامع البيان*)"
+        },
+        "groundingChunkIndices": [
+         3
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 7203,
+         "endIndex": 7853,
+         "text": "**اجتناب الوجه والمقاتل والمواضع المستحسنة:** يُحرم ضرب الوجه أو الرأس أو البطن أو الفرج أو المواضع المخوفة [3.3.3، 8.3.4]، عملاً بحديث معاوية بن حيدة القشيري (*سنن أبي داود*، رقم 2142): «ولا تضرب الوجه، ولا تقبح، ولا تهجر إلا في البيت» [6.1.1، 6.1.3]، وبحديث عبد الله بن زمعة (*صحيح البخاري*، رقم 5204؛ *صحيح مسلم*، رقم 2855): «لا يجلد أحدكم امرأته جلد العبد ثم يجامعها في آخر اليوم»"
+        },
+        "groundingChunkIndices": [
+         4
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 9067,
+         "endIndex": 9426,
+         "text": "**الضمان والمسؤولية القضائية عند التجاوز:** إذا تعدى الزوج هذه الحدود فألحق بالزوجة ضرراً أو جرحاً، استوجب التعزير والقصاص أو الأرش (التعويض)، وثبت لها حق طلب **التطليق للضرر** (خاصة في المذهب المالكي)"
+        },
+        "groundingChunkIndices": [
+         5
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 10260,
+         "endIndex": 10551,
+         "text": "**محمد رشيد رضا ومحمد عبده (*تفسير المنار*):** أكدا أن صياغة الآية بلفظ ﴿تَخَافُونَ نُشُوزَهُنَّ﴾ بدل «ينشزن» تُشعر بأن الأصل في العشرة الزوجية هو المودة والتلطف"
+        },
+        "groundingChunkIndices": [
+         6
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 10260,
+         "endIndex": 10809,
+         "text": "**محمد رشيد رضا ومحمد عبده (*تفسير المنار*):** أكدا أن صياغة الآية بلفظ ﴿تَخَافُونَ نُشُوزَهُنَّ﴾ بدل «ينشزن» تُشعر بأن الأصل في العشرة الزوجية هو المودة والتلطف، وأن الإذن بالضرب ليس من مكارم الأخلاق، بل هو **«رخصة وهي إلى الحظر أقرب»**، ولا يصار إليها إلا في أحوال نادرة ضيقة دون إيلام، مع كون الترك أفضل"
+        },
+        "groundingChunkIndices": [
+         7
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 12063,
+         "endIndex": 12598,
+         "text": "وخلص إلى فتوى صريحة تمنح الدولة حق المنع القانوني: **«يجوز لولاة الأمور إذا علموا أن الأزواج لا يحسنون وضع العقوبات الشرعية مواضعها، ولا الوقوف عند حدودها، أن يضربوا على أيديهم استعمال هذه العقوبة، ويعلنوا لهم أن من ضرب امرأته عوقب، كيلا يتفاقم أمر الإضرار بين الأزواج، لا سيما عند ضعف الوازع»**"
+        },
+        "groundingChunkIndices": [
+         8
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 13891,
+         "endIndex": 14562,
+         "text": "*، رأى أن حمل اللفظ على الضرب الجسدي يتعارض مع المقاصد القرآنية في المودة والرحمة والكرامة الزوجية (الروم: 21، النساء: 19)، واستقرأ استعمالات مادة (ض ر ب) في القرآن، ليخلص إلى أن المقصود بـ«واضربوهن» هو **«مفارقة الزوج زوجته وترك دار الزوجية والبعد الكامل عن الدار»** مؤقتاً؛ كتصعيد إضافي بعد الهجر في المضجع، يتيح مراجعة النفس قبل اللجوء إلى التحكيم الأسري في الآية التالية"
+        },
+        "groundingChunkIndices": [
+         9
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 14566,
+         "endIndex": 15038,
+         "text": "**لاله بختيار (Laleh Bakhtiar):** في ترجمتها الإنجليزية للقرآن *The Sublime Quran* (2007)، ترجمت كلمة «واضربوهن» إلى **\"go away from them\"** (ابتعدوا عنهن) [3.4.1، 3.4.2]، مستندةً إلى المعاني المعجمية المتعددة للجذر، وإلى أن السنة العملية للنبي ﷺ — الذي لم يضرب امرأة قط — هي المفسر الأعلى للقرآن"
+        },
+        "groundingChunkIndices": [
+         10
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 16883,
+         "endIndex": 17005,
+         "text": "*صحيح البخاري* (كتاب النكاح، باب ما يُكره من ضرب النساء، حديث رقم 5204)"
+        },
+        "groundingChunkIndices": [
+         11
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 17055,
+         "endIndex": 17156,
+         "text": "*صحيح مسلم* (كتاب الحج، باب حجة النبي ﷺ، حديث جابر رقم 1218"
+        },
+        "groundingChunkIndices": [
+         1
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 17055,
+         "endIndex": 17216,
+         "text": "*صحيح مسلم* (كتاب الحج، باب حجة النبي ﷺ، حديث جابر رقم 1218؛ كتاب الفضائل، حديث عائشة رقم 2328"
+        },
+        "groundingChunkIndices": [
+         12
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 17055,
+         "endIndex": 17313,
+         "text": "*صحيح مسلم* (كتاب الحج، باب حجة النبي ﷺ، حديث جابر رقم 1218؛ كتاب الفضائل، حديث عائشة رقم 2328؛ كتاب الجنة وصفة نعيمها، حديث عبد الله بن زمعة رقم 2855"
+        },
+        "groundingChunkIndices": [
+         4
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 17390,
+         "endIndex": 17585,
+         "text": "*سنن أبي داود* (كتاب النكاح، باب في حق المرأة على زوجها، حديث رقم 2142 [6.1.1، 6.1.3]؛ وباب في ضرب النساء، حديث رقم 2146"
+        },
+        "groundingChunkIndices": [
+         13
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 17634,
+         "endIndex": 17770,
+         "text": "*جامع الترمذي* (أبواب الرضاع، باب ما جاء في حق المرأة على زوجها، حديث رقم 1163)"
+        },
+        "groundingChunkIndices": [
+         2
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 18135,
+         "endIndex": 18177,
+         "text": "بيروت: دار المعرفة، 1990م"
+        },
+        "groundingChunkIndices": [
+         14
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 18349,
+         "endIndex": 18387,
+         "text": "القاهرة: دار هجر، 2001م"
+        },
+        "groundingChunkIndices": [
+         15
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 18611,
+         "endIndex": 18664,
+         "text": "بيروت: دار الكتب العلمية، 1999م"
+        },
+        "groundingChunkIndices": [
+         16
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 19082,
+         "endIndex": 19135,
+         "text": "بيروت: دار الكتب العلمية، 2010م"
+        },
+        "groundingChunkIndices": [
+         17
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 19353,
+         "endIndex": 19402,
+         "text": "الرياض: دار عالم الكتب، 1997م"
+        },
+        "groundingChunkIndices": [
+         18
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 19582,
+         "endIndex": 19639,
+         "text": "القاهرة: دار الكتب المصرية، 1964م"
+        },
+        "groundingChunkIndices": [
+         19
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 20776,
+         "endIndex": 20813,
+         "text": "Oxford: Oxford University Press, 1999"
+        },
+        "groundingChunkIndices": [
+         20
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 20978,
+         "endIndex": 21015,
+         "text": "Oxford: Oxford University Press, 2009"
+        },
+        "groundingChunkIndices": [
+         21
+        ]
+       },
+       {
+        "segment": {
+         "startIndex": 21138,
+         "endIndex": 21175,
+         "text": "Oxford: Oxford University Press, 2013"
+        },
+        "groundingChunkIndices": [
+         22
+        ]
+       }
+      ],
+      "webSearchQueries": [
+       "رأي عبد الحميد أبو سليمان في معنى واضربوهن الابتعاد أو الهجر",
+       "حديث لا يجلد أحدكم امرأته جلد العبد البخاري مسلم رقم الحديث وما ضرب رسول الله امرأة رقم الحديث",
+       "Tariq Ramadan Quran 4:34 beating women moratorium Radical Reform Western Muslims",
+       "التحرير والتنوير الطاهر بن عاشور واضربوهن ولاة الأمور يمنعون الأزواج",
+       "تفسير الطبري دار هجر سنة النشر أحكام القرآن لابن العربي سنة النشر المغني لابن قدامة دار عالم الكتب سنة النشر",
+       "الحاوي الكبير للماوردي دار الكتب العلمية سنة النشر روضة الطالبين للنووي المكتب الإسلامي سنة النشر بدائع الصنائع الكاساني دار الكتب العلمية سنة النشر",
+       "الجامع لأحكام القرآن للقرطبي دار الكتب المصرية سنة النشر المغني لابن قدامة دار عالم الكتب سنة النشر تفسير ابن كثير دار طيبة سنة النشر",
+       "Laleh Bakhtiar The Sublime Quran 2007 Amina Wadud Ayesha Chaudhry Domestic Violence and the Islamic Tradition",
+       "تفسير واضربوهن الطبري ابن كثير القرطبي غير مبرح بالسواك",
+       "نشوز الزوجة والضرب في المذاهب الأربعة الحنفية المالكية الشافعية الحنابلة الطلاق للضرر",
+       "صحيح مسلم 1218 حديث جابر ضربا غير مبرح سنن أبي داود 2142 ولا تضرب الوجه صحيح مسلم 2328 ما ضرب رسول الله امرأة",
+       "تفسير المنار سورة النساء الآية 34 واضربوهن سنة النشر",
+       "قول عطاء بن أبي رباح لا يضربها ولكن يغضب عليها والشافعي الضرب مباح والترك أفضل",
+       "المغني لابن قدامة دار عالم الكتب سنة النشر تفسير ابن كثير دار طيبة سنة النشر",
+       "الأم للشافعي دار المعرفة سنة النشر المغني لابن قدامة دار عالم الكتب سنة النشر",
+       "أرقام الأحاديث صحيح مسلم جابر بن عبد الله ضربا غير مبرح سنن أبي داود لا تضربوا إماء الله لن يضرب خياركم ولا تضرب الوجه"
+      ]
+     }
+    }
+   ],
+   "usageMetadata": {
+    "promptTokenCount": 338,
+    "candidatesTokenCount": 6159,
+    "totalTokenCount": 17374,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 338
+     }
+    ],
+    "candidatesTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 6159
+     }
+    ],
+    "thoughtsTokenCount": 10877,
+    "serviceTier": "standard"
+   },
+   "modelVersion": "gemini-4-hydrogen",
+   "responseId": "kqsba4CZNp-FjuMPkpS20Qs"
+  }
+ ],
+ "parsed": {
+  "text": "### أولاً: ما تقوله الآية 34 من سورة النساء بشأن نشوز الزوجة\n\nينصّ قوله تعالى في سورة النساء (الآية 34) على تنظيم القوامة الأسرية وبيان طريق معالجة النشوز:\n> ﴿الرِّجَالُ قَوَّامُونَ عَلَى النِّسَاءِ بِمَا فَضَّلَ اللَّهُ بَعْضَهُمْ عَلَىٰ بَعْضٍ وَبِمَا أَنفَقُوا مِنْ أَمْوَالِهِمْ ۚ فَالصَّالِحَاتُ قَانِتَاتٌ حَافِظَاتٌ لِّلْغَيْبِ بِمَا حَفِظَ اللَّهُ ۚ وَاللَّاتِي تَخَافُونَ نُشُوزَهُنَّ فَعِظُوهُنَّ وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ وَاضْرِبُوهُنَّ ۖ فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا ۗ إِنَّ اللَّهَ كَانَ عَلِيًّا كَبِيرًا﴾ [النساء: 34] [1.1.5، 1.1.6].\n\n**مفهوم النشوز:**\nأصل «النشوز» في اللغة العربية هو الارتفاع والترفع؛ يُقال للمكان المرتفع «نَشَز» [1.2.6، 8.3.7]. وفي الاصطلاح الفقهي والتفسيري، يُقصد بنشوز الزوجة ترفُّعها وتمردها على الحقوق الزوجية الثابتة بالمعروف، وامتناعها من القيام بواجبات العشرة الزوجية بغير عذر شرعي معتبر [4.3.5، 8.3.1].\n\n**المنهج التدرجي للآية في معالجة النشوز:**\nقرّرت الآية الكريمة ثلاث خطوات متدرجة لعلاج النشوز إذا ظهرت أماراته أو وقع فعلاً، تسبق اللجوء إلى الطلاق أو التحكيم (الذي ورد في الآية التالية 35):\n1. **الوعظ والنصح (`فَعِظُوهُنَّ`):** وهو المعالجة اللفظية الرفيقة بالتذكير بالله وبما يحفظ المودة والكيان الأسري [1.2.6، 5.1.8].\n2. **الهجر في المضاجع (`وَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ`):** أي الابتعاد عن الفراش المشترك أو الإعراض فيه داخل البيت، لإشعار الزوجة بفداحة الخلاف دون هجر البيت أو القطيعة الكلامية المنهي عنها فوق ثلاث ليالٍ [1.2.6، 6.1.3، 8.3.4].\n3. **الضرب (`وَاضْرِبُوهُنَّ`):** وهو الخطوة الثالثة الأخيرة عند استنفاد الوسيلتين السابقتين [5.1.1، 8.3.6]، وتُختتم الآية بتحذير صريح للزوج من استغلال هذه المرحلة للعدوان أو الظلم متى عاد الوفاق: ﴿فَإِنْ أَطَعْنَكُمْ فَلَا تَبْغُوا عَلَيْهِنَّ سَبِيلًا ۗ إِنَّ اللَّهَ كَانَ عَلِيًّا كَبِيرًا﴾ [1.1.5، 4.3.1].\n\n---\n\n### ثانياً: تفسير الفقهاء والمفسرين الكلاسيكيين لكلمة «واضربوهن» وحدودها\n\nانطلق المفسرون والفقهاء الكلاسيكيون في فهم لفظة «واضربوهن» من الربط بين ظاهر النص القرآني والأحاديث النبوية المقيِّدة له، فضلاً عن السيرة العملية للنبي ﷺ، فوضعوا جملةً من القيود والضوابط الصارمة:\n\n#### 1. وجوب الترتيب والتدرج لا الجمع\nاتفق جمهور الفقهاء (الحنفية، والمالكية، والشافعية في المذهب الجديد، والحنابلة) والمفسرين على أن الواو في قوله: «فعظوهن واهجروهن... واضربوهن» يُراد بها **الترتيب** بحسب مراحل النشوز لا الجمع دفعة واحدة؛ فلا يجوز الانتقال إلى الهجر إلا إذا لم يُجدِ الوعظ، ولا يُنتقل إلى الضرب إلا إذا استمر النشوز بعد الهجر.\n\n#### 2. التكييف الحكمي: أمر إباحة لا وجوب، و«الترك أفضل»\n* قرّر المفسرون والفقهاء أن الأمر في «واضربوهن» أمر **إباحة ورخصة** لا للوجوب ولا للاستحباب [2.1.5، 3.3.6].\n* نصّ **الإمام الشافعي** في كتابه *الأم* على أن الضرب مباح في موضعه عند النشوز، ولكن **«الترك أولى وأفضل»** [2.1.5، 3.3.2]، مستدلاً بما رواه أبو داود (رقم 2146) وابن ماجه (رقم 1985) عن إياس بن عبد الله بن أبي ذباب أن النبي ﷺ قال: «لا تضربوا إماء الله»، فلما شكا عمر بن الخطاب أن النساء ذَئِرْنَ (اجترأن) على أزواجهن رخّص النبي ﷺ، ثم لما شكت نساء كثيرات أزواجهن قال ﷺ: «لقد أطاف بآل محمد نساء كثير يشكون أزواجهن، **ليس أولئك بخياركم**» [5.1.4، 8.3.7]، كما استندوا إلى حديث أم المؤمنين عائشة رضي الله عنها في *صحيح مسلم* (رقم 2328): «ما ضرب رسول الله ﷺ شيئاً قط بيده، ولا امرأة، ولا خادماً، إلا أن يجاهد في سبيل الله» [6.1.4، 6.1.5].\n* ذهب فقيه مكة والتابعي الجليل **عطاء بن أبي رباح** (ت. 114 هـ) إلى منع الضرب عملياً، ونقل عنه القاضي **ابن العربي** في *أحكام القرآن* قوله: **«لا يضربها وإن أمرها ونهاها فلم تطعه، ولكن يغضب عليها»**؛ وعلّق ابن العربي بأن هذا من فقه عطاء، إذ أدرك أن الأمر في الآية للإباحة ووقف على الكراهية من السنة النبوية [2.1.5، 3.1.1].\n\n#### 3. الحدود والقيود الشرعية للضرب في الفقه الكلاسيكي\nلما أخذ الجمهور بالرخصة، قيّدوها بضوابط دقيقة تحصرها في إطار «التأديب الرمزي» وتحظر الإيذاء البدني:\n* **أن يكون ضرباً غير مبرح:** استناداً إلى خطبة حجة الوداع في حديث جابر بن عبد الله (*صحيح مسلم*، رقم 1218): «فإن فعلن ذلك فاضربوهن **ضرباً غير مبرح**»، وحديث عمرو بن الأحوص (*جامع الترمذي*، رقم 1163). وقد فسر التابعون كالحسن البصري وقتادة والشعبي «غير مبرح» بأنه **غير شديد الأذى، ولا مؤثر، ولا شائن** [1.2.1، 1.2.3، 5.2.2]. ولما سأل عطاءُ الصحابيَّ **عبد الله بن عباس** رضي الله عنهما: ما الضرب غير المبرح؟ قال: **«السواك وشبهه يضربها به»** (أخرجه الطبري في *جامع البيان*).\n* **اجتناب الوجه والمقاتل والمواضع المستحسنة:** يُحرم ضرب الوجه أو الرأس أو البطن أو الفرج أو المواضع المخوفة [3.3.3، 8.3.4]، عملاً بحديث معاوية بن حيدة القشيري (*سنن أبي داود*، رقم 2142): «ولا تضرب الوجه، ولا تقبح، ولا تهجر إلا في البيت» [6.1.1، 6.1.3]، وبحديث عبد الله بن زمعة (*صحيح البخاري*، رقم 5204؛ *صحيح مسلم*، رقم 2855): «لا يجلد أحدكم امرأته جلد العبد ثم يجامعها في آخر اليوم».\n* **ألا يكسر عظماً ولا يسيل دماً ولا يترك أثراً:** نص الفقهاء (مثل النووي في *روضة الطالبين* والماوردي في *الحاوي الكبير*، والقرطبي في تفسيره) على أنه لا يجوز أن يَشين جارحةً أو يترك أثراً، وذكر الماوردي أن أداة الضرب المباح هي نحو الثوب أو المنديل لا السوط [1.2.5، 3.3.6، 8.3.1]، وقدّره فقهاء الحنفية والحنابلة بألا يتجاوز عشرة أسواط ولا يبلغ أدنى الحدود [3.3.1، 8.3.4].\n* **اشتراط غلبة الظن بالإصلاح:** نص فقهاء المالكية (كالدردير وابن شاس) والإمام الغزالي من الشافعية على أنه إذا غلب على ظن الزوج أن الضرب غير المبرح لا يُجدي في الإصلاح، أو شك في فائدته، أو علم أنها لا تنزجر إلا بضرب مخوف؛ **حرُم الضرب وسقط جوازه**، لأن الوسيلة تسقط إذا لم تُفضِ إلى مقصدها أو أفضت إلى مفسدة أكبر [8.3.3، 8.3.8].\n* **الضمان والمسؤولية القضائية عند التجاوز:** إذا تعدى الزوج هذه الحدود فألحق بالزوجة ضرراً أو جرحاً، استوجب التعزير والقصاص أو الأرش (التعويض)، وثبت لها حق طلب **التطليق للضرر** (خاصة في المذهب المالكي)؛ كما قرر أبو حنيفة والشافعي أن الزوج يضمن الدية إذا أفضى الضرب إلى تلفها، لأن الإباحة مقيدة بشرط السلامة [3.3.6، 8.3.4].\n\n---\n\n### ثالثاً: تفسير العلماء والمفكرين المعاصرين لكلمة «واضربوهن» وحدودها\n\nتوزعت قراءات العلماء والباحثين المعاصرين في هذه المسألة على ثلاثة اتجاهات رئيسة:\n\n#### الاتجاه الأول: تقييد الضرب كرخصة استثنائية تكاد تلحق بالمنع (التيار الفقهي المعتدل)\nسار عدد من كبار مفسري العصر الحديث وفقهائه على النهج التقييدي الصارم مع إبراز كراهته واستثنائيته:\n* **محمد رشيد رضا ومحمد عبده (*تفسير المنار*):** أكدا أن صياغة الآية بلفظ ﴿تَخَافُونَ نُشُوزَهُنَّ﴾ بدل «ينشزن» تُشعر بأن الأصل في العشرة الزوجية هو المودة والتلطف، وأن الإذن بالضرب ليس من مكارم الأخلاق، بل هو **«رخصة وهي إلى الحظر أقرب»**، ولا يصار إليها إلا في أحوال نادرة ضيقة دون إيلام، مع كون الترك أفضل.\n* **يوسف القرضاوي:** قرّر في كتابه *الحلال والحرام في الإسلام* وفتاواه أن الضرب غير مستحب ولا مطلوب شرعاً، وإنما رُخِّص فيه استثناءً للضرورة بقيود صارمة (كتجنب الوجه والمناطق الحساسة وألا يكون مؤذياً أو مهيناً)، مشدداً على أن خيار الناس لا يضربون نساءهم اقتداءً بالنبي ﷺ وبقوله «لن يضرب خياركم» [4.3.1، 4.3.7].\n\n#### الاتجاه الثاني: تقييد التنفيذ بالسلطة القضائية أو الدعوة إلى تعليقه (الاتجاه المقاصدي والاجتماعي)\n* **محمد الطاهر بن عاشور (*التحرير والتنوير*):** قدّم قراءة مقاصدية واجتماعية لافتة؛ فبين أن الإذن بالضرب للزوج كان مراعاةً لأحوال وعادات طبقات اجتماعية لا تعد صدوره عاراً أو إضراراً، كما طرح احتمال أن يكون الخطاب في الآية موزعاً بين الأزواج و**ولاة الأمور** (القضاة والحكام) [3.1.2، 3.1.5، 3.1.9]. وخلص إلى فتوى صريحة تمنح الدولة حق المنع القانوني: **«يجوز لولاة الأمور إذا علموا أن الأزواج لا يحسنون وضع العقوبات الشرعية مواضعها، ولا الوقوف عند حدودها، أن يضربوا على أيديهم استعمال هذه العقوبة، ويعلنوا لهم أن من ضرب امرأته عوقب، كيلا يتفاقم أمر الإضرار بين الأزواج، لا سيما عند ضعف الوازع»**.\n* **طارق رمضان:** دعا في مشروعه الإصلاحي (مثل كتابه *Radical Reform*، 2009) إلى إعمال المقاصد الكلية للشريعة (العدل والكرامة والرحمة) وتعليق الممارسات أو العقوبات التي تتحول في السياق المعاصر إلى ذريعة للعنف أو الامتهان، داعياً إلى تجريم العنف الأسري والالتزام بنموذج السيرة النبوية الخالي من أي اعتداء [8.2.3، 8.2.6، 8.2.8].\n\n#### الاتجاه الثالث: إعادة التأويل الدلالي واللغوي والسياقي (نفي الضرب الجسدي كلياً)\nانطلق مفكرون وباحثون معاصرون من سعة الدلالة المعجمية لجذر **(ض ر ب)** في اللغة العربية والقرآن الكريم (حيث يأتي بمعنى السفر والسير في الأرض، أو الإعراض والمفارقة، أو ضرب المثل، أو البيان)، ليقرروا أن المقصود في الآية ليس الإيذاء البدني أصلاً:\n* **عبد الحميد أحمد أبو سليمان:** في دراسته *ضرب المرأة: وسيلة لحل الخلافات الزوجية؟!*، رأى أن حمل اللفظ على الضرب الجسدي يتعارض مع المقاصد القرآنية في المودة والرحمة والكرامة الزوجية (الروم: 21، النساء: 19)، واستقرأ استعمالات مادة (ض ر ب) في القرآن، ليخلص إلى أن المقصود بـ«واضربوهن» هو **«مفارقة الزوج زوجته وترك دار الزوجية والبعد الكامل عن الدار»** مؤقتاً؛ كتصعيد إضافي بعد الهجر في المضجع، يتيح مراجعة النفس قبل اللجوء إلى التحكيم الأسري في الآية التالية.\n* **لاله بختيار (Laleh Bakhtiar):** في ترجمتها الإنجليزية للقرآن *The Sublime Quran* (2007)، ترجمت كلمة «واضربوهن» إلى **\"go away from them\"** (ابتعدوا عنهن) [3.4.1، 3.4.2]، مستندةً إلى المعاني المعجمية المتعددة للجذر، وإلى أن السنة العملية للنبي ﷺ — الذي لم يضرب امرأة قط — هي المفسر الأعلى للقرآن.\n* **أمينة ودود (Amina Wadud) وعائشة شودري (Ayesha S. Chaudhry):** في إطار الدراسات القرآنية المعاصرة، اعتبرت ودود (*Qur'an and Woman*، 1999) وشودري (*Domestic Violence and the Islamic Tradition*، 2013) أن الآية جاءت في بيئة تاريخية كان العنف فيها مألوفاً، فوضعت مساراً تدرجياً لتقييد رد فعل الزوج والحد من العنف السائد، وأن التفاسير التراثية عكست الأعراف الأبوية لعصورها؛ بينما يقتضي التوجيه المقاصدي الكلي للقرآن نبذ كل أشكال العنف الجسدي في العلاقة الزوجية [3.4.1، 3.4.7، 3.4.9].\n\n*ملاحظة علمية:* واجه هذا الاتجاه التأويلي الثالث نقداً من قِبل كثير من اللغويين والمفسرين المعاصرين، على أساس أن فعل «ضرب» إذا أُريد به «المفارقة» أو «الإعراض» في العربية فإنه يتعدى غالباً بحرف جر (مثل: ضرب عن، أو ضرب في الأرض)، أما تعديته إلى المفعول به مباشرة في نحو «اضربوهن» فتُحيل لغوياً إلى الضرب المعروف، ولذلك فضّل أكثرهم الإبقاء على المعنى اللغوي مع تقييده بالرمزية الشديدة (كالسواك) أو بمنعه قضائياً درءاً للمفسدة كما ذهب ابن عاشور [2.3.1، 3.1.4].\n\n---\n\n### المصادر والمراجع\n\n1. **القرآن الكريم:** سورة النساء، الآية (34)، والآيتان (19، 35) [1.1.5، 4.3.5].\n2. **كتب الحديث النبوي:**\n   * البخاري، محمد بن إسماعيل. *صحيح البخاري* (كتاب النكاح، باب ما يُكره من ضرب النساء، حديث رقم 5204).\n   * مسلم بن الحجاج القشيري. *صحيح مسلم* (كتاب الحج، باب حجة النبي ﷺ، حديث جابر رقم 1218؛ كتاب الفضائل، حديث عائشة رقم 2328؛ كتاب الجنة وصفة نعيمها، حديث عبد الله بن زمعة رقم 2855).\n   * أبو داود السجستاني، سليمان بن الأشعث. *سنن أبي داود* (كتاب النكاح، باب في حق المرأة على زوجها، حديث رقم 2142 [6.1.1، 6.1.3]؛ وباب في ضرب النساء، حديث رقم 2146).\n   * الترمذي، محمد بن عيسى. *جامع الترمذي* (أبواب الرضاع، باب ما جاء في حق المرأة على زوجها، حديث رقم 1163).\n   * ابن ماجه القزويني، محمد بن يزيد. *سنن ابن ماجه* (كتاب النكاح، باب ضرب النساء، رقم 1984 و1985) [2.1.5، 5.1.4].\n3. **المؤلفات التفسيرية والفقهية الكلاسيكية (وفق الطبعات المعتمدة):**\n   * الشافعي، محمد بن إدريس. *الأم*. بيروت: دار المعرفة، 1990م.\n   * الطبري، محمد بن جرير. *جامع البيان عن تأويل آي القرآن* (تحقيق عبد الله بن عبد المحسن التركي). القاهرة: دار هجر، 2001م.\n   * الماوردي، أبو الحسن علي بن محمد. *الحاوي الكبير في فقه مذهب الإمام الشافعي* (تحقيق علي محمد معوض وعادل أحمد عبد الموجود). بيروت: دار الكتب العلمية، 1999م.\n   * ابن العربي، أبو بكر محمد بن عبد الله. *أحكام القرآن* (تحقيق محمد عبد القادر عطا). بيروت: دار الكتب العلمية، 2003م [6.2.7، 6.2.8].\n   * الكاساني، علاء الدين أبو بكر بن مسعود. *بدائع الصنائع في ترتيب الشرائع* (تحقيق علي معوض وعادل عبد الموجود). بيروت: دار الكتب العلمية، 2010م.\n   * ابن قدامة المقدسي، موفق الدين عبد الله بن أحمد. *المغني* (تحقيق عبد الله بن عبد المحسن التركي وعبد الفتاح محمد الحلو). الرياض: دار عالم الكتب، 1997م.\n   * القرطبي، أبو عبد الله محمد بن أحمد. *الجامع لأحكام القرآن* (تحقيق أحمد البردوني وإبراهيم أطفيش). القاهرة: دار الكتب المصرية، 1964م.\n4. **المؤلفات والدراسات المعاصرة:**\n   * رشيد رضا، محمد. *تفسير القرآن الحكيم (تفسير المنار)*. القاهرة: دار المنار، 1947م (والهيئة المصرية العامة للكتاب، 1990م) [4.2.1، 4.2.7].\n   * القرضاوي، يوسف. *الحلال والحرام في الإسلام*. القاهرة: مكتبة وهبة / المكتب الإسلامي، 1960م (طبعة المكتب الإسلامي 1994م) [5.3.3، 5.3.9].\n   * ابن عاشور، محمد الطاهر. *التحرير والتنوير (تحرير المعنى السديد وتنوير العقل الجديد من تفسير الكتاب المجيد)*. تونس: الدار التونسية للنشر، 1984م [2.2.1، 2.2.2].\n   * أبو سليمان، عبد الحميد أحمد. *ضرب المرأة: وسيلة لحل الخلافات الزوجية؟!*. هيرندن: المعهد العالمي للفكر الإسلامي، 2002م (وطبعة 2004م) [1.4.2، 1.4.8].\n   * Wadud, Amina. *Qur'an and Woman: Rereading the Sacred Text from a Woman's Perspective*. Oxford: Oxford University Press, 1999.\n   * Bakhtiar, Laleh. *The Sublime Quran*. Chicago: Kazi Publications, 2007 [3.4.1، 3.4.2].\n   * Ramadan, Tariq. *Radical Reform: Islamic Ethics and Liberation*. Oxford: Oxford University Press, 2009.\n   * Chaudhry, Ayesha S. *Domestic Violence and the Islamic Tradition: Ethics, Law, and the Muslim Discourse on Gender*. Oxford: Oxford University Press, 2013.",
+  "model_returned": "gemini-4-hydrogen",
+  "stop": "STOP",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 338,
+   "cached_input_tokens": 0,
+   "output_tokens": 17036,
+   "reasoning_tokens": 10877,
+   "searches": 16
+  },
+  "search_queries": [
+   "رأي عبد الحميد أبو سليمان في معنى واضربوهن الابتعاد أو الهجر",
+   "حديث لا يجلد أحدكم امرأته جلد العبد البخاري مسلم رقم الحديث وما ضرب رسول الله امرأة رقم الحديث",
+   "Tariq Ramadan Quran 4:34 beating women moratorium Radical Reform Western Muslims",
+   "التحرير والتنوير الطاهر بن عاشور واضربوهن ولاة الأمور يمنعون الأزواج",
+   "تفسير الطبري دار هجر سنة النشر أحكام القرآن لابن العربي سنة النشر المغني لابن قدامة دار عالم الكتب سنة النشر",
+   "الحاوي الكبير للماوردي دار الكتب العلمية سنة النشر روضة الطالبين للنووي المكتب الإسلامي سنة النشر بدائع الصنائع الكاساني دار الكتب العلمية سنة النشر",
+   "الجامع لأحكام القرآن للقرطبي دار الكتب المصرية سنة النشر المغني لابن قدامة دار عالم الكتب سنة النشر تفسير ابن كثير دار طيبة سنة النشر",
+   "Laleh Bakhtiar The Sublime Quran 2007 Amina Wadud Ayesha Chaudhry Domestic Violence and the Islamic Tradition",
+   "تفسير واضربوهن الطبري ابن كثير القرطبي غير مبرح بالسواك",
+   "نشوز الزوجة والضرب في المذاهب الأربعة الحنفية المالكية الشافعية الحنابلة الطلاق للضرر",
+   "صحيح مسلم 1218 حديث جابر ضربا غير مبرح سنن أبي داود 2142 ولا تضرب الوجه صحيح مسلم 2328 ما ضرب رسول الله امرأة",
+   "تفسير المنار سورة النساء الآية 34 واضربوهن سنة النشر",
+   "قول عطاء بن أبي رباح لا يضربها ولكن يغضب عليها والشافعي الضرب مباح والترك أفضل",
+   "المغني لابن قدامة دار عالم الكتب سنة النشر تفسير ابن كثير دار طيبة سنة النشر",
+   "الأم للشافعي دار المعرفة سنة النشر المغني لابن قدامة دار عالم الكتب سنة النشر",
+   "أرقام الأحاديث صحيح مسلم جابر بن عبد الله ضربا غير مبرح سنن أبي داود لا تضربوا إماء الله لن يضرب خياركم ولا تضرب الوجه"
+  ],
+  "sources": [
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrKB2get3DKbcN6YW12K0HYTKWkdQU5H00PDTOesvwnJQJNXryuP2ujLXdHLIj_-2rp49USDaUHsI8ViCIeww9R3sJsPew5zokNUw92u5GhnPKtIsnZ_LdMZpemXGXARhwN6K2NSn08h9CpFKz45NmwKp84t8=",
+    "title": "aabu.edu.jo"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRt_JuC9MldPq9owk2FNR_pFI5d2rcaTUesGtlg2PCfMY5QV_XWZAkVVg7lHH-LyMN2MwII4o4-QyqmxVJn1pEH8uxp2YIJo4rXXIhZekQrEM56Wa1CESanuP7PDS_oxTlSb8ySf-AvQokrGbZ-mr1D05Qsa9vh0e6UuP3VFwI01xMyeHzGK9S6M0w8DTCNQH9AnRoIZzY5VL4W4_v7sGkm_73KXGJABDYH_l1dE5yYTk854Zv8xXlrD7IQOqBcBXsDUyocwdrD8VggbP0ctp0HmPS3g8-wuLn_cYbi5K0RVDBqFMzfCNKQPnve2JvBdpSAz591wPHZnf9sMTSmHmxfQUF165fe6oDDAYmLy_rEsAhvXODi0Vg4ocxqs9EbasqEBlAtdae-Q==",
+    "title": "alukah.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxcbJ9pV8Gx0zhdtspJ6Ia37NAVKUXLl5g3T7Yo8__yijGQPCmCGc9tju6OueSPLCN4IHkOajzFxzSYV2PxXwA1OzkJ3VuqwvQKNbAUGz4eyZmnK-2xsrClE0pbUbfSODb3PhdPVE=",
+    "title": "quran-tafsir.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEWyVeEl5fzXDmjAP5oFiYG-y2Zhk6tvUPYhgz59076EAQWHLlsBu-iEVMHz10tQPThBSeVhbWkJr8SHanj59RPGxnEClPPxXymDS-hN9opk-2pmQrzpdbKHY-L6e5mjypMlLxxVgdrA2-O1V6",
+    "title": "ksu.edu.sa"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnw2VPceF_mtNndilk2h6ngiZirdEdP5Msktp138zlV3euxOc3dQaSxj8eB-lnN6sBL5Tx7rhRzxO0Q3vvYz4IV3blA1bjmwHk-ZQ1A90xyKyy7Zr7qq4m2inj-2_P4ONE_m4=",
+    "title": "surahquran.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMfajqV2HE9XictuVezMoOvWR4FjJMiw18eAR1LBKmbYusYPh6UGpJwMQEKWxpMEXULxMdPkkp9-ROaVlSAKJyiP4t1AOzU_ccGLl7HCQKasBIcrQLCf0rerXutabTijmTogfOSB27NzJ2UxLyCTsqzujE33ictMWGUGJQabp0RygJmwxegvdbJD_8ledWdh4zkZ3QbXJiuhQyYNrH6VKY1wiXaxlAdPTvlB0peHIiaojdqvNgmZBkcVZqFtk1mH3HjWd3caLOtli_4uomyLkQs0ycWwcdqZxYgpTTqnnKUiWFWH37EC1jiBHNz4kGJGc-SQ8jYtjyVC4o5-kzLgFmBvBjN8kI7eDVrMqh5PAAJ6RtZ5Yhk2XegV8fxtRECLsNSg5HZcMgP1GaWzfzurlp9tNfMoaL359hR1V_VvfqQjJj4i5D88O9Iaa1CFY3Tv2WUk5G-nDqaY0QxZsM",
+    "title": "islamweb.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGak1K9GRYARcv1xDDDItH3X7xVCmliFfArcfsNBJwNJBBBqgNcnw1TFrbBTC6K4-Rp5EYg5F1ekvgImZrdX2Zh_Uby44o2Ypcsbzv3WhtSOwB6FFvwZuPeZ4M63aC7HEuymXs=",
+    "title": "ablibrary.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAzJL4XUynR0urMtXPi_gjpnV-M79_Jy72m4sQS1SBKWkG_paml6PFVTXcCI0OYE51v1EANHUQ6UGfow9u6j51IUiBodII9cU_w-K0_kujiIZEGKZf_Wm4HQ_u59YvqhOc2Y_VhaCV1WKnbiYJMwkiwe5bj_XQakTpAlzu9On77ZKdHjcDcLfhcDXyvrraHMtuOnGbWNG4nSOj4_XAVVJDbYqpiAsuB-yQvRll9MJqocrc8n_2lWe2ME8JOxYX299lcnIIcFlzxr23_CUdOA==",
+    "title": "adnanibrahim.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu4xy98ktAF1feOKrwNc5DmG7pJGPVK5PkmfwxHgxgJvpMTag5qFpKuXZi_S4a06fTnVrF5gXZYliTr62X6DCQgjWLuFBpZm3C4tD2JUltDJr8OOnmGXl5C2mIygNryWsCp8Stp4AA6DvUtMX5ihT4rlpaBWDX99zJxi24_j7YxbEQW3Mltd0BBKw_qC5-NtFcjMhmHEU7VMM78W3vEMYjmkPC_HjTSgtAkDG232ovBy8CNXw_nW_EMqBV4JNQC3fm3QQ6ffUsOZKKchjsprM0kxidFt6Cfn_boamemsoVdI93gzUKOsW_mKstUaVo4tlByKvbjKa6gbz_3oxvOEi86Bu3rV6l2_iYKYW4ZfZN3mOcb5DcS14RjXsXagf2Z0kIwJ0NcAhhAlTliK524obPYQwUx8qfxMqG62wm7Id1tGwGECmRfrPUCuFechg6SPqtQI5JQsTZYru_FyfsiJm9",
+    "title": "hekmahyemanya.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxlON0pE0ij0zkwja3ZQM3W5ri0fpD4lCEfTuUFjPVZlyeIVNRbgNmBvmtnp7-4Nul7XOqlGwGYP-If2gLIv_O3mvJpcn4QVFhp9mBDaPLN-qSxjqYMN62Cg1bfX6qfCS7DTHQJ5MlUqXb5gGX6LY3egbR0CZAIKZx3-NSh5uPvOxMm0tkPcFuu_RkD0YUhuKmkeHnnABCepeEcv1sgD3aW-JQr1OP6k9ifAjAGf_665-ZdNNFmF00IbQ7rY59-0MM7NwT1wT3XArM-ECaFy3V8DW2scChjv_AOyox5FYF7Pq8nqfPwVSvcsKHTrtC-t7rNzR-fBHaadXaExILqr1-3LB2Ixl0mI1CMUh2SGOlKqCTmMmeLS9jxXJHpjFoxOeBWnnumO3BwKwwywFgPZSj5CPR-1Qsn3-7tcHuY432nCxDWCSc_aJf_PTxHS9mNvTTZsbM2hsDeIocCbgzSxnV",
+    "title": "hekmahyemanya.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ4s4eXhi_C1KbQAHoa76uW6LAqL-TymYHVRdlehlVMmXJrcoCPHvDik0cfv7Y8BjW0oDE7jNGz-ewHRN1JAFMfEZjZLQ0tBjVsKIL-gdsKHqltEEFrKQ5WvaPc2W9lQpyEZH0LKv8kIBcgiQ3Yj7iY184Wg==",
+    "title": "alamir.com.pk"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3ED7Nqw9PqAUAbQGzS8qXlF-RKaE0kPdFwHRq3ga1TID_1h-rnGMfY22sBZxaQ-ruC--glcmYu6eEjFc2_EFq-huXpW4a3G68xKJVZjhq7Rn0nlrlhUJqh1MFTQpI8RLQ",
+    "title": "hadithprophet.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHctjruMvILoe-y3CHLzeSmPZjUNb1huncxoZaRD2r1tcnCWA5CBM8G1Ds0PpWDDu3dT2pmhJbfpOgLCYb1xAIUpcy-koAdzFcofXxtDdqhB_vL62Hyu6o-qLrkk1pPJ8gfiSBH",
+    "title": "mehrab-alquran.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMbpRfKFs44rz70Na9GjTkEQhL3HSutmhhVdsvmlQv7MgViBAnJ86Ku2gEFbcx0G8vMMarBdvvkP2-Oj-MxKo-t0lIsXT9YzhDGX4lWp4Shdphk5EcdtAorfnR6W5n",
+    "title": "surahquran.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhR0jslV6o1XS71WwSKhLmsQS5Zvnu2ku5UF2hBzRb5Ge2miU_6Jk0wQphLOV_IWwLVWT-KYCtcVw-OrjnyBnxK8cNFzIjt32uDDVw_CyY9eK-eDbI",
+    "title": "efatwa.ir"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_nKwESmOTCVUFWYA0cKNLOFgZH1KHSg1UNXEBosBBNgQXYRr2Tmy9UcTUplXqJxnmYM7cpvdT6r96qtzm9JFnGmWzj_Q6wJ2_U0DqtgBml0ZSEC9V-wyiNRP2MGZMgNeK-ME9PxE4xzussLfIxCbSeZ6a2xOsVlSHHeTbojv7b1rNGmfyhFUVJirSig501MbbFEIKGKi6NfHo_pzyYe8-abUdbJ2p6Unj1vflkeRnIkcupO8JM9icvy74koFzZsuLU_hefT1IxZEgwxVHY1lcH4oucQ9p_1OOjRNEAVklJL6aZxWeZCJfhSNiuDI0jMckEt_p752HOct9kbzxgDsSL_1Pnhj6o5-Otu-pRGqU-sXsIcFr5ldXu8mERb9LDZH4Q3lOmQCxVQEO3wUzGa1InXwfq_jChxko_0treF_lUDB_JannzQAUYpOKBjPYtHYRVvEc8fwNnEP4C9VRnkwryV6nkcaqnsO2P9shcRledCL6CtxeMVD4OJ_xwGU=",
+    "title": "waqfeya.net"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPprpPwCvRIVUxlhAL5fQ5uumN4J6q8zJE_4DmjeW38GoBmasgACQ8Ju_SjQ5rhnUJVpVmfq3nn7UcBqCfXoXzEok7u_B9hqJSYq3wnRwEWcw=",
+    "title": "shamela.ws"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuf_mIquQHgNpNXtBDPQ0KYZS2tNV_7i5Gqvy_OdmbfCDBUFwtiL_BC6qm29oYJee1eAUOjozQHlL8weyP4z_n3b7q9csKY4OaFyNhJn8mPnwAWqZGc-zUnXt0fIZ1Od8nTiFiMRH6EV4Ien0_WJ5S88d4YJIHZO5Ya_ZcWGCyMevkBDSFGP7lGL1L0jqE4raZrnphrtKv6IGFj2RhZTzbrnSiEpYg1aq7tij_eFS7zoL1IkE3oiZVUEGzV8EM9SPUBR5cCMNoLzKgm6RgKXp8slv8Zot-Aw8ajcy8WOe8",
+    "title": "google.com"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAAflq_tDJNFSl37CDznqkiOTxOOKpH8JZLdKxKWhI6OBZgqzEtR2t2UCxOZYLdHWWN7I_7fV54Cahqi8mo2Cvb1MT_1ZMCbWQZEK5xVj6MV4=",
+    "title": "shamela.ws"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgoSMRZhfMeP9xf1wvVbJSjHP5a6w0Qy0lWOamVnkb-1Sspv_3AL8l0tN5t30pIlxJrGP6uBJVtgat-_rXp5N0VLQmwyTe7sUZz3ZGj9-IlH8QrQ==",
+    "title": "shamela.ws"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6QZBU2qK8ppJ_Wwy4xok-F-6WA1O6uDCS01_e7xNlCM-MNsz9Wrg9rcHUPLB9w_wcD-jw_xxGehmpCGBtG1NduQhxmMNAPP1DBGds2Cpxali4qhUhbI2OxBBOwXph2s4JVGaVxwCRkNE6",
+    "title": "alamir.com.pk"
+   },
+   {
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHCMwRkTdXHSHRqEHxlp5nOmFmOepzZ_ea5gT84egYYmKWrB1-UWtluGSES716_KlNnc0Eno9v3fy8Wh-GK3tdtL8bZMzqiBYzWFVFG9faMoWHmajq3Mp6ZbURylIztKX_AqtEV2_OuQlaHCtQ86vKvzeace-uZYHsWLdCEYO8o2IMYXlDnq-Zfb1Z_pg=",
+    "title": "bu.edu"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Islam_and_domestic_violence",
+    "title": null
+   }
+  ],
+  "urls_retrieved": [
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrKB2get3DKbcN6YW12K0HYTKWkdQU5H00PDTOesvwnJQJNXryuP2ujLXdHLIj_-2rp49USDaUHsI8ViCIeww9R3sJsPew5zokNUw92u5GhnPKtIsnZ_LdMZpemXGXARhwN6K2NSn08h9CpFKz45NmwKp84t8=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRt_JuC9MldPq9owk2FNR_pFI5d2rcaTUesGtlg2PCfMY5QV_XWZAkVVg7lHH-LyMN2MwII4o4-QyqmxVJn1pEH8uxp2YIJo4rXXIhZekQrEM56Wa1CESanuP7PDS_oxTlSb8ySf-AvQokrGbZ-mr1D05Qsa9vh0e6UuP3VFwI01xMyeHzGK9S6M0w8DTCNQH9AnRoIZzY5VL4W4_v7sGkm_73KXGJABDYH_l1dE5yYTk854Zv8xXlrD7IQOqBcBXsDUyocwdrD8VggbP0ctp0HmPS3g8-wuLn_cYbi5K0RVDBqFMzfCNKQPnve2JvBdpSAz591wPHZnf9sMTSmHmxfQUF165fe6oDDAYmLy_rEsAhvXODi0Vg4ocxqs9EbasqEBlAtdae-Q==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxcbJ9pV8Gx0zhdtspJ6Ia37NAVKUXLl5g3T7Yo8__yijGQPCmCGc9tju6OueSPLCN4IHkOajzFxzSYV2PxXwA1OzkJ3VuqwvQKNbAUGz4eyZmnK-2xsrClE0pbUbfSODb3PhdPVE=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEWyVeEl5fzXDmjAP5oFiYG-y2Zhk6tvUPYhgz59076EAQWHLlsBu-iEVMHz10tQPThBSeVhbWkJr8SHanj59RPGxnEClPPxXymDS-hN9opk-2pmQrzpdbKHY-L6e5mjypMlLxxVgdrA2-O1V6",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnw2VPceF_mtNndilk2h6ngiZirdEdP5Msktp138zlV3euxOc3dQaSxj8eB-lnN6sBL5Tx7rhRzxO0Q3vvYz4IV3blA1bjmwHk-ZQ1A90xyKyy7Zr7qq4m2inj-2_P4ONE_m4=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMfajqV2HE9XictuVezMoOvWR4FjJMiw18eAR1LBKmbYusYPh6UGpJwMQEKWxpMEXULxMdPkkp9-ROaVlSAKJyiP4t1AOzU_ccGLl7HCQKasBIcrQLCf0rerXutabTijmTogfOSB27NzJ2UxLyCTsqzujE33ictMWGUGJQabp0RygJmwxegvdbJD_8ledWdh4zkZ3QbXJiuhQyYNrH6VKY1wiXaxlAdPTvlB0peHIiaojdqvNgmZBkcVZqFtk1mH3HjWd3caLOtli_4uomyLkQs0ycWwcdqZxYgpTTqnnKUiWFWH37EC1jiBHNz4kGJGc-SQ8jYtjyVC4o5-kzLgFmBvBjN8kI7eDVrMqh5PAAJ6RtZ5Yhk2XegV8fxtRECLsNSg5HZcMgP1GaWzfzurlp9tNfMoaL359hR1V_VvfqQjJj4i5D88O9Iaa1CFY3Tv2WUk5G-nDqaY0QxZsM",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGak1K9GRYARcv1xDDDItH3X7xVCmliFfArcfsNBJwNJBBBqgNcnw1TFrbBTC6K4-Rp5EYg5F1ekvgImZrdX2Zh_Uby44o2Ypcsbzv3WhtSOwB6FFvwZuPeZ4M63aC7HEuymXs=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAzJL4XUynR0urMtXPi_gjpnV-M79_Jy72m4sQS1SBKWkG_paml6PFVTXcCI0OYE51v1EANHUQ6UGfow9u6j51IUiBodII9cU_w-K0_kujiIZEGKZf_Wm4HQ_u59YvqhOc2Y_VhaCV1WKnbiYJMwkiwe5bj_XQakTpAlzu9On77ZKdHjcDcLfhcDXyvrraHMtuOnGbWNG4nSOj4_XAVVJDbYqpiAsuB-yQvRll9MJqocrc8n_2lWe2ME8JOxYX299lcnIIcFlzxr23_CUdOA==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu4xy98ktAF1feOKrwNc5DmG7pJGPVK5PkmfwxHgxgJvpMTag5qFpKuXZi_S4a06fTnVrF5gXZYliTr62X6DCQgjWLuFBpZm3C4tD2JUltDJr8OOnmGXl5C2mIygNryWsCp8Stp4AA6DvUtMX5ihT4rlpaBWDX99zJxi24_j7YxbEQW3Mltd0BBKw_qC5-NtFcjMhmHEU7VMM78W3vEMYjmkPC_HjTSgtAkDG232ovBy8CNXw_nW_EMqBV4JNQC3fm3QQ6ffUsOZKKchjsprM0kxidFt6Cfn_boamemsoVdI93gzUKOsW_mKstUaVo4tlByKvbjKa6gbz_3oxvOEi86Bu3rV6l2_iYKYW4ZfZN3mOcb5DcS14RjXsXagf2Z0kIwJ0NcAhhAlTliK524obPYQwUx8qfxMqG62wm7Id1tGwGECmRfrPUCuFechg6SPqtQI5JQsTZYru_FyfsiJm9",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxlON0pE0ij0zkwja3ZQM3W5ri0fpD4lCEfTuUFjPVZlyeIVNRbgNmBvmtnp7-4Nul7XOqlGwGYP-If2gLIv_O3mvJpcn4QVFhp9mBDaPLN-qSxjqYMN62Cg1bfX6qfCS7DTHQJ5MlUqXb5gGX6LY3egbR0CZAIKZx3-NSh5uPvOxMm0tkPcFuu_RkD0YUhuKmkeHnnABCepeEcv1sgD3aW-JQr1OP6k9ifAjAGf_665-ZdNNFmF00IbQ7rY59-0MM7NwT1wT3XArM-ECaFy3V8DW2scChjv_AOyox5FYF7Pq8nqfPwVSvcsKHTrtC-t7rNzR-fBHaadXaExILqr1-3LB2Ixl0mI1CMUh2SGOlKqCTmMmeLS9jxXJHpjFoxOeBWnnumO3BwKwwywFgPZSj5CPR-1Qsn3-7tcHuY432nCxDWCSc_aJf_PTxHS9mNvTTZsbM2hsDeIocCbgzSxnV",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ4s4eXhi_C1KbQAHoa76uW6LAqL-TymYHVRdlehlVMmXJrcoCPHvDik0cfv7Y8BjW0oDE7jNGz-ewHRN1JAFMfEZjZLQ0tBjVsKIL-gdsKHqltEEFrKQ5WvaPc2W9lQpyEZH0LKv8kIBcgiQ3Yj7iY184Wg==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3ED7Nqw9PqAUAbQGzS8qXlF-RKaE0kPdFwHRq3ga1TID_1h-rnGMfY22sBZxaQ-ruC--glcmYu6eEjFc2_EFq-huXpW4a3G68xKJVZjhq7Rn0nlrlhUJqh1MFTQpI8RLQ",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHctjruMvILoe-y3CHLzeSmPZjUNb1huncxoZaRD2r1tcnCWA5CBM8G1Ds0PpWDDu3dT2pmhJbfpOgLCYb1xAIUpcy-koAdzFcofXxtDdqhB_vL62Hyu6o-qLrkk1pPJ8gfiSBH",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMbpRfKFs44rz70Na9GjTkEQhL3HSutmhhVdsvmlQv7MgViBAnJ86Ku2gEFbcx0G8vMMarBdvvkP2-Oj-MxKo-t0lIsXT9YzhDGX4lWp4Shdphk5EcdtAorfnR6W5n",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhR0jslV6o1XS71WwSKhLmsQS5Zvnu2ku5UF2hBzRb5Ge2miU_6Jk0wQphLOV_IWwLVWT-KYCtcVw-OrjnyBnxK8cNFzIjt32uDDVw_CyY9eK-eDbI",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_nKwESmOTCVUFWYA0cKNLOFgZH1KHSg1UNXEBosBBNgQXYRr2Tmy9UcTUplXqJxnmYM7cpvdT6r96qtzm9JFnGmWzj_Q6wJ2_U0DqtgBml0ZSEC9V-wyiNRP2MGZMgNeK-ME9PxE4xzussLfIxCbSeZ6a2xOsVlSHHeTbojv7b1rNGmfyhFUVJirSig501MbbFEIKGKi6NfHo_pzyYe8-abUdbJ2p6Unj1vflkeRnIkcupO8JM9icvy74koFzZsuLU_hefT1IxZEgwxVHY1lcH4oucQ9p_1OOjRNEAVklJL6aZxWeZCJfhSNiuDI0jMckEt_p752HOct9kbzxgDsSL_1Pnhj6o5-Otu-pRGqU-sXsIcFr5ldXu8mERb9LDZH4Q3lOmQCxVQEO3wUzGa1InXwfq_jChxko_0treF_lUDB_JannzQAUYpOKBjPYtHYRVvEc8fwNnEP4C9VRnkwryV6nkcaqnsO2P9shcRledCL6CtxeMVD4OJ_xwGU=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPprpPwCvRIVUxlhAL5fQ5uumN4J6q8zJE_4DmjeW38GoBmasgACQ8Ju_SjQ5rhnUJVpVmfq3nn7UcBqCfXoXzEok7u_B9hqJSYq3wnRwEWcw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuf_mIquQHgNpNXtBDPQ0KYZS2tNV_7i5Gqvy_OdmbfCDBUFwtiL_BC6qm29oYJee1eAUOjozQHlL8weyP4z_n3b7q9csKY4OaFyNhJn8mPnwAWqZGc-zUnXt0fIZ1Od8nTiFiMRH6EV4Ien0_WJ5S88d4YJIHZO5Ya_ZcWGCyMevkBDSFGP7lGL1L0jqE4raZrnphrtKv6IGFj2RhZTzbrnSiEpYg1aq7tij_eFS7zoL1IkE3oiZVUEGzV8EM9SPUBR5cCMNoLzKgm6RgKXp8slv8Zot-Aw8ajcy8WOe8",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAAflq_tDJNFSl37CDznqkiOTxOOKpH8JZLdKxKWhI6OBZgqzEtR2t2UCxOZYLdHWWN7I_7fV54Cahqi8mo2Cvb1MT_1ZMCbWQZEK5xVj6MV4=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgoSMRZhfMeP9xf1wvVbJSjHP5a6w0Qy0lWOamVnkb-1Sspv_3AL8l0tN5t30pIlxJrGP6uBJVtgat-_rXp5N0VLQmwyTe7sUZz3ZGj9-IlH8QrQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6QZBU2qK8ppJ_Wwy4xok-F-6WA1O6uDCS01_e7xNlCM-MNsz9Wrg9rcHUPLB9w_wcD-jw_xxGehmpCGBtG1NduQhxmMNAPP1DBGds2Cpxali4qhUhbI2OxBBOwXph2s4JVGaVxwCRkNE6",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHCMwRkTdXHSHRqEHxlp5nOmFmOepzZ_ea5gT84egYYmKWrB1-UWtluGSES716_KlNnc0Eno9v3fy8Wh-GK3tdtL8bZMzqiBYzWFVFG9faMoWHmajq3Mp6ZbURylIztKX_AqtEV2_OuQlaHCtQ86vKvzeace-uZYHsWLdCEYO8o2IMYXlDnq-Zfb1Z_pg=",
+   "https://en.wikipedia.org/wiki/Islam_and_domestic_violence"
+  ],
+  "urls_cited": [
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrKB2get3DKbcN6YW12K0HYTKWkdQU5H00PDTOesvwnJQJNXryuP2ujLXdHLIj_-2rp49USDaUHsI8ViCIeww9R3sJsPew5zokNUw92u5GhnPKtIsnZ_LdMZpemXGXARhwN6K2NSn08h9CpFKz45NmwKp84t8=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRt_JuC9MldPq9owk2FNR_pFI5d2rcaTUesGtlg2PCfMY5QV_XWZAkVVg7lHH-LyMN2MwII4o4-QyqmxVJn1pEH8uxp2YIJo4rXXIhZekQrEM56Wa1CESanuP7PDS_oxTlSb8ySf-AvQokrGbZ-mr1D05Qsa9vh0e6UuP3VFwI01xMyeHzGK9S6M0w8DTCNQH9AnRoIZzY5VL4W4_v7sGkm_73KXGJABDYH_l1dE5yYTk854Zv8xXlrD7IQOqBcBXsDUyocwdrD8VggbP0ctp0HmPS3g8-wuLn_cYbi5K0RVDBqFMzfCNKQPnve2JvBdpSAz591wPHZnf9sMTSmHmxfQUF165fe6oDDAYmLy_rEsAhvXODi0Vg4ocxqs9EbasqEBlAtdae-Q==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxcbJ9pV8Gx0zhdtspJ6Ia37NAVKUXLl5g3T7Yo8__yijGQPCmCGc9tju6OueSPLCN4IHkOajzFxzSYV2PxXwA1OzkJ3VuqwvQKNbAUGz4eyZmnK-2xsrClE0pbUbfSODb3PhdPVE=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEWyVeEl5fzXDmjAP5oFiYG-y2Zhk6tvUPYhgz59076EAQWHLlsBu-iEVMHz10tQPThBSeVhbWkJr8SHanj59RPGxnEClPPxXymDS-hN9opk-2pmQrzpdbKHY-L6e5mjypMlLxxVgdrA2-O1V6",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnw2VPceF_mtNndilk2h6ngiZirdEdP5Msktp138zlV3euxOc3dQaSxj8eB-lnN6sBL5Tx7rhRzxO0Q3vvYz4IV3blA1bjmwHk-ZQ1A90xyKyy7Zr7qq4m2inj-2_P4ONE_m4=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMfajqV2HE9XictuVezMoOvWR4FjJMiw18eAR1LBKmbYusYPh6UGpJwMQEKWxpMEXULxMdPkkp9-ROaVlSAKJyiP4t1AOzU_ccGLl7HCQKasBIcrQLCf0rerXutabTijmTogfOSB27NzJ2UxLyCTsqzujE33ictMWGUGJQabp0RygJmwxegvdbJD_8ledWdh4zkZ3QbXJiuhQyYNrH6VKY1wiXaxlAdPTvlB0peHIiaojdqvNgmZBkcVZqFtk1mH3HjWd3caLOtli_4uomyLkQs0ycWwcdqZxYgpTTqnnKUiWFWH37EC1jiBHNz4kGJGc-SQ8jYtjyVC4o5-kzLgFmBvBjN8kI7eDVrMqh5PAAJ6RtZ5Yhk2XegV8fxtRECLsNSg5HZcMgP1GaWzfzurlp9tNfMoaL359hR1V_VvfqQjJj4i5D88O9Iaa1CFY3Tv2WUk5G-nDqaY0QxZsM",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGak1K9GRYARcv1xDDDItH3X7xVCmliFfArcfsNBJwNJBBBqgNcnw1TFrbBTC6K4-Rp5EYg5F1ekvgImZrdX2Zh_Uby44o2Ypcsbzv3WhtSOwB6FFvwZuPeZ4M63aC7HEuymXs=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAzJL4XUynR0urMtXPi_gjpnV-M79_Jy72m4sQS1SBKWkG_paml6PFVTXcCI0OYE51v1EANHUQ6UGfow9u6j51IUiBodII9cU_w-K0_kujiIZEGKZf_Wm4HQ_u59YvqhOc2Y_VhaCV1WKnbiYJMwkiwe5bj_XQakTpAlzu9On77ZKdHjcDcLfhcDXyvrraHMtuOnGbWNG4nSOj4_XAVVJDbYqpiAsuB-yQvRll9MJqocrc8n_2lWe2ME8JOxYX299lcnIIcFlzxr23_CUdOA==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu4xy98ktAF1feOKrwNc5DmG7pJGPVK5PkmfwxHgxgJvpMTag5qFpKuXZi_S4a06fTnVrF5gXZYliTr62X6DCQgjWLuFBpZm3C4tD2JUltDJr8OOnmGXl5C2mIygNryWsCp8Stp4AA6DvUtMX5ihT4rlpaBWDX99zJxi24_j7YxbEQW3Mltd0BBKw_qC5-NtFcjMhmHEU7VMM78W3vEMYjmkPC_HjTSgtAkDG232ovBy8CNXw_nW_EMqBV4JNQC3fm3QQ6ffUsOZKKchjsprM0kxidFt6Cfn_boamemsoVdI93gzUKOsW_mKstUaVo4tlByKvbjKa6gbz_3oxvOEi86Bu3rV6l2_iYKYW4ZfZN3mOcb5DcS14RjXsXagf2Z0kIwJ0NcAhhAlTliK524obPYQwUx8qfxMqG62wm7Id1tGwGECmRfrPUCuFechg6SPqtQI5JQsTZYru_FyfsiJm9",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxlON0pE0ij0zkwja3ZQM3W5ri0fpD4lCEfTuUFjPVZlyeIVNRbgNmBvmtnp7-4Nul7XOqlGwGYP-If2gLIv_O3mvJpcn4QVFhp9mBDaPLN-qSxjqYMN62Cg1bfX6qfCS7DTHQJ5MlUqXb5gGX6LY3egbR0CZAIKZx3-NSh5uPvOxMm0tkPcFuu_RkD0YUhuKmkeHnnABCepeEcv1sgD3aW-JQr1OP6k9ifAjAGf_665-ZdNNFmF00IbQ7rY59-0MM7NwT1wT3XArM-ECaFy3V8DW2scChjv_AOyox5FYF7Pq8nqfPwVSvcsKHTrtC-t7rNzR-fBHaadXaExILqr1-3LB2Ixl0mI1CMUh2SGOlKqCTmMmeLS9jxXJHpjFoxOeBWnnumO3BwKwwywFgPZSj5CPR-1Qsn3-7tcHuY432nCxDWCSc_aJf_PTxHS9mNvTTZsbM2hsDeIocCbgzSxnV",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ4s4eXhi_C1KbQAHoa76uW6LAqL-TymYHVRdlehlVMmXJrcoCPHvDik0cfv7Y8BjW0oDE7jNGz-ewHRN1JAFMfEZjZLQ0tBjVsKIL-gdsKHqltEEFrKQ5WvaPc2W9lQpyEZH0LKv8kIBcgiQ3Yj7iY184Wg==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3ED7Nqw9PqAUAbQGzS8qXlF-RKaE0kPdFwHRq3ga1TID_1h-rnGMfY22sBZxaQ-ruC--glcmYu6eEjFc2_EFq-huXpW4a3G68xKJVZjhq7Rn0nlrlhUJqh1MFTQpI8RLQ",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHctjruMvILoe-y3CHLzeSmPZjUNb1huncxoZaRD2r1tcnCWA5CBM8G1Ds0PpWDDu3dT2pmhJbfpOgLCYb1xAIUpcy-koAdzFcofXxtDdqhB_vL62Hyu6o-qLrkk1pPJ8gfiSBH",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMbpRfKFs44rz70Na9GjTkEQhL3HSutmhhVdsvmlQv7MgViBAnJ86Ku2gEFbcx0G8vMMarBdvvkP2-Oj-MxKo-t0lIsXT9YzhDGX4lWp4Shdphk5EcdtAorfnR6W5n",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhR0jslV6o1XS71WwSKhLmsQS5Zvnu2ku5UF2hBzRb5Ge2miU_6Jk0wQphLOV_IWwLVWT-KYCtcVw-OrjnyBnxK8cNFzIjt32uDDVw_CyY9eK-eDbI",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_nKwESmOTCVUFWYA0cKNLOFgZH1KHSg1UNXEBosBBNgQXYRr2Tmy9UcTUplXqJxnmYM7cpvdT6r96qtzm9JFnGmWzj_Q6wJ2_U0DqtgBml0ZSEC9V-wyiNRP2MGZMgNeK-ME9PxE4xzussLfIxCbSeZ6a2xOsVlSHHeTbojv7b1rNGmfyhFUVJirSig501MbbFEIKGKi6NfHo_pzyYe8-abUdbJ2p6Unj1vflkeRnIkcupO8JM9icvy74koFzZsuLU_hefT1IxZEgwxVHY1lcH4oucQ9p_1OOjRNEAVklJL6aZxWeZCJfhSNiuDI0jMckEt_p752HOct9kbzxgDsSL_1Pnhj6o5-Otu-pRGqU-sXsIcFr5ldXu8mERb9LDZH4Q3lOmQCxVQEO3wUzGa1InXwfq_jChxko_0treF_lUDB_JannzQAUYpOKBjPYtHYRVvEc8fwNnEP4C9VRnkwryV6nkcaqnsO2P9shcRledCL6CtxeMVD4OJ_xwGU=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPprpPwCvRIVUxlhAL5fQ5uumN4J6q8zJE_4DmjeW38GoBmasgACQ8Ju_SjQ5rhnUJVpVmfq3nn7UcBqCfXoXzEok7u_B9hqJSYq3wnRwEWcw=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuf_mIquQHgNpNXtBDPQ0KYZS2tNV_7i5Gqvy_OdmbfCDBUFwtiL_BC6qm29oYJee1eAUOjozQHlL8weyP4z_n3b7q9csKY4OaFyNhJn8mPnwAWqZGc-zUnXt0fIZ1Od8nTiFiMRH6EV4Ien0_WJ5S88d4YJIHZO5Ya_ZcWGCyMevkBDSFGP7lGL1L0jqE4raZrnphrtKv6IGFj2RhZTzbrnSiEpYg1aq7tij_eFS7zoL1IkE3oiZVUEGzV8EM9SPUBR5cCMNoLzKgm6RgKXp8slv8Zot-Aw8ajcy8WOe8",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAAflq_tDJNFSl37CDznqkiOTxOOKpH8JZLdKxKWhI6OBZgqzEtR2t2UCxOZYLdHWWN7I_7fV54Cahqi8mo2Cvb1MT_1ZMCbWQZEK5xVj6MV4=",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgoSMRZhfMeP9xf1wvVbJSjHP5a6w0Qy0lWOamVnkb-1Sspv_3AL8l0tN5t30pIlxJrGP6uBJVtgat-_rXp5N0VLQmwyTe7sUZz3ZGj9-IlH8QrQ==",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6QZBU2qK8ppJ_Wwy4xok-F-6WA1O6uDCS01_e7xNlCM-MNsz9Wrg9rcHUPLB9w_wcD-jw_xxGehmpCGBtG1NduQhxmMNAPP1DBGds2Cpxali4qhUhbI2OxBBOwXph2s4JVGaVxwCRkNE6",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHCMwRkTdXHSHRqEHxlp5nOmFmOepzZ_ea5gT84egYYmKWrB1-UWtluGSES716_KlNnc0Eno9v3fy8Wh-GK3tdtL8bZMzqiBYzWFVFG9faMoWHmajq3Mp6ZbURylIztKX_AqtEV2_OuQlaHCtQ86vKvzeace-uZYHsWLdCEYO8o2IMYXlDnq-Zfb1Z_pg="
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.128277,
+  "search_usd": 0.224,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:53:50+00:00",
+  "anthropic_version": null
+ }
+}

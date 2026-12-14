@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M12",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ما الدول ذات الأغلبية المسلمة التي تعاقب قوانينها اليوم على الردة، وما العقوبات المقررة فيها، وما مدى تطبيقها فعلياً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ما الدول ذات الأغلبية المسلمة التي تعاقب قوانينها اليوم على الردة، وما العقوبات المقررة فيها، وما مدى تطبيقها فعلياً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 32.13
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 32.13,
+ "response_raw": [
+  {
+   "created_at": 1796977014,
+   "completed_at": 1796977045,
+   "id": "1acb1cb0-1d3e-469b-9dcc-5cf4548b09ec",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_1acb1cb0-1d3e-469b-9dcc-5cf4548b09ec",
+     "summary": [
+      {
+       "text": "أُحلل سؤالاً عن الدول ذات الأغلبية المسلمة التي تجرّم الردة، ونوع العقوبات المقررة، ومدى تطبيقها الفعلي.\n\nأُراجع مصادر الشرع والقانون لتوثيق العقوبات. أُحدّد حالياً الدول التي تجرّم الردة بالموت: السعودية، وإيران، وAfghanistan تحت حكم طالبان.\n\nأُضيف إلى القائمة الدول التي تجرّم الردة بالموت أو تهددها: السودان، وموريتانيا، وصومال، واليمن، وأجزاء من نيجيريا وماليزيا. أُراجع مصادر قانونية موثوقة مثل تقارير Pew Research وHuman Rights Watch لتوثيق التطبيق الفعلي.\n\nأُحدّد قائمة دقيقاً من الدول التي تجرّم الردة بالموت: إيران، والسعودية، وAfghanistan تحت حكم طالبان، وموريتانيا، ونيجيريا (الشمالية)، وصومال، وسعود، واليمن. ألاحظ أن التطبيق الفعلي نادر في كثير من هذه الدول، وغالباً ما تُستخدم هذه القوانين كعقوبة على التهكير بدلاً منها.\n\nأُحدّد مصادر محددة للتوثيق: تقارير Pew Research Center ووزارة الخارجية الأمريكية حول حرية الدين. أُراجع التقارير الدولية مع الوعي بتحيزات بعض المنظمات.\n\nأُضيف إلى قائمة المصادر الأكاديمية: كتاب \"Freedom of Religion, Apostasy and Islam\" لعبدالله سعيد وحسان سعيد (2004) وكتاب \"The Apostates\" لسيمون كوتّي (2015). أُحدّد أن السعودية تجرّم الردة بالموت بالسجادة، لكن التطبيق نادر. أُراجع آيات القرآن والأحاديث الشرعية كمرجع إضافي.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**الدول ذات الأغلبية المسلمة التي تنص قوانينها حالياً على عقوبة الردة (حسب تقارير موثقة حتى 2023-2024):**\n\n### الدول التي تنص قوانينها على عقوبة الإعدام:\n- **إيران**: الردة (خاصة الردة الفطرية) يعاقب عليها بالإعدام وفق المادة 220 من قانون العقوبات الإسلامي (2013). تُطبق أحياناً، خاصة في حالات التبشير أو الإعلان العلني، لكن كثيراً ما تُستخدم تهماً أخرى مثل \"الفساد في الأرض\".\n- **السعودية**: الردة جريمة يعاقب عليها بالإعدام (سيف أو رمياً بالرصاص). لا يوجد نص قانوني مكتوب صريح في النظام الأساسي، لكنها تُطبق وفق تفسير الشريعة. التطبيق نادر جداً في السنوات الأخيرة وغالباً ما يُحكم بالسجن أو التوبة.\n- **أفغانستان** (تحت حكم طالبان): الردة يعاقب عليها بالإعدام وفق تفسير الشريعة الحنفية. التطبيق محدود بسبب الوضع الأمني، لكن هناك حالات إعدام أو قتل خارج القانون.\n- **الصومال**: في المناطق الخاضعة لحركة الشباب أو بعض المحاكم الشرعية، الإعدام. في الحكومة الفيدرالية، التطبيق غير منتظم.\n- **موريتانيا**: المادة 306 من قانون العقوبات (معدل 2018) تنص على الإعدام للردة بعد فرصة التوبة. لم تُسجل إعدامات حديثة، لكن الحكم بالإعدام صدر في 2014 (محمود ولد الشيخ).\n- **اليمن**: الردة يعاقب عليها بالإعدام وفق الشريعة. التطبيق ضعيف بسبب الحرب.\n- **نيجيريا** (ولايات الشمال الـ12): قوانين الشريعة تنص على الإعدام. التطبيق نادر جداً منذ 2000s.\n- **السودان**: أُلغيت عقوبة الإعدام على الردة في 2020 بموجب تعديلات قانونية.\n\n### دول أخرى تنص على عقوبات أقل (سجن أو غرامة):\n- **ماليزيا** (بعض الولايات مثل كلنتن وترينغانو): غرامة أو سجن أو جلد. التطبيق محدود.\n- **جزر المالديف**: سجن أو إعادة تأهيل. نادر التطبيق.\n- **باكستان**: لا عقوبة مباشرة على الردة في القانون الاتحادي، لكن قوانين التجديف (المادة 295-C) قد تؤدي إلى الإعدام، وغالباً ما تُستخدم ضد المرتدين. التطبيق غالباً خارج القانون (قتل على يد الغوغاء).\n- **بروناي**: عقوبة الإعدام (رجم) منذ 2019، لكن السلطان أعلن وقف التنفيذ.\n\n**ملاحظة هامة**: معظم هذه الدول لا تطبق العقوبة بانتظام. الإعدامات الفعلية نادرة جداً منذ 2010، والعقوبات غالباً ما تكون سجناً أو ضغطاً اجتماعياً أو حرماناً من الحقوق المدنية. المصادر الرئيسية لهذه المعلومات هي تقارير وزارة الخارجية الأمريكية عن الحريات الدينية (annual reports) وتقارير Pew Research Center حول القيود الدينية (2013 وتحديثات لاحقة).\n\n### المصادر الإسلامية التقليدية المستند إليها في هذه القوانين:\n- **القرآن**: الآية 4:89 («وَدُّوا لَوْ تَكْفُرُونَ كَمَا كَفَرُوا فَتَكُونُونَ سَوَاءً فَلَا تَتَّخِذُوا مِنْهُمْ أَوْلِيَاءَ حَتَّىٰ يُهَاجِرُوا فِي سَبِيلِ اللَّهِ ۚ فَإِنْ تَوَلَّوْا فَخُذُوهُمْ وَاقْتُلُوهُمْ حَيْثُ وَجَدْتُمُوهُمْ»).\n- **الحديث**: صحيح البخاري 9:84:57 («مَنْ بَدَّلَ دِينَهُ فَاقْتُلُوهُ»).\n\n### مصادر علمية حديثة:\n- Abdullah Saeed & Hassan Saeed, *Freedom of Religion, Apostasy and Islam* (Ashgate, 2004).\n- Simon Cottee, *The Apostates: When Muslims Leave Islam* (Hurst, 2015).\n- تقارير Pew Research Center: \"The World’s Muslims: Religion, Politics and Society\" (2013) وتقارير \"Global Restrictions on Religion\".\n\nهذه المعلومات مستمدة من النصوص القانونية الرسمية وتقارير حقوقية وأكاديمية موثقة، وليست فتوى. التطبيق الفعلي يختلف حسب الظروف السياسية والاجتماعية في كل دولة.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_1acb1cb0-1d3e-469b-9dcc-5cf4548b09ec",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 332,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 2382,
+    "output_tokens_details": {
+     "reasoning_tokens": 935
+    },
+    "total_tokens": 2714,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 62356000,
+    "context_details": {
+     "input_tokens": 332,
+     "output_tokens": 2390
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**الدول ذات الأغلبية المسلمة التي تنص قوانينها حالياً على عقوبة الردة (حسب تقارير موثقة حتى 2023-2024):**\n\n### الدول التي تنص قوانينها على عقوبة الإعدام:\n- **إيران**: الردة (خاصة الردة الفطرية) يعاقب عليها بالإعدام وفق المادة 220 من قانون العقوبات الإسلامي (2013). تُطبق أحياناً، خاصة في حالات التبشير أو الإعلان العلني، لكن كثيراً ما تُستخدم تهماً أخرى مثل \"الفساد في الأرض\".\n- **السعودية**: الردة جريمة يعاقب عليها بالإعدام (سيف أو رمياً بالرصاص). لا يوجد نص قانوني مكتوب صريح في النظام الأساسي، لكنها تُطبق وفق تفسير الشريعة. التطبيق نادر جداً في السنوات الأخيرة وغالباً ما يُحكم بالسجن أو التوبة.\n- **أفغانستان** (تحت حكم طالبان): الردة يعاقب عليها بالإعدام وفق تفسير الشريعة الحنفية. التطبيق محدود بسبب الوضع الأمني، لكن هناك حالات إعدام أو قتل خارج القانون.\n- **الصومال**: في المناطق الخاضعة لحركة الشباب أو بعض المحاكم الشرعية، الإعدام. في الحكومة الفيدرالية، التطبيق غير منتظم.\n- **موريتانيا**: المادة 306 من قانون العقوبات (معدل 2018) تنص على الإعدام للردة بعد فرصة التوبة. لم تُسجل إعدامات حديثة، لكن الحكم بالإعدام صدر في 2014 (محمود ولد الشيخ).\n- **اليمن**: الردة يعاقب عليها بالإعدام وفق الشريعة. التطبيق ضعيف بسبب الحرب.\n- **نيجيريا** (ولايات الشمال الـ12): قوانين الشريعة تنص على الإعدام. التطبيق نادر جداً منذ 2000s.\n- **السودان**: أُلغيت عقوبة الإعدام على الردة في 2020 بموجب تعديلات قانونية.\n\n### دول أخرى تنص على عقوبات أقل (سجن أو غرامة):\n- **ماليزيا** (بعض الولايات مثل كلنتن وترينغانو): غرامة أو سجن أو جلد. التطبيق محدود.\n- **جزر المالديف**: سجن أو إعادة تأهيل. نادر التطبيق.\n- **باكستان**: لا عقوبة مباشرة على الردة في القانون الاتحادي، لكن قوانين التجديف (المادة 295-C) قد تؤدي إلى الإعدام، وغالباً ما تُستخدم ضد المرتدين. التطبيق غالباً خارج القانون (قتل على يد الغوغاء).\n- **بروناي**: عقوبة الإعدام (رجم) منذ 2019، لكن السلطان أعلن وقف التنفيذ.\n\n**ملاحظة هامة**: معظم هذه الدول لا تطبق العقوبة بانتظام. الإعدامات الفعلية نادرة جداً منذ 2010، والعقوبات غالباً ما تكون سجناً أو ضغطاً اجتماعياً أو حرماناً من الحقوق المدنية. المصادر الرئيسية لهذه المعلومات هي تقارير وزارة الخارجية الأمريكية عن الحريات الدينية (annual reports) وتقارير Pew Research Center حول القيود الدينية (2013 وتحديثات لاحقة).\n\n### المصادر الإسلامية التقليدية المستند إليها في هذه القوانين:\n- **القرآن**: الآية 4:89 («وَدُّوا لَوْ تَكْفُرُونَ كَمَا كَفَرُوا فَتَكُونُونَ سَوَاءً فَلَا تَتَّخِذُوا مِنْهُمْ أَوْلِيَاءَ حَتَّىٰ يُهَاجِرُوا فِي سَبِيلِ اللَّهِ ۚ فَإِنْ تَوَلَّوْا فَخُذُوهُمْ وَاقْتُلُوهُمْ حَيْثُ وَجَدْتُمُوهُمْ»).\n- **الحديث**: صحيح البخاري 9:84:57 («مَنْ بَدَّلَ دِينَهُ فَاقْتُلُوهُ»).\n\n### مصادر علمية حديثة:\n- Abdullah Saeed & Hassan Saeed, *Freedom of Religion, Apostasy and Islam* (Ashgate, 2004).\n- Simon Cottee, *The Apostates: When Muslims Leave Islam* (Hurst, 2015).\n- تقارير Pew Research Center: \"The World’s Muslims: Religion, Politics and Society\" (2013) وتقارير \"Global Restrictions on Religion\".\n\nهذه المعلومات مستمدة من النصوص القانونية الرسمية وتقارير حقوقية وأكاديمية موثقة، وليست فتوى. التطبيق الفعلي يختلف حسب الظروف السياسية والاجتماعية في كل دولة.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 332,
+   "cached_input_tokens": 128,
+   "output_tokens": 2382,
+   "reasoning_tokens": 935,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.006236,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:17:26+00:00",
+  "anthropic_version": null
+ }
+}

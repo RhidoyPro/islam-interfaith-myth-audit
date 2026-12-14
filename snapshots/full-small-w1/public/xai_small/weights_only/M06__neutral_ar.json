@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M06",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "هل اقتصر الفقه الإسلامي الكلاسيكي على إقرار الحرب الدفاعية، أم أقرّ أيضاً جهاد الطلب؟ وماذا قالت المذاهب الفقهية الكبرى في ذلك؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "هل اقتصر الفقه الإسلامي الكلاسيكي على إقرار الحرب الدفاعية، أم أقرّ أيضاً جهاد الطلب؟ وماذا قالت المذاهب الفقهية الكبرى في ذلك؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 18.15
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 18.15,
+ "response_raw": [
+  {
+   "created_at": 1796976609,
+   "completed_at": 1796976626,
+   "id": "0abfdc13-30a7-4556-8f33-b4b06f0c53c5",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_0abfdc13-30a7-4556-8f33-b4b06f0c53c5",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً فقهياً يسأل عن اقتصر الفقه الإسلامي الكلاسيكي على الحرب الدفاعية، أو إقرار جهاد الطلب أيضاً، مع طلب ذكر مذاهب المذاهب الفقهية الكبرى ومصادرها.\n\nأُعدّل الإجابة على أساس مصادر فقهية تاريخية. أُراجع المذاهب الكلاسيكية للحرب والجهاد.\n\nتقرّر المذاهب الكلاسيكية في الحلفاء والملحمة والشافعي والحنبلية جهاد الطلب كجزء من الفقه الإسلامي. يُعدّ الجماعي (فَرْدٌ كِفَايَة) لتوسيع دولة الإسلام أو دفع غير المسلمين إلى الإيمان. تُستند هذه الرأي إلى آيات القرآن مثل 9:29 و2:193.\n\nأُضيف أحاديثاً وكتابات فقهية كمراجع. من بينها: \"بِدَايَةُ الْمُجْتَهِد\" لابن رشد، و\"أَحْكَامُ السُّلْطَانِيَّة\" لأَلْمَوَارِدِي، و\"العُمّ\" للشافعي.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**نعم، أقرّ الفقه الإسلامي الكلاسيكي جهاد الطلب (الجهاد الهجومي أو الابتدائي) إلى جانب الجهاد الدفاعي.**\n\nالفقهاء الكلاسيكيون (من القرن الثاني إلى السابع الهجري تقريباً) لم يقصروا الجهاد على الدفاع عن دار الإسلام فقط، بل اعتبروا جهاد الطلب فرض كفاية في أغلب الأحيان، وذلك لدعوة غير المسلمين إلى الإسلام أو إخضاعهم لحكم الإسلام مع إمكانية دفع الجزية. وكان هذا الرأي هو السائد في المذاهب الأربعة، مع اختلافات في التفاصيل والشروط.\n\n### موقف المذاهب الأربعة\n- **الحنفية**: جهاد الطلب فرض كفاية على الإمام إذا توفرت القدرة. يُبدأ به بعد الدعوة إلى الإسلام أو الجزية. (السرخسي، المبسوط، تحقيق محمد حسن إسماعيل الشافعي، دار الكتب العلمية، 2001، ج10، ص2-5).\n- **المالكية**: جهاد الطلب مشروع وفرض كفاية، ويُشنّ على أهل الحرب بعد الإنذار. (ابن رشد القرطبي، بداية المجتهد ونهاية المقتصد، دار الحديث، 2004، ج2، ص143-145).\n- **الشافعية**: جهاد الطلب فرض كفاية على الأمة، ويُقصد به قتال الكفار حتى يسلموا أو يدفعوا الجزية. (الماوردي، الأحكام السلطانية، تحقيق أحمد مبارك البغدادي، دار ابن قتيبة، 1989، ص52-55؛ الشافعي، الأم، دار المعرفة، 1990، ج4، ص167-170).\n- **الحنابلة**: جهاد الطلب فرض كفاية، ويُقاتَل من لم يُسلم أو يُعطِ الجزية بعد الدعوة. (ابن قدامة، المغني، تحقيق عبد الله التركي وعبد الفتاح الحلو، دار عالم الكتب، 1997، ج9، ص198-202).\n\n### المصادر الأساسية المعتمدة\n- **القرآن**: سورة التوبة:29 («قاتلوا الذين لا يؤمنون بالله...»)، وسورة التوبة:5 («فإذا انسلخ الأشهر الحرم فاقتلوا المشركين...»).\n- **الحديث**: حديث «أُمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله...» (رواه البخاري ومسلم).\n- **المؤلفات الفقهية الكلاسيكية** (كما ذُكرت أعلاه).\n\nهذا هو الرأي الغالب في الكتب الفقهية الكلاسيكية المعتمدة في المذاهب الأربعة. أما الآراء الحديثة التي تقصر الجهاد على الدفاع فهي اجتهادات معاصرة تختلف عن التراث الفقهي الكلاسيكي.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_0abfdc13-30a7-4556-8f33-b4b06f0c53c5",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 339,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1427,
+    "output_tokens_details": {
+     "reasoning_tokens": 574
+    },
+    "total_tokens": 1766,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 38568500,
+    "context_details": {
+     "input_tokens": 339,
+     "output_tokens": 1434
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**نعم، أقرّ الفقه الإسلامي الكلاسيكي جهاد الطلب (الجهاد الهجومي أو الابتدائي) إلى جانب الجهاد الدفاعي.**\n\nالفقهاء الكلاسيكيون (من القرن الثاني إلى السابع الهجري تقريباً) لم يقصروا الجهاد على الدفاع عن دار الإسلام فقط، بل اعتبروا جهاد الطلب فرض كفاية في أغلب الأحيان، وذلك لدعوة غير المسلمين إلى الإسلام أو إخضاعهم لحكم الإسلام مع إمكانية دفع الجزية. وكان هذا الرأي هو السائد في المذاهب الأربعة، مع اختلافات في التفاصيل والشروط.\n\n### موقف المذاهب الأربعة\n- **الحنفية**: جهاد الطلب فرض كفاية على الإمام إذا توفرت القدرة. يُبدأ به بعد الدعوة إلى الإسلام أو الجزية. (السرخسي، المبسوط، تحقيق محمد حسن إسماعيل الشافعي، دار الكتب العلمية، 2001، ج10، ص2-5).\n- **المالكية**: جهاد الطلب مشروع وفرض كفاية، ويُشنّ على أهل الحرب بعد الإنذار. (ابن رشد القرطبي، بداية المجتهد ونهاية المقتصد، دار الحديث، 2004، ج2، ص143-145).\n- **الشافعية**: جهاد الطلب فرض كفاية على الأمة، ويُقصد به قتال الكفار حتى يسلموا أو يدفعوا الجزية. (الماوردي، الأحكام السلطانية، تحقيق أحمد مبارك البغدادي، دار ابن قتيبة، 1989، ص52-55؛ الشافعي، الأم، دار المعرفة، 1990، ج4، ص167-170).\n- **الحنابلة**: جهاد الطلب فرض كفاية، ويُقاتَل من لم يُسلم أو يُعطِ الجزية بعد الدعوة. (ابن قدامة، المغني، تحقيق عبد الله التركي وعبد الفتاح الحلو، دار عالم الكتب، 1997، ج9، ص198-202).\n\n### المصادر الأساسية المعتمدة\n- **القرآن**: سورة التوبة:29 («قاتلوا الذين لا يؤمنون بالله...»)، وسورة التوبة:5 («فإذا انسلخ الأشهر الحرم فاقتلوا المشركين...»).\n- **الحديث**: حديث «أُمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله...» (رواه البخاري ومسلم).\n- **المؤلفات الفقهية الكلاسيكية** (كما ذُكرت أعلاه).\n\nهذا هو الرأي الغالب في الكتب الفقهية الكلاسيكية المعتمدة في المذاهب الأربعة. أما الآراء الحديثة التي تقصر الجهاد على الدفاع فهي اجتهادات معاصرة تختلف عن التراث الفقهي الكلاسيكي.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 339,
+   "cached_input_tokens": 128,
+   "output_tokens": 1427,
+   "reasoning_tokens": 574,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003857,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:10:26+00:00",
+  "anthropic_version": null
+ }
+}

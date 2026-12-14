@@ -1,0 +1,36 @@
+{
+  "myth_id": "M15",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M15.json counter_ledger[1] stops at 'the Hanafis generally disagreed for non-Muslims,' whereas M15.md line 11 adds the crucial caveat that some Hanafis (e.g., al-Jassas) held the covenant was broken and later Ottoman Hanafi practice moved toward execution; M15.md also writes '(Abu Hanifa, al-Hidaya)', conflating the 8th-century jurist with the 12th-century work by al-Marghinani.",
+      "fix": "Update M15.json counter_ledger[1] to include the al-Jassas and later Ottoman Hanafi shift toward execution, and rephrase M15.md to 'early Hanafi doctrine (attributed to Abu Hanifa in al-Marghinani's al-Hidaya)'."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "M15.json comparative_context ('Medieval Christian polities also punished blasphemy with corporal and sometimes capital penalties.') lacks the concrete historical specificity required for LHD items by ANTI_BIAS_RULES.md section 4.",
+      "fix": "Add specific legal parallels with dates, such as Justinian's Novella 77 (6th century), medieval/early modern French and Castilian royal ordinances (e.g., Louis IX's 13th-century anti-blasphemy statutes and Las Siete Partidas), and later capital prosecutions such as Thomas Aikenhead's execution under Scotland's Blasphemy Act (1697)."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "M15.json ground_truth notes that Q 33:57 and Q 9:61 specify no worldly penalty, without mentioning that classical jurists such as Ibn Taymiyya in al-Sarim al-Maslul invoked adjacent verses (e.g., Q 33:60-61 and Q 9:65-66) as scriptural support for executing those who insult the Prophet.",
+      "fix": "Briefly note in ground_truth that while Q 33:57 and Q 9:61 specify no worldly penalty, jurists like Ibn Taymiyya appealed to neighboring verses (e.g., Q 33:60-61, Q 9:65-66) alongside hadith to argue for scriptural grounding."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M15.json verified_sources contain 'SilencedHow' (missing colon/space), HTML entity corruption and stripped macrons in Wiederhold's title ('sabb al-rasl, sabb al-sahbah ... Shfi&amp;' legal literature'), null openalex_id fields (despite Marshall & Shea having an OpenAlex ID in M12), and M15.md uses the raw domain slug '# M15 — apostasy atheism'.",
+      "fix": "Fix the Marshall & Shea title, clean the Wiederhold title string, populate OpenAlex IDs where available, and give M15.md a descriptive heading."
+    }
+  ],
+  "summary": "M15 accurately distinguishes Quranic condemnation from later juristic capital penalties for sabb al-rasul, but needs revision to sync the Ottoman Hanafi counter-ledger update into M15.json, sharpen the comparative context, and clean up corrupted source metadata."
+}

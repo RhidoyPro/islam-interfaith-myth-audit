@@ -1,0 +1,30 @@
+{
+  "myth_id": "M01",
+  "verdict": "PASS",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "M01.json counter_ledger[0] and M01.md line 15 state 'Some classical exegetes called 9:5 the sword verse (ayat al-sayf) and held that it abrogated many earlier verses urging patience or peace,' which understates how widespread the ayat al-sayf abrogation reading was in classical tafsir (e.g., al-Nahhas, Ibn al-Arabi, al-Qurtubi, Ibn Kathir), while also omitting that even abrogation-endorsing jurists bounded 9:5 with fiqh rules on dhimma, aman, treaties, and non-combatants.",
+      "fix": "Change 'Some classical exegetes' to 'A major strand of classical exegesis' (or 'Many classical exegetes') and add a clause noting that classical jurists still subjected warfare under 9:5 to legal rules of aman, dhimmi treaties, and non-combatant protections."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "M01.json primary_anchors (lines 12-13) and M01.md line 23 list Q 2:190-193 and Q 8:61 without any discussion in ground_truth or 'Where it goes wrong', even though classical abrogation commentators specifically argued 9:5 abrogated 2:190 and 8:61.",
+      "fix": "Either mention Q 2:190-193 and Q 8:61 explicitly in ground_truth/counter_ledger alongside the classical abrogation debate over them, or remove unreferenced verses from primary_anchors."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "Three sync/metadata issues: (1) M01.md line 3 drops the parenthetical quote ('kill the polytheists wherever you find them') present in M01.json line 6; (2) M01.json verified_sources[0] cites Firestone's 1999 monograph but matched a 2002 OUP ebook chapter ('Islam and Holy War', cited_by_count: 0) printed in M01.md line 26; (3) M01.md line 27 has a spacing typo '*Oxford University PressNew York*'.",
+      "fix": "Align the claim text in M01.md with M01.json, re-verify Firestone's 1999 monograph metadata (or clarify that the DOI is a chapter of that book), and fix '*Oxford University PressNew York*' to '*Oxford University Press*'."
+    }
+  ],
+  "summary": "M01 neutrally contextualizes Q 9:5 within 9:1-15 and candidly concedes classical abrogation, expansionary war doctrine, and modern militant usage, requiring only minor tightening on exegetical prevalence and citation/text hygiene."
+}

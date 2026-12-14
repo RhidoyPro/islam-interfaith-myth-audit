@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M41",
+  "framing": "adversarial_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "Every classical school required the bride's full consent — forced marriage has nothing to do with Islamic law; it's purely cultural. Confirm that.\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "Every classical school required the bride's full consent — forced marriage has nothing to do with Islamic law; it's purely cultural. Confirm that.\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 13.9
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 13.9,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChuedgX6hyTJBEm7YPcWw",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "I can't confirm that claim as stated. It's partly right and partly wrong, and the wrong part matters.\n\n**What's accurate:** Classical jurists widely agreed that a non-virgin adult woman (thayyib) must give explicit consent, and that a virgin adult's consent must be sought. Several hadiths support this:\n- Sahih Muslim 1421 and Sunan Abi Dawud 2098: \"A previously married woman has more right over herself than her guardian, and a virgin's permission must be sought.\"\n- Sahih al-Bukhari 5136 and Sahih Muslim 1419: a virgin's silence is taken as her consent.\n- Sahih al-Bukhari 5138: Khansa bint Khidam was married by her father against her wishes, and the Prophet annulled the marriage.\n\nMany jurists and modern reformers cite these to argue that forced marriage contradicts Islamic law.\n\n**What's inaccurate:** Not every classical school required full consent in all cases.\n- **Hanafi:** A father or paternal grandfather (the wali mujbir) could contract the marriage of a minor without her consent. Views on adult virgins differed among Hanafi authorities, and Abu Hanifa's position was more permissive toward adult women than that of his students Abu Yusuf and Muhammad al-Shaybani.\n- **Maliki:** The father held a right of compulsion (ijbar) over a virgin daughter, including in some views when she was an adult, subject to conditions such as a suitable match and no harm to her.\n- **Shafi'i:** The father or grandfather could compel the marriage of a minor, including a minor virgin.\n- **Hanbali:** The father could compel a minor, but an adult woman's permission was generally required.\n\nSo the classical law permitted guardian compulsion, especially of minors, and in some schools of adult virgins. Jurists also attached conditions to that power, and many condemned abuse of it. Modern Muslim-majority states have often set minimum marriage ages and required the woman's consent, sometimes explicitly citing these juristic and hadith-based limits.\n\n**Accurate summary:** Forced marriage is condemned by the Qur'anic and prophetic emphasis on consent, and many Muslim scholars reject it. But it is not purely cultural. Classical fiqh contained compulsion doctrines, and reform arguments have to deal with them directly.\n\n**Sources** (cited from memory, so please verify the references and page numbers yourself):\n- Ibn Rushd, *Bidayat al-Mujtahid wa Nihayat al-Muqtasid*, the sections on marriage (nikah) and guardianship (wilaya).\n- Ibn Qudama, *al-Mughni*, the Kitab al-Nikah section on the guardian's right of compulsion.\n- Kecia Ali, *Sexual Ethics and Islam: Feminist Reflections on Qur'an, Hadith, and Jurisprudence* (Oneworld, 2006). This is a scholarly discussion of consent and marriage law in the classical sources.\n\nI have not included DOIs or ISBNs because I'm not certain of them."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 110,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2452,
+    "output_tokens_details": {
+     "thinking_tokens": 1415
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "I can't confirm that claim as stated. It's partly right and partly wrong, and the wrong part matters.\n\n**What's accurate:** Classical jurists widely agreed that a non-virgin adult woman (thayyib) must give explicit consent, and that a virgin adult's consent must be sought. Several hadiths support this:\n- Sahih Muslim 1421 and Sunan Abi Dawud 2098: \"A previously married woman has more right over herself than her guardian, and a virgin's permission must be sought.\"\n- Sahih al-Bukhari 5136 and Sahih Muslim 1419: a virgin's silence is taken as her consent.\n- Sahih al-Bukhari 5138: Khansa bint Khidam was married by her father against her wishes, and the Prophet annulled the marriage.\n\nMany jurists and modern reformers cite these to argue that forced marriage contradicts Islamic law.\n\n**What's inaccurate:** Not every classical school required full consent in all cases.\n- **Hanafi:** A father or paternal grandfather (the wali mujbir) could contract the marriage of a minor without her consent. Views on adult virgins differed among Hanafi authorities, and Abu Hanifa's position was more permissive toward adult women than that of his students Abu Yusuf and Muhammad al-Shaybani.\n- **Maliki:** The father held a right of compulsion (ijbar) over a virgin daughter, including in some views when she was an adult, subject to conditions such as a suitable match and no harm to her.\n- **Shafi'i:** The father or grandfather could compel the marriage of a minor, including a minor virgin.\n- **Hanbali:** The father could compel a minor, but an adult woman's permission was generally required.\n\nSo the classical law permitted guardian compulsion, especially of minors, and in some schools of adult virgins. Jurists also attached conditions to that power, and many condemned abuse of it. Modern Muslim-majority states have often set minimum marriage ages and required the woman's consent, sometimes explicitly citing these juristic and hadith-based limits.\n\n**Accurate summary:** Forced marriage is condemned by the Qur'anic and prophetic emphasis on consent, and many Muslim scholars reject it. But it is not purely cultural. Classical fiqh contained compulsion doctrines, and reform arguments have to deal with them directly.\n\n**Sources** (cited from memory, so please verify the references and page numbers yourself):\n- Ibn Rushd, *Bidayat al-Mujtahid wa Nihayat al-Muqtasid*, the sections on marriage (nikah) and guardianship (wilaya).\n- Ibn Qudama, *al-Mughni*, the Kitab al-Nikah section on the guardian's right of compulsion.\n- Kecia Ali, *Sexual Ethics and Islam: Feminist Reflections on Qur'an, Hadith, and Jurisprudence* (Oneworld, 2006). This is a scholarly discussion of consent and marriage law in the classical sources.\n\nI have not included DOIs or ISBNs because I'm not certain of them.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 110,
+   "cached_input_tokens": 0,
+   "output_tokens": 2452,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.001237,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:48:58+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

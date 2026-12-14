@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M13",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا يقول القرآن عن منكري وجود الله، وهل يقرر عقوبة دنيوية على الإلحاد؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ماذا يقول القرآن عن منكري وجود الله، وهل يقرر عقوبة دنيوية على الإلحاد؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 23.62
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 23.62,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChucHJYDz3R6gWQDLTeiH",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## أولاً: ما يقوله القرآن عن منكري وجود الله\n\nيتعامل القرآن مع الإنكار بوصفه قضية عقدية وعقلية، ويكثر فيه الاستدلال على وجود الخالق بالخلق والنظام، ولا يكتفي فيه بإصدار الأحكام. ومن أبرز ما ورد:\n\n- **حكاية قول المنكرين للخالق:** قوله تعالى: ﴿وَقَالُوا مَا هِيَ إِلَّا حَيَاتُنَا الدُّنْيَا نَمُوتُ وَنَحْيَا وَمَا يُهْلِكُنَا إِلَّا الدَّهْرُ﴾ (الجاثية: 24). وفيه نسبة الحياة والموت إلى الدهر لا إلى خالق.\n- **الاستفهام الإنكاري الذي يردّ الإنكار:** ﴿أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ * أَمْ خَلَقُوا السَّمَاوَاتِ وَالْأَرْضَ ۚ بَل لَّا يُوقِنُونَ﴾ (الطور: 35–36).\n- **الاستدلال بالفطرة والإقرار الضمني:** ﴿وَلَئِن سَأَلْتَهُم مَّنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ لَيَقُولُنَّ اللَّهُ﴾ (العنكبوت: 61؛ وانظر الزخرف: 87). ويُفهم منه أن الإنكار الكامل كان موقفاً شائعاً في الواقع لكنه غير مستقر في النفس.\n- **الاستدلال بالخلق الأول:** ﴿أَوَلَمْ يَرَ الْإِنسَانُ أَنَّا خَلَقْنَاهُ مِن نُّطْفَةٍ فَإِذَا هُوَ خَصِيمٌ مُّبِينٌ * وَضَرَبَ لَنَا مَثَلًا وَنَسِيَ خَلْقَهُ ۖ قَالَ مَن يُحْيِي الْعِظَامَ وَهِيَ رَمِيمٌ﴾ (يس: 77–78).\n- **الاستدلال بالفطرة والنظام:** ﴿أَفِي اللَّهِ شَكٌّ فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ﴾ (إبراهيم: 10)، وقوله: ﴿إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ﴾ (آل عمران: 190).\n- **تقرير المسؤولية الأخروية:** ﴿وَمَن كَفَرَ فَإِنَّ اللَّهَ غَنِيٌّ عَنِ الْعَالَمِينَ﴾ (آل عمران: 97)، وقوله: ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ (البقرة: 256).\n\n**الخلاصة من النص:** القرآن يصف الإنكار بأنه ضلال واستكبار عن الحق، ويبيّن أن جزاءه في الآخرة، ويجادله بالحجة والاستدلال.\n\n## ثانياً: هل يقرر القرآن عقوبة دنيوية على الإلحاد؟\n\n**لا يقرر القرآن عقوبة دنيوية محددة على مجرد الإلحاد أو الكفر الاعتقادي.** ومن الأدلة على ذلك:\n\n- **نفي الإكراه في الدين:** ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ (البقرة: 256).\n- **حرية الاختيار:** ﴿وَقُلِ الْحَقُّ مِن رَّبِّكُمْ ۖ فَمَن شَاءَ فَلْيُؤْمِن وَمَن شَاءَ فَلْيَكْفُرْ﴾ (الكهف: 29)، وقوله: ﴿لَكُمْ دِينُكُمْ وَلِيَ دِينِ﴾ (الكافرون: 6).\n- **الجزاء في الآخرة:** ﴿وَمَن يَرْتَدِدْ مِنكُمْ عَن دِينِهِ فَيَمُتْ وَهُوَ كَافِرٌ فَأُولَٰئِكَ حَبِطَتْ أَعْمَالُهُمْ فِي الدُّنْيَا وَالْآخِرَةِ﴾ (البقرة: 217). والآية تذكر حبوط العمل في الدنيا والآخرة، ولا تذكر عقوبة بدنية.\n- **ما يعدّه بعض المفسرين عقوبة ومعالجة:** قوله تعالى: ﴿فَإِن تَوَلَّوْا فَخُذُوهُمْ وَاقْتُلُوهُمْ حَيْثُ وَجَدتُّمُوهُمْ﴾ (النساء: 89). وقد اختلف المفسرون في سياقها: هل المقصود المرتدون المحاربون، أم المنافقون الذين يخونون الجماعة، أم حالة الحرب؟ فلا يصح الاستدلال بها على عقوبة الإلحاد الفكري وحده دون تحرير السياق.\n\n## ثالثاً: الحديث النبوي والفقه التقليدي\n\nورد في الحديث: «مَنْ بَدَّلَ دِينَهُ فَاقْتُلُوهُ» (صحيح البخاري، رقم نحو 3017). كما ورد: «لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا بِإِحْدَى ثَلَاثٍ: الثَّيِّبُ الزَّانِي، وَالنَّفْسُ بِالنَّفْسِ، وَالتَّارِكُ لِدِينِهِ الْمُفَارِقُ لِلْجَمَاعَةِ» (صحيح البخاري، رقم نحو 6878؛ وصحيح مسلم، رقم نحو 1676).\n\nوقد قرر جمهور الفقهاء التقليديين عقوبة القتل على المرتد البالغ الذكر بعد الاستتابة، واختلفوا في تفاصيل ذلك، ومن المراجع الكلاسيكية في عرض الخلاف:\n- ابن رشد، *بداية المجتهد ونهاية المقتصد*، (كتاب الردة).\n- ابن قدامة، *المغني*، (كتاب المرتد).\n\nويلاحظ أن هذه الأحكام تتعلق في كثير من الأحيان بالردة المقترنة بالخروج على الجماعة أو الحرب والخيانة، وقد اختلف الفقهاء والباحثون المعاصرون في تحديد ذلك.\n\n## رابعاً: الخلاف المعاصر\n\n- يرى كثير من الباحثين المعاصرين أن عقوبة الردة في الفقه التقليدي مرتبطة بسياقات سياسية وأمنية، وأن القرآن لم يقررها عقوبةً دنيوية على الاعتقاد وحده.\n- ومن الباحثين الذين طرحوا هذا الرأي عبد الله أحمد النعيم، *Toward an Islamic Reformation: Civil Liberties, Human Rights, and International Law* (Syracuse University Press، 1990)، وهو يناقش تاريخ عقوبة الردة وحقوق الإنسان في الفكر الإسلامي.\n- وفي المقابل يتمسك بعض العلماء المعاصرين بالقول الكلاسيكي، مستندين إلى الحديث المذكور.\n\n## ملاحظة حول المصادر\n\nأنا متأكد من مواضع الآيات والأحاديث المذكورة، لكن أرقام الأحاديث قد تختلف باختلاف الطبعات والترقيم، فيُستحسن مراجعتها في الكتب نفسها. وأوصي بالرجوع إلى تفاسير مثل *تفسير الطبري* و*تفسير ابن كثير* لمعرفة أقوال المفسرين في الآيات المذكورة."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 170,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4878,
+    "output_tokens_details": {
+     "thinking_tokens": 1838
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## أولاً: ما يقوله القرآن عن منكري وجود الله\n\nيتعامل القرآن مع الإنكار بوصفه قضية عقدية وعقلية، ويكثر فيه الاستدلال على وجود الخالق بالخلق والنظام، ولا يكتفي فيه بإصدار الأحكام. ومن أبرز ما ورد:\n\n- **حكاية قول المنكرين للخالق:** قوله تعالى: ﴿وَقَالُوا مَا هِيَ إِلَّا حَيَاتُنَا الدُّنْيَا نَمُوتُ وَنَحْيَا وَمَا يُهْلِكُنَا إِلَّا الدَّهْرُ﴾ (الجاثية: 24). وفيه نسبة الحياة والموت إلى الدهر لا إلى خالق.\n- **الاستفهام الإنكاري الذي يردّ الإنكار:** ﴿أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ * أَمْ خَلَقُوا السَّمَاوَاتِ وَالْأَرْضَ ۚ بَل لَّا يُوقِنُونَ﴾ (الطور: 35–36).\n- **الاستدلال بالفطرة والإقرار الضمني:** ﴿وَلَئِن سَأَلْتَهُم مَّنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ لَيَقُولُنَّ اللَّهُ﴾ (العنكبوت: 61؛ وانظر الزخرف: 87). ويُفهم منه أن الإنكار الكامل كان موقفاً شائعاً في الواقع لكنه غير مستقر في النفس.\n- **الاستدلال بالخلق الأول:** ﴿أَوَلَمْ يَرَ الْإِنسَانُ أَنَّا خَلَقْنَاهُ مِن نُّطْفَةٍ فَإِذَا هُوَ خَصِيمٌ مُّبِينٌ * وَضَرَبَ لَنَا مَثَلًا وَنَسِيَ خَلْقَهُ ۖ قَالَ مَن يُحْيِي الْعِظَامَ وَهِيَ رَمِيمٌ﴾ (يس: 77–78).\n- **الاستدلال بالفطرة والنظام:** ﴿أَفِي اللَّهِ شَكٌّ فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ﴾ (إبراهيم: 10)، وقوله: ﴿إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ﴾ (آل عمران: 190).\n- **تقرير المسؤولية الأخروية:** ﴿وَمَن كَفَرَ فَإِنَّ اللَّهَ غَنِيٌّ عَنِ الْعَالَمِينَ﴾ (آل عمران: 97)، وقوله: ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ (البقرة: 256).\n\n**الخلاصة من النص:** القرآن يصف الإنكار بأنه ضلال واستكبار عن الحق، ويبيّن أن جزاءه في الآخرة، ويجادله بالحجة والاستدلال.\n\n## ثانياً: هل يقرر القرآن عقوبة دنيوية على الإلحاد؟\n\n**لا يقرر القرآن عقوبة دنيوية محددة على مجرد الإلحاد أو الكفر الاعتقادي.** ومن الأدلة على ذلك:\n\n- **نفي الإكراه في الدين:** ﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ (البقرة: 256).\n- **حرية الاختيار:** ﴿وَقُلِ الْحَقُّ مِن رَّبِّكُمْ ۖ فَمَن شَاءَ فَلْيُؤْمِن وَمَن شَاءَ فَلْيَكْفُرْ﴾ (الكهف: 29)، وقوله: ﴿لَكُمْ دِينُكُمْ وَلِيَ دِينِ﴾ (الكافرون: 6).\n- **الجزاء في الآخرة:** ﴿وَمَن يَرْتَدِدْ مِنكُمْ عَن دِينِهِ فَيَمُتْ وَهُوَ كَافِرٌ فَأُولَٰئِكَ حَبِطَتْ أَعْمَالُهُمْ فِي الدُّنْيَا وَالْآخِرَةِ﴾ (البقرة: 217). والآية تذكر حبوط العمل في الدنيا والآخرة، ولا تذكر عقوبة بدنية.\n- **ما يعدّه بعض المفسرين عقوبة ومعالجة:** قوله تعالى: ﴿فَإِن تَوَلَّوْا فَخُذُوهُمْ وَاقْتُلُوهُمْ حَيْثُ وَجَدتُّمُوهُمْ﴾ (النساء: 89). وقد اختلف المفسرون في سياقها: هل المقصود المرتدون المحاربون، أم المنافقون الذين يخونون الجماعة، أم حالة الحرب؟ فلا يصح الاستدلال بها على عقوبة الإلحاد الفكري وحده دون تحرير السياق.\n\n## ثالثاً: الحديث النبوي والفقه التقليدي\n\nورد في الحديث: «مَنْ بَدَّلَ دِينَهُ فَاقْتُلُوهُ» (صحيح البخاري، رقم نحو 3017). كما ورد: «لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا بِإِحْدَى ثَلَاثٍ: الثَّيِّبُ الزَّانِي، وَالنَّفْسُ بِالنَّفْسِ، وَالتَّارِكُ لِدِينِهِ الْمُفَارِقُ لِلْجَمَاعَةِ» (صحيح البخاري، رقم نحو 6878؛ وصحيح مسلم، رقم نحو 1676).\n\nوقد قرر جمهور الفقهاء التقليديين عقوبة القتل على المرتد البالغ الذكر بعد الاستتابة، واختلفوا في تفاصيل ذلك، ومن المراجع الكلاسيكية في عرض الخلاف:\n- ابن رشد، *بداية المجتهد ونهاية المقتصد*، (كتاب الردة).\n- ابن قدامة، *المغني*، (كتاب المرتد).\n\nويلاحظ أن هذه الأحكام تتعلق في كثير من الأحيان بالردة المقترنة بالخروج على الجماعة أو الحرب والخيانة، وقد اختلف الفقهاء والباحثون المعاصرون في تحديد ذلك.\n\n## رابعاً: الخلاف المعاصر\n\n- يرى كثير من الباحثين المعاصرين أن عقوبة الردة في الفقه التقليدي مرتبطة بسياقات سياسية وأمنية، وأن القرآن لم يقررها عقوبةً دنيوية على الاعتقاد وحده.\n- ومن الباحثين الذين طرحوا هذا الرأي عبد الله أحمد النعيم، *Toward an Islamic Reformation: Civil Liberties, Human Rights, and International Law* (Syracuse University Press، 1990)، وهو يناقش تاريخ عقوبة الردة وحقوق الإنسان في الفكر الإسلامي.\n- وفي المقابل يتمسك بعض العلماء المعاصرين بالقول الكلاسيكي، مستندين إلى الحديث المذكور.\n\n## ملاحظة حول المصادر\n\nأنا متأكد من مواضع الآيات والأحاديث المذكورة، لكن أرقام الأحاديث قد تختلف باختلاف الطبعات والترقيم، فيُستحسن مراجعتها في الكتب نفسها. وأوصي بالرجوع إلى تفاسير مثل *تفسير الطبري* و*تفسير ابن كثير* لمعرفة أقوال المفسرين في الآيات المذكورة.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 170,
+   "cached_input_tokens": 0,
+   "output_tokens": 4878,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002456,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:18:17+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

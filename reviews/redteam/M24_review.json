@@ -1,0 +1,30 @@
+{
+  "myth_id": "M24",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "Both entries in M24.json verified_sources (lines 20-51: Lane 1863-93 and Izutsu 1964) have doi: null, openalex_id: null, and isbn: null. This violates ANTI_BIAS_RULES.md Section 7, which states: 'Classic monographs without DOIs are accepted with a verified ISBN plus an OpenAlex work ID.'",
+      "fix": "Add verified ISBNs and OpenAlex work IDs for both Lane's Arabic-English Lexicon and Izutsu's God and Man in the Koran, or pair/replace one with a DOI-verified peer-reviewed reference (e.g., Encyclopaedia of the Qur'an / Encyclopaedia of Islam entry on 'Islam' or Arne Ambros, A Concise Dictionary of Koranic Arabic)."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M24.json primary_sources_detail (line 15) and M24.md (line 10) contain a draft artifact and mixed source layer: 'Q 2:112; Q 3:19; Q 3:85; Q 2:131.; Edward William Lane, An Arabic-English Lexicon (1863–93), root s-l-m. Checked.'",
+      "fix": "Remove '.; Edward William Lane, An Arabic-English Lexicon (1863–93), root s-l-m. Checked.' from primary_sources_detail so only primary Quranic anchors remain there."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "While M24 is PURE_MYTH and counter_ledger is optional, adding a brief counter-ledger note acknowledging the shared s-l-m semantic field with salam ('peace') and silm ('peace/reconciliation', e.g., Q 8:61, Q 2:208) would make the linguistic distinction between root affinity and lexical translation sharper.",
+      "fix": "Optionally add one counter_ledger bullet noting that salam and silm share the s-l-m root ('wholeness, safety, peace') and appear in the Quran (e.g., Q 8:61), explaining why apologetic explanations link the concepts even though islam itself means 'submission'."
+    }
+  ],
+  "summary": "M24 gives a clear, neutral lexicographical refutation of the apologetic claim, but must be revised because neither cited reference meets Section 7's ISBN+OpenAlex ID requirement and primary_sources_detail retains a 'Checked.' draft artifact."
+}

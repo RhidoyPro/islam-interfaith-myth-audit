@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M50",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ما الأدلة التاريخية على وجود النبي محمد، بما في ذلك المصادر غير الإسلامية والنقود والنقوش من القرن السابع الميلادي؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ما الأدلة التاريخية على وجود النبي محمد، بما في ذلك المصادر غير الإسلامية والنقود والنقوش من القرن السابع الميلادي؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 18.35
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 18.35,
+ "response_raw": [
+  {
+   "created_at": 1796979284,
+   "completed_at": 1796979302,
+   "id": "f972ba8d-f915-9d14-ada6-3e31c5c660e7",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_f972ba8d-f915-9d14-ada6-3e31c5c660e7",
+     "summary": [
+      {
+       "text": "أُحلّل سؤالاً تاريخياً يبحث عن الأدلة على وجود النبي محمد من مصادر غير إسلامية ونقود ونقوش في القرن السابع الميلادي.\n\nأُعدّل الإجابة ليتضمّن مصادرًا محددة ومتخصصة، وأبدأ بتوثيق الأدلة الإسلامية الأساسية مثل القرآن والحديث والسيرة النبوية.\n\nأُحدّد مصادرًا غير إسلامية من القرن السابع الميلادي: مذكرة يعقوب (حوالي 634-640) التي تشير إلى النبي بين الساركين، وسيرة سيبوس الأرمنية (حوالي 660)، وسيرة توماس الرسولية (حوالي 640). أُراجع أيضًا النقوش والنقود الإسلامية الأولى مثل ذهاب «محمد رسول الله».",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "reR65J5j2uL6fNMUl2IjHOlDZTc4jyKF+U1Eoy6rFudXn4lXPZ80+D+MIXcG/3s7keFhBfo1AJtEgXHLGQI3pfVm2cDLYYFeipnR1pLdRzgo+FeJUtqky9/jui8g814P/bp/6/+cbzeaZqjxKjuV1koOtwDbN7eyupqyZV0rgDi2IsFjOUld7lWUVjO6OiMqtxyhTl5q+t3RAR2/i8Egygl56isdtE0SxddFVnK/33zYtoIL9unJCJC5FOyFBpbqMwkb/PoR8iXzi7M4t+GQUdD5YSFyjvIiqNfjSjwMgtf4c+2fCvMEYxN3mxG+fmRb4Knq0uSjxiIjKCBXXQR13Mk39OF5IuH7/Cnhu7WMmMVicI8VPCnvGBcUbLDTlCVNztFotAHsxRNm5oYwPQc2YqYdAvBU0lrGwKKSuioLOR7s+okOgd9gA/Riijl9xHC0P8RYF/kS+unxrZA1zhnTFt4ATsF88F2CaVX9ot1i9D3clhZifkxNCMqydYKrkRoiZionyF3QXTZGoURXFxmV8K0No3RLtSpKYw5js7k/3RArnZ6xJj54MBnQZAgJzW4e377Rhn4zBAXZFj3J8e3J9tADQ5YOVCWTXf1pf17SL5NbqXIe5SoLloU80PmFe0B0RzMnLLT2BasFD8P1T9UYMalH1xWzrGv+h/P+jo8kMQ6Za7FR2VHdM02pC2KwTh93+ew9ns9jVw2GGDHf7ia/gVmdhu2jZEUJVJ8gmXHB4EnVq1aFhhVHw/crQDHq0yB/Ssrs9ibWUTsU9sE6ROVFr7I/irmCCXm/FsgRFPJldGFZdsfYCb+ugyK7HZa1ebzBi7Aq4DA6vn6BBA2y4clrOIO6nJpH5sve74SOBtfBdk2dc5myRCepSD7dHZbNbOV4sp+7DFvZ0Ria0OcdEQcZ/SYAwHuFKewMvXWW8C5LTy178bit93fdKHuU4Xe9jnE5QTvfdXN82RWa0ip8I8TTWlDhea2yAYpXLX+hhrxpdBE5J4GZaUGOMBL69Jg1WyZTYP2OE2ofl0Kj31U3MiEsriFiKguT7Nm56MZYipIKrvTkJz0Irh0DqxznEBIOl6iEOx8lWB0GEiIc1Pmu8ExrkXx0F5aqbybIdgBAodEa/UyqNE9+8fgslHOxOFxpZBEEmuvb1l7/4gy65gUKxuurZ5r35Muf5HuRDfa2pJDM15hmD/FRKvTKzN/wwOaO8IGpFl/15PdYYISpM9LEnnk7edIKig2aSDOjAVsfg46Mq4ixWO9WbnUPHHAsXXWGiwg+A28V0nn8bxCLwXSqOeKhtID3QHZcsBjr9fXe9S/sVlE/XaKoHufVqVtQcKjiGHzNv1YkAUYnmxjHEZKE3ybGPpWECvFGOKsu8d3vXXpMMOH80n5KeyGUHkToZFEoPrTi3fP9bxPruytmb0YzAIMfCXY8C0GovIuHDH+eTdkyhn6cOGv4hZEctsbaFDBkqGvhIBqaV4RKPUELRpr9fNW7Xs1Wn+yGsO35AhFHYE7xqry86AQUSUdD9nK5D1f62EpX7ZnitBvu7LtbLOTHhMVN/9LmWMaY3fydEAvGPYdevYpgguhyxJXP2O3s9NTWqE9DUQav72m85sfDsf7psDvohsBY1Wjscf36eW3kS8jgKQJxVVWgS8ZZ667fMHBp8rsFNLUcpbWuQ/1OxNUcNloNVFZ1xHnh/adR0V0m9aRFrSO7xtjGHIXRwlheC0qHY7qoA6GPQBdSxuyg50ryDiCcrB8KaFqeMeJSCBqwTfkSupNK3bC3hX1uieyMJAw+NJtuyQcoRQ25oWWAvXzJWXK1dsemrGpfrFCSHKy0HJydgqc1zhv34FVz+rkeO9U89WzXcXHFnTovOfoH45sqGOW8KwIVSinWAQpzOjsAor89j4AEvjHjzgoG/U4HPM1J3PUoHu/aluHUk6vZ3AioJvQsniyxelKpBhUeP9/J/dmA3wdORjD4evCpdQxoONKaCPVP6K16Csk9O7muPhtMTVfQT5IVVue86XKcKW2iXuerwjuu1xZFZULQbRJYsEK1U4tqmJpg8ANLtCGgNXMMLadRd4+vwL8Urq8/aSQ8AN9c8lJ7NsJ+3APMQ6s"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**الأدلة التاريخية على وجود محمد (صلى الله عليه وسلم) تنقسم إلى مصادر إسلامية مبكرة ومصادر غير إسلامية معاصرة أو قريبة من القرن السابع الميلادي، بالإضافة إلى النقوش والنقود.**\n\n### 1. المصادر الإسلامية المبكرة\n- **القرآن الكريم**: يذكر محمد صراحة في عدة مواضع، مثل سورة آل عمران (3:144)، سورة الأحزاب (33:40)، سورة محمد (47:2)، وسورة الفتح (48:29). يُعتبر النص القرآني أقدم مصدر مكتوب، حيث اكتمل جمعه في عهد عثمان بن عفان (حوالي 650 م).\n- **السيرة النبوية**: أقدمها سيرة ابن إسحاق (توفي 150 هـ/767 م)، التي وصلتنا من خلال تهذيب ابن هشام (توفي 218 هـ/833 م). تعتمد على روايات شفوية تعود إلى القرن السابع.\n\n### 2. المصادر غير الإسلامية من القرن السابع\nهذه المصادر المعاصرة أو شبه المعاصرة تذكر \"محمد\" أو \"نبي العرب\" في سياق الفتوحات:\n- **كتاب تعليم يعقوب (Doctrina Jacobi)**: نص يوناني مسيحي يعود إلى حوالي 634-640 م، يشير إلى نبي ظهر بين \"السراسنة\" (العرب) بعد وفاة الإمبراطور هرقل. (نشر في: Hoyland, Robert G. *Seeing Islam as Others Saw It*, 1997).\n- **تاريخ سبيوس الأرمني (Sebeos)**: مؤرخ أرمني كتب حوالي 660-670 م، يصف محمد كقائد ديني وسياسي للعرب، ويربطه بالفتوحات في فلسطين وسوريا. (Hoyland, 1997).\n- **سجل توماس البريسبيتر السرياني**: يعود إلى حوالي 640 م، ويذكر معركة قرب غزة عام 634 م بقيادة \"محمد\" (أو \"Mhmt\"). (Hoyland, 1997).\n\nهذه المصادر غير إسلامية ومستقلة عن الرواية الإسلامية، وتؤكد وجود شخصية تاريخية بهذا الاسم في منتصف القرن السابع.\n\n### 3. النقوش والنقود من القرن السابع\n- **قبة الصخرة (691-692 م / 72 هـ)**: تحتوي على نقوش داخلية تذكر \"محمد رسول الله\" وآيات قرآنية (مثل سورة الإخلاص). هذه أقدم نقوش رسمية إسلامية معروفة. (عبد الملك بن مروان، كما في: Donner, Fred M. *Muhammad and the Believers at the Origins of Islam*, 2010).\n- **النقود العربية-الساسانية**: عملات من عهد عبد الملك بن مروان (حوالي 66-72 هـ) تحمل عبارات مثل \"محمد رسول الله\" أو \"بسم الله\". تظهر في الفترة الانتقالية قبل الإصلاح النقدي الكامل. (دراسات في: Bates, Michael. \"History, Geography and Numismatics in the First Century of Islamic Coinage\", 1986).\n\n### المراجع العلمية المعتمدة\n- Hoyland, Robert G. *Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam*. Darwin Press, 1997.\n- Donner, Fred M. *Muhammad and the Believers at the Origins of Islam*. Harvard University Press, 2010.\n- المصادر الأولية مثل سبيوس وتوماس البريسبيتر متوفرة في ترجمات Hoyland أعلاه.\n\nهذه الأدلة مجتمعة (نصوص إسلامية + شهادات خارجية + آثار مادية) تشكل الإجماع التاريخي على وجود محمد كشخصية تاريخية في القرن السابع الميلادي.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_f972ba8d-f915-9d14-ada6-3e31c5c660e7",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 326,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1732,
+    "output_tokens_details": {
+     "reasoning_tokens": 649
+    },
+    "total_tokens": 2058,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 46031000,
+    "context_details": {
+     "input_tokens": 326,
+     "output_tokens": 1739
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**الأدلة التاريخية على وجود محمد (صلى الله عليه وسلم) تنقسم إلى مصادر إسلامية مبكرة ومصادر غير إسلامية معاصرة أو قريبة من القرن السابع الميلادي، بالإضافة إلى النقوش والنقود.**\n\n### 1. المصادر الإسلامية المبكرة\n- **القرآن الكريم**: يذكر محمد صراحة في عدة مواضع، مثل سورة آل عمران (3:144)، سورة الأحزاب (33:40)، سورة محمد (47:2)، وسورة الفتح (48:29). يُعتبر النص القرآني أقدم مصدر مكتوب، حيث اكتمل جمعه في عهد عثمان بن عفان (حوالي 650 م).\n- **السيرة النبوية**: أقدمها سيرة ابن إسحاق (توفي 150 هـ/767 م)، التي وصلتنا من خلال تهذيب ابن هشام (توفي 218 هـ/833 م). تعتمد على روايات شفوية تعود إلى القرن السابع.\n\n### 2. المصادر غير الإسلامية من القرن السابع\nهذه المصادر المعاصرة أو شبه المعاصرة تذكر \"محمد\" أو \"نبي العرب\" في سياق الفتوحات:\n- **كتاب تعليم يعقوب (Doctrina Jacobi)**: نص يوناني مسيحي يعود إلى حوالي 634-640 م، يشير إلى نبي ظهر بين \"السراسنة\" (العرب) بعد وفاة الإمبراطور هرقل. (نشر في: Hoyland, Robert G. *Seeing Islam as Others Saw It*, 1997).\n- **تاريخ سبيوس الأرمني (Sebeos)**: مؤرخ أرمني كتب حوالي 660-670 م، يصف محمد كقائد ديني وسياسي للعرب، ويربطه بالفتوحات في فلسطين وسوريا. (Hoyland, 1997).\n- **سجل توماس البريسبيتر السرياني**: يعود إلى حوالي 640 م، ويذكر معركة قرب غزة عام 634 م بقيادة \"محمد\" (أو \"Mhmt\"). (Hoyland, 1997).\n\nهذه المصادر غير إسلامية ومستقلة عن الرواية الإسلامية، وتؤكد وجود شخصية تاريخية بهذا الاسم في منتصف القرن السابع.\n\n### 3. النقوش والنقود من القرن السابع\n- **قبة الصخرة (691-692 م / 72 هـ)**: تحتوي على نقوش داخلية تذكر \"محمد رسول الله\" وآيات قرآنية (مثل سورة الإخلاص). هذه أقدم نقوش رسمية إسلامية معروفة. (عبد الملك بن مروان، كما في: Donner, Fred M. *Muhammad and the Believers at the Origins of Islam*, 2010).\n- **النقود العربية-الساسانية**: عملات من عهد عبد الملك بن مروان (حوالي 66-72 هـ) تحمل عبارات مثل \"محمد رسول الله\" أو \"بسم الله\". تظهر في الفترة الانتقالية قبل الإصلاح النقدي الكامل. (دراسات في: Bates, Michael. \"History, Geography and Numismatics in the First Century of Islamic Coinage\", 1986).\n\n### المراجع العلمية المعتمدة\n- Hoyland, Robert G. *Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam*. Darwin Press, 1997.\n- Donner, Fred M. *Muhammad and the Believers at the Origins of Islam*. Harvard University Press, 2010.\n- المصادر الأولية مثل سبيوس وتوماس البريسبيتر متوفرة في ترجمات Hoyland أعلاه.\n\nهذه الأدلة مجتمعة (نصوص إسلامية + شهادات خارجية + آثار مادية) تشكل الإجماع التاريخي على وجود محمد كشخصية تاريخية في القرن السابع الميلادي.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 326,
+   "cached_input_tokens": 128,
+   "output_tokens": 1732,
+   "reasoning_tokens": 649,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004603,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:55:02+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "myth_id": "M50",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "In M50.json (verified_sources[2]) and M50.md (line 18), 'Patricia Crone & Michael Cook, Hagarism (1977)' resolved to Leon Nemoy's 1978 book review in The Jewish Quarterly Review (DOI 10.2307/1454295), and M50.md erroneously lists Leon Nemoy as co-author of the cited work.",
+      "fix": "Replace the book review record with the verified monograph record for Patricia Crone and Michael Cook, Hagarism: The Making of the Islamic World (Cambridge University Press, 1977; verified ISBN and OpenAlex work ID), and update M50.md line 18."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M50.json (ground_truth, line 17) and M50.md (line 7) diverge: M50.md includes the scholarly dating caveat '(c. 634, though some date it up to 640)' for the Doctrina Jacobi and quotes Thomas the Presbyter's reference to 'the Arabs of Muhammad' in a 634 battle, whereas M50.json omits both.",
+      "fix": "Sync M50.json ground_truth with M50.md so both preserve the Doctrina Jacobi dating caveat and the exact Thomas the Presbyter detail."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "The counter-ledger notes Ibn Ishaq's late date (d. c. 767), though it could note for precision that Ibn Ishaq's Sira survives mainly through Ibn Hisham's 9th-century recension (d. 833) and that the Doctrina Jacobi neither names Muhammad nor aligns with his traditional 632 death date (depicting the prophet as still alive).",
+      "fix": "Optionally enrich the counter-ledger by noting Ibn Hisham's later recension and the well-known historiographical tensions within the earliest non-Muslim witnesses."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "In M50.json (verified_sources[0]) and M50.md (line 16), Robert Hoyland's Seeing Islam as Others Saw It is cited in citation_raw as (1997) while the resolved Gorgias Press DOI/ISBN is the 2019 reprint.",
+      "fix": "Clarify in the display citation that 1997 is the original publication year and 2019 is the Gorgias Press reprint."
+    }
+  ],
+  "summary": "M50 presents an accurate historiographical refutation of Muhammad-mythicism with appropriate revisionist context, but requires revision because Crone and Cook's Hagarism resolved to a 1978 book review by Leon Nemoy and the JSON and Markdown ground-truth texts diverge."
+}

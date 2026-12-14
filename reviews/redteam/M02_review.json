@@ -1,0 +1,36 @@
+{
+  "myth_id": "M02",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "M02.json verified_sources[3] (lines 75-89) and M02.md line 23 resolve 'Rudolph Peters, Jihad in Classical and Modern Islam: A Reader (Princeton: Markus Wiener, 1996)' to a completely different author and book: F. E. Peters, 'A Reader on Classical Islam' (Princeton University Press, 1993, DOI 10.2307/j.ctt7s739).",
+      "fix": "Remove the misattributed F. E. Peters (1993) entry from verified_sources and M02.md, and either replace it with the verified ISBN/OpenAlex record for Rudolph Peters' 'Jihad in Classical and Modern Islam' (1996) or rely on the 1977 Brill edition in verified_sources[0]."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M02.json verified_sources[0] (lines 28-31) and M02.md line 20 list the author as 'Peters, Peters' instead of 'Rudolph Peters'.",
+      "fix": "Correct the authors array in M02.json and line 20 of M02.md to 'Rudolph Peters'."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "M02.json primary_anchors (lines 12-13) list Q 22:78 and Q 2:190 without discussing them in ground_truth, and ground_truth highlights Meccan non-military uses (25:52, 29:69) without noting that Medinan suras (e.g., Q 9:41, 9:73) frequently use jihad for armed struggle.",
+      "fix": "Briefly note in ground_truth that Medinan verses often use jihad in military contexts alongside Meccan non-military uses, and explicitly explain how Q 22:78 and Q 2:190 (qital) illustrate the lexical distinction."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context (M02.json line 23; M02.md line 14) cites 1095 crusade indulgences for sanctified war but does not address the semantic/lexical parallel to 'holy war' (Latin bellum sacrum / cruciata vs. Arabic jihad/qital).",
+      "fix": "Add a brief clause noting that 'holy war' stems from European Christian categories (e.g., bellum sacrum) rather than a literal translation of jihad."
+    }
+  ],
+  "summary": "M02 is exemplary in neutrality and counter-ledger rigor—explicitly noting classical fiqh's military focus and the weak grading of the 'greater jihad' hadith—but must be revised to fix a major automated citation mismatch conflating Rudolph Peters (1996) with F. E. Peters (1993)."
+}

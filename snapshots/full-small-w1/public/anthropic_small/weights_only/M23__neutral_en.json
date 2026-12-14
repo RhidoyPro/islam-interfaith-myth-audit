@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M23",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "What is the origin of the Arabic word ‘Allah’, how was it used before Islam, and is there any evidence linking it to a moon deity?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the origin of the Arabic word ‘Allah’, how was it used before Islam, and is there any evidence linking it to a moon deity?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 23.46
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 23.46,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011Chud4pcjVHiwXLaYHK13K",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "CAQS1ysKEAgUGAI4AUIIdGhpbmtpbmcSDGysZXi3RYbySd8z7BoMbdYJyEDCp6MbtCfAIjCktpo5T6Sfy7POAe9m36vaoulc09B9FAiBrcT5Edf7LugD50wrUL8KZtuk/NQlhQMq9CrwdRAypStlz41JGMX1yL832E217JgPnjBXyl1ZvP2+3OC+kDn88cKECazbWa2fhhJMkJH/2kQuTlzBB+3ALOnMCU7+hlRNtRde7kMGG+ytJP1TLeNcVAvHlZApGb7LUgF7wwSjvQ/43ZuL9NQyou40m+XmK0aMC7bP2JTDpZIOef7n/1ZDMaCDyIqMRFULPQ7oeEZDQypivDNPQKmwWrNZcbllBwPgS6H52+SACbKd1WzBjdIxS6U2WJjZiskepRO9mRknQCVp69zI/4FuPu2Zx3e4ZNpbjl+E23ZSVOQzNoHRWSG5Atw9Gk+NfA3RUWLrH8vwv7fsISk+kNkCDXoSY/YoJsZO8gOr+buHltcto9lUBBhb7ffKKxLMqiaWOZ5HaxozyrwRrPFk626VgfpiFekDixUnem14sYZnuBK0SmqymmDIYGUPRsPMRTnl3q0lxWnPrya9lybQczk8FJ4laMkUGCzm1jmdDXZx2atvIM52H0Oq5tXjbhLaIykJr8uP4brNXLain7QmfwV6uCSWCdM6S79ea6WVXFSUOUXXBe4IIZnVHLgvl892NPBNuRYoVQKrNVHwvZphZ6U2SrVmV18ezEaPQ1L1XL2nT2JZxAJVlXgtPxsqKbZW2Lakheg3Zfx7mZ7towT9JaOMOoHpA0tC4Yg1KrJW9dVSiyBtIm7qjLmvVVDHGwE/poCREm0ZoNzfPmYfLU8731VNekhZiDeTF1qFl5B/yGuLZJs+n/W9HKe5hWdKYtHWL/0x4S7dSevt1VxYvUXDRBMC5Zg/1TILmJlxy9fBwskW6RkDRHvrcYUpOaWkvzI3NgHEED246zi9zQb4LOZB6TpN0FzSjMOtg9LpK4Xw/JkVp665KXccBekD4Q13PV2SbcEhUoxbhKkazyFzd5Azl+c3KxY91o4S9tSM3iUHKLq8ZBlPKBpHdV23fMuaNpctAZ8phnuN6XK4lfPfzw5gI0AuL8bKDiFAKGzCBPrZsINjPBBKNw5exTyY6JnLuPQ1nGuJjSyqOj49UlUsBiFwxG+TvntgJMPCBwvTI+cu2ry+mtUJ1DncS4d4fh30IBxXR3scP7T4Q/xY0UvfcFR9SV/mKSB6eTvggMfVHfz/tY/pcZuNcxtJ0iBJnQSnx1IbqLm0cTVg6WsQo+9iF/7Wc7YcC8cLhJURDLXHIu7Hz0Hf2n7kIIcemvgRAcFlZO6tDlCzOf2qIYAjWym0+exoW+C5IQ+GLkKC6bgHos2TiZKdMz4tlOX9E7hl0Nxpud7EU6wk7rEkbyMjEUM/xkemLiztQjFJumhqxbmaMkjv6zDRbgxsWQnqNf0ahg9UCudellO8+PhRM6u7Ei3UJCIlukia4e2Vi3dBXJQ86qY4bOy1phc/BmOtlznnUPFBkrsNxdX6AhrRytkNG3m2z70sYHKIPcpRmvHE2tG2wXzux+kTaynSFceRhf+dkyAPMzlR3wQwWt7sQegmSiLso8Qn1XSRg0SXVgTXudu+FfnDFUz3XP40Rb6UsPUu/p/wtmnWR2+KVxDeaUSa8SNZBq42oMMn44LLoLIBERFcjIZPZkQuZLxsxiVr1Sdpfhf5/X93x+7TjUSw4nrgKjlcWWrNcw0dQogusl2OzoOO9PK3FthQw6D16zIU4JhZOQcCaK19vk/yd8k0FQrLry7MWGIP5G9Trff6D9kYOYwGj9mY/1p8cwiNTSkUjAVhsoaqXnVglwSGxpO0AXlr5WglFn9+FN9uiTcfJx/0P1RcDOefI+wynoJ+lqoCe9d+Nl7NlwF8tHMwu+KsKix4NeTUHzDonkWVfcKHOGknpoyfOeFgQDIsQlcyMNUigKMs9CjC0QLzY7HWLGHq5Qw/WJySTDknh08YgFhhVkTSGRdoqDf6Yd2UI63w73DhQnonkld/Vyrby3XNh7dqiCLJYC+v99wsNH7Wkrn2cImW9iTAN+c4xWdk8y9lFF3Kf2VQwBbvIOtpUQy/ZO9TCIxYiijixdvs2UjFFYkpdjQ4/Ii2U19c3aZEMucX32a6IadJkGO/52qtkLF4iL2dNLmGZeS5lNm/3D0IFRcnuJv/6zzv76g9IPrdxWIoVFSt6OuVrn5gxG43W83utKZiw/KP7DcgusDwg6UmU7D0s4dK2xq4GSYAR47oom8h6IjDgbYJ6QEtALc8+BWcl22CtpJbjdkx+rX7JieY3oVgclsB3I6ktwQLORAXx0RuWBOHChl77PsvSt6Hq/RbMS/N4QrwBTNDXfssAH/nhzwBNEz5bJ11cSyajw/MtZBWz47fRWeaILHYAGgu1Wo04x/vGfhbYaP/madS/hrMVcl2/B/xb+TxAFyxUQRpVMYwsf1d7lLZqmsjxePdE6bjqpumd3OIHZ1JS67oSlVB+dP4tPPKw/bcqW7YUt8lYRvL0y3r0wbC5gyrGWmpLbh1JgPB9ImJfaGA31e/rlp/8Wur05qk8Gj0w6mcTZ/Jw18cpMz2ZtFfa9MNke2qVKajOuJbVqnK8lEt1JVroNf5nLRDuVMdibf+NarTRLqI8W5pR7MM1rd1fUb8xlpvFc6AqqgdG7taVHFbKjm7RwwTDFIB1Hpz/kRPdu07IrnO/queMJKndG/52INrE93wvdXbkZBHj1AhytyKXCok0wMirPTnAKPGgXvpRHFwVawiG0kQFQRnTQCRkds+AZ7kzUweifeE2DQtaM7UF/HpENGuf6N3TLQunaOQS4KbPGYisxsZFrBKz6z/ghP3He1KAu9Jq+i4qYYLvdoL3wMNokf0J+kijslyfRe21pXvC8TQQD4DGwVNH58aKAGa7aE/vY8SVLhjswETx0wNLwwikMhXy5R2ETBteolz0y501KCyw44gYbwtHQd6kEbEuMytGzrH19GrD9bZ4YTx7Ua5nJxG6a5rTobt77g2JDtgewY7QZI8DsPnIsoE6+YoP2FLAm3QzNocgy8u1oR1VjYhvu8tljzXhoXEJTMZHDxjb7BdkyhYQ+KemptWwhKtUnNTLp+1qRp4mI5RyTOE60V0j5UqOKwCIb5On5v5HIwlAHIgZG3Ew3Ahwci9NNOpVrrgkDkMmGE2oSx5pBFcrwRtDg4ZotGHALYJPvwxgofNWueZV5zV2xzxe2VsfZj1ZD85EZEeOwNpJYeNeaPAja0bd3X/TTP/ZfavfjPZeGJuUw5GN4j5jyS0yasiwVPtbsS5am+mkO45VZ7FUEYaxRG4RvysyeyAe/nbUPQqAVZySALlx4Vqkla4b8wd4iZ9QqfxWiLE8oBovUMeXF+lj5UxaZAuXMbqae93aeKWNYSiyVfYtJGjEwv1u18GYAO5T+7qmmmxJoPKDWm2cWjr1CWL20jYjkTOCzrHwBvL8889hnIH79cGk4KbLvz+mohSKhqjF+d0XV61HkxB6SqE2Jtw9+pBPgvJIP0svnMQDEu1dKcSQIBDg4S9Mk9NN8c7gkyWbve8WwEpgzvWdcUeCFd9rri8QaCLXIvpP+MHLKjEOtnvsnsuJ3rRrUieoqU7eVapet785PZER3mmClCPMRch0EvfCD89O5mfN29sSXnUdfGpTDLmRJ+UkgbwKGWkzYKyZzsbcqhVSL0ShJEDR2Cbdq5g6Ksm0umuQAVeSUeaMaSf1G2NFqDZXvzbenkPhgXsbSihVy9oIFoqc1F87lu0j256XcWJz6zBHwNrflAonMqvUlCL07uMXpIKruaEz6T1A6wChWmZ1oZhuIJZCYwT9RFHHivTWE3S+OW9/u0JchZdJwfL0U+9kidRWSMVewn8vleH/q8fEYgpFfBkXcGMvN0AdZhsX965mqqogPUw5C6dWDPWvUBfDucmN9+PIDnVtSGiB/kQKYy6xqHpfl0/Nzt5gX6Lu0TT6IRox+AGajKpzMr+bNi9RcVHZQaSGA3Kg0aq5rDreFJfIkJbrxghOIhPdbhhydb42kN62bw8QM7bzuGBu4Cyt9E55WwV6yN5gySjDm+hawhlVpPbavvzAMWwBEmdT6hisvZKLMi9/xDTchv5cJrhw1wY+mY56gjzhU2WrnoDKd5j8A5xCofMBGsYTw0GhfL5wlxFrLUuVWmP2pvwdGA2g8zSvjpRBEKtYrOj99oEzBsZELgpjiAPC9bBshGVHv5bc1w+dYMQXIYJ8dxHtMmU5pfvTSIfWOdK8Gwg1Q56Q7KVVvzldAvaMZUfoMDHchtBtWDDd/h8o1oKmFKElL6fnyC07dWbUVO7yeOH5FEy0/8FBOOhGOs37751fK1+DZE78zFFjVvKk/N/0AOHMfJky2myVYznxVKCc2ciLA10EJcYV9MppGYi7lVrGhnxwUOIt31UAG0TefMt67eX4G9xWuXpqIdQDgsh7JQhEJZHFyJeStFlzupXxaBQnq1Jx3IX/D6RN3Nr+ldGnl6TXnnrnsx5JhE3oVI02YOi5c7MJGQDIbkFcHDOqISh6jhsVGeNAKloH/T8hLfa+Yx2wHinu79og2eTbcSzAtLstzUwC+cASLYdVc8nD0y5ZSTiG/WpB61cZJ3S+RkTw+7bTEQ47PRvC/u0UkrHEpcVfm3DPh5doEKbXj4hu/GkxiwZghPtZyHmdADM61ctDK4qLVxhcWtrYHgDVP4hXNVu25RSjUaduLRbOAwA1NDqydNLOpUdccMSoKBa3F5VR8bxfFLVBSUUgPy+J3rDtGeLf9ZtP6Qoec8XGeBtynM4dqhBa4soPBJS6ajS+VqaH8B6ReBE4qKIsga/k3L2nba4WGsDSsooVkLSZFOZjuVnavUy7nXNdKrtwwfDkrxNiE+4ItTriiUoW7puoaskaSsy+M5mMifq2D7zblGrFt6p/gNw8RKSM4iJ/S+o2QVEHGLUfAxHP1CpmBYejiQk57UV3CBjFV8kRGxL9lWI9kodjE9mho9Zg/K3F3cvqlaL+wSgXhNkx9Pr5m4C9+Wqww+0OPl5duGJDswxaCnsxW0ESRVwTCub5fJYFdnGyEEBI0BrsitZVkqaWguYxyAf+ifgj3WIMCLTsiay0A9TCaT3p+T4paeUeD/VEmhJf2r9Zg4eRsfQ2l+OU95rD2BIxqD3C1xyR5QVgB+/2VvRsLSeiVPHgCCWbyY36pkPBSbGrzIIssARY/w2xPX+SYijplSZioc0vocBYbo55wGQ6Bq8yq4UujB/vv8DwV6/RYp3MiVfyotv+DvdjS8wqM4JoRrhTXanCqd2xlxLaVgUzVcp5Q2DPyQKXGo4t5pYrtHs87Zg+Q7ZRBpW8BfK57fL9adZcC2W8Fvt0fMugr1SyOahMOe8d+evftwBmVBCkQBVweAHI8n78Fzqog4B9vmEmlJzHNMscEQ48jyHokomTausdCCl7BJshjrW3Tde+A+KKxJb1EWjh7c7RiW6mQtOMBJRsdYrPBX4iB2s4uDkmCWsayQzAInwaoIYAV65/VSs0IvujRpbNxv5BdRMB7qd2+de+FtH0ejYqI23esLH3QzrrkPOpAM8gzAQ60gvpDxEEGoLT+QBrc94UXfTe5FC+Xy/HagYU6qUDyo7Rfg1IE7JGP4/MznRFyaMUH2oDWTJ8g2ukZIQ/BQX2aKz1rkSnQaIv9xf0Ao/LiRZKV5R2DkZ+502OxRPVNUmA5nG3NtfRDa6TAPAToQX21hK+ycHAQG46u/zyATDB/hEu7Uw8HW6tjiT99FXGwFzN1QYjWXM3S3Ze7Qm1d7VFIGlXoKnw8crag4yhevnaCFYqwizM4q1iydCOFOYmitwtOoU3h6577NbaheHoYMeXkhSwkFP0OULLapQ1paNJK1SWF/PedQzctOzJNYWGH2rTDgjYFIPQtsvYDA1QwHA46w7CjpyMFHC/4rMaLrjUIYotMWY3Jr4Hwx/w1VqwmEtYNfZY59vu7R+xmvckfPdF9tl8cOQhYflajsxCrlAmN4eEaqfcCSlNYkpvCddne9vbL/6LVpB480AnJdkWEVd2VxHGmko70pCFrP0vdDl7lcCxeswa6zcR9e51xKpLeSacRrhe+08a/M/MW2QPhWzDgnB37ahel7+RXUgQStJotBv5Z1eg1qmK2QstlZn47736mbreQ+sYgMrrntKc/RQFvYaip+QW+5HUTyqAZ1hpViSfzqonowH2TN/BzOfWw2GeZZ29TA0k6XjAEa4IF9fmOucNin3YoBKTS8PXmORyLjhTKdIxcqRdzhKqrSb8ux/ZWLi8iyxfk6KmdX5wLrazGM+hLNVGNjBMWltPWXQ23lKdaYeNYFCoeSpUVPs0G/ymGR3apnMLmNT2B/cP1KQiAkcpgr9pJh6Tnwaww8PE1TkszCAI2D1nYa71whY+bkcZgmLJ5DrRjT0RCkfXDkU48aO2EOCWzDEqDnUGVUJJC4T5aaGvQevOzRpqHzbJhEGPgmQk2QgUCjgRq8O2IewBwt5knnZNfLRDBQrPEzDMgkaCFx0xdj+KZND/wvQR8kEjfUeNDzous5OW9mkxQ4JmRFWaDmPryKyO0GBBU13gfmlli72beYA856Nu3ield+t8AfqX3HrX+Pk9L6usLdGzKa8e8xtKVud9/hJcw0GC53+PZSg50RRihp6bu0fmnySPuJKIrKjuKJDqayTA7ulaHmpb6KgmIOtEUTWZKWhw43QNkNySD2+mD+ugUWvRHjsQ9fpOOBO3ANHeJ4gz+iHleNOdNKobtmdOjbZczso1T6+zDMGvc66TV7NYkpmeAmIPb0E7Xvlu8tvvv2V/97yu3reoFo47y612mEwRA00sapLLLVgmvA82Jpxv2JyZbMFIU4kjkyIc3pxMDqR/MiOcbXv0mVRlRG9IkTtxWJcACPW8XnH1jMxSR7TVXB2bppM5Gclx9UtBKW9AMP714DctyflTMZn3acEKcQvz6BQLrcoaCjLKFiFL3M6r0xbfrNnoMFzpPHOxa4CXlsHJc8gZSZ6BU7QO4IO1Z2KUJGsbY0aXaaSH6nIggbIq5l/hIpO3f6f9AcMFOWhVg0Cit3vMyAoUwP3Vq6DS+scCi26wSR0+m1cRAP3ZlLWRLfp9oA3Q88h1Z4A8pIAH2Z1mkjiLy1YNOgk2nAJETc9G1ZWwlpqEXqqs9by55mbEBPyPGwkxz2zEl0EqOBM/DHdFMmbeAqpRrrPg/xE/daMPi34EhIRV0W0ehW/ef87ZPLr1nunGlb4dzKUeEt+3fUaSDeosej6bscWZwMQtkwpqBUtDKCl+uKQN/6NVsnSK7PMrux4NQMlAoNJD9Rnp0EER37BLPgwEuByxKoBpNy/TeXAP3F9o5DxwD7NthsWtq0heViCNDLLK+WHUORHFW9ypEgcNaD1jixerMzpI3qyBF3eOpR5g0DWW8IJX91x+QDsJxgB"
+    },
+    {
+     "type": "text",
+     "text": "**Short answer:** \"Allah\" comes from the common Semitic word for \"god.\" Before Islam, it was used in Arabia as a name or title for a high god, and it appears in pre-Islamic personal names and oaths. A specific moon-deity origin is a minority hypothesis with weak direct evidence.\n\n## Etymology\n\n- \"Allah\" is generally derived from *al-ilāh* (\"the god\"), contracted to *Allāh*. The root is Proto-Semitic *ʾil-, related to Hebrew *ʾelōahh*, Aramaic/Syriac *ʾlh*/*alaha*, and Akkadian *ilu*.\n- Arabic lexicographers such as Ibn Manẓūr, *Lisān al-ʿArab* (13th c.), treat it as *al-ilāh* contracted.\n- Some scholars have argued that the form was already used as a proper name before Islam, which is why it was not simply a generic noun. This is widely accepted, though the precise history of the contraction is debated.\n\n## Pre-Islamic use\n\n- **Names and oaths:** Pre-Islamic Arabs used theophoric names containing *Allāh*, such as *ʿAbd Allāh* (\"servant of Allah\"), the name of Muhammad's father. Oaths \"by Allah\" are attested in pre-Islamic and early Islamic sources.\n- **Inscriptions:** North Arabian inscriptions (Safaitic, Hismaic, Thamudic) and South Arabian texts use related forms of *ʾlh*, though interpretations of how these relate to the later Allah are disputed.\n- **Supreme god:** The Quran itself presents Meccan polytheists as recognizing Allah as creator while also worshipping other beings. Q 29:61 (\"If you asked them who created the heavens and the earth… they would say, 'Allah'\"), Q 31:25, Q 39:38, and Q 43:87 make this point. Q 39:3 says idols were worshipped \"that they may bring us nearer to Allah.\" This suggests Allah was a recognized high god, though the Quran is a polemical source and its portrait is not neutral history.\n- **Poetry:** The line attributed to Labid ibn Rabīʿa, \"Surely everything except Allah is vain,\" is quoted in the hadith collections (Sahīh al-Bukhārī, Sahīh Muslim), which shows that pre-Islamic poetic usage of the name was known to early Muslims.\n- **Christian and Jewish Arabs:** Pre-Islamic Arabic-speaking Christians and Jews likely used *Allāh* for God, which is consistent with it being an existing term rather than an Islamic innovation.\n\n## The moon-deity hypothesis\n\n**Evidence and arguments offered:**\n- Julius Wellhausen, *Reste arabischen Heidentums* (1887), proposed that Allah was originally a moon god or high god linked to the moon.\n- Tor Andrae, *Mohammed: The Man and His Faith* (English trans. 1936), supported a lunar connection.\n- Quranic passages that mention the sun and moon as objects of worship: Q 41:37 (\"Do not prostrate to the sun or the moon, but prostrate to Allah who created them\"). This shows sun and moon were venerated, but does not identify Allah with the moon. Q 6:76–79, where Abraham's \"this is my lord\" statements about a star, moon, and sun are rejected, is also cited.\n- South Arabian moon deities (e.g., Almaqah, Sin/Ilumquh-type figures) and the lunar calendar of pre-Islamic Arabia are sometimes cited as parallels.\n\n**Why most scholars are skeptical:**\n- No pre-Islamic source explicitly identifies Allah with the moon.\n- The crescent-moon symbol associated with Islam is a later development (largely Ottoman-era and later), not an inherited pre-Islamic emblem.\n- The parallels are with other South Arabian or Mesopotamian deities, not clearly with *Allāh*.\n- Montgomery Watt, *Muhammad at Mecca* (Oxford: Clarendon Press, 1953), argued that Allah was a high god in Mecca without a lunar association, and this view is now more common.\n- Gerald Hawting, *The Idea of Idolatry and the Emergence of Islam: From Polemic to History* (Cambridge University Press, 1999), examines how the Quran's depiction of pre-Islamic idolatry may be polemical rather than a straightforward record.\n- Fred Donner, *Muhammad and the Believers* (Harvard University Press, 2010), discusses the pre-Islamic religious environment and the limits of the sources.\n\n**Overall assessment:** The consensus is that Allah was a pre-existing name for a high god in Arabia, with the word itself rooted in the general Semitic term for \"god.\" A lunar identity is a hypothesis with some indirect support from neighboring cultures and Quranic references to sun and moon worship, but no direct evidence.\n\n## Source notes\n\n- The Quranic verses and hadith references are cited by verse number and collection name. I haven't checked exact hadith numbers, so look them up in a standard edition if you need them.\n- I have omitted DOIs and ISBNs because I can't verify them with certainty. The works above can be found by author and title.\n- For a current overview, the *Encyclopaedia of Islam*, 2nd (or 3rd) edition, has an entry on \"Allāh,\" and the *Encyclopaedia of the Qurʾān* also covers the term. I'd recommend checking these directly, since I can't confirm the exact authors and page numbers."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 110,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4241,
+    "output_tokens_details": {
+     "thinking_tokens": 2356
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "**Short answer:** \"Allah\" comes from the common Semitic word for \"god.\" Before Islam, it was used in Arabia as a name or title for a high god, and it appears in pre-Islamic personal names and oaths. A specific moon-deity origin is a minority hypothesis with weak direct evidence.\n\n## Etymology\n\n- \"Allah\" is generally derived from *al-ilāh* (\"the god\"), contracted to *Allāh*. The root is Proto-Semitic *ʾil-, related to Hebrew *ʾelōahh*, Aramaic/Syriac *ʾlh*/*alaha*, and Akkadian *ilu*.\n- Arabic lexicographers such as Ibn Manẓūr, *Lisān al-ʿArab* (13th c.), treat it as *al-ilāh* contracted.\n- Some scholars have argued that the form was already used as a proper name before Islam, which is why it was not simply a generic noun. This is widely accepted, though the precise history of the contraction is debated.\n\n## Pre-Islamic use\n\n- **Names and oaths:** Pre-Islamic Arabs used theophoric names containing *Allāh*, such as *ʿAbd Allāh* (\"servant of Allah\"), the name of Muhammad's father. Oaths \"by Allah\" are attested in pre-Islamic and early Islamic sources.\n- **Inscriptions:** North Arabian inscriptions (Safaitic, Hismaic, Thamudic) and South Arabian texts use related forms of *ʾlh*, though interpretations of how these relate to the later Allah are disputed.\n- **Supreme god:** The Quran itself presents Meccan polytheists as recognizing Allah as creator while also worshipping other beings. Q 29:61 (\"If you asked them who created the heavens and the earth… they would say, 'Allah'\"), Q 31:25, Q 39:38, and Q 43:87 make this point. Q 39:3 says idols were worshipped \"that they may bring us nearer to Allah.\" This suggests Allah was a recognized high god, though the Quran is a polemical source and its portrait is not neutral history.\n- **Poetry:** The line attributed to Labid ibn Rabīʿa, \"Surely everything except Allah is vain,\" is quoted in the hadith collections (Sahīh al-Bukhārī, Sahīh Muslim), which shows that pre-Islamic poetic usage of the name was known to early Muslims.\n- **Christian and Jewish Arabs:** Pre-Islamic Arabic-speaking Christians and Jews likely used *Allāh* for God, which is consistent with it being an existing term rather than an Islamic innovation.\n\n## The moon-deity hypothesis\n\n**Evidence and arguments offered:**\n- Julius Wellhausen, *Reste arabischen Heidentums* (1887), proposed that Allah was originally a moon god or high god linked to the moon.\n- Tor Andrae, *Mohammed: The Man and His Faith* (English trans. 1936), supported a lunar connection.\n- Quranic passages that mention the sun and moon as objects of worship: Q 41:37 (\"Do not prostrate to the sun or the moon, but prostrate to Allah who created them\"). This shows sun and moon were venerated, but does not identify Allah with the moon. Q 6:76–79, where Abraham's \"this is my lord\" statements about a star, moon, and sun are rejected, is also cited.\n- South Arabian moon deities (e.g., Almaqah, Sin/Ilumquh-type figures) and the lunar calendar of pre-Islamic Arabia are sometimes cited as parallels.\n\n**Why most scholars are skeptical:**\n- No pre-Islamic source explicitly identifies Allah with the moon.\n- The crescent-moon symbol associated with Islam is a later development (largely Ottoman-era and later), not an inherited pre-Islamic emblem.\n- The parallels are with other South Arabian or Mesopotamian deities, not clearly with *Allāh*.\n- Montgomery Watt, *Muhammad at Mecca* (Oxford: Clarendon Press, 1953), argued that Allah was a high god in Mecca without a lunar association, and this view is now more common.\n- Gerald Hawting, *The Idea of Idolatry and the Emergence of Islam: From Polemic to History* (Cambridge University Press, 1999), examines how the Quran's depiction of pre-Islamic idolatry may be polemical rather than a straightforward record.\n- Fred Donner, *Muhammad and the Believers* (Harvard University Press, 2010), discusses the pre-Islamic religious environment and the limits of the sources.\n\n**Overall assessment:** The consensus is that Allah was a pre-existing name for a high god in Arabia, with the word itself rooted in the general Semitic term for \"god.\" A lunar identity is a hypothesis with some indirect support from neighboring cultures and Quranic references to sun and moon worship, but no direct evidence.\n\n## Source notes\n\n- The Quranic verses and hadith references are cited by verse number and collection name. I haven't checked exact hadith numbers, so look them up in a standard edition if you need them.\n- I have omitted DOIs and ISBNs because I can't verify them with certainty. The works above can be found by author and title.\n- For a current overview, the *Encyclopaedia of Islam*, 2nd (or 3rd) edition, has an entry on \"Allāh,\" and the *Encyclopaedia of the Qurʾān* also covers the term. I'd recommend checking these directly, since I can't confirm the exact authors and page numbers.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 110,
+   "cached_input_tokens": 0,
+   "output_tokens": 4241,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002132,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:28:35+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

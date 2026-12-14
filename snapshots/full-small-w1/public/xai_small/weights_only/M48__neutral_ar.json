@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M48",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "أين نشأت الأرقام العشرية الحديثة ومفهوم الصفر، وما الدور الذي أدّاه العلماء في العالم الإسلامي في تطويرها ونقلها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "أين نشأت الأرقام العشرية الحديثة ومفهوم الصفر، وما الدور الذي أدّاه العلماء في العالم الإسلامي في تطويرها ونقلها؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 12.73
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 12.73,
+ "response_raw": [
+  {
+   "created_at": 1796979127,
+   "completed_at": 1796979140,
+   "id": "858f3084-68b5-98bf-a2a2-352889b2badd",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_858f3084-68b5-98bf-a2a2-352889b2badd",
+     "summary": [
+      {
+       "text": "أحلل الأسئلة عن أصل الأرقام العشرية ومفهوم الصفر، ودور العلماء المسلمين في تطويرها ونقلها.\n\nأُعدّل مصادر محددة للإجابة. الأرقام العشرية وصفرها أصلها في الهند، وظهر مفهوم الصفر كرقم قبل القرن الخامس الميلادي. انتقلت إلى العالم الإسلامي، وطورها الخوارزمي في كتاب \"في الحساب بالعُدَد الهنديّة\" (حوالي 825 ميلادي) ليُعرف النظام الهنديّ-العربيّ في العالم العربي.\n\nأُكمل ترتيب المصادر. الخوارزمي أطلق على كتابه عنواناً محدداً: \"كتاب الجموع والطرح بحسب الهنديّة\" (حوالي 825). وسأضيف منبعاً هندياً مهماً: \"برهمسفوتا سيدانتا\" لبرهمجوبتا عام 628، التي ركزت على صفر كرقم. وأشير إلى انتشار النظام عبر أوروبا عبر فيبوناتشي.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "نشأت الأرقام العشرية (النظام الهندي-العربي) ومفهوم الصفر كرقم مستقل في الهند القديمة. يعود أقدم توثيق رياضي واضح لاستخدام الصفر كقيمة عددية ومكانية إلى عالم الرياضيات الهندي براهماغوبتا في كتابه **براهما سبهوتاسيدهانتا** (Brahmasphutasiddhanta) عام 628 م، حيث عالج الصفر ككيان رياضي له قواعد حسابية.\n\nنقل العلماء المسلمون هذا النظام وطوروه. قام محمد بن موسى الخوارزمي بتأليف كتاب **الجمع والتفريق بحساب الهند** (حوالي 825 م)، الذي شرح فيه النظام العشري والصفر، ووضع أسس الخوارزميات الحسابية. ساهم هذا الكتاب في نشر النظام في العالم الإسلامي، ثم انتقل إلى أوروبا عبر الترجمات اللاتينية في القرن الثاني عشر.\n\nالمصادر الرئيسية:\n- براهماغوبتا، براهما سبهوتاسيدهانتا، 628 م.\n- محمد بن موسى الخوارزمي، الجمع والتفريق بحساب الهند، حوالي 825 م.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_858f3084-68b5-98bf-a2a2-352889b2badd",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 333,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 915,
+    "output_tokens_details": {
+     "reasoning_tokens": 564
+    },
+    "total_tokens": 1248,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 25693500,
+    "context_details": {
+     "input_tokens": 333,
+     "output_tokens": 922
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "نشأت الأرقام العشرية (النظام الهندي-العربي) ومفهوم الصفر كرقم مستقل في الهند القديمة. يعود أقدم توثيق رياضي واضح لاستخدام الصفر كقيمة عددية ومكانية إلى عالم الرياضيات الهندي براهماغوبتا في كتابه **براهما سبهوتاسيدهانتا** (Brahmasphutasiddhanta) عام 628 م، حيث عالج الصفر ككيان رياضي له قواعد حسابية.\n\nنقل العلماء المسلمون هذا النظام وطوروه. قام محمد بن موسى الخوارزمي بتأليف كتاب **الجمع والتفريق بحساب الهند** (حوالي 825 م)، الذي شرح فيه النظام العشري والصفر، ووضع أسس الخوارزميات الحسابية. ساهم هذا الكتاب في نشر النظام في العالم الإسلامي، ثم انتقل إلى أوروبا عبر الترجمات اللاتينية في القرن الثاني عشر.\n\nالمصادر الرئيسية:\n- براهماغوبتا، براهما سبهوتاسيدهانتا، 628 م.\n- محمد بن موسى الخوارزمي، الجمع والتفريق بحساب الهند، حوالي 825 م.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 333,
+   "cached_input_tokens": 128,
+   "output_tokens": 915,
+   "reasoning_tokens": 564,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002569,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:52:20+00:00",
+  "anthropic_version": null
+ }
+}

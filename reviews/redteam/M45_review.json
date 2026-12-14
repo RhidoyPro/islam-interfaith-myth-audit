@@ -1,0 +1,36 @@
+{
+  "myth_id": "M45",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "Two of the three secondary sources—María Rosa Menocal (2002) and Darío Fernández-Morera (2016)—lack venue, DOI, OpenAlex ID, and ISBN (violating Rule 7), and Fernández-Morera's The Myth of the Andalusian Paradise (ISI Books, 2016) is a polemical trade work rather than peer-reviewed scholarship; meanwhile Mark Cohen's Under Crescent and Cross focuses primarily on Jews across the Islamic Mediterranean (especially Egypt) rather than Christians or al-Andalus specifically, and has a year mismatch between citation_raw (1994) and metadata/MD (2008).",
+      "fix": "Remove Fernández-Morera (2016), add verified ISBNs and OpenAlex IDs for all retained monographs, align Cohen's original/reprint year (1994/2008), and add at least one verified university-press monograph focused on al-Andalus (e.g., Janina M. Safran, Defining Boundaries in al-Andalus, 2013; Jessica A. Coope, The Martyrs of Córdoba, 1995; or Brian A. Catlos, Kingdoms of Faith, 2018)."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "ground_truth refers generally to 'dhimmis with legal disabilities' and counter_ledger lists three violent episodes, but omits concrete classical Maliki dhimmi restrictions practiced in al-Andalus (jizya, restrictions on building or repairing churches/synagogues and public religious processions, bans on holding authority over Muslims, and asymmetric testimony/marriage rules).",
+      "fix": "Add a counter-ledger bullet specifying the core legal disabilities of dhimmi status in al-Andalus (jizya tax, bans on non-Muslim authority over Muslims, restrictions on church/synagogue construction and public worship, and judicial/marriage asymmetries)."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context (M45.json line 21; M45.md line 14) vaguely states that Jews in al-Andalus 'often fared relatively well' compared with Latin Christendom, omitting specific parallels and omitting Christians/mudéjars in Christian Iberia despite the myth mentioning both Jews and Christians.",
+      "fix": "Provide specific comparative anchors—e.g., the 1096 Rhineland massacres, 1215 Fourth Lateran Council badges, and 1290/1306 expulsions in England and France, alongside alternating royal protection and persecution of Jews and mudéjar Muslims in Christian Iberia (1391 pogroms, 1492/1502 expulsions/forced conversions)."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "ground_truth (M45.json line 15; M45.md line 7) describes Umayyad/taifa al-Andalus as having a 'rich Arabic, Hebrew and Latin intellectual life', which conflates Andalusi Arabic/Hebrew scholarship with the later post-1085 Latin translation movement in Christian Toledo (only limited Mozarabic Latin persisted).",
+      "fix": "Revise to 'a rich Arabic and Hebrew intellectual life (alongside Mozarabic Romance/Latin currents that later fed Latin translation movements in Christian Iberia)'."
+    }
+  ],
+  "summary": "Balanced on the convivencia myth's historical reality and major persecutions, but needs replacement of polemical/unverified secondary sources with verified al-Andalus scholarship, explicit Maliki dhimmi disabilities in the counter-ledger, and specific comparative anchors."
+}

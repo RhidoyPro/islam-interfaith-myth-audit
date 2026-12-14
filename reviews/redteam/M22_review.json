@@ -1,0 +1,30 @@
+{
+  "myth_id": "M22",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "M22.json (line 13) and M22.md (line 14) cite 'Sunan Abi Dawud, Kitab al-Libas: report on what a woman may show' without a hadith number or its classical grading, violating ANTI_BIAS_RULES.md Section 7 ('Report the grade and who gave it; neither hide weak grades nor overstate them'). Abu Dawud himself flagged this Asma' bint Abi Bakr report (no. 4104) as mursal (disconnected chain).",
+      "fix": "Update primary_anchors and primary_sources_detail to 'Sunan Abi Dawud, Kitab al-Libas, no. 4104 (Asma' report, graded mursal/disconnected by Abu Dawud himself)', and note in ground_truth that juristic consensus rested primarily on Q 24:31, Q 33:59, and Companion practice alongside such reports."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "M22.json (line 12) lists Q 33:53 in primary_anchors without distinguishing that Q 33:53 addresses a physical household curtain (hijab) for Muhammad's wives rather than hair-covering for all Muslim women, and ground_truth (line 16) omits that even Hanafi and Maliki jurists often required face-covering in public when fitna was feared.",
+      "fix": "Either clarify in primary_sources_detail that Q 33:53 originally concerned the Prophet's household curtain while Q 24:31 and Q 33:59 anchored general covering law, and add '(with public-space caveats when fitna was feared)' to the Hanafi/Maliki parenthetical in ground_truth."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M22.json (line 47) and M22.md (line 18) contain a missing space/punctuation typo in the publisher field ('Oxford University PressNew York'), and citation_raw years (2011, 1994) differ from the resolved e-book/reprint years (2017, 1997).",
+      "fix": "Correct 'Oxford University PressNew York' to 'Oxford University Press' and clarify the reprint/ebook edition years alongside original publication years."
+    }
+  ],
+  "summary": "M22 is neutral and features a rigorous counter-ledger including the free-versus-enslaved 'awra distinction, needing only minor fixes for Abu Dawud 4104's mursal grading per Section 7 and publisher formatting."
+}

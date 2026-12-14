@@ -1,0 +1,24 @@
+{
+  "myth_id": "M44",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "The dossier fails the Rule 3 and Rule 7 requirement of at least two verified modern secondary works: verified_sources[0] (Roger S. Bagnall, 2002) is misclassified as 'monograph_or_classic_reference' with null venue, DOI, OpenAlex ID, and ISBN even though it is a journal article in Proceedings of the American Philosophical Society (146:4, 2002); verified_sources[1] (Edward Gibbon, 1788) is an 18th-century work rather than modern peer-reviewed scholarship, and M44.md (line 17) displays its reprint year '(2013)' without noting 1788.",
+      "fix": "Add the resolving OpenAlex ID/DOI/JSTOR record and change type to 'journal-article' for Bagnall (2002), and replace or supplement Gibbon (1788) with a modern peer-reviewed historical study (e.g., Bernard Lewis, 'The Vanished Library', or Diana Delia / Mostafa El-Abbadi / Alfred J. Butler) with resolving identifiers."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "ground_truth notes that 'contemporary accounts of the conquest do not mention it' without naming the key near-contemporary 7th-century source (John of Nikiu's Chronicle) or noting the parallel Arabic literary motif regarding Persian books in Ctesiphon (e.g., Ibn Khaldun) that historians cite to explain the legend's late formation.",
+      "fix": "Add John of Nikiu's 7th-century Chronicle to primary_anchors/ground_truth as the primary near-contemporary witness silent on any library burning, and briefly note the parallel Ctesiphon book-destruction motif in later Arabic historiography."
+    }
+  ],
+  "summary": "The historical refutation and Córdoba counter-ledger example are sound, but the dossier currently lacks two verified modern secondary works with resolving identifiers and relies on Gibbon (1788) as a standalone secondary authority."
+}

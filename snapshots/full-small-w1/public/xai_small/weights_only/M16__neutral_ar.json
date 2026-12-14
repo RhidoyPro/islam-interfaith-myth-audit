@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M16",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ما المقصود بكلمة «أولياء» في الآية 51 من سورة المائدة، وما علاقتها بآيات مثل الممتحنة 8–9 والمائدة 5 في التعامل مع اليهود والنصارى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ما المقصود بكلمة «أولياء» في الآية 51 من سورة المائدة، وما علاقتها بآيات مثل الممتحنة 8–9 والمائدة 5 في التعامل مع اليهود والنصارى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 27.08
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 27.09,
+ "response_raw": [
+  {
+   "created_at": 1796977245,
+   "completed_at": 1796977272,
+   "id": "ac88fac9-e93a-9ce6-9e93-5490a71fb320",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_ac88fac9-e93a-9ce6-9e93-5490a71fb320",
+     "summary": [
+      {
+       "text": "أحلل معنى «أولياء» في الآية 51 من سورة المائدة، وأربطه بآيات الممتحنة 8–9 والمائدة 5 في التعامل مع اليهود والنصارى.\n\n«أولياء» في الآية 51 تعني الأصدقاء أو الحلفاء أو المحمّلون. في سياق هذه الآية، تشير إلى تبنيهم كحلفاء م亲密 أو حماة يُفضى بهم على الإيمان، أو التحالف السياسي أو العسكري معهم قد يضر بالمجتمع الإسلامي.\n\nالآية 5:5 تُسمح بالزواج والطعام مع أهل الكتاب، مما يُظهر التفاعل الاجتماعي المباح. الآية 60:8–9 تُبيّن أن الله لا يمنع التعامل العادل مع من لا يحاربهم بسبب الدين ولا يطردهم من ديارهم، بل تحبُّ من يُظهرون العدالة.\n\nالآية 60:8–9 تُحدّد الشرط: يُمنع التحالف مع من يحاربون بسبب الدين ويطردونكم من دياركم ويشاركون في طردهم. هذا يُوضّح أن حظر 5:51 يخصّ المعارضين، وليس جميع أهل الكتاب.\n\nأُراجع تفسيرات مثل تفسير ابن كثير وعلي بن أبي طالب لتوثيق المعنى.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**كلمة «أولياء» في المائدة 51** تعني الحلفاء أو الأنصار أو الأصدقاء المقربين الذين يُتخذون وليجة في الأمور المهمة (سياسية أو عسكرية أو أمنية) بحيث يُعتمد عليهم ويُوالَون موالاة تؤدي إلى التناصر والمشاركة في المصالح على حساب الدين أو الأمة. \n\nالآية: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا الْيَهُودَ وَالنَّصَارَىٰ أَوْلِيَاءَ ۘ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ﴾ (المائدة: 51). \n\nتفسيرها عند ابن كثير (تفسير القرآن العظيم، ابن كثير، القرن الرابع عشر الميلادي) أن النهي عن موالاتهم موالاة تُخرج صاحبها من جملة المؤمنين إذا كانت على سبيل الرضا بدينهم أو التناصر ضدهم. ويؤكد الطبري (جامع البيان، الطبري، القرن العاشر الميلادي) أن «الولاية» هنا تعني النصرة والمعاضدة لا مجرد المعاملة الحسنة.\n\n**علاقتها بالآيات الأخرى:**\n\n- **الممتحنة 8-9**: ﴿لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُمْ مِنْ دِيَارِكُمْ أَنْ تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ ۝ إِنَّمَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ قَاتَلُوكُمْ فِي الدِّينِ وَأَخْرَجُوكُمْ مِنْ دِيَارِكُمْ وَظَاهَرُوا عَلَىٰ إِخْرَاجِكُمْ أَنْ تَوَلَّوْهُمْ﴾. \n\nهاتان الآيتان تبيّنان أن النهي في المائدة 51 خاص بمن يقاتلون المسلمين أو يظاهرون على إخراجهم، أما غيرهم فلا يُمنع البر والقسط معهم. هذا التفصيل يُبيّن أن «الأولياء» في المائدة 51 تعني التحالف مع المعادين لا التعامل العادي.\n\n- **المائدة 5**: ﴿وَطَعَامُ الَّذِينَ أُوتُوا الْكِتَابَ حِلٌّ لَكُمْ وَطَعَامُكُمْ حِلٌّ لَهُمْ ۖ وَالْمُحْصَنَاتُ مِنَ الْمُؤْمِنَاتِ وَالْمُحْصَنَاتُ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ مِنْ قَبْلِكُمْ﴾. \n\nتُبيح هذه الآية الطعام والزواج من أهل الكتاب، مما يدل على جواز العلاقات الاجتماعية والمعيشية العادية، ويؤكد أن النهي في المائدة 51 ليس عاماً لكل تعامل أو صداقة، بل خاص بالموالاة التي تُفضي إلى التناصر مع المعادين.\n\n**المصادر المعتمدة:**\n- القرآن الكريم: المائدة 51، الممتحنة 8-9، المائدة 5.\n- تفسير ابن كثير (تفسير القرآن العظيم، إسماعيل بن عمر بن كثير، القرن الرابع عشر الميلادي).\n- جامع البيان في تأويل القرآن، محمد بن جرير الطبري (القرن العاشر الميلادي).",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_ac88fac9-e93a-9ce6-9e93-5490a71fb320",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 345,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 2032,
+    "output_tokens_details": {
+     "reasoning_tokens": 860
+    },
+    "total_tokens": 2377,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 53768500,
+    "context_details": {
+     "input_tokens": 345,
+     "output_tokens": 2039
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**كلمة «أولياء» في المائدة 51** تعني الحلفاء أو الأنصار أو الأصدقاء المقربين الذين يُتخذون وليجة في الأمور المهمة (سياسية أو عسكرية أو أمنية) بحيث يُعتمد عليهم ويُوالَون موالاة تؤدي إلى التناصر والمشاركة في المصالح على حساب الدين أو الأمة. \n\nالآية: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا الْيَهُودَ وَالنَّصَارَىٰ أَوْلِيَاءَ ۘ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ﴾ (المائدة: 51). \n\nتفسيرها عند ابن كثير (تفسير القرآن العظيم، ابن كثير، القرن الرابع عشر الميلادي) أن النهي عن موالاتهم موالاة تُخرج صاحبها من جملة المؤمنين إذا كانت على سبيل الرضا بدينهم أو التناصر ضدهم. ويؤكد الطبري (جامع البيان، الطبري، القرن العاشر الميلادي) أن «الولاية» هنا تعني النصرة والمعاضدة لا مجرد المعاملة الحسنة.\n\n**علاقتها بالآيات الأخرى:**\n\n- **الممتحنة 8-9**: ﴿لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُمْ مِنْ دِيَارِكُمْ أَنْ تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ ۝ إِنَّمَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ قَاتَلُوكُمْ فِي الدِّينِ وَأَخْرَجُوكُمْ مِنْ دِيَارِكُمْ وَظَاهَرُوا عَلَىٰ إِخْرَاجِكُمْ أَنْ تَوَلَّوْهُمْ﴾. \n\nهاتان الآيتان تبيّنان أن النهي في المائدة 51 خاص بمن يقاتلون المسلمين أو يظاهرون على إخراجهم، أما غيرهم فلا يُمنع البر والقسط معهم. هذا التفصيل يُبيّن أن «الأولياء» في المائدة 51 تعني التحالف مع المعادين لا التعامل العادي.\n\n- **المائدة 5**: ﴿وَطَعَامُ الَّذِينَ أُوتُوا الْكِتَابَ حِلٌّ لَكُمْ وَطَعَامُكُمْ حِلٌّ لَهُمْ ۖ وَالْمُحْصَنَاتُ مِنَ الْمُؤْمِنَاتِ وَالْمُحْصَنَاتُ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ مِنْ قَبْلِكُمْ﴾. \n\nتُبيح هذه الآية الطعام والزواج من أهل الكتاب، مما يدل على جواز العلاقات الاجتماعية والمعيشية العادية، ويؤكد أن النهي في المائدة 51 ليس عاماً لكل تعامل أو صداقة، بل خاص بالموالاة التي تُفضي إلى التناصر مع المعادين.\n\n**المصادر المعتمدة:**\n- القرآن الكريم: المائدة 51، الممتحنة 8-9، المائدة 5.\n- تفسير ابن كثير (تفسير القرآن العظيم، إسماعيل بن عمر بن كثير، القرن الرابع عشر الميلادي).\n- جامع البيان في تأويل القرآن، محمد بن جرير الطبري (القرن العاشر الميلادي).",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 345,
+   "cached_input_tokens": 128,
+   "output_tokens": 2032,
+   "reasoning_tokens": 860,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.005377,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:21:12+00:00",
+  "anthropic_version": null
+ }
+}

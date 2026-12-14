@@ -1,0 +1,36 @@
+{
+  "myth_id": "M42",
+  "verdict": "REJECT",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 1,
+    "source_alignment": 0
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "verified_sources[0] claims to cite David S. Powers's monograph Studies in Qur'an and Hadith: The Formation of the Islamic Law of Inheritance (1986), but resolves to a 1988 American Historical Review book review by Byron D. Cannon (DOI: 10.2307/1865800, cited_by_count: 0, isbn: null, openalex_id: null), causing M42.md (line 19) to misattribute Byron D. Cannon as co-author of Powers's book and leaving the dossier with only one valid secondary source.",
+      "fix": "Replace the book-review metadata in verified_sources[0] with the verified bibliographic record (University of California Press, 1986, ISBN, and OpenAlex ID) for David S. Powers's actual monograph, or replace it with another peer-reviewed study on Islamic inheritance law."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "major",
+      "detail": "ground_truth (M42.json line 15) and counter_ledger (lines 17-18) discuss Q 4:11 and 4:176 for children and siblings while omitting the spousal shares in Q 4:12, which also assign men twice women's share (a widower takes 1/2 or 1/4 vs a widow's 1/4 or 1/8, divided among co-wives).",
+      "fix": "Add the Q 4:12 spousal 2:1 asymmetry (and co-wife division) to counter_ledger[0] alongside sons/daughters and full/paternal siblings."
+    },
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "minor",
+      "detail": "counter_ledger[1] (M42.json line 18) presents the nafaqa and mahr justification without noting that the 2:1 rule applies regardless of whether a brother actually supports his sister or a wife's nafaqa was legally contingent on wifely obedience (tamkin), and omits the historical circumvention of daughters' Quranic shares via family waqf endowments and custom.",
+      "fix": "Note in counter_ledger[1] that the 2:1 ratio operated unconditionally in inheritance regardless of actual financial support (and nafaqa was tied to marital obedience), and add a point noting historical practices (e.g., family waqf endowments and customary disinheritance) that further restricted women's landed inheritance."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "major",
+      "detail": "comparative_context (M42.json line 20; M42.md line 13) selectively asserts that medieval European systems 'disadvantaged daughters further' via male primogeniture, omitting regional and property-type variation (such as Roman/Byzantine and Castilian partible inheritance, and equal division of chattels in parts of Europe).",
+      "fix": "Rewrite comparative_context to give balanced, specific parallels: English common-law male primogeniture applied to freehold land (while chattels could be divided more equally), whereas Roman/Byzantine and Iberian (e.g., Castilian) partible inheritance granted daughters equal shares alongside sons, and rabbinic Jewish law excluded daughters from estates when sons survived in favor of maintenance and dowry."
+    }
+  ],
+  "summary": "Rejected due to a broken citation (DOI 10.2307/1865800 resolves to a 1988 book review by Byron D. Cannon misattributed as Powers's 1986 monograph), omission of the Q 4:12 spousal 2:1 rule, and one-sided European comparative context."
+}

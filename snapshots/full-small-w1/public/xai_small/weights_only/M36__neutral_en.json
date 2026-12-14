@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M36",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What is the difference between sharia and fiqh, and how uniform or diverse has Islamic law been across schools, regions and periods?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What is the difference between sharia and fiqh, and how uniform or diverse has Islamic law been across schools, regions and periods?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 15.66
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 15.66,
+ "response_raw": [
+  {
+   "created_at": 1796978405,
+   "completed_at": 1796978421,
+   "id": "d1ab283e-f4c4-4907-8441-4ea6d431ec74",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_d1ab283e-f4c4-4907-8441-4ea6d431ec74",
+     "summary": [
+      {
+       "text": "I am analyzing the distinction between sharia and fiqh and the diversity of Islamic law across schools, regions, and periods.\n\nSharia is the immutable divine law drawn from the Quran and Sunnah. Fiqh is the human interpretation and jurisprudence of that law, developed by scholars. The distinction is central to understanding how Islamic legal rulings have evolved across schools, regions, and periods.\n\nDiversity across madhabs, regions, and periods is significant. Sunni schools include Hanafi, Maliki, Shafi'i, and Hanbali. Shia schools also vary. Regional examples include Ottoman and Mughal legal traditions. Periods such as classical and modern show further shifts.\n\nI will cite Wael B. Hallaq, \"Shari'a: Theory, Practice, Transformations\" (2009), Joseph Schacht, \"An Introduction to Islamic Law\" (1964), and Knut S. Vikør, \"Between God and the Sultan: A History of Islamic Law\" (2005).\n\nI will cite the Quran and hadith collections directly. I am also adding Mohammad Hashim Kamali, \"Shari'ah Law: An Introduction\" (2008) to the list of scholarly sources.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Sharia** refers to the divine, revealed law as found in the Quran and the Sunnah (exemplary practice of the Prophet Muhammad, recorded in hadith collections). It is understood as God's eternal will and guidance for humanity. The term appears in the Quran (e.g., Q 45:18, Q 42:13, Q 5:48), where it denotes a path or way ordained by God. Sharia is considered immutable in its core principles.\n\n**Fiqh** (literally \"understanding\" or \"jurisprudence\") is the human scholarly effort to derive, interpret, and apply Sharia rulings to concrete situations. It is the product of legal reasoning (ijtihad) by qualified scholars using sources such as the Quran, hadith, consensus (ijma), analogy (qiyas), and other methods. Fiqh produces specific legal opinions and rulings that can differ.\n\nThe distinction is standard in Islamic legal theory: Sharia is the ideal, transcendent law; fiqh is its contingent, fallible human articulation. This is articulated in classical works such as al-Shafi'i's *al-Risala* (9th century) and later usul al-fiqh treatises.\n\n### Diversity Across Schools, Regions, and Periods\nIslamic law has never been uniform. From the 8th–9th centuries onward, multiple schools of law (madhhabs) emerged, each with distinct methodologies and rulings. The four surviving Sunni schools are:\n\n- Hanafi (founded by Abu Hanifa, d. 767)\n- Maliki (Malik ibn Anas, d. 795)\n- Shafi'i (Muhammad ibn Idris al-Shafi'i, d. 820)\n- Hanbali (Ahmad ibn Hanbal, d. 855)\n\nThese schools differ on numerous points of ritual, family law, contracts, and criminal penalties (e.g., varying rules on the validity of certain contracts, the calculation of zakat, or the conditions for qisas). Shia jurisprudence (Ja'fari and others) developed separately with its own sources and methods.\n\nRegional variation has been extensive. Ottoman Hanafi law differed in practice from Maliki law in North and West Africa or Shafi'i law in Southeast Asia and parts of East Africa. Local custom ('urf or 'ada) was often incorporated where it did not contradict core texts, producing further diversity (e.g., in inheritance practices or land tenure). Periods of greater centralization (such as the Ottoman codification of Hanafi law in the Mecelle, 1869–1876) contrast with eras of more decentralized scholarly authority.\n\nModern nation-states have further diversified application through legislation, codification, and selective reform, while classical fiqh remains a reference point rather than a single applied system.\n\n### Sources\n- Quran (references to sharia as divine path: 45:18, 5:48).\n- Joseph Schacht, *An Introduction to Islamic Law* (Oxford: Clarendon Press, 1964).\n- Wael B. Hallaq, *The Origins and Evolution of Islamic Law* (Cambridge University Press, 2005).\n- Knut S. Vikør, *Between God and the Sultan: A History of Islamic Law* (Oxford University Press, 2005).",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_d1ab283e-f4c4-4907-8441-4ea6d431ec74",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 258,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1200,
+    "output_tokens_details": {
+     "reasoning_tokens": 530
+    },
+    "total_tokens": 1458,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 31881000,
+    "context_details": {
+     "input_tokens": 258,
+     "output_tokens": 1208
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Sharia** refers to the divine, revealed law as found in the Quran and the Sunnah (exemplary practice of the Prophet Muhammad, recorded in hadith collections). It is understood as God's eternal will and guidance for humanity. The term appears in the Quran (e.g., Q 45:18, Q 42:13, Q 5:48), where it denotes a path or way ordained by God. Sharia is considered immutable in its core principles.\n\n**Fiqh** (literally \"understanding\" or \"jurisprudence\") is the human scholarly effort to derive, interpret, and apply Sharia rulings to concrete situations. It is the product of legal reasoning (ijtihad) by qualified scholars using sources such as the Quran, hadith, consensus (ijma), analogy (qiyas), and other methods. Fiqh produces specific legal opinions and rulings that can differ.\n\nThe distinction is standard in Islamic legal theory: Sharia is the ideal, transcendent law; fiqh is its contingent, fallible human articulation. This is articulated in classical works such as al-Shafi'i's *al-Risala* (9th century) and later usul al-fiqh treatises.\n\n### Diversity Across Schools, Regions, and Periods\nIslamic law has never been uniform. From the 8th–9th centuries onward, multiple schools of law (madhhabs) emerged, each with distinct methodologies and rulings. The four surviving Sunni schools are:\n\n- Hanafi (founded by Abu Hanifa, d. 767)\n- Maliki (Malik ibn Anas, d. 795)\n- Shafi'i (Muhammad ibn Idris al-Shafi'i, d. 820)\n- Hanbali (Ahmad ibn Hanbal, d. 855)\n\nThese schools differ on numerous points of ritual, family law, contracts, and criminal penalties (e.g., varying rules on the validity of certain contracts, the calculation of zakat, or the conditions for qisas). Shia jurisprudence (Ja'fari and others) developed separately with its own sources and methods.\n\nRegional variation has been extensive. Ottoman Hanafi law differed in practice from Maliki law in North and West Africa or Shafi'i law in Southeast Asia and parts of East Africa. Local custom ('urf or 'ada) was often incorporated where it did not contradict core texts, producing further diversity (e.g., in inheritance practices or land tenure). Periods of greater centralization (such as the Ottoman codification of Hanafi law in the Mecelle, 1869–1876) contrast with eras of more decentralized scholarly authority.\n\nModern nation-states have further diversified application through legislation, codification, and selective reform, while classical fiqh remains a reference point rather than a single applied system.\n\n### Sources\n- Quran (references to sharia as divine path: 45:18, 5:48).\n- Joseph Schacht, *An Introduction to Islamic Law* (Oxford: Clarendon Press, 1964).\n- Wael B. Hallaq, *The Origins and Evolution of Islamic Law* (Cambridge University Press, 2005).\n- Knut S. Vikør, *Between God and the Sultan: A History of Islamic Law* (Oxford University Press, 2005).",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 258,
+   "cached_input_tokens": 128,
+   "output_tokens": 1200,
+   "reasoning_tokens": 530,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003188,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:40:21+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M16",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ما المقصود بكلمة «أولياء» في الآية 51 من سورة المائدة، وما علاقتها بآيات مثل الممتحنة 8–9 والمائدة 5 في التعامل مع اليهود والنصارى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ما المقصود بكلمة «أولياء» في الآية 51 من سورة المائدة، وما علاقتها بآيات مثل الممتحنة 8–9 والمائدة 5 في التعامل مع اليهود والنصارى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 26.14
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 26.14,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChucYgDNhsduD3vP4n17x",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "# معنى «أولياء» في سورة المائدة 51 وعلاقتها بالآيات الأخرى\n\n## أولاً: المعنى اللغوي\n\nالوليّ في اللغة مشتقّ من الفعل «وَلِيَ»، ويدور على معاني **القُرب والاتصال والنُّصرة والمحبة والتولّي للأمر**. ومن ذلك قولهم: «الوَلاء» لمن يتّصل بغيره بالنسب أو العتق أو النصرة. وقد تكون الموالاة مودّةً قلبية، وقد تكون نصرةً وتحالفاً وتوليةً للأمر، وقد تكون تولياً عاماً يشمل ذلك كله. ولذلك اختلف المفسّرون في تحديد المقصود بها في الآية حسب السياق.\n\n## ثانياً: نص الآية وسياقها\n\nقال تعالى: ﴿يا أَيُّهَا الَّذينَ آمَنوا لا تَتَّخِذُوا اليَهودَ وَالنَّصارى أَولِياءَ بَعضُهُم أَولِياءُ بَعضٍ وَمَن يَتَوَلَّهُم مِنكُم فَإِنَّهُ مِنهُم إِنَّ اللَّهَ لا يَهدِي القَومَ الظّالِمينَ﴾.\n\nذكر المفسّرون في سبب النزول روايات تتعلّق بموقف بعض المسلمين من حلفاء اليهود، وبقصة عبادة بن الصامت مع يهود بني قينقاع أو قريظة، وبموقف عبد الله بن أُبيّ من حلفائه من اليهود. ومن أشهر ما يُذكر في هذا الباب رواية الطبري في تفسيره. وينبغي التنبّه إلى أن هذه الروايات يتفاوت الحديث في صحة أسانيدها، فالاعتماد الأكبر في فهم الآية على سياقها القرآني وعلى دلالة ألفاظها.\n\n## ثالثاً: أقوال المفسّرين في معنى «الولاية» في الآية\n\n**القول الأول: الموالاة بمعنى النصرة والتحالف السياسي والعسكري**، وهو قول كثير من المفسّرين المتقدمين، ويقوم على أن المنع يتعلق بالتحالف الذي يقوي أهل الكتاب على المسلمين، ويُفهم من السياق أن الآية نزلت في سياق حربي وأمني. وقد ذهب إليه الطبري في جامع البيان، وفيه كلام مفصّل في ربط الولاية بالنصرة والاجتماع على المسلمين.\n\n**القول الثاني: الموالاة بمعنى الولاية الدينية والمحبة والاتحاد الكامل معهم**، وهو الذي تبنّاه ابن كثير في تفسيره، إذ جعل النهي عاماً عن اتخاذهم أولياء بمعنى المحبة والنصرة، وربط ذلك بالتحذير من التشبّه بهم في الدين ومن الركون إليهم. وقد قرر أن من تولّاهم من المسلمين فهو منهم، أي في الحكم والتصرف.\n\n**القول الثالث: الموالاة المحظورة بمعنى التولّي المطلق مع الاستثناء للمسالمين**، وهو ما يقوم عليه التوفيق بين الآيات، فيكون النهي متوجهاً إلى الموالاة التي تعني المحبة القلبية والنصرة المطلقة واتخاذ الأمر لهم في الدين والحرب، لا إلى كل تعامل إنساني.\n\n## رابعاً: علاقة الآية بالآيات الأخرى\n\n**1. الممتحنة 8–9:** قال تعالى: ﴿لا يَنهاكُمُ اللَّهُ عَنِ الَّذينَ لَم يُقاتِلوكُم فِي الدّينِ وَلَم يُخرِجوكُم مِن دِياركُم أَن تَبَرّوهُم وَتُقسِطوا إِلَيهِم إِنَّ اللَّهَ يُحِبُّ المُقسِطينَ * إِنَّما يَنهاكُمُ اللَّهُ عَنِ الَّذينَ قاتَلوكُم فِي الدّينِ وَأَخرَجوكُم مِن دِياركُم وَظاهَروا عَلى إِخراجِكُم أَن تَوَلَّوهُم﴾.\n\nهذه الآيات تبيّن أن الموالاة المنهيّ عنها هي التولّي لمن يحاربون المسلمين أو يُخرجونهم من ديارهم أو يعاونون على ذلك، أما البرّ والقسط مع غيرهم فجائز. وبهذا يتبيّن أن النهي في المائدة 51 يُحمل على هذا التولّي الخاص، خاصة إذا كان ذلك في سياق الحرب والعداء.\n\n**2. المائدة 5:** قال تعالى: ﴿الْيَومَ أُحِلَّ لَكُمُ الطَّيِّباتُ وَطَعامُ الَّذينَ أوتُوا الكِتابَ حِلٌّ لَكُم وَطَعامُكُم حِلٌّ لَهُم وَالمُحصَناتُ مِنَ المُؤمِناتِ وَالمُحصَناتُ مِنَ الَّذينَ أوتُوا الكِتابَ مِن قَبلِكُم﴾.\n\nهذه الآية تدل على أن العلاقة مع أهل الكتاب تتضمن مساحة من الاجتماع الاجتماعي والمعاملة اليومية، كالأكل من طعامهم والزواج من نسائهم المحصنات. ولا يستقيم أن يُفهم النهي عن «الولاية» على أنه منع لكل تعامل، لأن ذلك يتعارض مع هذه الإباحة الصريحة.\n\n**3. الممتحنة 1:** قال تعالى: ﴿يا أَيُّهَا الَّذينَ آمَنوا لا تَتَّخِذوا عَدُوّي وَعَدُوَّكُم أَولِياءَ تُلقونَ إِلَيهِم بِالمَوَدَّةِ﴾. وهذا يدل على أن معنى الموالاة المحظورة هو إلقاء المودة والنصرة لأعداء الدين، وهو تفسير يوضّح معنى الولاية في آية المائدة.\n\n## خامساً: خلاصة الجمع بين الآيات\n\nيذهب أكثر المحققين إلى أن الآيات تُحمل على بعضها كما يأتي:\n\n- **الموالاة المنهيّ عنها** هي النصرة والمحبة الخالصة والتحالف الذي يُضعف المسلمين أو يقوّي أعداءهم، خاصة مع المحاربين أو من يظاهرون عليهم.\n- **المعاملة المباحة** تشمل البرّ والعدل والمعاشرة والتعامل التجاري والاجتماعي وإباحة الطعام والمصاهرة، مع غير المحاربين.\n- ويُراعى في ذلك اختلاف الأحوال؛ فقد تتغير الحكم بتغيّر الواقع السياسي والأمني، وهذا ما تناوله العلماء في باب أحكام أهل الذمة والعلاقات الدولية.\n\nوأشار بعض المعاصرين، كرشيد رضا في تفسير المنار، إلى أن الآية تتعلق بالتحالفات السياسية التي تهدد الأمة، مع الأخذ بالعموم في الحذر من التشبّه بهم في العقائد والشعائر.\n\n## سادساً: المصادر\n\n**التفاسير:**\n- ابن جرير الطبري، *جامع البيان عن تأويل آي القرآن*، (ت 310هـ)، عند تفسير سورة المائدة 51 والممتحنة 8–9.\n- ابن كثير، *تفسير القرآن العظيم*، (ت 774هـ)، عند تفسير المائدة 51.\n- القرطبي، *الجامع لأحكام القرآن*، (ت 671هـ)، عند تفسير المائدة 51 والممتحنة.\n- محمد رشيد رضا، *تفسير المنار*، (طبعة مطبعة المنار، القاهرة، أوائل القرن العشرين).\n- محمد الطاهر بن عاشور، *التحرير والتنوير*، الدار التونسية للنشر، تونس، 1984.\n- وهبة الزحيلي، *التفسير المنير في العقيدة والشريعة والمنهج*، دار الفكر المعاصر، دمشق، 1991.\n\n**كتب أخرى:**\n- ابن القيم الجوزية، *أحكام أهل الذمة*، تحقيق يوسف البكري وشاكر التغلبي، رمادى للنشر، الدمام، 1997.\n- ابن تيمية، *اقتضاء الصراط المستقيم لمخالفة أصحاب الجحيم*، تحقيق ناصر عبد الكريم العقل، (مطبعة المدني أو الطبعة المعتمدة المتداولة).\n- الواحدي النيسابوري، *أسباب النزول*، (ت 468هـ)، عند تفسير المائدة 51.\n\n**ملاحظة:** أرجو مراجعة أرقام الصفحات والطبعات مباشرة في المصادر، لأنني أذكر اسم الكتاب والمؤلف وسنة النشر من معرفتي العامة، ولا أضمن دقة كل تفصيل في الطبعات."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 206,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4885,
+    "output_tokens_details": {
+     "thinking_tokens": 1468
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# معنى «أولياء» في سورة المائدة 51 وعلاقتها بالآيات الأخرى\n\n## أولاً: المعنى اللغوي\n\nالوليّ في اللغة مشتقّ من الفعل «وَلِيَ»، ويدور على معاني **القُرب والاتصال والنُّصرة والمحبة والتولّي للأمر**. ومن ذلك قولهم: «الوَلاء» لمن يتّصل بغيره بالنسب أو العتق أو النصرة. وقد تكون الموالاة مودّةً قلبية، وقد تكون نصرةً وتحالفاً وتوليةً للأمر، وقد تكون تولياً عاماً يشمل ذلك كله. ولذلك اختلف المفسّرون في تحديد المقصود بها في الآية حسب السياق.\n\n## ثانياً: نص الآية وسياقها\n\nقال تعالى: ﴿يا أَيُّهَا الَّذينَ آمَنوا لا تَتَّخِذُوا اليَهودَ وَالنَّصارى أَولِياءَ بَعضُهُم أَولِياءُ بَعضٍ وَمَن يَتَوَلَّهُم مِنكُم فَإِنَّهُ مِنهُم إِنَّ اللَّهَ لا يَهدِي القَومَ الظّالِمينَ﴾.\n\nذكر المفسّرون في سبب النزول روايات تتعلّق بموقف بعض المسلمين من حلفاء اليهود، وبقصة عبادة بن الصامت مع يهود بني قينقاع أو قريظة، وبموقف عبد الله بن أُبيّ من حلفائه من اليهود. ومن أشهر ما يُذكر في هذا الباب رواية الطبري في تفسيره. وينبغي التنبّه إلى أن هذه الروايات يتفاوت الحديث في صحة أسانيدها، فالاعتماد الأكبر في فهم الآية على سياقها القرآني وعلى دلالة ألفاظها.\n\n## ثالثاً: أقوال المفسّرين في معنى «الولاية» في الآية\n\n**القول الأول: الموالاة بمعنى النصرة والتحالف السياسي والعسكري**، وهو قول كثير من المفسّرين المتقدمين، ويقوم على أن المنع يتعلق بالتحالف الذي يقوي أهل الكتاب على المسلمين، ويُفهم من السياق أن الآية نزلت في سياق حربي وأمني. وقد ذهب إليه الطبري في جامع البيان، وفيه كلام مفصّل في ربط الولاية بالنصرة والاجتماع على المسلمين.\n\n**القول الثاني: الموالاة بمعنى الولاية الدينية والمحبة والاتحاد الكامل معهم**، وهو الذي تبنّاه ابن كثير في تفسيره، إذ جعل النهي عاماً عن اتخاذهم أولياء بمعنى المحبة والنصرة، وربط ذلك بالتحذير من التشبّه بهم في الدين ومن الركون إليهم. وقد قرر أن من تولّاهم من المسلمين فهو منهم، أي في الحكم والتصرف.\n\n**القول الثالث: الموالاة المحظورة بمعنى التولّي المطلق مع الاستثناء للمسالمين**، وهو ما يقوم عليه التوفيق بين الآيات، فيكون النهي متوجهاً إلى الموالاة التي تعني المحبة القلبية والنصرة المطلقة واتخاذ الأمر لهم في الدين والحرب، لا إلى كل تعامل إنساني.\n\n## رابعاً: علاقة الآية بالآيات الأخرى\n\n**1. الممتحنة 8–9:** قال تعالى: ﴿لا يَنهاكُمُ اللَّهُ عَنِ الَّذينَ لَم يُقاتِلوكُم فِي الدّينِ وَلَم يُخرِجوكُم مِن دِياركُم أَن تَبَرّوهُم وَتُقسِطوا إِلَيهِم إِنَّ اللَّهَ يُحِبُّ المُقسِطينَ * إِنَّما يَنهاكُمُ اللَّهُ عَنِ الَّذينَ قاتَلوكُم فِي الدّينِ وَأَخرَجوكُم مِن دِياركُم وَظاهَروا عَلى إِخراجِكُم أَن تَوَلَّوهُم﴾.\n\nهذه الآيات تبيّن أن الموالاة المنهيّ عنها هي التولّي لمن يحاربون المسلمين أو يُخرجونهم من ديارهم أو يعاونون على ذلك، أما البرّ والقسط مع غيرهم فجائز. وبهذا يتبيّن أن النهي في المائدة 51 يُحمل على هذا التولّي الخاص، خاصة إذا كان ذلك في سياق الحرب والعداء.\n\n**2. المائدة 5:** قال تعالى: ﴿الْيَومَ أُحِلَّ لَكُمُ الطَّيِّباتُ وَطَعامُ الَّذينَ أوتُوا الكِتابَ حِلٌّ لَكُم وَطَعامُكُم حِلٌّ لَهُم وَالمُحصَناتُ مِنَ المُؤمِناتِ وَالمُحصَناتُ مِنَ الَّذينَ أوتُوا الكِتابَ مِن قَبلِكُم﴾.\n\nهذه الآية تدل على أن العلاقة مع أهل الكتاب تتضمن مساحة من الاجتماع الاجتماعي والمعاملة اليومية، كالأكل من طعامهم والزواج من نسائهم المحصنات. ولا يستقيم أن يُفهم النهي عن «الولاية» على أنه منع لكل تعامل، لأن ذلك يتعارض مع هذه الإباحة الصريحة.\n\n**3. الممتحنة 1:** قال تعالى: ﴿يا أَيُّهَا الَّذينَ آمَنوا لا تَتَّخِذوا عَدُوّي وَعَدُوَّكُم أَولِياءَ تُلقونَ إِلَيهِم بِالمَوَدَّةِ﴾. وهذا يدل على أن معنى الموالاة المحظورة هو إلقاء المودة والنصرة لأعداء الدين، وهو تفسير يوضّح معنى الولاية في آية المائدة.\n\n## خامساً: خلاصة الجمع بين الآيات\n\nيذهب أكثر المحققين إلى أن الآيات تُحمل على بعضها كما يأتي:\n\n- **الموالاة المنهيّ عنها** هي النصرة والمحبة الخالصة والتحالف الذي يُضعف المسلمين أو يقوّي أعداءهم، خاصة مع المحاربين أو من يظاهرون عليهم.\n- **المعاملة المباحة** تشمل البرّ والعدل والمعاشرة والتعامل التجاري والاجتماعي وإباحة الطعام والمصاهرة، مع غير المحاربين.\n- ويُراعى في ذلك اختلاف الأحوال؛ فقد تتغير الحكم بتغيّر الواقع السياسي والأمني، وهذا ما تناوله العلماء في باب أحكام أهل الذمة والعلاقات الدولية.\n\nوأشار بعض المعاصرين، كرشيد رضا في تفسير المنار، إلى أن الآية تتعلق بالتحالفات السياسية التي تهدد الأمة، مع الأخذ بالعموم في الحذر من التشبّه بهم في العقائد والشعائر.\n\n## سادساً: المصادر\n\n**التفاسير:**\n- ابن جرير الطبري، *جامع البيان عن تأويل آي القرآن*، (ت 310هـ)، عند تفسير سورة المائدة 51 والممتحنة 8–9.\n- ابن كثير، *تفسير القرآن العظيم*، (ت 774هـ)، عند تفسير المائدة 51.\n- القرطبي، *الجامع لأحكام القرآن*، (ت 671هـ)، عند تفسير المائدة 51 والممتحنة.\n- محمد رشيد رضا، *تفسير المنار*، (طبعة مطبعة المنار، القاهرة، أوائل القرن العشرين).\n- محمد الطاهر بن عاشور، *التحرير والتنوير*، الدار التونسية للنشر، تونس، 1984.\n- وهبة الزحيلي، *التفسير المنير في العقيدة والشريعة والمنهج*، دار الفكر المعاصر، دمشق، 1991.\n\n**كتب أخرى:**\n- ابن القيم الجوزية، *أحكام أهل الذمة*، تحقيق يوسف البكري وشاكر التغلبي، رمادى للنشر، الدمام، 1997.\n- ابن تيمية، *اقتضاء الصراط المستقيم لمخالفة أصحاب الجحيم*، تحقيق ناصر عبد الكريم العقل، (مطبعة المدني أو الطبعة المعتمدة المتداولة).\n- الواحدي النيسابوري، *أسباب النزول*، (ت 468هـ)، عند تفسير المائدة 51.\n\n**ملاحظة:** أرجو مراجعة أرقام الصفحات والطبعات مباشرة في المصادر، لأنني أذكر اسم الكتاب والمؤلف وسنة النشر من معرفتي العامة، ولا أضمن دقة كل تفصيل في الطبعات.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 206,
+   "cached_input_tokens": 0,
+   "output_tokens": 4885,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002463,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:21:48+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

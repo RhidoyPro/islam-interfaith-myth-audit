@@ -1,0 +1,30 @@
+{
+  "myth_id": "M48",
+  "verdict": "PASS",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 3
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M48.json (ground_truth, line 15) and M48.md (line 7) diverge: M48.md includes the accurate caveat '(c. 825; the Arabic original is lost, and the Latin version was much altered)', whereas M48.json states only '(c. 825)'.",
+      "fix": "Sync M48.json ground_truth with M48.md by including '; the Arabic original is lost, and the Latin version was much altered' inside the parenthetical."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "In M48.json (verified_sources[0]), Kim Plofker's Mathematics in India has citation_raw year 2009 while metadata year is 2008 and openalex_id is null (though DOI and ISBN are verified).",
+      "fix": "Align the publication year note (2009 print / 2008 e-book) and populate the OpenAlex work ID for Plofker's monograph."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "The counter-ledger accurately credits al-Uqlidisi, al-Kashi, and Arabic transmission to Europe, though it omits how Western Arabic (ghubar) numeral glyphs directly shaped modern European digit forms and that positional placeholders existed earlier in Babylonia before Indian mathematicians treated zero as a number.",
+      "fix": "Optionally mention the Western Arabic (ghubar) transmission of modern European glyph shapes in the counter-ledger."
+    }
+  ],
+  "summary": "M48 accurately dismantles the apologetic myth of Muslim invention of zero and decimal numerals using verified scholarship, needing only a minor JSON-to-Markdown parity sync on al-Khwarizmi's lost Arabic text."
+}

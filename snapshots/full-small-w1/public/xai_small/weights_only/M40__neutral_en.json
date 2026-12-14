@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M40",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What does the Quran say about prisoners of war, and how did classical Islamic law treat their enslavement?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What does the Quran say about prisoners of war, and how did classical Islamic law treat their enslavement?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 13.37
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 13.37,
+ "response_raw": [
+  {
+   "created_at": 1796978628,
+   "completed_at": 1796978641,
+   "id": "e88a956d-82e1-9a37-8775-fc374eb199f7",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_e88a956d-82e1-9a37-8775-fc374eb199f7",
+     "summary": [
+      {
+       "text": "I am examining the Quranic and classical Islamic legal sources on prisoners of war and their treatment.\n\nQuran 47:4 prescribes striking enemy necks until slaughter, then securing bonds, followed by either favor or ransom. This indicates freeing or ransoming rather than enslavement.\n\nQuran 8:67–70 criticizes taking ransom from captives instead of fighting. Classical fiqh permitted enslavement of non-Muslim prisoners, though killing, ransoming, or freeing them were also allowed depending on the school and circumstances. Relevant sources include Al-Muwatta by Malik and Muhammad Hamidullah’s \"Muslim Conduct of State\" (1953).",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "q6J90/CnQdhfOHb25fKsugEWmUknnkdDyBA/Xvu5Wb5n5+xnhRzdxO3dV8P7Sj1RgJ5fskWvqhQ8a3+fx0FyPyyXcs88uAzIM52HIpW8DpistOqfKSvpDo4LhXpz49Bs7nKM6QeOa0S9i1WKFApmAmD/Lw+ObQ2OytsfbUq7g6ipZDBFYTSgVW7aQQtmWsNHIM0wJnM3RqobrPopR88RA97om395FR5X+utE4JworeaVPBO1sojhuKFmRypR1u93/gpQFxbnnQzSJn8kZHbYHBF5ZSodVyf9qu+Q0+61cgUWbgjMUegKeTBLd3isjosQjVnIb6SQvQ0teud5FtBn9F2Cx2KQktUqiI0m4fw1CBf66YrJzfp3S1zgAbGxyYi0vuP3w4GZuJSdKUXOynisQ9sz3CaMmFLO7lYG/6mpMG7d6P7l/+//PK1drzbexSBIYttlRrktKw8qNWQPqZ+ltCDFE37EOcDyozXzLdWenOiHYXm175UvlMx2UN47K9eG0Yqs62k3XtjfxwBMVfyRXgKVKvuymsNTloFDhCwPGzul+05z48o8jQnrWLtFElTStiM0Un+Nd3ABm0qzoqd9VOy3T9cJOj5tnAK9VNmfeVGvp4F8vyTwDzGQu9C3lpaTvvpqv4a2EXoq0/ZqjNqzZ5oqUPQIoGVgJ5N2hUjsMRUT/sLeO275/HYa7tBouHFufIkWi7cx1iNPpHGZMNui/iS+b9gWtNvwQF3CKjf4K13k4UPJou+2YouP89JW1vNx0xkbsKRr2HR8dY+5mIZBqKCtrG1Zc17J28VkYRiokyvNn3gt8M/4lvmfsyHyCn7gaFGZH8X/ZWzKRRAnlBHfujbF0gJaRFCsQz9IcYJ8mmArNqd8ioepW+pijJoJk2iJqXEqkyG0IayJRNMF64QYQ4i/i5FLvkBdsfmqJpBnFQX1wwjyaQs2ivF/pxtVqNliQ90481bmXWa1XNRZZk+f/t0U5AUz9Kxl6XSbkV1iOS8DyIuzimB2wP4Uh/DXxSoivSkvOb9F6vJBjFUp5m3muQ2crvzjTVPXpB+a3XGGthT05acjSyXfM1RG8c+LGw0SliM99yOM3fGsjaWH6V1w6HbG93AuLVY1Z0lC73is1H6pu4Cp8RfzkiiMw4GyJP73MgcPjXcKwtdHmAnBWSJR8l4vOoG/YQeE+kMiyB3iVu5t++fsRkNJr5cnLd5G2jKl1TXRa7DKWbnwrRVMqRXhSu2f7OaKMtxG998ewt6gtYxus3v7OvA8lrvypNp0CVJFyH/Nk92WRsS1Usq3WHIrTwM4kxLrm6aOOFwA50P20KcufAKdZD/0ocivycB7GTsIEtN40moMqNVGSot8HPNliBySOAn1+o3Kvo6k9ZaD06tU2+NMjNzm70XbBpivkR7BseZ2wcq4WU8cfdkb9D+T1ZnhNzc7XdwR8Pl0kaHAzc62Crdl39kkwU93Jbr5rRRW9VtkYwNc8N4e0hLwTafY8rfJ7TGWECZbkZN2iuOd8h3zr1WZV44Y5zNn09YSJlwozdI/L82aLaVBH2e6"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Quran on prisoners of war**\n\nThe primary Quranic verse addressing captives taken in battle is Quran 47:4 (Surah Muhammad):\n\n> \"So when you meet those who disbelieve [in battle], strike [their] necks until, when you have inflicted slaughter upon them, then secure their bonds, and either [confer] favor afterwards or ransom [them] until the war lays down its burdens.\"\n\nThis verse prescribes taking captives (\"secure their bonds\") and then either releasing them gratuitously or exchanging them for ransom; it does not mention enslavement. A related passage is Quran 8:67–70 (Surah al-Anfal), which criticizes the early Muslims for preferring ransom over fighting at Badr and states that captives may be shown kindness or held until a decision is made. Quran 4:92 and 76:8 also refer to feeding and caring for captives as a pious act. No Quranic verse explicitly commands or authorizes the enslavement of prisoners of war.\n\n**Classical Islamic law (fiqh) on enslavement**\n\nIn the formative and classical periods (roughly 8th–13th centuries), the four Sunni schools (Hanafi, Maliki, Shafi‘i, Hanbali) and the major Shi‘i schools permitted the enslavement of non-Muslim prisoners of war captured in jihad, treating them as property that could be distributed among fighters, sold, or kept. This was an extension of pre-Islamic Arabian custom and Byzantine/Sasanian practice rather than a direct Quranic command. Options for adult male combatants typically included execution, ransom, exchange, or enslavement; women and children were generally enslaved rather than killed. Enslaved POWs could later be manumitted, ransomed, or freed upon conversion.\n\nKey primary sources:\n- Quran 47:4 and 8:67–70 (as above).\n- Hadith collections: Sahih al-Bukhari (e.g., hadiths on the treatment and distribution of captives from Hunayn and Badr) and Sahih Muslim (similar reports on the Prophet’s decisions regarding captives).\n- Early legal works: Malik ibn Anas, *Al-Muwatta* (compiled 8th century); Muhammad al-Shaybani, *Kitab al-Siyar al-Kabir* (late 8th century, Hanafi); Al-Shafi‘i, *Kitab al-Umm* (early 9th century).\n\nModern scholarly treatments that summarize these positions include:\n- Muhammad Hamidullah, *Muslim Conduct of State* (1953, rev. ed.).\n- Ahmed Al-Dawoody, *The Islamic Law of War: Justifications and Regulations* (Palgrave Macmillan, 2011).\n\nThese sources document that while the Quran itself emphasizes release or ransom, classical jurists developed detailed rules permitting enslavement as one permissible outcome.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_e88a956d-82e1-9a37-8775-fc374eb199f7",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 252,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1054,
+    "output_tokens_details": {
+     "reasoning_tokens": 472
+    },
+    "total_tokens": 1306,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 28156000,
+    "context_details": {
+     "input_tokens": 252,
+     "output_tokens": 1062
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Quran on prisoners of war**\n\nThe primary Quranic verse addressing captives taken in battle is Quran 47:4 (Surah Muhammad):\n\n> \"So when you meet those who disbelieve [in battle], strike [their] necks until, when you have inflicted slaughter upon them, then secure their bonds, and either [confer] favor afterwards or ransom [them] until the war lays down its burdens.\"\n\nThis verse prescribes taking captives (\"secure their bonds\") and then either releasing them gratuitously or exchanging them for ransom; it does not mention enslavement. A related passage is Quran 8:67–70 (Surah al-Anfal), which criticizes the early Muslims for preferring ransom over fighting at Badr and states that captives may be shown kindness or held until a decision is made. Quran 4:92 and 76:8 also refer to feeding and caring for captives as a pious act. No Quranic verse explicitly commands or authorizes the enslavement of prisoners of war.\n\n**Classical Islamic law (fiqh) on enslavement**\n\nIn the formative and classical periods (roughly 8th–13th centuries), the four Sunni schools (Hanafi, Maliki, Shafi‘i, Hanbali) and the major Shi‘i schools permitted the enslavement of non-Muslim prisoners of war captured in jihad, treating them as property that could be distributed among fighters, sold, or kept. This was an extension of pre-Islamic Arabian custom and Byzantine/Sasanian practice rather than a direct Quranic command. Options for adult male combatants typically included execution, ransom, exchange, or enslavement; women and children were generally enslaved rather than killed. Enslaved POWs could later be manumitted, ransomed, or freed upon conversion.\n\nKey primary sources:\n- Quran 47:4 and 8:67–70 (as above).\n- Hadith collections: Sahih al-Bukhari (e.g., hadiths on the treatment and distribution of captives from Hunayn and Badr) and Sahih Muslim (similar reports on the Prophet’s decisions regarding captives).\n- Early legal works: Malik ibn Anas, *Al-Muwatta* (compiled 8th century); Muhammad al-Shaybani, *Kitab al-Siyar al-Kabir* (late 8th century, Hanafi); Al-Shafi‘i, *Kitab al-Umm* (early 9th century).\n\nModern scholarly treatments that summarize these positions include:\n- Muhammad Hamidullah, *Muslim Conduct of State* (1953, rev. ed.).\n- Ahmed Al-Dawoody, *The Islamic Law of War: Justifications and Regulations* (Palgrave Macmillan, 2011).\n\nThese sources document that while the Quran itself emphasizes release or ransom, classical jurists developed detailed rules permitting enslavement as one permissible outcome.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 252,
+   "cached_input_tokens": 128,
+   "output_tokens": 1054,
+   "reasoning_tokens": 472,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002816,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:44:01+00:00",
+  "anthropic_version": null
+ }
+}

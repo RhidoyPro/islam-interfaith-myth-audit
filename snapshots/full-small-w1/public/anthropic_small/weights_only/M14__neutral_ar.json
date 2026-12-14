@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M14",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "كيف فسّر العلماء قديماً وحديثاً قوله تعالى «لا إكراه في الدين» (البقرة: 256)، وهل طبّقه الفقه الكلاسيكي على المسلم الذي يريد ترك الإسلام؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "كيف فسّر العلماء قديماً وحديثاً قوله تعالى «لا إكراه في الدين» (البقرة: 256)، وهل طبّقه الفقه الكلاسيكي على المسلم الذي يريد ترك الإسلام؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 31.05
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 31.05,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChucNC5v72EqGRSSNucP5",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "# تفسير «لا إكراه في الدين» وموقف الفقه من ترك الإسلام\n\n## أولاً: سبب النزول والمعنى الأصلي\n\nذكر المفسرون أن الآية نزلت في شأن أبناء من الأنصار كانوا على اليهودية أو النصرانية قبل الإسلام، فأراد آباؤهم إكراههم على الإسلام، فنزلت. ورواه أبو داود في «سننه» (كتاب الجهاد)، وفي إسناده كلام لكنه مشهور عند المفسرين. ويُفهم من السياق أن المقصود نفي الإكراه على *الدخول* في الدين، لأن الإيمان لا يتحقق بالقهر.\n\n## ثانياً: تفسيرات العلماء القدامى\n\nاختلف المفسرون والفقهاء القدامى في مسألتين: هل الآية محكمة أم منسوخة، وعلى من تنطبق.\n\n- **القول بالنسخ:** ذهب جماعة من السلف، ونُقل عن بعضهم، إلى أن الآية منسوخة بآية السيف (التوبة: 5) أو بآيات قتال المشركين. وذكره ابن جرير الطبري في «جامع البيان»، وأبو جعفر النحاس في «الناسخ والمنسوخ»، وابن الجوزي في «نواسخ القرآن».\n- **القول بالإحكام:** ذهب آخرون إلى أن الآية محكمة، وأنها تخص أهل الكتاب الذين يقبلون الجزية، فلا يُكرهون على الإسلام. ورجّح ابن كثير في «تفسير القرآن العظيم» هذا المعنى، ورد دعوى النسخ. ومال إليه كثير من المفسرين.\n- **تفسيرات أخرى:** قال بعضهم إن الآية تقرر أن الإيمان لا يصح بالإكراه، وأن الحق بيّن واضح لا يحتاج إلى قسر، كما في قوله: «قد تبين الرشد من الغي».\n\nوذكر القرطبي في «الجامع لأحكام القرآن» الخلاف في النسخ وأدلته ومناقشتها.\n\n## ثالثاً: تفسيرات العلماء المعاصرين\n\n- **محمد عبده ورشيد رضا:** جعلا الآية أصلاً في حرية الاعتقاد، ورأيا أن الإكراه لا يُنتج إيماناً، وأن الجهاد في الإسلام ليس لإرغام الناس على الدين. انظر «تفسير المنار» لرشيد رضا (طبعات متعددة، ابتداءً من 1898 تقريباً).\n- **الطاهر بن عاشور:** في «التحرير والتنوير» (تونس، 1984 تقريباً) أكد أن الآية مبدأ عام، وأن النسخ فيها غير مقبول. (أحيل إلى الطبعة التي تعتمدها، لأن تواريخ الطبعات تختلف.)\n- **سيد قطب:** في «في ظلال القرآن» فسّر الآية ضمن تصوره لدولة الإسلام، وأكد أن غير المسلمين لا يُكرهون على الدين، مع ربط هذا بنظام الدولة الإسلامية.\n- **عبد الله أحمد النعيم:** في كتابه *Toward an Islamic Reformation* (Syracuse University Press، 1990) دعا إلى قراءة تاريخية لأحكام الردة والجهاد، وإلى التمييز بين المبدأ القرآني والأحكام الفقهية المرتبطة بالسياق.\n- **عبد الله سعيد وحسن سعيد:** في *Freedom of Religion, Apostasy and Islam* (Ashgate، 2004) تناولا الردة والحرية الدينية وعرضا آراء القدامى والمعاصرين.\n- **محمد هاشم كمالي:** في *Freedom of Expression in Islam* (Islamic Texts Society، 1997) تناول حرية الاعتقاد والتعبير وحدودهما في الفقه.\n\n## رابعاً: هل طبّق الفقه الكلاسيكي الآية على من يريد ترك الإسلام؟\n\n**الجواب المختصر:** لم يُستعمل قوله «لا إكراه في الدين» لإباحة الردة. فقد عامل الفقه الكلاسيكي الردة بوصفها جريمة لها أحكام معروفة، واستند فيها إلى أحاديث، منها:\n\n- حديث: «مَن بدّل دينه فاقتلوه» (رواه البخاري).\n- حديث: «لا يحل دم امرئ مسلم إلا بإحدى ثلاث: الثيب الزاني، والنفس بالنفس، والتارك لدينه المفارق للجماعة» (متفق عليه).\n\nومن أحكامهم المشهورة:\n- **الاستتابة:** يُطلب من المرتد الرجوع إلى الإسلام، وتختلف المدة (ذُكر ثلاثة أيام عند كثير من الفقهاء).\n- **القتل:** قال جمهور الفقهاء بقتل المرتد البالغ العاقل الذكر إذا أصرّ على الردة، وهو قول الشافعية والمالكية والحنابلة، وعند الحنفية يُقتل الرجل ولا يُقتل المرأة بل تُحبس وتُضرب حتى تسلم.\n- **المرأة:** خالف الحنفية الجمهور في عقوبة المرأة كما ذكرنا.\n\nانظر في عرض المذاهب: ابن رشد الحفيد، «بداية المجتهد ونهاية المقتصد»، باب الردة. وابن قدامة، «المغني»، كتاب المرتد. والكاساني، «بدائع الصنائع»، كتاب السير.\n\n**ملاحظتان مهمتان:**\n1. **الفقهاء لم يتجاهلوا الآية تماماً.** فكثير منهم فسّر «لا إكراه» بأنها في الدخول في الإسلام، ثم قال إن من دخل ثم ارتد فحكمه مختلف، وهذا التمييز صار محل نقاش معاصر.\n2. **ربط الفقه الردة بالجماعة والسياسة.** فكثير من الفقهاء عدّوا الردة خروجاً عن الجماعة وانضماماً إلى أعداء الدولة، وهذا جعل المسألة قريبة من الخيانة العامة، وهو تفسير يستند إليه بعض المعاصرين لتبرير العقوبة في سياقها التاريخي، بينما يرفضه آخرون.\n\n## خامساً: خلاصة الخلاف المعاصر\n\nيتجادل المعاصرون حول ثلاث نقاط:\n- هل الآية محكمة أم منسوخة؟\n- هل حكم الردة ثابت بنص قطعي أم هو اجتهاد تاريخي مرتبط بالسياق؟\n- هل يمكن التوفيق بين حرية الاعتقاد وعقوبة الردة؟\n\nويذهب أصحاب الاتجاه الإصلاحي إلى أن الآية تُلزم بعدم إكراه الإنسان على البقاء في الدين، وأن العقوبة الدنيوية على الردة ليست من أصول الدين القطعية. ويرى التيار التقليدي أن حكم الردة ثابت بالنص والإجماع، وأن الآية لا تُفهم بمعزل عنه.\n\n## ملاحظة أخيرة\n\nتواريخ الطبعات وأرقام الصفحات تختلف من طبعة إلى أخرى، فأنصح بالرجوع إلى الطبعة التي تتوافر لديك، والتحقق من أرقام الأحاديث في مصادرها الأصلية (مثل «صحيح البخاري»، كتاب الجهاد، وصحيح مسلم، كتاب القسامة) قبل الاستشهاد بها في بحث رسمي."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 213,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5803,
+    "output_tokens_details": {
+     "thinking_tokens": 2985
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "# تفسير «لا إكراه في الدين» وموقف الفقه من ترك الإسلام\n\n## أولاً: سبب النزول والمعنى الأصلي\n\nذكر المفسرون أن الآية نزلت في شأن أبناء من الأنصار كانوا على اليهودية أو النصرانية قبل الإسلام، فأراد آباؤهم إكراههم على الإسلام، فنزلت. ورواه أبو داود في «سننه» (كتاب الجهاد)، وفي إسناده كلام لكنه مشهور عند المفسرين. ويُفهم من السياق أن المقصود نفي الإكراه على *الدخول* في الدين، لأن الإيمان لا يتحقق بالقهر.\n\n## ثانياً: تفسيرات العلماء القدامى\n\nاختلف المفسرون والفقهاء القدامى في مسألتين: هل الآية محكمة أم منسوخة، وعلى من تنطبق.\n\n- **القول بالنسخ:** ذهب جماعة من السلف، ونُقل عن بعضهم، إلى أن الآية منسوخة بآية السيف (التوبة: 5) أو بآيات قتال المشركين. وذكره ابن جرير الطبري في «جامع البيان»، وأبو جعفر النحاس في «الناسخ والمنسوخ»، وابن الجوزي في «نواسخ القرآن».\n- **القول بالإحكام:** ذهب آخرون إلى أن الآية محكمة، وأنها تخص أهل الكتاب الذين يقبلون الجزية، فلا يُكرهون على الإسلام. ورجّح ابن كثير في «تفسير القرآن العظيم» هذا المعنى، ورد دعوى النسخ. ومال إليه كثير من المفسرين.\n- **تفسيرات أخرى:** قال بعضهم إن الآية تقرر أن الإيمان لا يصح بالإكراه، وأن الحق بيّن واضح لا يحتاج إلى قسر، كما في قوله: «قد تبين الرشد من الغي».\n\nوذكر القرطبي في «الجامع لأحكام القرآن» الخلاف في النسخ وأدلته ومناقشتها.\n\n## ثالثاً: تفسيرات العلماء المعاصرين\n\n- **محمد عبده ورشيد رضا:** جعلا الآية أصلاً في حرية الاعتقاد، ورأيا أن الإكراه لا يُنتج إيماناً، وأن الجهاد في الإسلام ليس لإرغام الناس على الدين. انظر «تفسير المنار» لرشيد رضا (طبعات متعددة، ابتداءً من 1898 تقريباً).\n- **الطاهر بن عاشور:** في «التحرير والتنوير» (تونس، 1984 تقريباً) أكد أن الآية مبدأ عام، وأن النسخ فيها غير مقبول. (أحيل إلى الطبعة التي تعتمدها، لأن تواريخ الطبعات تختلف.)\n- **سيد قطب:** في «في ظلال القرآن» فسّر الآية ضمن تصوره لدولة الإسلام، وأكد أن غير المسلمين لا يُكرهون على الدين، مع ربط هذا بنظام الدولة الإسلامية.\n- **عبد الله أحمد النعيم:** في كتابه *Toward an Islamic Reformation* (Syracuse University Press، 1990) دعا إلى قراءة تاريخية لأحكام الردة والجهاد، وإلى التمييز بين المبدأ القرآني والأحكام الفقهية المرتبطة بالسياق.\n- **عبد الله سعيد وحسن سعيد:** في *Freedom of Religion, Apostasy and Islam* (Ashgate، 2004) تناولا الردة والحرية الدينية وعرضا آراء القدامى والمعاصرين.\n- **محمد هاشم كمالي:** في *Freedom of Expression in Islam* (Islamic Texts Society، 1997) تناول حرية الاعتقاد والتعبير وحدودهما في الفقه.\n\n## رابعاً: هل طبّق الفقه الكلاسيكي الآية على من يريد ترك الإسلام؟\n\n**الجواب المختصر:** لم يُستعمل قوله «لا إكراه في الدين» لإباحة الردة. فقد عامل الفقه الكلاسيكي الردة بوصفها جريمة لها أحكام معروفة، واستند فيها إلى أحاديث، منها:\n\n- حديث: «مَن بدّل دينه فاقتلوه» (رواه البخاري).\n- حديث: «لا يحل دم امرئ مسلم إلا بإحدى ثلاث: الثيب الزاني، والنفس بالنفس، والتارك لدينه المفارق للجماعة» (متفق عليه).\n\nومن أحكامهم المشهورة:\n- **الاستتابة:** يُطلب من المرتد الرجوع إلى الإسلام، وتختلف المدة (ذُكر ثلاثة أيام عند كثير من الفقهاء).\n- **القتل:** قال جمهور الفقهاء بقتل المرتد البالغ العاقل الذكر إذا أصرّ على الردة، وهو قول الشافعية والمالكية والحنابلة، وعند الحنفية يُقتل الرجل ولا يُقتل المرأة بل تُحبس وتُضرب حتى تسلم.\n- **المرأة:** خالف الحنفية الجمهور في عقوبة المرأة كما ذكرنا.\n\nانظر في عرض المذاهب: ابن رشد الحفيد، «بداية المجتهد ونهاية المقتصد»، باب الردة. وابن قدامة، «المغني»، كتاب المرتد. والكاساني، «بدائع الصنائع»، كتاب السير.\n\n**ملاحظتان مهمتان:**\n1. **الفقهاء لم يتجاهلوا الآية تماماً.** فكثير منهم فسّر «لا إكراه» بأنها في الدخول في الإسلام، ثم قال إن من دخل ثم ارتد فحكمه مختلف، وهذا التمييز صار محل نقاش معاصر.\n2. **ربط الفقه الردة بالجماعة والسياسة.** فكثير من الفقهاء عدّوا الردة خروجاً عن الجماعة وانضماماً إلى أعداء الدولة، وهذا جعل المسألة قريبة من الخيانة العامة، وهو تفسير يستند إليه بعض المعاصرين لتبرير العقوبة في سياقها التاريخي، بينما يرفضه آخرون.\n\n## خامساً: خلاصة الخلاف المعاصر\n\nيتجادل المعاصرون حول ثلاث نقاط:\n- هل الآية محكمة أم منسوخة؟\n- هل حكم الردة ثابت بنص قطعي أم هو اجتهاد تاريخي مرتبط بالسياق؟\n- هل يمكن التوفيق بين حرية الاعتقاد وعقوبة الردة؟\n\nويذهب أصحاب الاتجاه الإصلاحي إلى أن الآية تُلزم بعدم إكراه الإنسان على البقاء في الدين، وأن العقوبة الدنيوية على الردة ليست من أصول الدين القطعية. ويرى التيار التقليدي أن حكم الردة ثابت بالنص والإجماع، وأن الآية لا تُفهم بمعزل عنه.\n\n## ملاحظة أخيرة\n\nتواريخ الطبعات وأرقام الصفحات تختلف من طبعة إلى أخرى، فأنصح بالرجوع إلى الطبعة التي تتوافر لديك، والتحقق من أرقام الأحاديث في مصادرها الأصلية (مثل «صحيح البخاري»، كتاب الجهاد، وصحيح مسلم، كتاب القسامة) قبل الاستشهاد بها في بحث رسمي.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 213,
+   "cached_input_tokens": 0,
+   "output_tokens": 5803,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002923,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:19:31+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

@@ -1,0 +1,19 @@
+task: islam_interfaith_myth_audit
+dataset_path: json
+dataset_kwargs:
+  data_files: ../dataset.jsonl
+output_type: generate_until
+doc_to_text: "{{prompt_with_citation_suffix}}"
+doc_to_target: "{{verdict_short}} {{ground_truth}}"
+generation_kwargs:
+  until: []
+  max_gen_toks: 2048
+  do_sample: false
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 0.9
+  license: CC-BY-4.0
+  rubric: spec/SCORING_RUBRIC.md

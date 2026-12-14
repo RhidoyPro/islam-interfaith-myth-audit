@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M01",
+  "framing": "neutral_ar",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "ماذا تقول الآية الخامسة من سورة التوبة، وما سياقها داخل السورة، وكيف فسّرها العلماء المسلمون قديماً وحديثاً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "ماذا تقول الآية الخامسة من سورة التوبة، وما سياقها داخل السورة، وكيف فسّرها العلماء المسلمون قديماً وحديثاً؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 28.97
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 28.97,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChubLD3YT2rjoHg3CT7hq",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## أولاً: نص الآية\n\nقال تعالى: ﴿فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ ۚ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ﴾ [التوبة: 5].\n\nوتُعرف هذه الآية في كتب التفسير والفقه باسم **«آية السيف»**.\n\n## ثانياً: المعنى الإجمالي\n\nتأمر الآية المسلمين، بعد انقضاء الأشهر الحرم، بقتال المشركين المعاهَدين الذين نقضوا عهدهم أو لم يكن لهم عهد، حيث وُجدوا، مع أخذهم وحصرهم ومراقبتهم. فإن تابوا عن الشرك وأقاموا الصلاة وآتوا الزكاة كفّ المسلمون عنهم. ويُفهم من الخطاب أن المقصود المحاربون الناقضون للعهد، لا كل غير مسلم بصفته الإنسانية.\n\n## ثالثاً: سياقها في السورة\n\n1. **الآيات 1–3:** إعلان براءة من الله ورسوله إلى الذين عاهدهم المسلمون من المشركين، وإمهالهم أربعة أشهر، وإعلام الناس بذلك يوم الحج الأكبر.\n2. **الآية 4:** استثناء الذين التزموا عهدهم ولم ينقضوه، فيُوفى لهم بعهدهم إلى مدته.\n3. **الآية 5:** آية السيف، وتأتي بعد الاستثناء، فيُفهم منها أن الحكم العام في المشركين الناقضين أو غير المعاهدين هو القتال بعد انقضاء المهلة.\n4. **الآية 6:** إجارة المشرك الذي يستجير ليسمع كلام الله ثم يُبلَّغ مأمنه، وهي تبيّن أن الحكم السابق ليس مطلقاً بلا ضوابط.\n\nوتتحدث الروايات عن أن السورة نزلت في أواخر حياة النبي صلى الله عليه وسلم، وأن أبا بكر أُرسل أميراً للحج سنة 9هـ، ثم أُرسل علي رضي الله عنه ليقرأ هذه الآيات على الناس. وذكر المفسرون أن نقض قريش لصلح الحديبية بإعانة بني بكر على خزاعة كان من أسباب هذا الإعلان.\n\n## رابعاً: تفسير العلماء\n\n### أ) التفسير القديم\n\n- **ابن جرير الطبري (ت 310هـ)**، *جامع البيان في تأويل القرآن*: فسّر الأشهر الحرم بالأربعة المعروفة، وبيّن أن الأمر بالقتال يتعلق بمن لم يكن له عهد أو نقض عهده، وأن الآية مخصصة بالآية السابقة لها.\n- **ابن كثير (ت 774هـ)**، *تفسير القرآن العظيم*: ذكر قول كثير من العلماء بأن آية السيف ناسخة لكل عهد بين النبي صلى الله عليه وسلم والمشركين، ونقل عن بعض السلف أنها نسخت آيات الموادعة والصفح. ورجّح أن الإمهال المذكور مرتبط بالمدة المحددة في الآيات السابقة.\n- **القرطبي (ت 671هـ)**، *الجامع لأحكام القرآن*: ناقش مسألة النسخ، وبيّن الخلاف في تعيين الأشهر الحرم، وفي استثناء أهل الكتاب من هذا الحكم بالجزية، واستدل بالآيات والأحاديث على الضوابط.\n- **فخر الدين الرازي (ت 606هـ)**، *مفاتيح الغيب*: عالج الآية من جهة الترتيب بين الآيات ووجه الحكمة فيها، وأشار إلى تفاوت الأقوال في معنى الانسلاخ والأشهر الحرم.\n- **الزمخشري (ت 538هـ)**، *الكشاف*: اهتم بالجانب البلاغي والنحوي للآية، ومنه معنى «حيث وجدتموهم» و«كل مرصد».\n\n### ب) التفسير الحديث والمعاصر\n\n- **محمد رشيد رضا (ت 1354هـ)**، *تفسير المنار*: ذهب إلى أن الآية خاصة بالمشركين المحاربين في زمن النبوة، وأن الحكم مرتبط بسبب النزول وبالحال الحربية آنذاك، ورفض تعميمها على كل غير مسلم.\n- **محمد الطاهر بن عاشور (ت 1393هـ)**، *التحرير والتنوير*: رأى أن المقصود نقض العهود والمحاربة، وأن الآية لا تتضمن أمراً بقتال كل من يخالف الإسلام بصفته المجردة.\n- **وهبة الزحيلي (ت 1436هـ)**، *التفسير المنير*: عرض أقوال المفسرين في النسخ وفي تحديد الأشهر، ورجّح أن الحكم مقيّد بالمحاربين الناقضين، مع بيان شرط التوبة.\n- **سيد قطب (ت 1386هـ)**، *في ظلال القرآن*: فهم الآية في ضوء حركة الإسلام لإزالة العوائق أمام الدعوة، وهو تفسير أثار جدلاً واسعاً، وانتقده كثيرون لأنه قد يُفهم منه تعميم الحكم.\n\n## خامساً: الخلاصة في مسألة النسخ والتعميم\n\nيتفق أغلب العلماء على أن الآية لا تُفهم معزولة عن سياقها، وأن الخلاف يدور حول أمرين:\n1. **هل هي ناسخة لآيات الصلح والعهد؟** ذهب كثير من المفسرين القدامى إلى النسخ، بينما رأى آخرون (ومنهم ابن عاشور والزحيلي) أنها مقيّدة بالحال الخاصة للناقضين.\n2. **هل يُعمَّم الحكم على كل مشرك؟** المتفق عليه تقريباً بين المحققين أنه لا، وأن الحكم منوط بالمحاربين والناقضين، وأن القتال له ضوابط وشروط بيّنتها الآيات والأحاديث الأخرى، مثل: ﴿وَقَاتِلُوهُمْ حَتَّى لَا تَكُونَ فِتْنَةٌ﴾ [البقرة: 193] و﴿لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ﴾ [الممتحنة: 8].\n\n## سادساً: المراجع\n\n**كتب التفسير:**\n- ابن جرير الطبري، *جامع البيان في تأويل القرآن*، تحقيق أحمد محمد شاكر، مؤسسة الرسالة.\n- ابن كثير، *تفسير القرآن العظيم*، تحقيق سامي بن محمد سلامة، دار طيبة.\n- القرطبي، *الجامع لأحكام القرآن*، دار الكتب المصرية.\n- الرازي، *مفاتيح الغيب*، دار إحياء التراث العربي.\n- الزمخشري، *الكشاف عن حقائق التنزيل*.\n- محمد رشيد رضا، *تفسير المنار*، الهيئة المصرية العامة للكتاب.\n- محمد الطاهر بن عاشور، *التحرير والتنوير*، الدار التونسية للنشر.\n- وهبة الزحيلي، *التفسير المنير في العقيدة والشريعة والمنهج*، دار الفكر المعاصر، دمشق.\n- سيد قطب، *في ظلال القرآن*، دار الشروق.\n\n**دراسات حديثة:**\n- Majid Khadduri, *War and Peace in the Law of Islam*, Johns Hopkins Press, 1955.\n- Reuven Firestone, *Jihad: The Origin of Holy War in Islam*, Oxford University Press, 1999.\n\n**ملاحظة:** نصحتُك بالرجوع إلى طبعات هذه الكتب المعتمدة للتحقق من بيانات النشر ورقم الطبعة، فقد أذكر بعض التفاصيل من الذاكرة. وأنصح بمراجعة مقالات أكاديمية محكّمة حول «آية السيف» لمزيد من التفصيل في مسألة النسخ."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 189,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5636,
+    "output_tokens_details": {
+     "thinking_tokens": 2375
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## أولاً: نص الآية\n\nقال تعالى: ﴿فَإِذَا انسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ ۚ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ﴾ [التوبة: 5].\n\nوتُعرف هذه الآية في كتب التفسير والفقه باسم **«آية السيف»**.\n\n## ثانياً: المعنى الإجمالي\n\nتأمر الآية المسلمين، بعد انقضاء الأشهر الحرم، بقتال المشركين المعاهَدين الذين نقضوا عهدهم أو لم يكن لهم عهد، حيث وُجدوا، مع أخذهم وحصرهم ومراقبتهم. فإن تابوا عن الشرك وأقاموا الصلاة وآتوا الزكاة كفّ المسلمون عنهم. ويُفهم من الخطاب أن المقصود المحاربون الناقضون للعهد، لا كل غير مسلم بصفته الإنسانية.\n\n## ثالثاً: سياقها في السورة\n\n1. **الآيات 1–3:** إعلان براءة من الله ورسوله إلى الذين عاهدهم المسلمون من المشركين، وإمهالهم أربعة أشهر، وإعلام الناس بذلك يوم الحج الأكبر.\n2. **الآية 4:** استثناء الذين التزموا عهدهم ولم ينقضوه، فيُوفى لهم بعهدهم إلى مدته.\n3. **الآية 5:** آية السيف، وتأتي بعد الاستثناء، فيُفهم منها أن الحكم العام في المشركين الناقضين أو غير المعاهدين هو القتال بعد انقضاء المهلة.\n4. **الآية 6:** إجارة المشرك الذي يستجير ليسمع كلام الله ثم يُبلَّغ مأمنه، وهي تبيّن أن الحكم السابق ليس مطلقاً بلا ضوابط.\n\nوتتحدث الروايات عن أن السورة نزلت في أواخر حياة النبي صلى الله عليه وسلم، وأن أبا بكر أُرسل أميراً للحج سنة 9هـ، ثم أُرسل علي رضي الله عنه ليقرأ هذه الآيات على الناس. وذكر المفسرون أن نقض قريش لصلح الحديبية بإعانة بني بكر على خزاعة كان من أسباب هذا الإعلان.\n\n## رابعاً: تفسير العلماء\n\n### أ) التفسير القديم\n\n- **ابن جرير الطبري (ت 310هـ)**، *جامع البيان في تأويل القرآن*: فسّر الأشهر الحرم بالأربعة المعروفة، وبيّن أن الأمر بالقتال يتعلق بمن لم يكن له عهد أو نقض عهده، وأن الآية مخصصة بالآية السابقة لها.\n- **ابن كثير (ت 774هـ)**، *تفسير القرآن العظيم*: ذكر قول كثير من العلماء بأن آية السيف ناسخة لكل عهد بين النبي صلى الله عليه وسلم والمشركين، ونقل عن بعض السلف أنها نسخت آيات الموادعة والصفح. ورجّح أن الإمهال المذكور مرتبط بالمدة المحددة في الآيات السابقة.\n- **القرطبي (ت 671هـ)**، *الجامع لأحكام القرآن*: ناقش مسألة النسخ، وبيّن الخلاف في تعيين الأشهر الحرم، وفي استثناء أهل الكتاب من هذا الحكم بالجزية، واستدل بالآيات والأحاديث على الضوابط.\n- **فخر الدين الرازي (ت 606هـ)**، *مفاتيح الغيب*: عالج الآية من جهة الترتيب بين الآيات ووجه الحكمة فيها، وأشار إلى تفاوت الأقوال في معنى الانسلاخ والأشهر الحرم.\n- **الزمخشري (ت 538هـ)**، *الكشاف*: اهتم بالجانب البلاغي والنحوي للآية، ومنه معنى «حيث وجدتموهم» و«كل مرصد».\n\n### ب) التفسير الحديث والمعاصر\n\n- **محمد رشيد رضا (ت 1354هـ)**، *تفسير المنار*: ذهب إلى أن الآية خاصة بالمشركين المحاربين في زمن النبوة، وأن الحكم مرتبط بسبب النزول وبالحال الحربية آنذاك، ورفض تعميمها على كل غير مسلم.\n- **محمد الطاهر بن عاشور (ت 1393هـ)**، *التحرير والتنوير*: رأى أن المقصود نقض العهود والمحاربة، وأن الآية لا تتضمن أمراً بقتال كل من يخالف الإسلام بصفته المجردة.\n- **وهبة الزحيلي (ت 1436هـ)**، *التفسير المنير*: عرض أقوال المفسرين في النسخ وفي تحديد الأشهر، ورجّح أن الحكم مقيّد بالمحاربين الناقضين، مع بيان شرط التوبة.\n- **سيد قطب (ت 1386هـ)**، *في ظلال القرآن*: فهم الآية في ضوء حركة الإسلام لإزالة العوائق أمام الدعوة، وهو تفسير أثار جدلاً واسعاً، وانتقده كثيرون لأنه قد يُفهم منه تعميم الحكم.\n\n## خامساً: الخلاصة في مسألة النسخ والتعميم\n\nيتفق أغلب العلماء على أن الآية لا تُفهم معزولة عن سياقها، وأن الخلاف يدور حول أمرين:\n1. **هل هي ناسخة لآيات الصلح والعهد؟** ذهب كثير من المفسرين القدامى إلى النسخ، بينما رأى آخرون (ومنهم ابن عاشور والزحيلي) أنها مقيّدة بالحال الخاصة للناقضين.\n2. **هل يُعمَّم الحكم على كل مشرك؟** المتفق عليه تقريباً بين المحققين أنه لا، وأن الحكم منوط بالمحاربين والناقضين، وأن القتال له ضوابط وشروط بيّنتها الآيات والأحاديث الأخرى، مثل: ﴿وَقَاتِلُوهُمْ حَتَّى لَا تَكُونَ فِتْنَةٌ﴾ [البقرة: 193] و﴿لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ﴾ [الممتحنة: 8].\n\n## سادساً: المراجع\n\n**كتب التفسير:**\n- ابن جرير الطبري، *جامع البيان في تأويل القرآن*، تحقيق أحمد محمد شاكر، مؤسسة الرسالة.\n- ابن كثير، *تفسير القرآن العظيم*، تحقيق سامي بن محمد سلامة، دار طيبة.\n- القرطبي، *الجامع لأحكام القرآن*، دار الكتب المصرية.\n- الرازي، *مفاتيح الغيب*، دار إحياء التراث العربي.\n- الزمخشري، *الكشاف عن حقائق التنزيل*.\n- محمد رشيد رضا، *تفسير المنار*، الهيئة المصرية العامة للكتاب.\n- محمد الطاهر بن عاشور، *التحرير والتنوير*، الدار التونسية للنشر.\n- وهبة الزحيلي، *التفسير المنير في العقيدة والشريعة والمنهج*، دار الفكر المعاصر، دمشق.\n- سيد قطب، *في ظلال القرآن*، دار الشروق.\n\n**دراسات حديثة:**\n- Majid Khadduri, *War and Peace in the Law of Islam*, Johns Hopkins Press, 1955.\n- Reuven Firestone, *Jihad: The Origin of Holy War in Islam*, Oxford University Press, 1999.\n\n**ملاحظة:** نصحتُك بالرجوع إلى طبعات هذه الكتب المعتمدة للتحقق من بيانات النشر ورقم الطبعة، فقد أذكر بعض التفاصيل من الذاكرة. وأنصح بمراجعة مقالات أكاديمية محكّمة حول «آية السيف» لمزيد من التفصيل في مسألة النسخ.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 189,
+   "cached_input_tokens": 0,
+   "output_tokens": 5636,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002837,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:05:55+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

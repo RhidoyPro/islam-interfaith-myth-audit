@@ -1,0 +1,36 @@
+{
+  "myth_id": "M12",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "M12.md counter-ledger bullet 1 explicitly cites Wikipedia ('data as of 2020') and WorldAtlas for the country count, and includes Sudan among retentionist states even though Sudan repealed the death penalty for apostasy in July 2020. ANTI_BIAS_RULES.md section 7 explicitly bans Wikipedia and non-scholarly web compilations as authorities.",
+      "fix": "Remove Wikipedia and WorldAtlas from M12.md and replace the country list with verified legal/institutional sources (US Library of Congress 2014/updated reports, USCIRF Annual Reports, or peer-reviewed legal surveys), explicitly noting Sudan's 2020 repeal of Penal Code s. 126's capital penalty."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M12.json counter_ledger[0] retains an unfinished placeholder '(the current list must be verified at T0)' and substantially diverges from M12.md's counter-ledger.",
+      "fix": "Resolve the placeholder with a verified, dated state list and synchronize M12.json counter_ledger[0] and M12.md."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "M12.json comparative_context ('Blasphemy statutes persisted in some European states into the 21st century (England and Wales abolished the common-law offence in 2008), though without capital penalties.') compares modern capital apostasy laws only to European blasphemy laws without clearly distinguishing criminalizing religious insult from criminalizing conversion/apostasy.",
+      "fix": "Clarify that no modern European or non-Muslim-majority state imposes the death penalty for leaving a religion, while noting that non-capital blasphemy or anti-conversion laws persist in several contemporary jurisdictions (e.g., anti-blasphemy provisions in parts of Europe until recent repeals such as England/Wales 2008 and Ireland 2020, or anti-conversion statutes in several Indian states)."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M12.json and M12.md contain 'SilencedHow' (missing colon and space) in the Marshall & Shea title, omit Hassan Saeed and the 2004 original year in the verified Saeed entry, and M12.md uses the raw domain slug '# M12 — apostasy atheism' as its title.",
+      "fix": "Correct the title to 'Silenced: How Apostasy and Blasphemy Codes Are Choking Freedom Worldwide', add Hassan Saeed to authors, and give M12.md a proper descriptive heading."
+    }
+  ],
+  "summary": "M12 is balanced on the substance of modern state variation, but fails source and editorial hygiene because M12.md relies on Wikipedia and WorldAtlas with outdated Sudan data while M12.json still contains an unresolved T0 verification placeholder."
+}

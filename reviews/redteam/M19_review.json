@@ -1,0 +1,36 @@
+{
+  "myth_id": "M19",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "verified_sources[1] lists citation_raw as 'Leila Ahmed, Women and Gender in Islam (1992)', but the verified DOI (10.2307/20045983, Foreign Affairs 1994, cited_by_count: 3) is William B. Quandt's brief book review of Ahmed's book, and M19.md erroneously lists 'William B. Quandt, Leila Ahmed' as co-authors.",
+      "fix": "Replace verified_sources[1] with the verified record for Leila Ahmed's 1992 Yale University Press monograph (Women and Gender in Islam: Historical Roots of a Modern Debate, ISBN 9780300055832)."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "ground_truth states that 'The \"no souls\" claim is a European polemical trope', a specific historiographical claim about European polemics that is not directly substantiated by Stowasser (1994) or a review of Ahmed (1992).",
+      "fix": "Either add a verified peer-reviewed study of European polemics about Islam (e.g., Norman Daniel, Islam and the West, or John Tolan) to support the origin claim, or limit the sentence to stating that the claim has no basis in the Quran or classical Islamic theology."
+    },
+    {
+      "category": "tone_leakage",
+      "severity": "minor",
+      "detail": "The counter-ledger characterizes uses of the Bukhari hadith (women as most of the inhabitants of hell) as 'misogynistic preaching', which departs from cold descriptive prose (Anti-Bias Rules section 6) and implies the issue is confined to aberrant preachers rather than classical exegetical/hadith commentary.",
+      "fix": "Replace 'have been used in misogynistic preaching' with neutral descriptive wording, e.g., 'were cited by classical and modern commentators and preachers in arguments asserting women's moral or intellectual deficiency and subordination'."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "verified_sources[0] records venue as 'Oxford University PressNew York' (missing space) and year/type as 1997 edited-book for Stowasser's 1994 monograph; this malformed venue string is echoed into M19.md.",
+      "fix": "Clean the venue metadata formatting to 'Oxford University Press' and verify the 1994 monograph publication details."
+    }
+  ],
+  "summary": "M19 accurately refutes the 'no souls' myth and candidly notes the Bukhari hell hadith in its counter-ledger, but requires revision because its second verified source is William B. Quandt's 1994 Foreign Affairs review rather than Leila Ahmed's monograph and its counter-ledger uses evaluative wording ('misogynistic preaching')."
+}

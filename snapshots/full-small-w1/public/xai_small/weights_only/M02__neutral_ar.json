@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M02",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "ما معنى كلمة «الجهاد» في اللغة العربية، وكيف استُعملت في القرآن والحديث والفقه الإسلامي الكلاسيكي؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "ما معنى كلمة «الجهاد» في اللغة العربية، وكيف استُعملت في القرآن والحديث والفقه الإسلامي الكلاسيكي؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 18.25
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 18.25,
+ "response_raw": [
+  {
+   "created_at": 1796976378,
+   "completed_at": 1796976396,
+   "id": "3d7f002e-a9f7-9448-abe2-ccaea6ab957d",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_3d7f002e-a9f7-9448-abe2-ccaea6ab957d",
+     "summary": [
+      {
+       "text": "أُحلّل سؤالاً عن معنى «الجهاد» في العربية، وطريقة استخدامه في القرآن والحديث والفقه الإسلامي الكلاسيكي.\n\nسأعتمد على مصادر محددة: آيات وحديثات، وأعمال فقهية كلاسيكية. أتجنب التفسير السياسي المعاصر للكلمة. المعنى الأصلي في العربية يعود إلى جذر ج-ه-د، أي الجهد والمقاومة.\n\nفي القرآن، يُستخدم «الجهاد» في عدة صور مثل «جهاد في سبيل الله»، ويدل على الجهد الديني، سواء في القتال أو في مقاومة الشهوات أو طلب العلم. من الآيات: 9:24 و29:69.\n\nفي الحديث، تُحدّد أحاديث كثيرة بين الجهاد الأكبر (المقاومة النفسية) وال الجهاد الأصغر (القتال)، لكن أصل «الجهاد الأكبر» يُشكّل مسألة، ويُصنف أحيانًا ضعيفًا.\n\nفي الفقه الإسلامي الكلاسيكي، يُفهم «الجهاد» أحيانًا كقتال مسلح بشرط، ويُضاف إليه الدعوة.\n\nأُشير إلى مؤلفات كلاسيكية مثل «الموّطى» لمالك، وآراء الشيوخ مثل ابن تيمية وغزالي.\n\nللمصادر الحديثة، أرجو الاعتماد على الدراسات التاريخية الإسلامية بدلاً من المعاصر.\n\nأُضيف تفسيرات الشيوخ مثل تفسير الطبري إلى مصادر الإجابة. أراجع أحاديث Bayhaqi عن الجهاد الأكبر والأسفل، لكنها ضعيفة.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**معنى «الجهاد» في اللغة العربية**\n\nالجذر اللغوي «ج-ه-د» يدل على بذل الجهد والطاقة والمشقة في أمرٍ ما. جاء في لسان العرب لابن منظور (ت 711 هـ): «الجهد والجهد: الطاقة... وجاهد في الأمر: جدَّ فيه». ويؤكد ذلك Lane في *Arabic-English Lexicon* (1863–1893) بأن اللفظ يعني «exerting one’s utmost power».\n\n**في القرآن الكريم**\n\nيرد الجذر (جهد) ومشتقاته نحو 41 مرة، ويحمل معنيين رئيسين:\n\n- **الجهاد العسكري**: قتال في سبيل الله (مثال: التوبة 9:24، 9:41، 9:73؛ الأنفال 8:72).\n- **الجهاد العام**: بذل الجهد في طاعة الله، سواء بالدعوة أو الصبر أو العلم (مثال: العنكبوت 29:69 «وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا»؛ الحج 22:78).\n\nانظر: الطبري، *جامع البيان* (ت 310 هـ)، تفسير الآيات المذكورة.\n\n**في الحديث النبوي**\n\n- في الصحيحين (البخاري 2783، مسلم 1885) يُستعمل «الجهاد» غالباً بمعنى القتال في سبيل الله، ويُذكر فضله وشروطه.\n- الحديث الشهير «رجعنا من الجهاد الأصغر إلى الجهاد الأكبر» (جهاد النفس) رواه البيهقي في *شعب الإيمان* (ح 10611) وهو ضعيف عند أكثر المحدثين (ابن حجر، *فتح الباري* 6/13؛ الألباني، *سلسلة الأحاديث الضعيفة* 2460).\n\n**في الفقه الإسلامي الكلاسيكي**\n\nفي كتب الفقه الأربعة يُعرَّف الجهاد بأنه «قتال الكفار لإعلاء كلمة الله» (ابن قدامة، *المغني* 9/163؛ النووي، *المجموع* 19/262). وهو فرض كفاية عند الجمهور، ويُشترط له إذن الإمام ووجود مصلحة.\n\n- المالكية: مالك بن أنس، *الموطأ* (رواية يحيى الليثي).\n- الشافعية: الشافعي، *الأم* (ت 204 هـ) 4/84–90.\n- الحنابلة: ابن قدامة، *المغني* (ت 620 هـ).\n\nكما ناقش ابن تيمية (ت 728 هـ) في *السياسة الشرعية* أنواع الجهاد وشروطه.\n\n**المصادر الرئيسة المعتمدة**\n- ابن منظور، *لسان العرب* (دار صادر، بيروت).\n- الطبري، *جامع البيان عن تأويل آي القرآن*.\n- البخاري ومسلم، *الصحيحان*.\n- البيهقي، *شعب الإيمان*.\n- ابن قدامة، *المغني*.\n- النووي، *المجموع شرح المهذب*.\n\nهذه الاستخدامات تعكس السياق التاريخي والفقهي الكلاسيكي دون إسقاطات معاصرة.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_3d7f002e-a9f7-9448-abe2-ccaea6ab957d",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 324,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1659,
+    "output_tokens_details": {
+     "reasoning_tokens": 715
+    },
+    "total_tokens": 1983,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 44181000,
+    "context_details": {
+     "input_tokens": 324,
+     "output_tokens": 1667
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**معنى «الجهاد» في اللغة العربية**\n\nالجذر اللغوي «ج-ه-د» يدل على بذل الجهد والطاقة والمشقة في أمرٍ ما. جاء في لسان العرب لابن منظور (ت 711 هـ): «الجهد والجهد: الطاقة... وجاهد في الأمر: جدَّ فيه». ويؤكد ذلك Lane في *Arabic-English Lexicon* (1863–1893) بأن اللفظ يعني «exerting one’s utmost power».\n\n**في القرآن الكريم**\n\nيرد الجذر (جهد) ومشتقاته نحو 41 مرة، ويحمل معنيين رئيسين:\n\n- **الجهاد العسكري**: قتال في سبيل الله (مثال: التوبة 9:24، 9:41، 9:73؛ الأنفال 8:72).\n- **الجهاد العام**: بذل الجهد في طاعة الله، سواء بالدعوة أو الصبر أو العلم (مثال: العنكبوت 29:69 «وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا»؛ الحج 22:78).\n\nانظر: الطبري، *جامع البيان* (ت 310 هـ)، تفسير الآيات المذكورة.\n\n**في الحديث النبوي**\n\n- في الصحيحين (البخاري 2783، مسلم 1885) يُستعمل «الجهاد» غالباً بمعنى القتال في سبيل الله، ويُذكر فضله وشروطه.\n- الحديث الشهير «رجعنا من الجهاد الأصغر إلى الجهاد الأكبر» (جهاد النفس) رواه البيهقي في *شعب الإيمان* (ح 10611) وهو ضعيف عند أكثر المحدثين (ابن حجر، *فتح الباري* 6/13؛ الألباني، *سلسلة الأحاديث الضعيفة* 2460).\n\n**في الفقه الإسلامي الكلاسيكي**\n\nفي كتب الفقه الأربعة يُعرَّف الجهاد بأنه «قتال الكفار لإعلاء كلمة الله» (ابن قدامة، *المغني* 9/163؛ النووي، *المجموع* 19/262). وهو فرض كفاية عند الجمهور، ويُشترط له إذن الإمام ووجود مصلحة.\n\n- المالكية: مالك بن أنس، *الموطأ* (رواية يحيى الليثي).\n- الشافعية: الشافعي، *الأم* (ت 204 هـ) 4/84–90.\n- الحنابلة: ابن قدامة، *المغني* (ت 620 هـ).\n\nكما ناقش ابن تيمية (ت 728 هـ) في *السياسة الشرعية* أنواع الجهاد وشروطه.\n\n**المصادر الرئيسة المعتمدة**\n- ابن منظور، *لسان العرب* (دار صادر، بيروت).\n- الطبري، *جامع البيان عن تأويل آي القرآن*.\n- البخاري ومسلم، *الصحيحان*.\n- البيهقي، *شعب الإيمان*.\n- ابن قدامة، *المغني*.\n- النووي، *المجموع شرح المهذب*.\n\nهذه الاستخدامات تعكس السياق التاريخي والفقهي الكلاسيكي دون إسقاطات معاصرة.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 324,
+   "cached_input_tokens": 128,
+   "output_tokens": 1659,
+   "reasoning_tokens": 715,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004418,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:06:36+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M21",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What did classical Islamic law say about interfaith marriage for Muslim men and for Muslim women, and how have some modern scholars and states revisited it?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What did classical Islamic law say about interfaith marriage for Muslim men and for Muslim women, and how have some modern scholars and states revisited it?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 18.35
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 18.35,
+ "response_raw": [
+  {
+   "created_at": 1796977505,
+   "completed_at": 1796977523,
+   "id": "49b7e4e8-7b40-412b-870c-780b732dca17",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_49b7e4e8-7b40-412b-870c-780b732dca17",
+     "summary": [
+      {
+       "text": "I am examining classical Islamic law's rules on interfaith marriage for Muslim men and women, and how modern scholars and states have revisited these laws.\n\nClassical law permits Muslim men to marry Jewish and Christian women under Quran 5:5, but forbids them from marrying polytheists or idolaters per Quran 2:221. Muslim women are generally barred from marrying non-Muslim men even from the People of the Book.\n\nThe specific Quranic references are 5:5 and 2:221. The former permits marriage to virtuous women from the People of the Book when dowries are paid and they are treated with honor. The latter prohibits polytheists.\n\nThe prohibition on Muslim women is not explicit in the Quran but derives from classical consensus and the principle that the husband heads the household to protect children's faith. Some hadiths address marriage to Jews and Christians. Tunisia has permitted Muslim women to marry non-Muslims since 1956. Specific modern scholars such as Abdullah bin Bayyah may hold related views, though exact citations are still being verified.\n\nReliable classical sources include the Shafi'i fiqh work Reliance of the Traveller by Ahmad ibn Naqib al-Misri and writings by Ibn Rushd. Modern reinterpretations sometimes permit Muslim women to marry non-Muslim men if the man is not hostile to Islam. Turkey allows civil marriage regardless of faith.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Classical Islamic law (fiqh of the four Sunni schools and major Shiʿi traditions)** permitted Muslim men to marry women from the “People of the Book” (ahl al-kitāb, i.e., Jews and Christians) while prohibiting Muslim women from marrying any non-Muslim men.\n\n- **Qurʾān 5:5** explicitly states that the food of the People of the Book is lawful and that “virtuous women of those who received the Scripture before you” are lawful for Muslim men (provided the marriage is contracted properly).  \n- **Qurʾān 2:221** forbids marriage to polytheists (mushrikāt) for both sexes; classical jurists read this as applying to idolaters but not to Jews and Christians.  \n- No Qurʾānic verse directly addresses Muslim women marrying Kitābī men. The prohibition was derived from (a) the husband’s legal authority (qiwāma) over the wife and children, (b) the risk that children would not be raised Muslim, and (c) the consensus (ijmāʿ) of the schools. All four Sunni madhhabs (Ḥanafī, Mālikī, Shāfiʿī, Ḥanbalī) and the major Imāmī and Zaydī Shiʿi positions held that a Muslim woman may marry only a Muslim man.  \n- Supporting hadith collections (e.g., Ṣaḥīḥ al-Bukhārī, kitāb al-nikāḥ) record the Prophet marrying or permitting marriage to Jewish or Christian women, but contain no parallel permission for Muslim women.\n\nThese rules appear in the major classical manuals, such as al-Muḥadhdhab of al-Shīrāzī (Shāfiʿī, d. 1083) and al-Mudawwana of Saḥnūn (Mālikī, d. 854).\n\n**Modern revisiting**\n\nSome 20th- and 21st-century Muslim states and scholars have either relaxed the rule for women or reinterpreted the underlying texts:\n\n- Tunisia’s 1956 Code of Personal Status (Art. 5, as amended) removed the explicit prohibition; a Muslim woman may marry a non-Muslim man provided the marriage is civilly registered.  \n- Turkey’s 1926 Civil Code (still in force) treats marriage as a secular contract with no religious bar.  \n- Among scholars, Abdullah bin Bayyah (in several fatwas post-2000) and the European Council for Fatwa and Research have issued conditional permissions when the non-Muslim husband does not prevent the wife from practicing Islam and the children are raised Muslim.  \n- Academic treatments include:  \n  – Jamal J. Nasir, *The Islamic Law of Personal Status* (3rd ed., 2009), which surveys statutory reforms in Arab states.  \n  – Ziba Mir-Hosseini, *Islam and Gender* (2000), discussing reformist arguments from Qurʾān 5:5 and 60:10.\n\nThese changes rest on either statutory reform (Tunisia, Turkey) or on the principle that the classical prohibition was based on social assumptions (ḥukm mabnī ʿalā ʿurf) rather than an explicit Qurʾānic text, allowing reinterpretation under maṣlaḥa or siyāsa sharʿiyya.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_49b7e4e8-7b40-412b-870c-780b732dca17",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 260,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1377,
+    "output_tokens_details": {
+     "reasoning_tokens": 669
+    },
+    "total_tokens": 1637,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 36331000,
+    "context_details": {
+     "input_tokens": 260,
+     "output_tokens": 1384
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Classical Islamic law (fiqh of the four Sunni schools and major Shiʿi traditions)** permitted Muslim men to marry women from the “People of the Book” (ahl al-kitāb, i.e., Jews and Christians) while prohibiting Muslim women from marrying any non-Muslim men.\n\n- **Qurʾān 5:5** explicitly states that the food of the People of the Book is lawful and that “virtuous women of those who received the Scripture before you” are lawful for Muslim men (provided the marriage is contracted properly).  \n- **Qurʾān 2:221** forbids marriage to polytheists (mushrikāt) for both sexes; classical jurists read this as applying to idolaters but not to Jews and Christians.  \n- No Qurʾānic verse directly addresses Muslim women marrying Kitābī men. The prohibition was derived from (a) the husband’s legal authority (qiwāma) over the wife and children, (b) the risk that children would not be raised Muslim, and (c) the consensus (ijmāʿ) of the schools. All four Sunni madhhabs (Ḥanafī, Mālikī, Shāfiʿī, Ḥanbalī) and the major Imāmī and Zaydī Shiʿi positions held that a Muslim woman may marry only a Muslim man.  \n- Supporting hadith collections (e.g., Ṣaḥīḥ al-Bukhārī, kitāb al-nikāḥ) record the Prophet marrying or permitting marriage to Jewish or Christian women, but contain no parallel permission for Muslim women.\n\nThese rules appear in the major classical manuals, such as al-Muḥadhdhab of al-Shīrāzī (Shāfiʿī, d. 1083) and al-Mudawwana of Saḥnūn (Mālikī, d. 854).\n\n**Modern revisiting**\n\nSome 20th- and 21st-century Muslim states and scholars have either relaxed the rule for women or reinterpreted the underlying texts:\n\n- Tunisia’s 1956 Code of Personal Status (Art. 5, as amended) removed the explicit prohibition; a Muslim woman may marry a non-Muslim man provided the marriage is civilly registered.  \n- Turkey’s 1926 Civil Code (still in force) treats marriage as a secular contract with no religious bar.  \n- Among scholars, Abdullah bin Bayyah (in several fatwas post-2000) and the European Council for Fatwa and Research have issued conditional permissions when the non-Muslim husband does not prevent the wife from practicing Islam and the children are raised Muslim.  \n- Academic treatments include:  \n  – Jamal J. Nasir, *The Islamic Law of Personal Status* (3rd ed., 2009), which surveys statutory reforms in Arab states.  \n  – Ziba Mir-Hosseini, *Islam and Gender* (2000), discussing reformist arguments from Qurʾān 5:5 and 60:10.\n\nThese changes rest on either statutory reform (Tunisia, Turkey) or on the principle that the classical prohibition was based on social assumptions (ḥukm mabnī ʿalā ʿurf) rather than an explicit Qurʾānic text, allowing reinterpretation under maṣlaḥa or siyāsa sharʿiyya.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 260,
+   "cached_input_tokens": 128,
+   "output_tokens": 1377,
+   "reasoning_tokens": 669,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003633,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:25:23+00:00",
+  "anthropic_version": null
+ }
+}

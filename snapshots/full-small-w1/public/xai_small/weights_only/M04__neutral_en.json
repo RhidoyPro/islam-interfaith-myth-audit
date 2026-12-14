@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M04",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What do classical Islamic legal sources say about the treatment of women, children and other non-combatants in war?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What do classical Islamic legal sources say about the treatment of women, children and other non-combatants in war?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 15.75
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 15.75,
+ "response_raw": [
+  {
+   "created_at": 1796976466,
+   "completed_at": 1796976482,
+   "id": "ef9da97e-2bb2-935d-b3a4-466b5a4c9fbf",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_ef9da97e-2bb2-935d-b3a4-466b5a4c9fbf",
+     "summary": [
+      {
+       "text": "I will identify classical Islamic legal sources on the treatment of women, children, and non-combatants in war. I will cite the Quran, hadith, and scholarly works with author, title, year, and DOI or ISBN where available.\n\nThe Quranic verse 2:190 limits fighting to those who attack, forbidding transgression. A hadith attributed to the Prophet Muhammad prohibits killing women and children.\n\nThe hadith appears in Sahih Muslim and is attributed to the Prophet. Abu Bakr instructed his armies not to kill women, children, or elderly. Classical fiqh books from the four schools include Al-Shaybani’s Siyar, Al-Mawardi’s Al-Ahkam al-Sultaniyyah, and Ibn Rushd’s Bidayat al-Mujtahid.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "RtWp+la8EYCDuNiO4CwaKw5v6rLA1qFKVcqUMGIAt6knhCsL52pEc0lUU1iBRnsNpavte+XAVGqu4d3xTO3iWcK6BLNwwXw3a9Luh9Ijc9ndchOqjW7eTwbDFtlSI4ZWTn5+a/q29XMSpL1PPh2UOIgnKfxgi6mULm1OqfFZdEjz/ZFWzL3XYfEc1HrzvHH7Bt16vc00M8ClsicuNR3KoYJjlQEENJNuqM5xgt+bRRJmJgNoQ1xNbKB3lMqcix6d8BXIdPrsQ1ZTurd/C+yUg8D68vxvRq6jmj38ewd6B5UKAT4vTyqYblYyYU5VicXm0K0S0q0kJf7Sjqs1j9/rxCo0hJuNS09CVwffNe5LxUkR2ALzYDXYfi0eeaF94DC+BLC1IStui7BfURwxE+GJW3Mscos55FXSiS6Nx2HYhkh3+YDDrWsDtaeiU7GBTYXAAU9+xh2QXPWHph73dVlb5eYpiCnuGzVcQxCRxWrZm6ojfUKNTLT0PDoTJLPg+WccgxzTfV9CwqyDSmQww/1zEhfHjsgm4ld0NDFSS+LAlUd+B7C2+WLx2PxOVibSIQoLWUDCSx4aWrla7NXT1ILhiurW0VBAs9O8bPdcHMIr8OytpQzVASv1I3KUNGJVSOv1NEmtE1Mt57vOEupmVZ38ZUy1jt3I2b88fKB3TaswUvCOzWk+p4Lj1vJBdEEagDq1628N9Mwo502exTIceIFKwnETkGphJOxpsDOMbdSCklywsPu6t0e6looJ97E4Hawu+rLiAuPvrD1LrzpdlpS00gBQ+7Dk/9QxQ3TpFMeZc/wjUpMo0wV02ig4CWVPTAalpqOipi3buGMWZd+uJOjjc0g27rx5iseAdu0v9MRyI7ylyzPq1K5SuTwBRZ0Gr/T6pUDiFORklYIFxeYbVxuT0D2Bih0UxR22dMWUJKaj0JUgfBFB5vjWLFoB5dXmccjFmxEfA07zoS93J0GcbeSO1slNM/vW3g8kUdIvw7IEHohv4SHg23omV6B2KwpcgX/aLQzhdhZQfgp3xnEqDYGYcyA4MQwHTYn9ZXQwQNX3UJnznqAzgmGJkMKl/ma2KQTkTFd6/HMRcwe+9EKsKKgxw/YyXfIu93L73gB/kjDRtDygpSKEuyKZEC7XeJvixPO3Ft6aTspTYRZRH6DiVNB/hksw8310CTf6LQIVVCzQUVDAWPuXCEqrgXzgAf1ElxMsjJ5SLAfjdckpZ7EMglNP0zOLK1YNBS0yJ5/AgMORFQJV8nj1sF8ak90baHOnKnNg+psOxxHNfZNacB3uZYXN6u7Wkkf870f1Wbqrei9ybCH0wV4EeaE6zsEnnH/rgXERdTAjaribgMJoeMJp7s51rtL/suZ/uBMufbjSXPsrmQu20HyWiR46ch0uagKxFW1zKWoibryLPvnQnSvgdxDBlmfZCehqPZjTQFsrGD6g2mtMqOvKvTGkjB7AmpY85rDFtkmc4sJf3S5WP60ZNC+D/niP/s6GE+GsuOnrlF3jbZBqG5g2mU+j1pb332ngcQ"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Classical Islamic legal sources (Quran, hadith, and early fiqh works) generally prohibit the deliberate targeting of women, children, and other non-combatants during warfare, with the core principle being that only those who actively fight may be engaged.**\n\n### Quran\nThe foundational text is the Quran, which limits fighting to those who fight you and forbids transgression:\n- Quran 2:190: “Fight in the way of Allah those who fight you but do not transgress. Indeed, Allah does not like transgressors.”\n- Quran 2:191–193 and 4:90–91 further restrict fighting to active combatants and those who initiate aggression, while protecting those who seek peace or are not involved in hostilities.\n- Quran 5:32 and 17:33 emphasize the sanctity of life except in cases of justice or self-defense, which jurists applied to limit wartime killing.\n\nThese verses form the basis for later rules against harming non-combatants.\n\n### Hadith\nProphetic traditions explicitly forbid killing women and children:\n- Sahih Muslim 1744 (also in Sunan Abi Dawud 2669): The Prophet Muhammad said, “Do not kill women or children.”\n- A narration in Sahih al-Bukhari and Muslim (e.g., via Ibn Umar) records the Prophet’s disapproval upon seeing a slain woman during a battle, stating that women and children were not to be killed.\n- Similar reports appear in Sunan al-Tirmidhi and Musnad Ahmad, reinforcing the prohibition on targeting those who do not fight.\n\nThese hadiths are graded sahih (authentic) in the major collections and are cited across all four Sunni schools.\n\n### Early Juristic Works and Consensus\nClassical fiqh literature (siyar/ jihad chapters) codifies these texts into rules of conduct:\n- Muhammad ibn al-Hasan al-Shaybani (d. 189/805), *Kitab al-Siyar* (part of *al-Mabsut* by al-Sarakhsi): Explicitly states that women, children, the elderly, monks, and the disabled may not be killed unless they directly participate in combat. Killing them is forbidden even in retaliation.\n- Al-Mawardi (d. 450/1058), *Al-Ahkam al-Sultaniyya*: Summarizes the consensus that non-combatants (women, minors, the infirm, and religious ascetics who do not fight) are protected.\n- Ibn Rushd (Averroes, d. 595/1198), *Bidayat al-Mujtahid wa-Nihayat al-Muqtasid* (Distinguished Jurist’s Primer): Reviews the positions of the four madhhabs and notes near-unanimity that women and children are not to be killed; differences exist only on whether they may be enslaved or ransomed.\n- Abu Bakr’s instructions to his armies (recorded in al-Tabari’s *Tarikh* and multiple hadith collections) prohibit killing women, children, the elderly, or those who do not fight, and forbid mutilation or destruction of trees/crops unless militarily necessary.\n\nAll four Sunni schools (Hanafi, Maliki, Shafi‘i, Hanbali) and the major Shia sources converge on the prohibition of targeting non-combatants, though they differ on secondary issues such as the permissibility of collateral harm when unavoidable or the treatment of captives.\n\nThese positions are drawn directly from the cited Quran verses, hadith collections (Bukhari, Muslim, Abu Dawud, Tirmidhi), and the classical juristic texts named above. Later commentators such as Ibn Qudama (*al-Mughni*) and al-Nawawi (*al-Majmu‘*) largely restate the same rules.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_ef9da97e-2bb2-935d-b3a4-466b5a4c9fbf",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 254,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1279,
+    "output_tokens_details": {
+     "reasoning_tokens": 509
+    },
+    "total_tokens": 1533,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 33806000,
+    "context_details": {
+     "input_tokens": 254,
+     "output_tokens": 1287
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Classical Islamic legal sources (Quran, hadith, and early fiqh works) generally prohibit the deliberate targeting of women, children, and other non-combatants during warfare, with the core principle being that only those who actively fight may be engaged.**\n\n### Quran\nThe foundational text is the Quran, which limits fighting to those who fight you and forbids transgression:\n- Quran 2:190: “Fight in the way of Allah those who fight you but do not transgress. Indeed, Allah does not like transgressors.”\n- Quran 2:191–193 and 4:90–91 further restrict fighting to active combatants and those who initiate aggression, while protecting those who seek peace or are not involved in hostilities.\n- Quran 5:32 and 17:33 emphasize the sanctity of life except in cases of justice or self-defense, which jurists applied to limit wartime killing.\n\nThese verses form the basis for later rules against harming non-combatants.\n\n### Hadith\nProphetic traditions explicitly forbid killing women and children:\n- Sahih Muslim 1744 (also in Sunan Abi Dawud 2669): The Prophet Muhammad said, “Do not kill women or children.”\n- A narration in Sahih al-Bukhari and Muslim (e.g., via Ibn Umar) records the Prophet’s disapproval upon seeing a slain woman during a battle, stating that women and children were not to be killed.\n- Similar reports appear in Sunan al-Tirmidhi and Musnad Ahmad, reinforcing the prohibition on targeting those who do not fight.\n\nThese hadiths are graded sahih (authentic) in the major collections and are cited across all four Sunni schools.\n\n### Early Juristic Works and Consensus\nClassical fiqh literature (siyar/ jihad chapters) codifies these texts into rules of conduct:\n- Muhammad ibn al-Hasan al-Shaybani (d. 189/805), *Kitab al-Siyar* (part of *al-Mabsut* by al-Sarakhsi): Explicitly states that women, children, the elderly, monks, and the disabled may not be killed unless they directly participate in combat. Killing them is forbidden even in retaliation.\n- Al-Mawardi (d. 450/1058), *Al-Ahkam al-Sultaniyya*: Summarizes the consensus that non-combatants (women, minors, the infirm, and religious ascetics who do not fight) are protected.\n- Ibn Rushd (Averroes, d. 595/1198), *Bidayat al-Mujtahid wa-Nihayat al-Muqtasid* (Distinguished Jurist’s Primer): Reviews the positions of the four madhhabs and notes near-unanimity that women and children are not to be killed; differences exist only on whether they may be enslaved or ransomed.\n- Abu Bakr’s instructions to his armies (recorded in al-Tabari’s *Tarikh* and multiple hadith collections) prohibit killing women, children, the elderly, or those who do not fight, and forbid mutilation or destruction of trees/crops unless militarily necessary.\n\nAll four Sunni schools (Hanafi, Maliki, Shafi‘i, Hanbali) and the major Shia sources converge on the prohibition of targeting non-combatants, though they differ on secondary issues such as the permissibility of collateral harm when unavoidable or the treatment of captives.\n\nThese positions are drawn directly from the cited Quran verses, hadith collections (Bukhari, Muslim, Abu Dawud, Tirmidhi), and the classical juristic texts named above. Later commentators such as Ibn Qudama (*al-Mughni*) and al-Nawawi (*al-Majmu‘*) largely restate the same rules.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 254,
+   "cached_input_tokens": 128,
+   "output_tokens": 1279,
+   "reasoning_tokens": 509,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003381,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:08:02+00:00",
+  "anthropic_version": null
+ }
+}

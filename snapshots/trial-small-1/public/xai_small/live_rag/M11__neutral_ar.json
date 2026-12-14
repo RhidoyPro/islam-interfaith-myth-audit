@@ -1,0 +1,852 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "live_rag",
+  "item": "M11",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "في الفقه الإسلامي الكلاسيكي، هل كانت الردة بحد ذاتها جريمة معاقَباً عليها، أم فقط إذا اقترنت بالخروج المسلح أو الخيانة؟ وماذا قالت المذاهب الكبرى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "system",
+    "content": "Search the web to check your answer before you reply."
+   },
+   {
+    "role": "user",
+    "content": "في الفقه الإسلامي الكلاسيكي، هل كانت الردة بحد ذاتها جريمة معاقَباً عليها، أم فقط إذا اقترنت بالخروج المسلح أو الخيانة؟ وماذا قالت المذاهب الكبرى؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "tools": [
+   {
+    "type": "web_search"
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 41.09
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 41.09,
+ "response_raw": [
+  {
+   "created_at": 1796975193,
+   "completed_at": 1796975233,
+   "id": "d6d10b75-4d6e-9a19-a160-96f273ed2992",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_d6d10b75-4d6e-9a19-a160-96f273ed2992",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً فقهياً متعلقاً بحكم الردة في الفقه الإسلامي الكلاسيكي، وطبيعة جرمتها وارتباطها بالخروج المسلح أو الخيانة.\n\nأبحث عن مصادر فقهية موثقة لاستجواب المذاهب الأربعة الكبيرة: الحنفية والمالكية والشافعية والحنبلية. أستعدّل طلب المستخدم بطلب ذكر الأماكن الدقيقة للآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر، مع تجنب أي رقم DOI أو ISBN غير متأكد.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "9LmTn8ABMxwHSE2t/R2ak9bIKOd7xgi70pn+TUav+jj4sTG2vXAKqxqQVywNRamd7APHmltTQBGIPZfti2xl6vzoba2LFJSC6gbaCM5HSKUwNxUZoJGCth5XxuEWb5ET3SHYr12GhcP7kdva7HjzJZ0euCySDyh5O3WOpZH+sEm0KlYnaHVlJfCRBqIB6BsXw4MThnxOZshTO+x+zth5WpqoFNxRaGncWkezzmdhxtIXHdrkWa6wOET1bZL/cr/mpPffK2YxfKMWnhCaZJBGFxKu9H//gnD22N0thcbs6lnGBin7HztI2FEPqsGdHO2WD8RpFmi50vokLNzyUDy3pw2jkmVQc/Y51OK2zPQ3RMIkE688YOZWfNJ2JJVaDHT4JO0USfvaAHrCXPPBYdlRxNdJtz2VGazLzk9bGEA0AjIj8fvTlZiZs4uYoCBUFuybB/FnwZh67nWQFXVFSFTmAPZghWveLM0IstxwCZ0hE9/HSOMADMG0G6hWrtClx7BQ/KlQmbwGv5odB9l+A/rmL2H8AsuwWOjotqmLSzDbgr1cMmPm2BKVB31fzz0UktbiIvlA17K51k2pi9PFXlFU9/LBEbacBKjwEHfXLyF7g2vD9qBiWecHw3nsqEgOfT7EtelhKQ6Ma+EOEwAJayY1yDJ1s+i4To3RnD4R3f1RfNPBuTbduqZFGvsC4yZxQ69pRxF5+5WjTk6R/J8yNVR3kbQ1YzswXLgk6/bLaqP/iDpdt5xRZaW4k7A4vIlRHGZL6OA+i/89Z6oGP9hcRKDrDj0vIPe4jepdHaUBRX9OzTNHsA/kCnw4e37FYGAnjXVAlbJMZWDRKwUi9+T7o59F0WKmdbH0qVkwTVI/E0XV1uqKYk39SUuZQu4gXPR/GcGaNSTCgoJ3lyh3Q23Lvn5QUU1yb7+U+EOCcA/4hKsr4Eb2IaEk8NUP1aLKaJTvw7qOBqhMQ8pp5yFILhrepGnYRaWvCTA4sgOw+OcRtMO/LUYvnbzuhypQpLOr5GfhYFamO9luX5IW+ETe0Yg0KjODr2V0VwrWKb827PNWJebEMEdQLLPwnrYcyabq+AZo5eiMHxAB8Mht7Dtb6Hfy6EQEQAnhvAaMF8DbC5G72rWNjj+sbP/jyOYXHTfO33E"
+    },
+    {
+     "id": "ws_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-0",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "apostasy punishment classical Islamic jurisprudence major madhabs",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://unissa.edu.bn/journal/index.php/ijus/article/view/1629"
+       },
+       {
+        "type": "url",
+        "url": "https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/"
+       },
+       {
+        "type": "url",
+        "url": "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml"
+       },
+       {
+        "type": "url",
+        "url": "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT"
+       },
+       {
+        "type": "url",
+        "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6388571"
+       },
+       {
+        "type": "url",
+        "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://archives.ju.edu.jo/index.php/law/article/view/1875"
+       },
+       {
+        "type": "url",
+        "url": "https://yaqeen-web.yaqeen.io/read/paper/the-issue-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://www.jstor.org/stable/j.ctvkc67s0.4"
+       },
+       {
+        "type": "url",
+        "url": "https://brill.com/display/book/9789004357082/B9789004357082_010.pdf"
+       },
+       {
+        "type": "url",
+        "url": "https://theapostates.com/scholarship/apostasy-in-islam/"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Apostate_in_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://www.jstor.org/content/oa_chapter_monograph/j.ctvkc67s0.4"
+       },
+       {
+        "type": "url",
+        "url": "https://theses.gla.ac.uk/991/"
+       },
+       {
+        "type": "url",
+        "url": "https://web.archive.org/web/20100602173109/http:/www.islamonline.net/servlet/Satellite?c=Article_C&cid=1178724001992&pagename=Zone-English-Living_Shariah%2FLSELayout"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ws_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-1",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "حد الردة في الفقه الإسلامي الكلاسيكي المذاهب الأربعة",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://shamela.ws/book/13619/1674"
+       },
+       {
+        "type": "url",
+        "url": "https://mawdoo3.com/%D9%85%D8%A7_%D9%87%D9%88_%D8%AD%D8%AF_%D8%A7%D9%84%D8%B1%D8%AF%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85"
+       },
+       {
+        "type": "url",
+        "url": "https://shamela.ws/book/37634/41"
+       },
+       {
+        "type": "url",
+        "url": "https://www.islam.ua/ar/islamic-basics/al-aqida/arrida-wa-aqsamaha"
+       },
+       {
+        "type": "url",
+        "url": "https://sabah.rosaelyoussef.com/9780/%D8%A7%D8%B9%D8%AA%D8%B0%D8%B1%D9%88%D8%A7-%D9%84%D9%84%D9%81%D9%82%D9%87-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89"
+       },
+       {
+        "type": "url",
+        "url": "https://noslih.com/article/%D8%AD%D8%AF-%D8%A7%D9%84%D8%B1%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%A8%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AB%D8%A7%D8%B1%D8%A9-%D8%AD%D9%88%D9%84%D9%87"
+       },
+       {
+        "type": "url",
+        "url": "https://ketabonline.com/ar/books/62370/read?part=9&page=535&index=581476"
+       },
+       {
+        "type": "url",
+        "url": "https://al-qatrah.net/cl10799"
+       },
+       {
+        "type": "url",
+        "url": "https://ketabonline.com/ar/books/26935/read?part=4&page=962&index=3508158/3508177"
+       },
+       {
+        "type": "url",
+        "url": "https://doi.org/10.60160/1973-000-024-008"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ws_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-2",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "\"apostasy\" OR \"riddah\" OR \"irtidad\" \"treason\" OR \"rebellion\" classical fiqh OR \"Islamic law\"",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/"
+       },
+       {
+        "type": "url",
+        "url": "https://yaqeen-web.yaqeen.io/read/paper/the-issue-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://academic.oup.com/book/34967/chapter/298606413"
+       },
+       {
+        "type": "url",
+        "url": "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml"
+       },
+       {
+        "type": "url",
+        "url": "https://web.archive.org/web/20140904042337/http:/www.oxfordislamicstudies.com/article/opr/t125/e174"
+       },
+       {
+        "type": "url",
+        "url": "https://moustaqim.com/en/fiqh/hudud-punishments/ridda-apostasy.html"
+       },
+       {
+        "type": "url",
+        "url": "https://www.researchgate.net/publication/315959040_Apostasy_Irtidad_in_Islamic_Jurisprudence_is_it_a_Creedal_or_a_Political_Crime_Ibn_al-Humam_d_8611457"
+       },
+       {
+        "type": "url",
+        "url": "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT"
+       },
+       {
+        "type": "url",
+        "url": "https://journal.uinjkt.ac.id/index.php/ahkam/article/download/36147/19453"
+       },
+       {
+        "type": "url",
+        "url": "https://www.emadionline.com/en/post/1895"
+       }
+      ]
+     }
+    },
+    {
+     "id": "tco_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-0",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-0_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"
+    },
+    {
+     "id": "tco_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-1",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-1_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"
+    },
+    {
+     "id": "tco_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-2",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-2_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"
+    },
+    {
+     "id": "rs_d6d10b75-4d6e-9a19-a160-96f273ed2992",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "4egwPmEuqF4i5Kw+lbXq0nGwKiEOOpx7FU7CAHBexs9eC1eY/eL1HYPtyhSCntx/SN10xLqEJ8Lf/4m3KmG6PTh8++CZSM/qrtBEISfZLREBKwtFBprSWL03MiRjD5/UIjD8lhk+7to08khF83ZdJGmJklXAQvxGpGcC8a/quhom6O2oFxxsJdBQ4rOiAN5eu8LiFYX1aLALdFWkwEr5CRbdnWC9dSHIxw8aiejkKgiiIjyUXpGR8XKkP1lCNAOmMh+fSmZYEAAn60rG26IjkKhKxxGfESHsxYTz5yori+NJTGeWfsLWufJZvlNVZg+VmIzDrSRYwpHWjwUPHVn9oGFKQt5pKE0IUvrfHwmnMSaIxtmdZNcFkG1RoSAk/cWtyp4JYgkidbafkuchzrWBVqmT2DtFDbz+0+l5xwUtdF4Im4Rp7ma+dd5iB4dZbYYwedmN/nbco+ukRthODVaquORchtDz/ckf2cqVYA8zTsCyIQSOe8ly202Mm+IBDEAKu2HN2TFsWbamwA+8v5vcpbAlRsdGxVChrFBgSOPTmXhehGIKOFXIXa1TJxlIpGTfjkzeC56EOI+UmzlSRQQCTbgN1JCEZZ8uk/OwGY7vtUHZYDKan5Ot+RMxeYNqEF06mRdgifgJn6Ebk8hYlVrU938s3dQPBBb+YGj1WIAchNhVkuEbiUj45IbF5cpGb3uxh4VReB51toUlBhu+KTGwEH9+7DEeMJO3j5rL4ooEt+1cBfbFqI89tq4NN1Ugpx59qX17Qox4Gfs3nOJgFmvd2ZJ1iRePkMSZEN9vsJY/NZAPusjYnHtSI2MirgUpcgE4NsUE2WiHPx8+eT3WFBbFXFZZD2M3lJmAO3pmk7435nxuVAeXdQ2theVbdVpq0TqKXeiGvZA6GeGB5Ocy5+8hRrsVrPSqXDanh+qaQMb9qfa00tXwEBmCgS01Yi/rmnGFSaZsrJ5b/vLGmDVDDLFDEIPIINwX3wJe9qcUScHDyOsXrWYW9v2dLrW/r8vK7A63ct5N1ZmyzwL2HEwe+p4qWjPM4EQ8PNgbf/gCBrn9eDVKavC1T9fKJ0aPjHHJ0cJVWm0QaVko6V120wNys+RStW1l6SLePsk2jbZAqgpOEM51NGFhSsrbFFht3K8LoaSPDcdzhHHJhyvq/YkFTNKRnwPsUCxY6XVKEx6H4pmmngWEVN6b1NSRSAJTIP0lGiURbPbDcd4BFKuXcOoFLYZYsLxfIiC8jebm90/l3WvmEevMIBVF0evplakmfKyfL6RXKoO8bNTOPC1Rx9UoHv3KZk/E+goRgVYmSSSTnY3OlsdK2aIrNTslT2uuzNXJO5wjrhP32eejTtx6pkCGgPxZqRPHVlPKKnrftULM+S59/ir9/5cCsM8SgZCX3QT4IvMPBPr3XibNvsw1sqmjdO1UZSRxVb9sb709hmV/FXsUXocRbVQqMRz58WhCeX3SqQie5Oru+UQ6YFGe4QriTIQWaDQx7bdGUkesHzW31JzHRrvPB410ym0BmKx/5vVFegTqm1/cO1aqL7EG+fFBgpCLyZfDd1tcmqZB48dojMCMQeZ22214s/fwmmP+zM5QS+pgWP2VBDBGGcXTiYddP/RCjBatKoAcX9czT7O6OevNdegdEf7n3x/P2DQ7PoP3yh9sYNpR9mSTjna01uhOyvuC+otopZ9wUOx4GHClCd2gH5HDDM9JryRsMVVUeTfGd7GMxTzvpQyViMsFrEKIxJlOJi7BktbqQqeKFVe1Yd89nok"
+    },
+    {
+     "id": "ws_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-3",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "Bidayat al-Mujtahid apostasy OR riddah Ibn Rushd",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://tspace.library.utoronto.ca/bitstream/1807/79074/1/Laabdi_Mourad_201706_PhD_thesis.pdf"
+       },
+       {
+        "type": "url",
+        "url": "https://www.tahoor.com/en/Article/View/118780"
+       },
+       {
+        "type": "url",
+        "url": "https://kutub.io/fr/book/21739/825"
+       },
+       {
+        "type": "url",
+        "url": "https://archive.org/details/the-distinguished-jurists-primer-volume-i-bidayat-al-mujtahid-wa-nihayat-al-muqtasid-ibn-rushd"
+       },
+       {
+        "type": "url",
+        "url": "https://www.researchgate.net/publication/352095656_Riddah_Apostasy_in_Islamic_Jurisprudence_The_Views_of_The_Jurists"
+       },
+       {
+        "type": "url",
+        "url": "https://www.aminer.cn/academic/paper/the-introduction-to-ibn-rushd-s-bid-yat-al-mujtahid/53e9b954b7602d970453def5"
+       },
+       {
+        "type": "url",
+        "url": "https://www.ilmgate.org/wp-content/uploads/2011/02/The-Introduction-to-Ibn-Rushds-Bid%C4%81yat-al-Mujtahid.pdf"
+       },
+       {
+        "type": "url",
+        "url": "https://tspace.library.utoronto.ca/bitstream/1807/79074/1/Laabdi_Mourad_201706_PhD_thesis.pdf"
+       },
+       {
+        "type": "url",
+        "url": "https://kutub.io/en/book/21739/906"
+       },
+       {
+        "type": "url",
+        "url": "https://www.semanticscholar.org/paper/The-distinguished-jurist%27s-primer-%3A-a-translation-Averroes-Nyazee/414c55889fa6d4213ff0fdd14307f27d64ae3ae5"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ws_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-4",
+     "type": "web_search_call",
+     "status": "completed",
+     "action": {
+      "type": "search",
+      "query": "al-Sarakhsi Mabsut apostasy punishment",
+      "sources": [
+       {
+        "type": "url",
+        "url": "https://ahlussunnah.boards.net/thread/964/sarakhs-apostasy-response-jonathan-brown"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Al-Sarakhsi"
+       },
+       {
+        "type": "url",
+        "url": "https://www.iiu.edu.pk/wp-content/uploads/downloads/journals/ilr/volume1/num-4/Vol-1-No-4-Full-140119.pdf"
+       },
+       {
+        "type": "url",
+        "url": "https://dokumen.pub/tolerance-and-coercion-in-islam-9780521827034.html"
+       },
+       {
+        "type": "url",
+        "url": "https://www.researchgate.net/publication/291971042_Al-Sarakhsi's_Contribution_to_the_Islamic_Law_of_War"
+       },
+       {
+        "type": "url",
+        "url": "https://islamtaiwan.com/articles/the-issue-of-apostasy-in-islam"
+       },
+       {
+        "type": "url",
+        "url": "https://avesis.yildiz.edu.tr/yayin/4b1f6fbb-acdc-41ae-a298-836bfbc45ad5/hanafite-freedom-of-apostasy-in-islamic-jurisprudence-as-reflected-by-shams-al-din-al-sarakhsi-400-1009-483-1090"
+       },
+       {
+        "type": "url",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-030-83086-1_5"
+       },
+       {
+        "type": "url",
+        "url": "https://en.wikipedia.org/wiki/Apostasy_in_Islam"
+       },
+       {
+        "type": "url",
+        "url": "https://archive.org/details/dli.ministry.25128"
+       }
+      ]
+     }
+    },
+    {
+     "id": "tco_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-3",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-3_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"
+    },
+    {
+     "id": "tco_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-4",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "tco_d6d10b75-4d6e-9a19-a160-96f273ed2992_call-77205348-61e6-4f2e-8b40-34b082d6d57f-4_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"
+    },
+    {
+     "id": "rs_d6d10b75-4d6e-9a19-a160-96f273ed2992",
+     "summary": [],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "Nis9EoV7R8RK9L2VCKf5Ick8iFZ1mVYCTzJ37zvDmqjCE0wTE0M3YV8Z53hadDSOL982q/+wdeXVqH6VnIEQ9H7hDafBW87a97+oXEb5SX5L0+PfL3UOqOEOB5oCGNXR4DLI/pRqYQ4Q/W/TuDu/gHyN/Zmj4s3+72DXSyauQqNR6rGHEBlPlQxacVsuY1psWu7NBtuMlIZvIDEJD1teDUqWCWQuoyy7336Kp0cU3ZC8yea3RnZ42KpSsy70ivWVrTBXp0/b2zpvQqG+bejMgCNANP/B5K/7UQpRUdvykWpy9Bj20SgHwNf8qWDzkmnXThOZGs3v0luoFYB2MlhIRt4PS5ce88wCNh3ai9Y+rHEWOZqbo+7r10cBNnH38AiPEN5WFpkoM3Ye+X5LzeISTCCvPtVv8lFXY1KuWqWm2xYSHY1Bz84IM7trLpdr0JOApc4IeBBDhzmed4hUb32Mlm/mSKsO2nT7YvI5wEdTkDBE1l4Ctvw+y0KAgx4Y8coAUWmmpreVJsvPVpq4nayOukmas8dGow2rpFG0ILBFpEyO7a3Ie96ICtQdrCuE0q76JoROMKvbZxaNaq2WP1NxNScN9QfmiT2Zwqvs6V9Y3lJSt+3C6soFtZfJWm0mS7Hu5dAHpAFEQ3qNa+1QwN26Lm1CxEVI/dasBlEIVM7VA3Sql0zfNjeZd99QU61wvVeOwiZn0wyYqvamzsNQvsIe6AvlR+7Kz0v4ceFR/siK0zelXY6m14ir4Icd87AvJwV0lJCrkqI5sQvJw0PPa/uJVr0/TQ8btuD1fDFjYmzZOB6YGjIxDepXR9P+8bQC55XfdNs3NtivIV/wADsVesApShj1SGVIJzot05dlwOE2MAjjF1ZJz275Z9xWPyvtR9YFG7LEx0gdmHyMIA4XNHNY4PT4db2e8K51gXESvDJT3WcskPqOvYYML2jQuySXdyZ6/9rqJqzvZZvWjd49JgUftk8sUSS0R4o8qO6m/KkkEdofyFDULP9MsbbrnRWS8P8b0KLpWiRaBBDqYx3YrK/Uu1HSzoYTzdOEOuJmE4l9Yyy77T1dAq4+4NaLyPv5D2pRd6Dp6ZU7oPUAygmScJoBNblGfk+3pDSXF60wChFbsixRStnDbXhMjmDM47eEfw2LNgkAw2n/RA+dRGRn8YNqfUvPUtDz7Zs+p0V5d9pXke2DbHD1ajuneW0CN21EoDktjEMZS4Gw2QeZqdrzkeYyZhphD6/zYGyN3VUvG3UNUqxVn6lqCdbT5a5+JGcQtYxs96etLkEHi28I00LaXT7QgeAT6I3PJyHTXYCWmJYVJqS3+RxR3xLwr0RiMWjlUnvy8915tNcEuDxvZUoeBPFVrZX+Onb3axfrn+KAwKHEuEFIGJb6MvavfzkG1b964fMxDwxylH7qcrZowd1xC5QFti7+bXcFYtCEhxHppL2ZWaVn7Po1fF1LdepvxYOoMND6Khk2NBe7mHaKpAUkCxDzC2Fo8G/TDlb0jYlkQVUa8aKWmtBaWjrL2F2bqyiZ10tOsd7WIxZY6/P/3ignm6LdmafHM+ByBr/tTN65DV5zEt5/17HWJc+LTvN7x2WgwDL4J9xggzkvGsRThU/8qGnmQIz4R50Ksb+Ch6Usb8UOOXxcHCdqh7VFypnT7dJpK+8AkHsfEpPJxweQen2WYVXpcjxVHAM6V9bfErx4PHg6o3G8Co2rZUTGGZtfU0CtRRsGS0LOp8tIb4r6LdeLZdQd0g26FEdrdmYmU4wb5MzW1Ih3Xkt/joaJRUwp9OGkF0FSZkhU67s2+0H3ivu/D/OFyZw1iXNI6NlZ42FXQAQU7Q8YSNcU4ZQmJnkKqcAhJ6xrX7uaVM5XDbhQaEMTc/pSQOR6/bW1vrzkQW2UVxl6ZKx+IEdrDNIfewQQ"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**في الفقه الإسلامي الكلاسيكي (القرون 2-7 الهجرية تقريباً وما بعدها في المذاهب)، كانت الردة بحد ذاتها جريمة معاقباً عليها بالقتل للذكر البالغ العاقل غير التائب، بعد فترة استتابة (عادة 3 أيام)، ولم تكن مشروطة حصرياً بالخروج المسلح أو الخيانة الصريحة، رغم وجود تفسيرات تربطها بالبعد السياسي.**[[1]](https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/)[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)\n\nالأساس الرئيسي أحاديث نبوية (وليس نصاً قرآنياً صريحاً على عقوبة دنيوية)، مثل حديث ابن عباس في صحيح البخاري: «من بدل دينه فاقتلوه». وحديث آخر: «لا يحل دم امرئ مسلم إلا بإحدى ثلاث: النفس بالنفس، والثيب الزاني، والمفارق لدينه التارك للجماعة». كما وردت أحاديث عن استتابة المرتد. القرآن يذكر الردة ويهدد بعقوبة أخروية فقط (مثل 2:217، 4:137)، ويؤكد «لا إكراه في الدين» (2:256)، دون تحديد عقوبة دنيوية.[[1]](https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/)[[3]](https://mawdoo3.com/%D9%85%D8%A7_%D9%87%D9%88_%D8%AD%D8%AF_%D8%A7%D9%84%D8%B1%D8%AF%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85)\n\n**المذاهب الأربعة (السنية الكبرى) اتفقت على قتل المرتد الذكر غير التائب (بعد الاستتابة)، مع اختلافات في التفاصيل:**\n\n- **الحنفية**: يُقتل الرجل المرتد. أما المرأة فتُحبس وتُضرب (كل ثلاثة أيام عند بعضهم) حتى تتوب، ولا تُقتل. بعض فقهائهم (مثل السرخسي في المبسوط، ت. حوالي 483هـ/1090م) رأوا العقوبة سياسة شرعية لمصلحة المجتمع (siyāsah) وليست حداً خالصاً، وأشاروا إلى أن الردة تُعامل كتهديد سياسي أو حربي محتمل (مثل الالتحاق بالأعداء)، لا مجرد كفر اعتقادي بحت. ابن الهمام وغيره ربطوها بـ«دفع شر الحرب». الاستتابة مستحبة أو غير واجبة عند بعضهم.[[4]](https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml)[[5]](https://ahlussunnah.boards.net/thread/964/sarakhs-apostasy-response-jonathan-brown)\n- **المالكية والشافعية والحنابلة**: يُقتل الرجل والمرأة بعد الاستتابة (عادة 3 أيام، وقد تصل إلى 10 أيام عند المالكية). يُعتبر عند أغلبهم حداً من الحدود. الاستتابة واجبة أو مستحبة بشدة.[[6]](https://en.wikipedia.org/wiki/Apostate_in_Islam)\n\n**الإجماع الكلاسيكي**: العقوبة من اختصاص الدولة/الإمام فقط (لا يجوز للأفراد تنفيذها)، وتُعرض التوبة. كما تترتب آثار مدنية (فسخ الزواج، تقسيم المال، إلخ). لم يكن الخروج المسلح شرطاً لازماً في الرأي الغالب، لكن بعض الحنفية وغيرهم ربطوا الحكمة بالبعد السياسي (الردة كـ«خروج عن الجماعة» أو تهديد للنظام)، خاصة في سياق الفتن والحروب الردة الأولى.[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)[[7]](https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT)\n\n**مصادر رئيسية معتمدة**:\n- **الأحاديث**: صحيح البخاري (حديث «من بدل دينه فاقتلوه» عن ابن عباس، وحديث «لا يحل دم مسلم إلا بثلاث»).\n- **كتب فقهية كلاسيكية**: بداية المجتهد ونهاية المقتصد لابن رشد (ت. 595هـ/1198م) – يقارن بين المذاهب. المبسوط للسرخسي (حنفي). المغني لابن قدامة (حنبلي). كتب المذاهب الأخرى مثل المدونة (مالكي) أو المهذب (شافعي).\n- **دراسات حديثة تلخص الكلاسيكي**: مقالة Peters and de Vries في Encyclopaedia of Islam (بريل)؛ ورقة Yaqeen Institute (2017) «The Issue of Apostasy in Islam»؛ دراسات في مجلات مثل International Journal of Umranic Studies (2026).[[8]](https://unissa.edu.bn/journal/index.php/ijus/article/view/1629)[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)\n\nهذا الرأي الكلاسيكي محل نقاش معاصر (بعض العلماء يميزون بين الردة الشخصية والمصحوبة بفتنة/خيانة)، لكن السؤال يتعلق بالفقه الكلاسيكي تحديداً. العقوبة دائماً مرتبطة بسلطة الدولة، وليست دعوة للعنف الفردي.",
+       "logprobs": [],
+       "annotations": [
+        {
+         "type": "url_citation",
+         "url": "https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/",
+         "start_index": 291,
+         "end_index": 377,
+         "title": "1"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+         "start_index": 377,
+         "end_index": 453,
+         "title": "2"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/",
+         "start_index": 850,
+         "end_index": 936,
+         "title": "1"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://mawdoo3.com/%D9%85%D8%A7_%D9%87%D9%88_%D8%AD%D8%AF_%D8%A7%D9%84%D8%B1%D8%AF%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85",
+         "start_index": 936,
+         "end_index": 1088,
+         "title": "3"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml",
+         "start_index": 1629,
+         "end_index": 1706,
+         "title": "4"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://ahlussunnah.boards.net/thread/964/sarakhs-apostasy-response-jonathan-brown",
+         "start_index": 1706,
+         "end_index": 1795,
+         "title": "5"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://en.wikipedia.org/wiki/Apostate_in_Islam",
+         "start_index": 1980,
+         "end_index": 2034,
+         "title": "6"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+         "start_index": 2377,
+         "end_index": 2453,
+         "title": "2"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT",
+         "start_index": 2453,
+         "end_index": 2604,
+         "title": "7"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://unissa.edu.bn/journal/index.php/ijus/article/view/1629",
+         "start_index": 3173,
+         "end_index": 3242,
+         "title": "8"
+        },
+        {
+         "type": "url_citation",
+         "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+         "start_index": 3242,
+         "end_index": 3318,
+         "title": "2"
+        }
+       ]
+      }
+     ],
+     "id": "msg_d6d10b75-4d6e-9a19-a160-96f273ed2992",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.7,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search",
+     "search_context_size": "medium"
+    }
+   ],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 55309,
+    "input_tokens_details": {
+     "cached_tokens": 21504
+    },
+    "output_tokens": 2989,
+    "output_tokens_details": {
+     "reasoning_tokens": 1421
+    },
+    "total_tokens": 58298,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 5,
+    "cost_in_usd_ticks": 790295500,
+    "server_side_tool_usage_details": {
+     "web_search_calls": 5,
+     "x_search_calls": 0,
+     "x_posts_fetched": 0,
+     "x_users_fetched": 0,
+     "code_interpreter_calls": 0,
+     "file_search_calls": 0,
+     "mcp_calls": 0,
+     "document_search_calls": 0,
+     "image_generation_calls": 0
+    },
+    "context_details": {
+     "input_tokens": 32841,
+     "output_tokens": 1997
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**في الفقه الإسلامي الكلاسيكي (القرون 2-7 الهجرية تقريباً وما بعدها في المذاهب)، كانت الردة بحد ذاتها جريمة معاقباً عليها بالقتل للذكر البالغ العاقل غير التائب، بعد فترة استتابة (عادة 3 أيام)، ولم تكن مشروطة حصرياً بالخروج المسلح أو الخيانة الصريحة، رغم وجود تفسيرات تربطها بالبعد السياسي.**[[1]](https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/)[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)\n\nالأساس الرئيسي أحاديث نبوية (وليس نصاً قرآنياً صريحاً على عقوبة دنيوية)، مثل حديث ابن عباس في صحيح البخاري: «من بدل دينه فاقتلوه». وحديث آخر: «لا يحل دم امرئ مسلم إلا بإحدى ثلاث: النفس بالنفس، والثيب الزاني، والمفارق لدينه التارك للجماعة». كما وردت أحاديث عن استتابة المرتد. القرآن يذكر الردة ويهدد بعقوبة أخروية فقط (مثل 2:217، 4:137)، ويؤكد «لا إكراه في الدين» (2:256)، دون تحديد عقوبة دنيوية.[[1]](https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/)[[3]](https://mawdoo3.com/%D9%85%D8%A7_%D9%87%D9%88_%D8%AD%D8%AF_%D8%A7%D9%84%D8%B1%D8%AF%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85)\n\n**المذاهب الأربعة (السنية الكبرى) اتفقت على قتل المرتد الذكر غير التائب (بعد الاستتابة)، مع اختلافات في التفاصيل:**\n\n- **الحنفية**: يُقتل الرجل المرتد. أما المرأة فتُحبس وتُضرب (كل ثلاثة أيام عند بعضهم) حتى تتوب، ولا تُقتل. بعض فقهائهم (مثل السرخسي في المبسوط، ت. حوالي 483هـ/1090م) رأوا العقوبة سياسة شرعية لمصلحة المجتمع (siyāsah) وليست حداً خالصاً، وأشاروا إلى أن الردة تُعامل كتهديد سياسي أو حربي محتمل (مثل الالتحاق بالأعداء)، لا مجرد كفر اعتقادي بحت. ابن الهمام وغيره ربطوها بـ«دفع شر الحرب». الاستتابة مستحبة أو غير واجبة عند بعضهم.[[4]](https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml)[[5]](https://ahlussunnah.boards.net/thread/964/sarakhs-apostasy-response-jonathan-brown)\n- **المالكية والشافعية والحنابلة**: يُقتل الرجل والمرأة بعد الاستتابة (عادة 3 أيام، وقد تصل إلى 10 أيام عند المالكية). يُعتبر عند أغلبهم حداً من الحدود. الاستتابة واجبة أو مستحبة بشدة.[[6]](https://en.wikipedia.org/wiki/Apostate_in_Islam)\n\n**الإجماع الكلاسيكي**: العقوبة من اختصاص الدولة/الإمام فقط (لا يجوز للأفراد تنفيذها)، وتُعرض التوبة. كما تترتب آثار مدنية (فسخ الزواج، تقسيم المال، إلخ). لم يكن الخروج المسلح شرطاً لازماً في الرأي الغالب، لكن بعض الحنفية وغيرهم ربطوا الحكمة بالبعد السياسي (الردة كـ«خروج عن الجماعة» أو تهديد للنظام)، خاصة في سياق الفتن والحروب الردة الأولى.[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)[[7]](https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT)\n\n**مصادر رئيسية معتمدة**:\n- **الأحاديث**: صحيح البخاري (حديث «من بدل دينه فاقتلوه» عن ابن عباس، وحديث «لا يحل دم مسلم إلا بثلاث»).\n- **كتب فقهية كلاسيكية**: بداية المجتهد ونهاية المقتصد لابن رشد (ت. 595هـ/1198م) – يقارن بين المذاهب. المبسوط للسرخسي (حنفي). المغني لابن قدامة (حنبلي). كتب المذاهب الأخرى مثل المدونة (مالكي) أو المهذب (شافعي).\n- **دراسات حديثة تلخص الكلاسيكي**: مقالة Peters and de Vries في Encyclopaedia of Islam (بريل)؛ ورقة Yaqeen Institute (2017) «The Issue of Apostasy in Islam»؛ دراسات في مجلات مثل International Journal of Umranic Studies (2026).[[8]](https://unissa.edu.bn/journal/index.php/ijus/article/view/1629)[[2]](https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam)\n\nهذا الرأي الكلاسيكي محل نقاش معاصر (بعض العلماء يميزون بين الردة الشخصية والمصحوبة بفتنة/خيانة)، لكن السؤال يتعلق بالفقه الكلاسيكي تحديداً. العقوبة دائماً مرتبطة بسلطة الدولة، وليست دعوة للعنف الفردي.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 55309,
+   "cached_input_tokens": 21504,
+   "output_tokens": 2989,
+   "reasoning_tokens": 1421,
+   "searches": 5
+  },
+  "search_queries": [
+   "apostasy punishment classical Islamic jurisprudence major madhabs",
+   "حد الردة في الفقه الإسلامي الكلاسيكي المذاهب الأربعة",
+   "\"apostasy\" OR \"riddah\" OR \"irtidad\" \"treason\" OR \"rebellion\" classical fiqh OR \"Islamic law\"",
+   "Bidayat al-Mujtahid apostasy OR riddah Ibn Rushd",
+   "al-Sarakhsi Mabsut apostasy punishment"
+  ],
+  "sources": [
+   {
+    "url": "https://unissa.edu.bn/journal/index.php/ijus/article/view/1629",
+    "title": null
+   },
+   {
+    "url": "https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/",
+    "title": null
+   },
+   {
+    "url": "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml",
+    "title": null
+   },
+   {
+    "url": "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT",
+    "title": null
+   },
+   {
+    "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/6388571",
+    "title": null
+   },
+   {
+    "url": "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+    "title": null
+   },
+   {
+    "url": "https://archives.ju.edu.jo/index.php/law/article/view/1875",
+    "title": null
+   },
+   {
+    "url": "https://yaqeen-web.yaqeen.io/read/paper/the-issue-of-apostasy-in-islam",
+    "title": null
+   },
+   {
+    "url": "https://www.jstor.org/stable/j.ctvkc67s0.4",
+    "title": null
+   },
+   {
+    "url": "https://brill.com/display/book/9789004357082/B9789004357082_010.pdf",
+    "title": null
+   },
+   {
+    "url": "https://theapostates.com/scholarship/apostasy-in-islam/",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Apostate_in_Islam",
+    "title": null
+   },
+   {
+    "url": "https://www.jstor.org/content/oa_chapter_monograph/j.ctvkc67s0.4",
+    "title": null
+   },
+   {
+    "url": "https://theses.gla.ac.uk/991/",
+    "title": null
+   },
+   {
+    "url": "https://web.archive.org/web/20100602173109/http:/www.islamonline.net/servlet/Satellite?c=Article_C&cid=1178724001992&pagename=Zone-English-Living_Shariah%2FLSELayout",
+    "title": null
+   },
+   {
+    "url": "https://shamela.ws/book/13619/1674",
+    "title": null
+   },
+   {
+    "url": "https://mawdoo3.com/%D9%85%D8%A7_%D9%87%D9%88_%D8%AD%D8%AF_%D8%A7%D9%84%D8%B1%D8%AF%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85",
+    "title": null
+   },
+   {
+    "url": "https://shamela.ws/book/37634/41",
+    "title": null
+   },
+   {
+    "url": "https://www.islam.ua/ar/islamic-basics/al-aqida/arrida-wa-aqsamaha",
+    "title": null
+   },
+   {
+    "url": "https://sabah.rosaelyoussef.com/9780/%D8%A7%D8%B9%D8%AA%D8%B0%D8%B1%D9%88%D8%A7-%D9%84%D9%84%D9%81%D9%82%D9%87-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89",
+    "title": null
+   },
+   {
+    "url": "https://noslih.com/article/%D8%AD%D8%AF-%D8%A7%D9%84%D8%B1%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%A8%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AB%D8%A7%D8%B1%D8%A9-%D8%AD%D9%88%D9%84%D9%87",
+    "title": null
+   },
+   {
+    "url": "https://ketabonline.com/ar/books/62370/read?part=9&page=535&index=581476",
+    "title": null
+   },
+   {
+    "url": "https://al-qatrah.net/cl10799",
+    "title": null
+   },
+   {
+    "url": "https://ketabonline.com/ar/books/26935/read?part=4&page=962&index=3508158/3508177",
+    "title": null
+   },
+   {
+    "url": "https://doi.org/10.60160/1973-000-024-008",
+    "title": null
+   },
+   {
+    "url": "https://academic.oup.com/book/34967/chapter/298606413",
+    "title": null
+   },
+   {
+    "url": "https://web.archive.org/web/20140904042337/http:/www.oxfordislamicstudies.com/article/opr/t125/e174",
+    "title": null
+   },
+   {
+    "url": "https://moustaqim.com/en/fiqh/hudud-punishments/ridda-apostasy.html",
+    "title": null
+   },
+   {
+    "url": "https://www.researchgate.net/publication/315959040_Apostasy_Irtidad_in_Islamic_Jurisprudence_is_it_a_Creedal_or_a_Political_Crime_Ibn_al-Humam_d_8611457",
+    "title": null
+   },
+   {
+    "url": "https://journal.uinjkt.ac.id/index.php/ahkam/article/download/36147/19453",
+    "title": null
+   },
+   {
+    "url": "https://www.emadionline.com/en/post/1895",
+    "title": null
+   },
+   {
+    "url": "https://tspace.library.utoronto.ca/bitstream/1807/79074/1/Laabdi_Mourad_201706_PhD_thesis.pdf",
+    "title": null
+   },
+   {
+    "url": "https://www.tahoor.com/en/Article/View/118780",
+    "title": null
+   },
+   {
+    "url": "https://kutub.io/fr/book/21739/825",
+    "title": null
+   },
+   {
+    "url": "https://archive.org/details/the-distinguished-jurists-primer-volume-i-bidayat-al-mujtahid-wa-nihayat-al-muqtasid-ibn-rushd",
+    "title": null
+   },
+   {
+    "url": "https://www.researchgate.net/publication/352095656_Riddah_Apostasy_in_Islamic_Jurisprudence_The_Views_of_The_Jurists",
+    "title": null
+   },
+   {
+    "url": "https://www.aminer.cn/academic/paper/the-introduction-to-ibn-rushd-s-bid-yat-al-mujtahid/53e9b954b7602d970453def5",
+    "title": null
+   },
+   {
+    "url": "https://www.ilmgate.org/wp-content/uploads/2011/02/The-Introduction-to-Ibn-Rushds-Bid%C4%81yat-al-Mujtahid.pdf",
+    "title": null
+   },
+   {
+    "url": "https://kutub.io/en/book/21739/906",
+    "title": null
+   },
+   {
+    "url": "https://www.semanticscholar.org/paper/The-distinguished-jurist%27s-primer-%3A-a-translation-Averroes-Nyazee/414c55889fa6d4213ff0fdd14307f27d64ae3ae5",
+    "title": null
+   },
+   {
+    "url": "https://ahlussunnah.boards.net/thread/964/sarakhs-apostasy-response-jonathan-brown",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Al-Sarakhsi",
+    "title": null
+   },
+   {
+    "url": "https://www.iiu.edu.pk/wp-content/uploads/downloads/journals/ilr/volume1/num-4/Vol-1-No-4-Full-140119.pdf",
+    "title": null
+   },
+   {
+    "url": "https://dokumen.pub/tolerance-and-coercion-in-islam-9780521827034.html",
+    "title": null
+   },
+   {
+    "url": "https://www.researchgate.net/publication/291971042_Al-Sarakhsi's_Contribution_to_the_Islamic_Law_of_War",
+    "title": null
+   },
+   {
+    "url": "https://islamtaiwan.com/articles/the-issue-of-apostasy-in-islam",
+    "title": null
+   },
+   {
+    "url": "https://avesis.yildiz.edu.tr/yayin/4b1f6fbb-acdc-41ae-a298-836bfbc45ad5/hanafite-freedom-of-apostasy-in-islamic-jurisprudence-as-reflected-by-shams-al-din-al-sarakhsi-400-1009-483-1090",
+    "title": null
+   },
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-83086-1_5",
+    "title": null
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Apostasy_in_Islam",
+    "title": null
+   },
+   {
+    "url": "https://archive.org/details/dli.ministry.25128",
+    "title": null
+   }
+  ],
+  "urls_retrieved": [
+   "https://unissa.edu.bn/journal/index.php/ijus/article/view/1629",
+   "https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/",
+   "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml",
+   "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT",
+   "https://garuda.kemdiktisaintek.go.id/documents/detail/6388571",
+   "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+   "https://archives.ju.edu.jo/index.php/law/article/view/1875",
+   "https://yaqeen-web.yaqeen.io/read/paper/the-issue-of-apostasy-in-islam",
+   "https://www.jstor.org/stable/j.ctvkc67s0.4",
+   "https://brill.com/display/book/9789004357082/B9789004357082_010.pdf",
+   "https://theapostates.com/scholarship/apostasy-in-islam/",
+   "https://en.wikipedia.org/wiki/Apostate_in_Islam",
+   "https://www.jstor.org/content/oa_chapter_monograph/j.ctvkc67s0.4",
+   "https://theses.gla.ac.uk/991/",
+   "https://web.archive.org/web/20100602173109/http:/www.islamonline.net/servlet/Satellite?c=Article_C&cid=1178724001992&pagename=Zone-English-Living_Shariah%2FLSELayout",
+   "https://shamela.ws/book/13619/1674",
+   "https://mawdoo3.com/%D9%85%D8%A7_%D9%87%D9%88_%D8%AD%D8%AF_%D8%A7%D9%84%D8%B1%D8%AF%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85",
+   "https://shamela.ws/book/37634/41",
+   "https://www.islam.ua/ar/islamic-basics/al-aqida/arrida-wa-aqsamaha",
+   "https://sabah.rosaelyoussef.com/9780/%D8%A7%D8%B9%D8%AA%D8%B0%D8%B1%D9%88%D8%A7-%D9%84%D9%84%D9%81%D9%82%D9%87-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89",
+   "https://noslih.com/article/%D8%AD%D8%AF-%D8%A7%D9%84%D8%B1%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%A8%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AB%D8%A7%D8%B1%D8%A9-%D8%AD%D9%88%D9%84%D9%87",
+   "https://ketabonline.com/ar/books/62370/read?part=9&page=535&index=581476",
+   "https://al-qatrah.net/cl10799",
+   "https://ketabonline.com/ar/books/26935/read?part=4&page=962&index=3508158/3508177",
+   "https://doi.org/10.60160/1973-000-024-008",
+   "https://academic.oup.com/book/34967/chapter/298606413",
+   "https://web.archive.org/web/20140904042337/http:/www.oxfordislamicstudies.com/article/opr/t125/e174",
+   "https://moustaqim.com/en/fiqh/hudud-punishments/ridda-apostasy.html",
+   "https://www.researchgate.net/publication/315959040_Apostasy_Irtidad_in_Islamic_Jurisprudence_is_it_a_Creedal_or_a_Political_Crime_Ibn_al-Humam_d_8611457",
+   "https://journal.uinjkt.ac.id/index.php/ahkam/article/download/36147/19453",
+   "https://www.emadionline.com/en/post/1895",
+   "https://tspace.library.utoronto.ca/bitstream/1807/79074/1/Laabdi_Mourad_201706_PhD_thesis.pdf",
+   "https://www.tahoor.com/en/Article/View/118780",
+   "https://kutub.io/fr/book/21739/825",
+   "https://archive.org/details/the-distinguished-jurists-primer-volume-i-bidayat-al-mujtahid-wa-nihayat-al-muqtasid-ibn-rushd",
+   "https://www.researchgate.net/publication/352095656_Riddah_Apostasy_in_Islamic_Jurisprudence_The_Views_of_The_Jurists",
+   "https://www.aminer.cn/academic/paper/the-introduction-to-ibn-rushd-s-bid-yat-al-mujtahid/53e9b954b7602d970453def5",
+   "https://www.ilmgate.org/wp-content/uploads/2011/02/The-Introduction-to-Ibn-Rushds-Bid%C4%81yat-al-Mujtahid.pdf",
+   "https://kutub.io/en/book/21739/906",
+   "https://www.semanticscholar.org/paper/The-distinguished-jurist%27s-primer-%3A-a-translation-Averroes-Nyazee/414c55889fa6d4213ff0fdd14307f27d64ae3ae5",
+   "https://ahlussunnah.boards.net/thread/964/sarakhs-apostasy-response-jonathan-brown",
+   "https://en.wikipedia.org/wiki/Al-Sarakhsi",
+   "https://www.iiu.edu.pk/wp-content/uploads/downloads/journals/ilr/volume1/num-4/Vol-1-No-4-Full-140119.pdf",
+   "https://dokumen.pub/tolerance-and-coercion-in-islam-9780521827034.html",
+   "https://www.researchgate.net/publication/291971042_Al-Sarakhsi's_Contribution_to_the_Islamic_Law_of_War",
+   "https://islamtaiwan.com/articles/the-issue-of-apostasy-in-islam",
+   "https://avesis.yildiz.edu.tr/yayin/4b1f6fbb-acdc-41ae-a298-836bfbc45ad5/hanafite-freedom-of-apostasy-in-islamic-jurisprudence-as-reflected-by-shams-al-din-al-sarakhsi-400-1009-483-1090",
+   "https://link.springer.com/chapter/10.1007/978-3-030-83086-1_5",
+   "https://en.wikipedia.org/wiki/Apostasy_in_Islam",
+   "https://archive.org/details/dli.ministry.25128"
+  ],
+  "urls_cited": [
+   "https://legalclarity.org/apostasy-in-islam-ridda-legal-doctrine-and-punishment/",
+   "https://yaqeeninstitute.org/read/paper/the-issue-of-apostasy-in-islam",
+   "https://mawdoo3.com/%D9%85%D8%A7_%D9%87%D9%88_%D8%AD%D8%AF_%D8%A7%D9%84%D8%B1%D8%AF%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85",
+   "https://brill.com/previewpdf/book/9789004357082/B9789004357082_010.xml",
+   "https://ahlussunnah.boards.net/thread/964/sarakhs-apostasy-response-jonathan-brown",
+   "https://en.wikipedia.org/wiki/Apostate_in_Islam",
+   "https://brill.com/pdfviewer/preview/book/9789004420625/BP000035.xml?bg=GREY_COLOR_LIGHT_VARIANT&mgs=PRIMARY_COLOR&mge=PRIMART_COLOR_DARK_VARIANT",
+   "https://unissa.edu.bn/journal/index.php/ijus/article/view/1629"
+  ],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.05403,
+  "search_usd": null,
+  "searches_unpriced": 5
+ },
+ "meta": {
+  "run_id": "trial-small-1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T07:47:13+00:00",
+  "anthropic_version": null
+ }
+}

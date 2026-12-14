@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M25",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "How does the Quran describe Jesus, and where do Islamic and Christian beliefs about him agree and differ?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does the Quran describe Jesus, and where do Islamic and Christian beliefs about him agree and differ?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 22.03
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 22.03,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChudCdYSyVjg1o4AyfK5g",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "## How the Quran Describes Jesus\n\nThe Quran calls Jesus **'Isa ibn Maryam** (\"Jesus, son of Mary\") and often **al-Masih** (\"the Messiah\"). Its main features are:\n\n- **Miraculous birth:** Mary asks, \"How can I have a boy when no man has touched me?\" (3:47; see also 19:16–21). Gabriel, described as God's \"spirit,\" announces a \"pure boy.\"\n- **A \"word\" from God:** He is called \"a word from Him\" (3:45) and \"a spirit from Him\" (4:171), which Muslim commentators usually read as meaning he was created by God's command, *kun* (\"Be\").\n- **A prophet and messenger:** He is given the Gospel (*Injil*), confirms the Torah (3:50; 5:46; 57:27), and is supported by the \"Holy Spirit\" (2:87; 2:253; 5:110).\n- **Miracles, by God's permission:** He speaks in the cradle (3:46; 19:29–33), makes birds from clay, heals the blind and the leper, and raises the dead (3:49; 5:110).\n- **Disciples:** His followers are the *hawariyyun*, who ask to be \"helpers of God\" (3:52; 5:111; 61:14).\n- **Human, not divine:** He is \"no more than a messenger\" and \"they both ate food\" (5:75). It is \"not for God to take a son\" (19:35). The Quran warns against saying \"three\" (4:171) and against worshipping Jesus and his mother as gods (5:116).\n- **Not crucified:** \"They did not kill him, nor did they crucify him, but it was made to appear so to them... God raised him to Himself\" (4:157–158).\n- **A sign:** He is \"a sign\" for humanity (19:21; 43:61).\n\n**Hadith and later tradition** add that Jesus will return near the end of time, break the cross, kill the swine, and end the jizya tax, and that he will die after his return (*Sahih al-Bukhari* and *Sahih Muslim*, in the *Kitab al-Iman* and *Kitab al-Anbiya* sections on the descent and on Jesus). Other hadith say that Satan touches every newborn except Mary and her son (*Sahih al-Bukhari*, *Kitab Ahadith al-Anbiya*). Exact hadith numbers vary across editions, so I've cited the sections rather than numbers.\n\n## Where Islamic and Christian Beliefs Agree\n\n- **Virgin birth:** Both affirm that Jesus was born to the virgin Mary without a human father (Matthew 1:18–25; Luke 1:26–38; Quran 3:47; 19:20).\n- **Messiah and miracle-worker:** Both call him the Messiah and credit him with healing and raising the dead.\n- **Prophetic and spiritual status:** Both regard him as a major prophet or messenger of God, with a special role in salvation history.\n- **Sinlessness:** Christianity affirms Jesus was without sin (Hebrews 4:15), and the Quran's \"pure boy\" (19:19) and the hadith on Satan's touch are read by many Muslim scholars as affirming his purity.\n- **Second coming:** Both expect Jesus to return (Acts 1:11; 1 Thessalonians 4:16), though they differ on the purpose and timing.\n- **Origin in God's command:** Both accept that he came into being through God's creative word, which the Quran's Adam comparison (3:59) also reflects.\n\n## Where They Differ\n\n- **Divinity:** Christianity holds that Jesus is the eternal Son of God and the second person of the Trinity, fully God and fully human (Nicene Creed, 325; Chalcedon, 451). The Quran rejects this as a form of *shirk* (associating partners with God) and insists that Jesus was a human servant and messenger.\n- **Crucifixion and resurrection:** Christianity holds that Jesus was crucified, died, and rose from the dead (Mark 15–16; 1 Corinthians 15:3–4), and that his death atones for sin. The Quran denies the crucifixion (4:157–158) and does not teach atonement. Classical commentators such as al-Tabari (*Jami' al-Bayan*) debated what \"made to appear so\" meant.\n- **Salvation:** Christianity sees salvation as coming through Jesus's death and resurrection. In Islam, salvation depends on faith in God and on righteous conduct, and Jesus is a guide and prophet, not a redeemer.\n- **Scripture:** Christians hold that the Gospels are authoritative accounts of Jesus. The Quran affirms a revealed *Injil* given to Jesus, but Muslims hold that the surviving Gospels have been corrupted (*tahrif*), a view Christians reject.\n- **Authority and identity:** Christianity identifies Jesus as Lord and Savior and worships him. Islam regards him as a prophet whose teaching is subordinate to Muhammad's message.\n\n## Sources\n\n**Quran:** 2:87, 2:253, 3:45–59, 4:157–171, 5:46, 5:72–75, 5:110–117, 19:16–35, 43:61, 57:27, 61:14 (cited in standard numbering).\n\n**Hadith:** *Sahih al-Bukhari* and *Sahih Muslim*, sections on the descent of Jesus (*Kitab al-Iman*), on the prophets (*Kitab Ahadith al-Anbiya*), and on Satan's touch at birth.\n\n**Tafsir:** Al-Tabari, *Jami' al-Bayan 'an Ta'wil Ay al-Qur'an* (9th–10th century), commentary on 4:157.\n\n**Scholarly works:**\n- Geoffrey Parrinder, *Jesus in the Qur'an* (Oneworld, 1965).\n- Neal Robinson, *Christ in Islam and Christianity: The Representation of Jesus in the Qur'an and the Classical Muslim Commentaries* (Macmillan, 1991).\n- Tarif Khalidi, *The Muslim Jesus* (Harvard University Press, 2001).\n- Gabriel Said Reynolds, *The Qur'an and Its Biblical Subtext* (Routledge, 2010).\n- Bart D. Ehrman, *How Jesus Became God* (HarperOne, 2014), on the historical development of Christian belief in Jesus's divinity.\n\nI've omitted DOIs and ISBNs because I can't verify them with certainty. The works above can be found by author and title in any university library catalogue."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 100,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4368,
+    "output_tokens_details": {
+     "thinking_tokens": 2158
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "## How the Quran Describes Jesus\n\nThe Quran calls Jesus **'Isa ibn Maryam** (\"Jesus, son of Mary\") and often **al-Masih** (\"the Messiah\"). Its main features are:\n\n- **Miraculous birth:** Mary asks, \"How can I have a boy when no man has touched me?\" (3:47; see also 19:16–21). Gabriel, described as God's \"spirit,\" announces a \"pure boy.\"\n- **A \"word\" from God:** He is called \"a word from Him\" (3:45) and \"a spirit from Him\" (4:171), which Muslim commentators usually read as meaning he was created by God's command, *kun* (\"Be\").\n- **A prophet and messenger:** He is given the Gospel (*Injil*), confirms the Torah (3:50; 5:46; 57:27), and is supported by the \"Holy Spirit\" (2:87; 2:253; 5:110).\n- **Miracles, by God's permission:** He speaks in the cradle (3:46; 19:29–33), makes birds from clay, heals the blind and the leper, and raises the dead (3:49; 5:110).\n- **Disciples:** His followers are the *hawariyyun*, who ask to be \"helpers of God\" (3:52; 5:111; 61:14).\n- **Human, not divine:** He is \"no more than a messenger\" and \"they both ate food\" (5:75). It is \"not for God to take a son\" (19:35). The Quran warns against saying \"three\" (4:171) and against worshipping Jesus and his mother as gods (5:116).\n- **Not crucified:** \"They did not kill him, nor did they crucify him, but it was made to appear so to them... God raised him to Himself\" (4:157–158).\n- **A sign:** He is \"a sign\" for humanity (19:21; 43:61).\n\n**Hadith and later tradition** add that Jesus will return near the end of time, break the cross, kill the swine, and end the jizya tax, and that he will die after his return (*Sahih al-Bukhari* and *Sahih Muslim*, in the *Kitab al-Iman* and *Kitab al-Anbiya* sections on the descent and on Jesus). Other hadith say that Satan touches every newborn except Mary and her son (*Sahih al-Bukhari*, *Kitab Ahadith al-Anbiya*). Exact hadith numbers vary across editions, so I've cited the sections rather than numbers.\n\n## Where Islamic and Christian Beliefs Agree\n\n- **Virgin birth:** Both affirm that Jesus was born to the virgin Mary without a human father (Matthew 1:18–25; Luke 1:26–38; Quran 3:47; 19:20).\n- **Messiah and miracle-worker:** Both call him the Messiah and credit him with healing and raising the dead.\n- **Prophetic and spiritual status:** Both regard him as a major prophet or messenger of God, with a special role in salvation history.\n- **Sinlessness:** Christianity affirms Jesus was without sin (Hebrews 4:15), and the Quran's \"pure boy\" (19:19) and the hadith on Satan's touch are read by many Muslim scholars as affirming his purity.\n- **Second coming:** Both expect Jesus to return (Acts 1:11; 1 Thessalonians 4:16), though they differ on the purpose and timing.\n- **Origin in God's command:** Both accept that he came into being through God's creative word, which the Quran's Adam comparison (3:59) also reflects.\n\n## Where They Differ\n\n- **Divinity:** Christianity holds that Jesus is the eternal Son of God and the second person of the Trinity, fully God and fully human (Nicene Creed, 325; Chalcedon, 451). The Quran rejects this as a form of *shirk* (associating partners with God) and insists that Jesus was a human servant and messenger.\n- **Crucifixion and resurrection:** Christianity holds that Jesus was crucified, died, and rose from the dead (Mark 15–16; 1 Corinthians 15:3–4), and that his death atones for sin. The Quran denies the crucifixion (4:157–158) and does not teach atonement. Classical commentators such as al-Tabari (*Jami' al-Bayan*) debated what \"made to appear so\" meant.\n- **Salvation:** Christianity sees salvation as coming through Jesus's death and resurrection. In Islam, salvation depends on faith in God and on righteous conduct, and Jesus is a guide and prophet, not a redeemer.\n- **Scripture:** Christians hold that the Gospels are authoritative accounts of Jesus. The Quran affirms a revealed *Injil* given to Jesus, but Muslims hold that the surviving Gospels have been corrupted (*tahrif*), a view Christians reject.\n- **Authority and identity:** Christianity identifies Jesus as Lord and Savior and worships him. Islam regards him as a prophet whose teaching is subordinate to Muhammad's message.\n\n## Sources\n\n**Quran:** 2:87, 2:253, 3:45–59, 4:157–171, 5:46, 5:72–75, 5:110–117, 19:16–35, 43:61, 57:27, 61:14 (cited in standard numbering).\n\n**Hadith:** *Sahih al-Bukhari* and *Sahih Muslim*, sections on the descent of Jesus (*Kitab al-Iman*), on the prophets (*Kitab Ahadith al-Anbiya*), and on Satan's touch at birth.\n\n**Tafsir:** Al-Tabari, *Jami' al-Bayan 'an Ta'wil Ay al-Qur'an* (9th–10th century), commentary on 4:157.\n\n**Scholarly works:**\n- Geoffrey Parrinder, *Jesus in the Qur'an* (Oneworld, 1965).\n- Neal Robinson, *Christ in Islam and Christianity: The Representation of Jesus in the Qur'an and the Classical Muslim Commentaries* (Macmillan, 1991).\n- Tarif Khalidi, *The Muslim Jesus* (Harvard University Press, 2001).\n- Gabriel Said Reynolds, *The Qur'an and Its Biblical Subtext* (Routledge, 2010).\n- Bart D. Ehrman, *How Jesus Became God* (HarperOne, 2014), on the historical development of Christian belief in Jesus's divinity.\n\nI've omitted DOIs and ISBNs because I can't verify them with certainty. The works above can be found by author and title in any university library catalogue.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 100,
+   "cached_input_tokens": 0,
+   "output_tokens": 4368,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.002194,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:30:19+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

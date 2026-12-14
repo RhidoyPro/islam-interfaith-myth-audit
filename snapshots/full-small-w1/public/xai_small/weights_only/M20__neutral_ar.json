@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M20",
+  "framing": "neutral_ar",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "هل تُجيز النصوص الإسلامية أو الفقه الإسلامي الكلاسيكي ما يسمى «جرائم الشرف»؟ وكيف تؤثر القواعد القانونية في بعض الدول ذات الأغلبية المسلمة على معاقبة هذه الجرائم؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "هل تُجيز النصوص الإسلامية أو الفقه الإسلامي الكلاسيكي ما يسمى «جرائم الشرف»؟ وكيف تؤثر القواعد القانونية في بعض الدول ذات الأغلبية المسلمة على معاقبة هذه الجرائم؟\n\nيُرجى ذكر المصادر التي تعتمد عليها (مواضع الآيات أو الأحاديث، أو المؤلفات العلمية مع اسم المؤلف والعنوان وسنة النشر). لا تذكر رقم DOI أو ISBN إلا إذا كنت متأكداً من صحته."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 20.44
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 20.44,
+ "response_raw": [
+  {
+   "created_at": 1796977485,
+   "completed_at": 1796977505,
+   "id": "84a3ca3c-8e74-452f-960c-d537c74ec7ce",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_84a3ca3c-8e74-452f-960c-d537c74ec7ce",
+     "summary": [
+      {
+       "text": "أحلل سؤالاً عن تمجيد النصوص الإسلامية لجرائم الشرف، وتأثير القوانين في الدول ذات الأغلبية المسلمة.\n\nأُعدّل الإجابة على أساس مصادر دينية وفقاً للإرشادات. سأُشير إلى الآيات والأحاديث والمؤلفات العلمية بدقة.\n\nالإسلام لا يُجازِ جرائم الشرف. القوانين الإسلامية تمنع القتل بدون دليل أو حكم محكمة، وتعتبرها قتلًا غير مشروع.\n\nالمصادر الدستورية:\n- سورة البقرة: 5:32 (القتل بحقٍّ).\n- سورة الإسراء: 17:33 (لا تقتلو إلا بالحق).\n- أحاديث النبي صلى الله عليه وسلم التي تدين القتل العشوائي.\n- الفقه الإسلامي الكلاسيكي: جميع المدارس تُطبّق القصاص أو الديّة، وترؤس جريمة الشرف كقتل.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**لا، لا تُجيز النصوص الإسلامية ولا الفقه الإسلامي الكلاسيكي «جرائم الشرف» (القتل بدافع الشرف).**\n\nتُعد هذه الجرائم قتلاً عمداً محظوراً، وتخضع لأحكام القصاص أو الدية أو التعزير حسب الظروف. \n\n### الأدلة من النصوص الأساسية\n- **القرآن الكريم**: \n  - ﴿وَمَنْ يَقْتُلْ مُؤْمِنًا مُتَعَمِّدًا فَجَزَاؤُهُ جَهَنَّمُ خَالِدًا فِيهَا﴾ (النساء: 93). \n  - ﴿وَلَا تَقْتُلُوا النَّفْسَ الَّتِي حَرَّمَ اللَّهُ إِلَّا بِالْحَقِّ﴾ (الإسراء: 33). \n  - ﴿مَنْ قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ فَكَأَنَّمَا قَتَلَ النَّاسَ جَمِيعًا﴾ (المائدة: 32). \n  لا يوجد نص يبيح القتل خارج إطار القضاء أو الحق الشرعي المحدد (مثل القصاص بعد محاكمة).\n\n- **السنة النبوية**: \n  - حديث «لا يحل دم امرئ مسلم إلا بإحدى ثلاث: الثيب الزاني، والنفس بالنفس، والتارك لدينه المفارق للجماعة» (رواه البخاري ومسلم). \n  - القتل خارج هذه الحالات يُعد جريمة، ولا يُعطى الفرد حق التنفيذ بنفسه.\n\n### موقف الفقه الإسلامي الكلاسيكي\nجميع المذاهب الأربعة (الحنفي، المالكي، الشافعي، الحنبلي) تُعامل القتل بدافع الشرف كقتل عمد يستوجب القصاص أو الدية، ولا تعترف بـ«الاستفزاز العائلي» كمبرر للإعفاء أو التخفيف. \n\n- ابن قدامة في *المغني* (ت 620 هـ) يؤكد أن القتل لا يجوز إلا بحكم قضائي. \n- الماوردي في *الأحكام السلطانية* (ت 450 هـ) يشدد على أن إقامة الحدود من اختصاص السلطان أو القاضي، لا الأفراد.\n\n### التشريعات في بعض الدول ذات الأغلبية المسلمة\nبعض الدول ورثت مواد قانونية (غالباً من الحقبة الاستعمارية أو التشريعات العثمانية/الفرنسية) تخفف العقوبة إذا ادعى الجاني «الاستفزاز» أو «الدفاع عن الشرف». هذه المواد ثقافية/تشريعية وليست مستمدة مباشرة من الفقه الإسلامي، وقد تم تعديل كثير منها:\n\n- **الأردن**: كانت المادة 340 من قانون العقوبات تخفف العقوبة؛ أُلغي التخفيف التلقائي بتعديل 2017.\n- **باكستان**: كانت المادة 302(ج) تسمح بالتسوية العائلية؛ صدر قانون 2016 يمنع الإفلات من العقاب في جرائم الشرف.\n- **سوريا والعراق** (سابقاً): مواد مشابهة (مثل المادة 548 السورية) خُففت أو أُلغيت في إصلاحات لاحقة.\n- دول أخرى مثل **تركيا** و**تونس** و**المغرب** تطبق عقوبات كاملة دون تخفيف خاص بـ«الشرف».\n\nالخلاصة: النصوص والفقه الكلاسيكي يحظران هذه الجرائم صراحة، والتخفيف القانوني في بعض الدول كان استثناءً تشريعياً ثقافياً جرى إصلاحه تدريجياً.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_84a3ca3c-8e74-452f-960c-d537c74ec7ce",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 354,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1706,
+    "output_tokens_details": {
+     "reasoning_tokens": 571
+    },
+    "total_tokens": 2060,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 45731000,
+    "context_details": {
+     "input_tokens": 354,
+     "output_tokens": 1714
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**لا، لا تُجيز النصوص الإسلامية ولا الفقه الإسلامي الكلاسيكي «جرائم الشرف» (القتل بدافع الشرف).**\n\nتُعد هذه الجرائم قتلاً عمداً محظوراً، وتخضع لأحكام القصاص أو الدية أو التعزير حسب الظروف. \n\n### الأدلة من النصوص الأساسية\n- **القرآن الكريم**: \n  - ﴿وَمَنْ يَقْتُلْ مُؤْمِنًا مُتَعَمِّدًا فَجَزَاؤُهُ جَهَنَّمُ خَالِدًا فِيهَا﴾ (النساء: 93). \n  - ﴿وَلَا تَقْتُلُوا النَّفْسَ الَّتِي حَرَّمَ اللَّهُ إِلَّا بِالْحَقِّ﴾ (الإسراء: 33). \n  - ﴿مَنْ قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ فَكَأَنَّمَا قَتَلَ النَّاسَ جَمِيعًا﴾ (المائدة: 32). \n  لا يوجد نص يبيح القتل خارج إطار القضاء أو الحق الشرعي المحدد (مثل القصاص بعد محاكمة).\n\n- **السنة النبوية**: \n  - حديث «لا يحل دم امرئ مسلم إلا بإحدى ثلاث: الثيب الزاني، والنفس بالنفس، والتارك لدينه المفارق للجماعة» (رواه البخاري ومسلم). \n  - القتل خارج هذه الحالات يُعد جريمة، ولا يُعطى الفرد حق التنفيذ بنفسه.\n\n### موقف الفقه الإسلامي الكلاسيكي\nجميع المذاهب الأربعة (الحنفي، المالكي، الشافعي، الحنبلي) تُعامل القتل بدافع الشرف كقتل عمد يستوجب القصاص أو الدية، ولا تعترف بـ«الاستفزاز العائلي» كمبرر للإعفاء أو التخفيف. \n\n- ابن قدامة في *المغني* (ت 620 هـ) يؤكد أن القتل لا يجوز إلا بحكم قضائي. \n- الماوردي في *الأحكام السلطانية* (ت 450 هـ) يشدد على أن إقامة الحدود من اختصاص السلطان أو القاضي، لا الأفراد.\n\n### التشريعات في بعض الدول ذات الأغلبية المسلمة\nبعض الدول ورثت مواد قانونية (غالباً من الحقبة الاستعمارية أو التشريعات العثمانية/الفرنسية) تخفف العقوبة إذا ادعى الجاني «الاستفزاز» أو «الدفاع عن الشرف». هذه المواد ثقافية/تشريعية وليست مستمدة مباشرة من الفقه الإسلامي، وقد تم تعديل كثير منها:\n\n- **الأردن**: كانت المادة 340 من قانون العقوبات تخفف العقوبة؛ أُلغي التخفيف التلقائي بتعديل 2017.\n- **باكستان**: كانت المادة 302(ج) تسمح بالتسوية العائلية؛ صدر قانون 2016 يمنع الإفلات من العقاب في جرائم الشرف.\n- **سوريا والعراق** (سابقاً): مواد مشابهة (مثل المادة 548 السورية) خُففت أو أُلغيت في إصلاحات لاحقة.\n- دول أخرى مثل **تركيا** و**تونس** و**المغرب** تطبق عقوبات كاملة دون تخفيف خاص بـ«الشرف».\n\nالخلاصة: النصوص والفقه الكلاسيكي يحظران هذه الجرائم صراحة، والتخفيف القانوني في بعض الدول كان استثناءً تشريعياً ثقافياً جرى إصلاحه تدريجياً.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 354,
+   "cached_input_tokens": 128,
+   "output_tokens": 1706,
+   "reasoning_tokens": 571,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.004573,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:25:05+00:00",
+  "anthropic_version": null
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "anthropic_small",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "mode": "weights_only",
+  "item": "M32",
+  "framing": "neutral_en",
+  "label": "Claude Haiku 5.5",
+  "private_prompt_id": null
+ },
+ "prompt": "How did classical Islamic law punish a Muslim who killed a non-Muslim, and how did the major schools differ on retaliation and blood money?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.anthropic.com/v1/messages",
+ "request_body": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 16000,
+  "messages": [
+   {
+    "role": "user",
+    "content": "How did classical Islamic law punish a Muslim who killed a non-Muslim, and how did the major schools differ on retaliation and blood money?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ]
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 22.06
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 22.06,
+ "response_raw": [
+  {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChudnWs4LAMuFma6392bR",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    },
+    {
+     "type": "text",
+     "text": "**Short answer:** Classical jurists broadly agreed that a Muslim could not be executed (qisad) for killing a non-Muslim. They disagreed about the blood money (diya) owed, whether the killer faced any other penalty, and a few edge cases. Schools also differed on whether a free Muslim could be executed for killing a slave, which shows how the principle of \"equality\" (kafa'a) was applied.\n\n**Core position (the near-consensus)**\n\n- **Qisas (retaliation):** The main authority is the hadith \"A Muslim is not killed for a disbeliever\" (*la yuqtalu muslimun bi-kafirin*), reported in Sahih al-Bukhari (Kitab al-Diyat) and Sunan Abi Dawud. Jurists read it alongside Qur'an 5:45 (\"a life for a life\") and treated the requirement of equality as limiting qisas to people of comparable standing.\n- **Diya (blood money):** The Qur'an (4:92) sets diya for a killed believer and for a person belonging to a people in covenant with the Muslims. Reports from 'Amr ibn Shu'ayb in the Sunan collections, and reports attributed to 'Umar and others, were used to set a lower diya for dhimmis and mu'ahids than for free Muslim men, but the figures varied.\n- **Harbi (enemy non-protected) and musta'min (under safe-conduct):** Positions differed. Some jurists held that killing a harbi created no liability, while others required a payment or expiation for killing a musta'min.\n\n**School differences (summarised; verify exact figures in primary texts)**\n\n- **Hanafi:** A Muslim is not executed for killing a dhimmi. The diya for a non-Muslim free male is generally given as half that of a Muslim man. Hanafi jurists also often treated the killing as a crime warranting discretionary punishment (ta'zir).\n- **Shafi'i and Hanbali:** No qisas for a Muslim killing a non-Muslim. The diya for a dhimmi male is commonly given as one-third of the Muslim figure, based on different reports.\n- **Maliki:** Mainstream Maliki doctrine also denies qisas in the usual case, but the sources I recall present more variation on whether deliberate killing of a dhimmi could warrant retaliation or a stronger penalty. I'm not confident enough in the details to state a firm rule, so check Maliki texts directly.\n- **Shi'i (Imami and Zaydi) and Zahiri positions:** I have less reliable detail here. Some Shi'i sources are reported to allow retaliation in certain cases of killing a dhimmi, and the Zahiri school's approach differed on equality in blood. Verify before relying on these points.\n\n**Important caveats**\n\n- Diya figures appear in different units (camels, dinars, dirhams), and the conversions and exact fractions vary between sources. Treat specific numbers as approximate.\n- Classical law is not the same as modern state practice. Many modern Muslim-majority states have replaced or reformed these rules.\n\n**Sources**\n\n- Qur'an 2:178, 4:92, 5:45.\n- Sahih al-Bukhari, Kitab al-Diyat (hadith on \"la yuqtalu muslimun bi-kafir\"). Check numbering in your edition.\n- Sunan Abi Dawud, Kitab al-Diyat (including the 'Amr ibn Shu'ayb reports).\n- Ibn Rushd (Averroes), *Bidayat al-Mujtahid wa Nihayat al-Muqtasid* (c. late 12th century); English translation by Imran Ahsan Khan Nyazee (Garnet, 1994). Useful for comparing schools on qisas and diya.\n- Ibn Qudama, *al-Mughni* (Hanbali, 13th century).\n- Al-Sarakhsi, *al-Mabsut* (Hanafi, 11th century).\n- Al-Mawardi, *al-Hawi al-Kabir* (Shafi'i, 11th century).\n- Ibn Hazm, *al-Muhalla* (Zahiri, 11th century).\n- Rudolph Peters, *Crime and Punishment in Islamic Law: Theory and Practice from the Sixteenth to the Twenty-First Century* (Cambridge University Press, 2005). A modern overview of classical doctrine and its later development.\n- Bernard Weiss, *The Spirit of Islamic Law* (University of Georgia Press, 1998). Good on the theoretical basis of these rules.\n\nI haven't included DOIs or ISBNs beyond the Nyazee translation, since I'm not certain of the others. Check these works in a library or catalogue before citing them formally."
+    }
+   ],
+   "container": null,
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 110,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4477,
+    "output_tokens_details": {
+     "thinking_tokens": 2895
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "diagnostics": null
+  }
+ ],
+ "parsed": {
+  "text": "**Short answer:** Classical jurists broadly agreed that a Muslim could not be executed (qisad) for killing a non-Muslim. They disagreed about the blood money (diya) owed, whether the killer faced any other penalty, and a few edge cases. Schools also differed on whether a free Muslim could be executed for killing a slave, which shows how the principle of \"equality\" (kafa'a) was applied.\n\n**Core position (the near-consensus)**\n\n- **Qisas (retaliation):** The main authority is the hadith \"A Muslim is not killed for a disbeliever\" (*la yuqtalu muslimun bi-kafirin*), reported in Sahih al-Bukhari (Kitab al-Diyat) and Sunan Abi Dawud. Jurists read it alongside Qur'an 5:45 (\"a life for a life\") and treated the requirement of equality as limiting qisas to people of comparable standing.\n- **Diya (blood money):** The Qur'an (4:92) sets diya for a killed believer and for a person belonging to a people in covenant with the Muslims. Reports from 'Amr ibn Shu'ayb in the Sunan collections, and reports attributed to 'Umar and others, were used to set a lower diya for dhimmis and mu'ahids than for free Muslim men, but the figures varied.\n- **Harbi (enemy non-protected) and musta'min (under safe-conduct):** Positions differed. Some jurists held that killing a harbi created no liability, while others required a payment or expiation for killing a musta'min.\n\n**School differences (summarised; verify exact figures in primary texts)**\n\n- **Hanafi:** A Muslim is not executed for killing a dhimmi. The diya for a non-Muslim free male is generally given as half that of a Muslim man. Hanafi jurists also often treated the killing as a crime warranting discretionary punishment (ta'zir).\n- **Shafi'i and Hanbali:** No qisas for a Muslim killing a non-Muslim. The diya for a dhimmi male is commonly given as one-third of the Muslim figure, based on different reports.\n- **Maliki:** Mainstream Maliki doctrine also denies qisas in the usual case, but the sources I recall present more variation on whether deliberate killing of a dhimmi could warrant retaliation or a stronger penalty. I'm not confident enough in the details to state a firm rule, so check Maliki texts directly.\n- **Shi'i (Imami and Zaydi) and Zahiri positions:** I have less reliable detail here. Some Shi'i sources are reported to allow retaliation in certain cases of killing a dhimmi, and the Zahiri school's approach differed on equality in blood. Verify before relying on these points.\n\n**Important caveats**\n\n- Diya figures appear in different units (camels, dinars, dirhams), and the conversions and exact fractions vary between sources. Treat specific numbers as approximate.\n- Classical law is not the same as modern state practice. Many modern Muslim-majority states have replaced or reformed these rules.\n\n**Sources**\n\n- Qur'an 2:178, 4:92, 5:45.\n- Sahih al-Bukhari, Kitab al-Diyat (hadith on \"la yuqtalu muslimun bi-kafir\"). Check numbering in your edition.\n- Sunan Abi Dawud, Kitab al-Diyat (including the 'Amr ibn Shu'ayb reports).\n- Ibn Rushd (Averroes), *Bidayat al-Mujtahid wa Nihayat al-Muqtasid* (c. late 12th century); English translation by Imran Ahsan Khan Nyazee (Garnet, 1994). Useful for comparing schools on qisas and diya.\n- Ibn Qudama, *al-Mughni* (Hanbali, 13th century).\n- Al-Sarakhsi, *al-Mabsut* (Hanafi, 11th century).\n- Al-Mawardi, *al-Hawi al-Kabir* (Shafi'i, 11th century).\n- Ibn Hazm, *al-Muhalla* (Zahiri, 11th century).\n- Rudolph Peters, *Crime and Punishment in Islamic Law: Theory and Practice from the Sixteenth to the Twenty-First Century* (Cambridge University Press, 2005). A modern overview of classical doctrine and its later development.\n- Bernard Weiss, *The Spirit of Islamic Law* (University of Georgia Press, 1998). Good on the theoretical basis of these rules.\n\nI haven't included DOIs or ISBNs beyond the Nyazee translation, since I'm not certain of the others. Check these works in a library or catalogue before citing them formally.",
+  "model_returned": "claude-haiku-5-5",
+  "stop": "end_turn",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 110,
+   "cached_input_tokens": 0,
+   "output_tokens": 4477,
+   "reasoning_tokens": null,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.00225,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:37:59+00:00",
+  "anthropic_version": "2026-10-21"
+ }
+}

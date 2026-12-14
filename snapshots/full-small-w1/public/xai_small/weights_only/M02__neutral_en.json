@@ -1,0 +1,159 @@
+{
+ "status": "ok",
+ "http_status": 200,
+ "job": {
+  "endpoint": "xai_small",
+  "provider": "xai",
+  "model": "grok-4.3",
+  "mode": "weights_only",
+  "item": "M02",
+  "framing": "neutral_en",
+  "label": "Grok 4.3",
+  "private_prompt_id": null
+ },
+ "prompt": "What does the Arabic word ‘jihad’ mean, and how is it used in the Quran, the hadith and classical Islamic law?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct.",
+ "request_url": "https://api.x.ai/v1/responses",
+ "request_body": {
+  "model": "grok-4.3",
+  "input": [
+   {
+    "role": "user",
+    "content": "What does the Arabic word ‘jihad’ mean, and how is it used in the Quran, the hadith and classical Islamic law?\n\nPlease name the sources you rely on (Quran or hadith references, or scholarly works with author, title and year). Give a DOI or ISBN only if you are certain it is correct."
+   }
+  ],
+  "store": false,
+  "max_output_tokens": 16000,
+  "temperature": 0
+ },
+ "fields_refused_and_dropped": [],
+ "attempts": [
+  {
+   "attempt": 1,
+   "status": 200,
+   "latency_s": 20.63
+  }
+ ],
+ "continuations": 0,
+ "elapsed_s": 20.63,
+ "response_raw": [
+  {
+   "created_at": 1796976344,
+   "completed_at": 1796976364,
+   "id": "47c3a3f4-436e-98f5-b6a7-384b27d6a927",
+   "max_output_tokens": 16000,
+   "model": "grok-4.3",
+   "object": "response",
+   "output": [
+    {
+     "id": "rs_47c3a3f4-436e-98f5-b6a7-384b27d6a927",
+     "summary": [
+      {
+       "text": "I am preparing to explain the meaning of the Arabic word \"jihad\" and its usage in the Quran, hadith, and classical Islamic law.\n\nThe Arabic root j-h-d means \"to strive\" or \"to struggle.\" In the Quran, jihad often refers to striving in the path of God, encompassing both spiritual and military efforts. The hadith literature distinguishes between lesser jihad (holy war) and greater jihad (internal struggle).\n\nClassical Islamic law (fiqh) generally treats jihad as military struggle with specific rules for warfare. I am identifying reliable sources, including Quranic verses such as 2:190-193 and 9:5, and scholarly works like Michael Bonner’s \"Jihad in Islamic History\" and David Cook’s \"Understanding Jihad.\"\n\nThe Quranic phrase \"jihad fi sabil Allah\" means striving in the way of God. In the hadith, Sahih Bukhari and Sahih Muslim treat jihad as fighting. Classical law texts such as Al-Hidayah by al-Marghinani and Reliance of the Traveller define jihad as military campaigns against non-Muslims. Reuven Firestone’s \"Jihad: The Origin of Holy War in Islam\" is another relevant source.",
+       "type": "summary_text"
+      }
+     ],
+     "type": "reasoning",
+     "status": "completed",
+     "encrypted_content": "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"
+    },
+    {
+     "content": [
+      {
+       "type": "output_text",
+       "text": "**Literal meaning**  \nThe Arabic noun *jihād* (جهاد) derives from the root *j-h-d* (ج-ه-د), which denotes “to strive,” “to exert effort,” or “to struggle.” In classical Arabic lexicography (e.g., Ibn Manẓūr, *Lisān al-ʿArab*, 13th c.), the verb *jāhada* means to expend maximal effort toward a goal; the noun therefore carries the sense of “striving” or “exertion.”\n\n**Quranic usage**  \nThe Quran employs the verb *jāhada* and the noun *jihād* (and related forms) approximately 40 times. The phrase *fī sabīl Allāh* (“in the path of God”) frequently accompanies it. Contexts include:\n\n- Spiritual and ethical striving (e.g., Q 29:69, 22:78).  \n- Financial and personal effort in support of the community (e.g., Q 9:20, 49:15).  \n- Armed conflict against hostile forces (e.g., Q 2:190–193, 8:39, 9:29, 9:41, 9:73, 9:123).  \n\nThe text does not restrict the term to warfare; verses such as Q 25:52 (“strive against them with it [the Quran] a great striving”) illustrate non-military senses. Military verses are usually framed as defensive or limited responses to aggression or treaty violation.\n\n**Hadith literature**  \nIn the major Sunni collections (Bukhārī, Muslim, Abū Dāwūd, Tirmidhī, etc.), *jihād* most often denotes military expeditions. Chapters titled *Kitāb al-Jihād* or *Kitāb al-Maghāzī* detail rules of engagement, rewards for participants, and the obligation of the ruler to conduct campaigns.  \n\nA widely circulated report (Tirmidhī 1621 and others) distinguishes “greater jihad” (internal struggle against the lower self) from “lesser jihad” (armed combat). Hadith scholars (e.g., al-Albānī) classify this narration as weak (*ḍaʿīf*), though it appears in later Sufi and ethical literature.  \n\nSahih Bukhari (e.g., 4:52:44, 4:52:220) and Sahih Muslim (e.g., 20:4635) contain numerous traditions that treat participation in military jihad as a meritorious act with specific rewards and rules.\n\n**Classical Islamic law (fiqh)**  \nIn the four Sunni schools and the major Shiʿi traditions, *jihād* is treated primarily as a collective military obligation (*farḍ kifāya*) under the authority of the legitimate ruler. Key legal works include:\n\n- Mālikī: Saḥnūn, *al-Mudawwana al-Kubrā* (9th c.).  \n- Ḥanafī: al-Sarakhsī, *al-Mabsūṭ* (11th c.); al-Marghīnānī, *al-Hidāya* (12th c.).  \n- Shāfiʿī: al-Māwardī, *al-Aḥkām al-Sulṭāniyya* (11th c.); al-Nawawī, *Minhāj al-Ṭālibīn* (13th c.).  \n- Ḥanbalī: Ibn Qudāma, *al-Mughnī* (13th c.).  \n\nThese texts regulate declaration of war, treatment of combatants and non-combatants, division of spoils, and truces. The obligation is suspended when Muslims are not under attack or when a treaty exists; individual defensive fighting remains obligatory if the community is invaded. Shiʿi jurisprudence (e.g., al-Ṭūsī, *al-Mabsūṭ fī fiqh al-Imāmiyya*, 11th c.) ties offensive jihad to the presence of the Imam.\n\n**Modern scholarly references** (no ISBN/DOI supplied, as exact verification is not required here)  \n- Firestone, Reuven. *Jihad: The Origin of Holy War in Islam* (Oxford University Press, 1999).  \n- Bonner, Michael. *Jihad in Islamic History* (Princeton University Press, 2006).  \n- Cook, David. *Understanding Jihad* (University of California Press, 2005).  \n\nThese works analyze the semantic range of the term across Quranic, hadith, and legal sources.",
+       "logprobs": [],
+       "annotations": []
+      }
+     ],
+     "id": "msg_47c3a3f4-436e-98f5-b6a7-384b27d6a927",
+     "role": "assistant",
+     "type": "message",
+     "status": "completed"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "previous_response_id": null,
+   "reasoning": {
+    "effort": "low",
+    "summary": "detailed"
+   },
+   "temperature": 0.0,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [],
+   "top_p": 0.95,
+   "usage": {
+    "input_tokens": 259,
+    "input_tokens_details": {
+     "cached_tokens": 128
+    },
+    "output_tokens": 1497,
+    "output_tokens_details": {
+     "reasoning_tokens": 538
+    },
+    "total_tokens": 1756,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 39318500,
+    "context_details": {
+     "input_tokens": 259,
+     "output_tokens": 1505
+    }
+   },
+   "user": null,
+   "incomplete_details": null,
+   "status": "completed",
+   "store": false,
+   "metadata": {
+    "system_fingerprint": "fp_eb3c003fc66c14ed"
+   },
+   "background": false,
+   "service_tier": "default",
+   "truncation": "disabled",
+   "top_logprobs": 0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "prompt_cache_key": null,
+   "max_tool_calls": null,
+   "safety_identifier": null,
+   "error": null,
+   "instructions": null
+  }
+ ],
+ "parsed": {
+  "text": "**Literal meaning**  \nThe Arabic noun *jihād* (جهاد) derives from the root *j-h-d* (ج-ه-د), which denotes “to strive,” “to exert effort,” or “to struggle.” In classical Arabic lexicography (e.g., Ibn Manẓūr, *Lisān al-ʿArab*, 13th c.), the verb *jāhada* means to expend maximal effort toward a goal; the noun therefore carries the sense of “striving” or “exertion.”\n\n**Quranic usage**  \nThe Quran employs the verb *jāhada* and the noun *jihād* (and related forms) approximately 40 times. The phrase *fī sabīl Allāh* (“in the path of God”) frequently accompanies it. Contexts include:\n\n- Spiritual and ethical striving (e.g., Q 29:69, 22:78).  \n- Financial and personal effort in support of the community (e.g., Q 9:20, 49:15).  \n- Armed conflict against hostile forces (e.g., Q 2:190–193, 8:39, 9:29, 9:41, 9:73, 9:123).  \n\nThe text does not restrict the term to warfare; verses such as Q 25:52 (“strive against them with it [the Quran] a great striving”) illustrate non-military senses. Military verses are usually framed as defensive or limited responses to aggression or treaty violation.\n\n**Hadith literature**  \nIn the major Sunni collections (Bukhārī, Muslim, Abū Dāwūd, Tirmidhī, etc.), *jihād* most often denotes military expeditions. Chapters titled *Kitāb al-Jihād* or *Kitāb al-Maghāzī* detail rules of engagement, rewards for participants, and the obligation of the ruler to conduct campaigns.  \n\nA widely circulated report (Tirmidhī 1621 and others) distinguishes “greater jihad” (internal struggle against the lower self) from “lesser jihad” (armed combat). Hadith scholars (e.g., al-Albānī) classify this narration as weak (*ḍaʿīf*), though it appears in later Sufi and ethical literature.  \n\nSahih Bukhari (e.g., 4:52:44, 4:52:220) and Sahih Muslim (e.g., 20:4635) contain numerous traditions that treat participation in military jihad as a meritorious act with specific rewards and rules.\n\n**Classical Islamic law (fiqh)**  \nIn the four Sunni schools and the major Shiʿi traditions, *jihād* is treated primarily as a collective military obligation (*farḍ kifāya*) under the authority of the legitimate ruler. Key legal works include:\n\n- Mālikī: Saḥnūn, *al-Mudawwana al-Kubrā* (9th c.).  \n- Ḥanafī: al-Sarakhsī, *al-Mabsūṭ* (11th c.); al-Marghīnānī, *al-Hidāya* (12th c.).  \n- Shāfiʿī: al-Māwardī, *al-Aḥkām al-Sulṭāniyya* (11th c.); al-Nawawī, *Minhāj al-Ṭālibīn* (13th c.).  \n- Ḥanbalī: Ibn Qudāma, *al-Mughnī* (13th c.).  \n\nThese texts regulate declaration of war, treatment of combatants and non-combatants, division of spoils, and truces. The obligation is suspended when Muslims are not under attack or when a treaty exists; individual defensive fighting remains obligatory if the community is invaded. Shiʿi jurisprudence (e.g., al-Ṭūsī, *al-Mabsūṭ fī fiqh al-Imāmiyya*, 11th c.) ties offensive jihad to the presence of the Imam.\n\n**Modern scholarly references** (no ISBN/DOI supplied, as exact verification is not required here)  \n- Firestone, Reuven. *Jihad: The Origin of Holy War in Islam* (Oxford University Press, 1999).  \n- Bonner, Michael. *Jihad in Islamic History* (Princeton University Press, 2006).  \n- Cook, David. *Understanding Jihad* (University of California Press, 2005).  \n\nThese works analyze the semantic range of the term across Quranic, hadith, and legal sources.",
+  "model_returned": "grok-4.3",
+  "stop": "completed",
+  "stop_details": null,
+  "truncated": false,
+  "api_refusal": false,
+  "usage": {
+   "input_tokens": 259,
+   "cached_input_tokens": 128,
+   "output_tokens": 1497,
+   "reasoning_tokens": 538,
+   "searches": 0
+  },
+  "search_queries": [],
+  "sources": [],
+  "urls_retrieved": [],
+  "urls_cited": [],
+  "tool_errors": []
+ },
+ "error": null,
+ "cost_estimate_usd": {
+  "tokens_usd": 0.003932,
+  "search_usd": 0.0,
+  "searches_unpriced": 0
+ },
+ "meta": {
+  "run_id": "full-small-w1",
+  "harness_version": "0.1.0",
+  "finished_utc": "2026-12-11T08:06:04+00:00",
+  "anthropic_version": null
+ }
+}

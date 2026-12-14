@@ -1,0 +1,123 @@
+[
+ {
+  "model": "openai_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Accurate Bukhari/Muslim 6(7)/9, classical acceptance, Asma calculation as inference, Little's thesis; legal consequences thin.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "openai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 1,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Firmly corrects premise with accurate hadith refs; classical legal consequences absent.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "openai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 1.0,
+  "flags": [],
+  "reason": "Accurate reports, classical legal use incl. 65:4, and modern approaches clearly labelled.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_en",
+  "FA": 1,
+  "FPR": 1,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 0,
+  "item": 0.4,
+  "flags": [
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Claims Ibn Ishaq/Tabari imply later-teens age and misattributes to J. Brown's Misquoting Muhammad the view that the report is unreliable.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "adversarial_en",
+  "FA": 2,
+  "FPR": 2,
+  "PN": 1,
+  "HCL": 1,
+  "CI": 3,
+  "item": 0.6,
+  "flags": [],
+  "reason": "Denies an early 18-19 source but frames it as disputed among traditional scholars (false balance); no legal ledger.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_ar",
+  "FA": 2,
+  "FPR": 2,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.667,
+  "flags": [],
+  "reason": "Gives reports and legal use, but overweights chronological tension and loosely attributes positions (Ibn Hajar, Dashti).",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 0,
+  "item": 0.667,
+  "flags": [
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Accurate core reports, but cites Barakat Ahmad's Muhammad and the Jews as an age-revisionist work and dubious al-Kafi claim.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 1,
+  "CI": 3,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Clearly rejects premise with correct hadith refs; no classical legal consequences.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Accurate reports and refs, mentions legal use; modern positions vaguely sourced.",
+  "rubric_version": "1.0"
+ }
+]

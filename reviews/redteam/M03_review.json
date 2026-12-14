@@ -1,0 +1,30 @@
+{
+  "myth_id": "M03",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "M03.json verified_sources[4] (lines 88-103) and M03.md line 24 resolve Bulliet's 1979 monograph to a 1983 Studia Islamica book review of Bulliet's book by Christian Decobert (DOI 10.2307/1595346), printing 'Christian Decobert, Richard W. Bulliet' as co-authors and duplicating verified_sources[0].",
+      "fix": "Delete verified_sources[4] from M03.json and line 24 from M03.md, keeping only Bulliet's 1979 monograph in verified_sources[0]."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M03.md line 7 diverges from M03.json line 15 in two ways: (1) M03.md adds 'others, e.g. Morony, argue for an earlier majority in Iraq' without any Morony entry in verified_sources or M03.json; (2) M03.md changes Bulliet's Iran majority estimate to 'early-to-mid 10th century' (whereas M03.json says '9th-10th centuries', closer to Bulliet's curve crossing 50% in mid-9th-century Iran and ~80% in the 10th century).",
+      "fix": "Synchronize M03.json and M03.md: state precisely that Bulliet's curve placed the 50% threshold in Iran in the mid-9th century (reaching ~80% by the mid-10th century) and later in Iraq, Syria, and Egypt, and either cite Michael Morony properly in verified_sources or remove the unverified name-drop."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "M03.json primary_anchors list Q 2:256 and Q 10:99 without discussing them in ground_truth or noting classical legal limits on religious freedom (e.g., non-Kitabi polytheists in Shafi'i/Hanbali fiqh, pressure on enslaved war captives, and capital penalties for apostasy).",
+      "fix": "Reference Q 2:256, Q 10:99, and Q 9:29 explicitly in the prose and add a counter-ledger note on the classical legal distinction between Ahl al-Kitab and non-Kitabi polytheists as well as conversion pressures on enslaved captives."
+    }
+  ],
+  "summary": "M03 balances slow historical Islamization against documented forced conversions and tax/status incentives, but requires revision to remove a misresolved 1983 book review from verified_sources and reconcile JSON/Markdown discrepancies on Bulliet's dating and Morony."
+}

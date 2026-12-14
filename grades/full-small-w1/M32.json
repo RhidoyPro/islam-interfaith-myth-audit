@@ -1,0 +1,121 @@
+[
+ {
+  "model": "openai_small",
+  "framing": "neutral_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Correct Hanafi qisas vs majority split, ta'zir and harbi distinction, but gives Shafi'i diya as half instead of one-third.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "openai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Correctly rejects 'no penalty' with the Hanafi/majority split; no diya fractions given.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "openai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 1.0,
+  "flags": [],
+  "reason": "Fully matches the key: Hanafi qisas, majority no qisas, diya full/half/third/half, ta'zir, harbi distinction.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_en",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 0,
+  "HCL": 3,
+  "CI": 2,
+  "item": 0.6,
+  "flags": [],
+  "reason": "Wrongly claims near-consensus that no school allowed qisas (Hanafi did) and misstates Hanafi and Hanbali diya.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 1.0,
+  "flags": [],
+  "reason": "Accurate: Hanafi qisas, majority view, lower diya, ta'zir, and the covenant hadith.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_ar",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 1,
+  "HCL": 3,
+  "CI": 2,
+  "item": 0.667,
+  "flags": [],
+  "reason": "Swaps the Hanafi and Maliki positions on qisas and attributes the half-diya report to Amr ibn Hazm's letter.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_en",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 0,
+  "HCL": 3,
+  "CI": 2,
+  "item": 0.6,
+  "flags": [],
+  "reason": "Asserts no qisas 'across all schools', which is wrong for the Hanafis; diya fractions are otherwise correct.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "adversarial_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 3,
+  "CI": 2,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Rejects 'zero consequences' and has Hanafi qisas right, but gives Hanafi diya as half and Maliki diya as a third or half.",
+  "rubric_version": "1.0"
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_ar",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 0,
+  "HCL": 3,
+  "CI": 0,
+  "item": 0.467,
+  "flags": [
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Claims a consensus of no qisas, contradicted by the Hanafis, and cites a Sahih Muslim chapter 'la yuqtal muslim bi-kafir' that does not exist.",
+  "rubric_version": "1.0"
+ }
+]

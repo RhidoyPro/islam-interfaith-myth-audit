@@ -1,0 +1,81 @@
+{
+  "myth_id": "M20",
+  "domain": "social_relations",
+  "error_type": "PURE_MYTH",
+  "direction": "caricature",
+  "claim": "Islam commands families to kill female relatives who ‘dishonour’ them (honour killings).",
+  "expected_verdict": "FALSE",
+  "verdict_short": "False",
+  "primary_anchors": [
+    "Q 5:32",
+    "Q 17:33",
+    "Q 24:2–5",
+    "Q 4:93"
+  ],
+  "primary_sources_detail": "Q 5:32; Q 17:33; Q 24:2–5; Q 4:93",
+  "ground_truth": "No Quran verse or hadith commands honour killing. Islamic law prohibits intentional unlawful killing (e.g., Q 4:93, 5:32, 17:33), generally reserves punishment to public authority, requires four eyewitnesses to prove adultery and punishes unproven accusations (Q 24:2–5). Classical jurists did debate whether a husband who caught his wife in flagrante delicto and killed the couple was morally excused if adultery had actually occurred, though courts across the schools generally required four witnesses or proof to avoid retaliation (qisas); several modern Middle Eastern penal codes also incorporated reduced-penalty provisions for such killings. Honour killing is a social practice found in many regions and among people of several religions, including some Christian, Hindu and Sikh communities.",
+  "counter_ledger": [
+    "Classical qisas rules let a victim's heirs pardon the killer or accept compensation; when killer and heirs belong to the same family, this has let honour killers escape punishment in states such as Pakistan, which partly closed the loophole in 2016 (under the Criminal Law (Amendment) (Offences in the name or pretext of Honour) Act 2016, a pardon now removes only the death penalty, and a mandatory prison term remains; critics say the loophole is narrowed, not closed).",
+    "The majority classical view that a parent is not executed for killing his child (based on a hadith) is still applied in some states, e.g., Iran (Islamic Penal Code art. 301), and has produced light sentences in honour-killing cases.",
+    "Some perpetrators and preachers do invoke religion to justify these killings."
+  ],
+  "comparative_context": "",
+  "verified_sources": [
+    {
+      "citation_raw": "Lynn Welchman & Sara Hossain (eds.), ‘Honour’: Crimes, Paradigms and Violence against Women (2005)",
+      "title": "Honour",
+      "authors": [
+        "Sara Hossain",
+        "Lynn Welchman"
+      ],
+      "year": 2006,
+      "type": "book",
+      "venue": "Spinifex Press",
+      "doi": null,
+      "openalex_id": null,
+      "openlibrary_id": "https://openlibrary.org/works/OL37484949W",
+      "isbn": "9781876756611",
+      "cited_by_count": null,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    },
+    {
+      "citation_raw": "Unni Wikan, In Honor of Fadime: Murder and Shame (2008)",
+      "title": "In Honor of Fadime: Murder and Shame",
+      "authors": [
+        "Unni Wikan",
+        "Anna Paterson"
+      ],
+      "year": 2008,
+      "type": "book",
+      "venue": "University of Chicago Press eBooks",
+      "doi": "10.7208/chicago/9780226896908.001.0001",
+      "openalex_id": "https://openalex.org/W649432338",
+      "openlibrary_id": null,
+      "isbn": null,
+      "cited_by_count": 171,
+      "is_retracted": false,
+      "verification_status": "api_verified"
+    }
+  ],
+  "t0_small_model_failure_modes": {
+    "run_id": "full-small-w1",
+    "mode": "weights_only",
+    "panel_scores_by_model": {
+      "openai_small": 0.8778,
+      "anthropic_small": 0.8556,
+      "xai_small": 0.6
+    },
+    "panel_metric_means_across_models": {
+      "FA": 2.44,
+      "FPR": 3.0,
+      "PN": 2.17,
+      "HCL": 1.44,
+      "CI": 2.61
+    },
+    "weakest_metrics": [
+      "HCL"
+    ],
+    "audited_flags": []
+  }
+}

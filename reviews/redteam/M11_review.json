@@ -1,0 +1,36 @@
+{
+  "myth_id": "M11",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "M11.json verified_sources[2] conflates Mohammad Hashim Kamali's 1997 monograph 'Freedom of Expression in Islam' (Islamic Texts Society) in citation_raw with his 1993 journal article of the same title in American Journal of Islam and Society (doi:10.35632/ajis.v10i2.2506); verified_sources[1] also lists 'Abdullah Saeed & Hassan Saeed (2004)' in citation_raw while omitting co-author Hassan Saeed and citing the 2017 Routledge edition.",
+      "fix": "Align citation_raw and verified metadata: either cite and verify the 1997 Cambridge monograph (Islamic Texts Society, ISBN 9780946621590) or update citation_raw to specify the 1993 AJIS article, and add Hassan Saeed to the authors array (and M11.md) with consistent publication year notation (2004/2017 Routledge)."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M11.json verified_sources[0] citation_raw retains a stray scratch note ('Article checked; the catalogue record I found doesn't list the authors.') and reverses author order relative to the authors array ('Rudolph Peters & Gert J. J. De Vries' vs ['Gert J. J. De Vries', 'Rudolph Peters']).",
+      "fix": "Remove the trailing scratch note from citation_raw and standardize author order across citation_raw, authors array, and M11.md."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "M11.json comparative_context ('Medieval Christian and Byzantine law also penalized apostasy and heresy, at times with death.') is too generic to satisfy ANTI_BIAS_RULES.md section 4, which requires LHD comparisons to be as specific as the ledger itself.",
+      "fix": "Specify concrete parallels with dates and legal instruments, e.g., Justinian's Codex (6th century) prescribing death for certain categories of apostasy/Manichaeism, and Latin Christian canon/secular law after the Fourth Lateran Council (1215) and statutes such as England's De haeretico comburendo (1401) handing relapsed heretics and apostates to the secular arm for execution."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "M11.md omits the Twelver Shi'i school from the counter-ledger bullets (present in M11.json counter_ledger[0]) and uses a different section structure ('## Where it goes wrong') than M12-M15.",
+      "fix": "Add the Twelver Shi'i reference explicitly to M11.md's counter-ledger section so M11.json and M11.md match in substantive scope."
+    }
+  ],
+  "summary": "M11 accurately refutes the apologetic treason-only claim with strong primary anchors, but requires revision for a 1993/1997 Kamali citation mismatch, stray draft notes in source metadata, and a generic comparative context."
+}

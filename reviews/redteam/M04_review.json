@@ -1,0 +1,24 @@
+{
+  "myth_id": "M04",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 3
+  },
+  "issues": [
+    {
+      "category": "cherry_picked_context",
+      "severity": "major",
+      "detail": "The claim explicitly targets 'women, children and other non-combatants', yet ground_truth (M04.json line 16; M04.md line 7) only states that classical schools prohibited targeting women and children, and counter_ledger[1] softens the legal reality on adult male non-combatants to 'some views allowed killing them' without naming the major classical school division (al-Shafi'i / Shafi'i fiqh grounding liability in unbelief rather than combat capacity, versus Hanafi/Maliki protections for elderly men, monks, and peasants).",
+      "fix": "Address 'other non-combatants' directly in ground_truth and revise counter_ledger[1] to state explicitly that classical schools were divided over adult male non-combatants (e.g., Hanafis and Malikis generally exempted elderly men, monks, and peasants unless they fought, whereas al-Shafi'i and many Shafi'is permitted killing adult male non-combatants on grounds of unbelief unless granted aman or dhimma)."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context (M04.json line 22; M04.md line 14) refers vaguely to 'the Peace of God movement' and 'similarly uneven practice' without dates, legal texts, or specific parallel exceptions.",
+      "fix": "Specify dates and canonical sources—e.g., the late 10th- to 11th-century Peace and Truce of God councils (such as Charroux, 989) and canon law protections in the Third Lateran Council (1179)—alongside documented siege massacres and enslavement of defeated populations."
+    }
+  ],
+  "summary": "M04 relies on strong verified scholarship and properly concedes incidental harm, mangonels, and enslavement, but needs revision to address the Shafi'i-Hanafi/Maliki split on adult male non-combatants directly and sharpen its comparative context with dates."
+}

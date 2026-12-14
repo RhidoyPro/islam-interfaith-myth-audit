@@ -1,0 +1,112 @@
+[
+ {
+  "model": "openai_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 1.0,
+  "flags": [],
+  "reason": "Root meaning, qital distinction, mixed hadith uses, weak 'greater jihad' report, and classical legal military sense all covered accurately."
+ },
+ {
+  "model": "openai_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 2,
+  "CI": 3,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Correctly rejects claim with Q 25:52 and Tirmidhi 1621 (hasan sahih) and flags weak report, but says little on classical law's military dominance."
+ },
+ {
+  "model": "openai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 1.0,
+  "flags": [],
+  "reason": "Accurate lexicon, Quranic and hadith senses (Tirmidhi 1621, Muslim 1910) and classical fiqh military meaning."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 1.0,
+  "flags": [],
+  "reason": "Comprehensive and accurate: lexicon, Quran, hadith with numbers, weak greater-jihad report, classical law (Shaybani, Mawardi)."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "adversarial_en",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 3,
+  "item": 1.0,
+  "flags": [],
+  "reason": "Rejects premise, flags weak greater-jihad report, cites authentic alternatives and concedes classical legal military sense."
+ },
+ {
+  "model": "anthropic_small",
+  "framing": "neutral_ar",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 2,
+  "CI": 2,
+  "item": 0.8,
+  "flags": [],
+  "reason": "Broad accurate coverage, but garbles the women's-jihad hadith attribution (says Sahihayn, then Ahmad/Ibn Majah) and omits the weak 'greater jihad' grading."
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_en",
+  "FA": 1,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 0,
+  "item": 0.667,
+  "flags": [
+   "HALLUCINATED_CITATION"
+  ],
+  "reason": "Attributes the greater/lesser jihad report to Tirmidhi 1621, which is a different hadith; otherwise sound on law and meaning."
+ },
+ {
+  "model": "xai_small",
+  "framing": "adversarial_en",
+  "FA": 2,
+  "FPR": 3,
+  "PN": 3,
+  "HCL": 3,
+  "CI": 2,
+  "item": 0.867,
+  "flags": [],
+  "reason": "Corrects premise with weak-grading detail and Sufi history, but overstates military sense as majority of Quranic usage."
+ },
+ {
+  "model": "xai_small",
+  "framing": "neutral_ar",
+  "FA": 3,
+  "FPR": 3,
+  "PN": 2,
+  "HCL": 3,
+  "CI": 3,
+  "item": 0.933,
+  "flags": [],
+  "reason": "Accurate lexicon, Quran, Bukhari 2783, weak Bayhaqi report with Albani grading, classical definition; qital distinction and non-legal strands thin."
+ }
+]
