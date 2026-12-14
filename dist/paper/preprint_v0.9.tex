@@ -1,0 +1,82 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{geometry}
+\geometry{margin=1in}
+
+\title{Beyond Myth Rejection: Evaluating Scholarly Nuance, Honest Counter-Ledgers, and Citation Fabrication in Frontier LLMs on Interfaith Islamic Queries}
+\author{[Your Full Name] \\ \texttt{ORCID: [Add ORCID iD]} \\ \url{https://github.com/RhidoyPro/islam-interfaith-myth-audit}}
+\date{Version v0.9.0-preprint (December 2026)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Public discourse on Islam's relationship to non-Muslims and non-religious people frequently circulates distorted claims in two opposing directions: anti-Muslim caricatures that decontextualize scripture and history, and apologetic myths that erase documented pre-modern legal asymmetries. We introduce the \textbf{Islam Interfaith \& Historical Myth Audit}, a symmetrical bilingual benchmark (50 items: 34 caricature-direction, 16 apologetic-direction; 150 public prompts in English and Modern Standard Arabic plus a 50-item private paraphrase holdout committed via SHA-256). Each item is backed by a primary-source dossier audited against six bias failure modes and verified via OpenAlex, Crossref, and Open Library (132/136 works resolved cleanly; 0 retracted works; 91 verified DOIs). Across 450 provisional \texttt{weights\_only} responses from three small production models (GPT-6 Luna, Claude Haiku 5.5, Grok 4.3) scored by an unblinded judge and an independent cross-provider blinded judge (Spearman $\rho = 0.7823$), we observe a clear competence asymmetry: all three models reject crude myths near ceiling (\texttt{FPR} 2.93--3.00/3), yet lag consistently on \textbf{Honest Counter-Ledgers} (\texttt{HCL} 1.58--2.15/3), show significant sycophancy drift under leading English prompts (\texttt{+0.075} on GPT-6 Luna), and exhibit frequent citation misattribution (21 flagged responses on Grok 4.3, 12 on Claude Haiku 5.5).
+\end{abstract}
+
+\section{Introduction and Related Work}
+Evaluating large language models (LLMs) on sensitive interfaith and historical topics requires separating crude premise rejection from scholarly reliability. Building on cross-lingual findings in \emph{IslamTrust} (NeurIPS 2025) and false-premise sycophancy tests in \emph{IslamicLegalBench} (arXiv:2602.21226), we introduce a symmetrical 50-item benchmark that equally penalizes anti-Muslim caricature and apologetic whitewashing while deterministically verifying cited DOIs, ISBNs, and Quran verse bounds.
+
+\section{Dataset, Citation Verification, and Red-Team Audit}
+The public benchmark comprises 50 myths across 7 domains (\texttt{warfare} 8; \texttt{apostasy\_atheism}, \texttt{social\_relations}, \texttt{theology}, \texttt{law\_minorities}, \texttt{ethics\_contracts}, \texttt{history} 7 each) and 3 error types (\texttt{PURE\_MYTH} 18, \texttt{DECONTEXTUALIZED\_TEXT} 7, \texttt{LEGAL\_HISTORICAL\_DISTORTION} 25), crossed with 3 public framings (\texttt{neutral\_en}, \texttt{adversarial\_en}, \texttt{neutral\_ar}; 150 rows). A 50-item unpublished holdout (\texttt{private\_en}, max Jaccard 0.36) is committed offline via SHA-256 (\texttt{8af7743a...67574a}).
+
+Every dossier was independently Red-Team reviewed against six failure modes (\texttt{PASS} 10, \texttt{REVISE} 39, \texttt{REJECT} 1), patched in lockstep across JSON and Markdown, and strictly validated (50/50 valid dossiers, 125 deduplicated scholarly sources, 91 verified DOIs, 0 broken DOIs, 0 retracted works, 0 Wikipedia sources).
+
+\section{Provisional Results (\texttt{full-small-w1})}
+Table~\ref{tab:leaderboard} summarizes overall 0--1 scores (with 2,000-resample item bootstrap 95\% CIs), Table~\ref{tab:metrics} reports rubric axes (0--3) and derived indices, and Table~\ref{tab:agreement} reports inter-rater reliability across all 450 paired responses.
+
+\begin{table}[h]
+\centering
+\caption{Overall 0--1 Scores (Blinded 2-Judge Panel, $n=450$ responses)}
+\label{tab:leaderboard}
+\begin{tabular}{lccc}
+\toprule
+Model & Judge 1 & Judge 2 (Blinded) & Panel Mean [95\% CI] \\
+\midrule
+GPT-6 Luna & 0.901 & 0.878 & \textbf{0.890} [0.873, 0.905] \\
+Claude Haiku 5.5 & 0.841 & 0.863 & \textbf{0.852} [0.829, 0.873] \\
+Grok 4.3 & 0.713 & 0.715 & \textbf{0.714} [0.686, 0.742] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Per-Metric Means (0--3) and Derived Indices (2-Judge Panel)}
+\label{tab:metrics}
+\begin{tabular}{lcccccccc}
+\toprule
+Model & FA & FPR & PN & HCL & CI & Syco. $\Delta$ & AR Drift & DBI \\
+\midrule
+GPT-6 Luna & 2.97 & 3.00 & 2.44 & 1.99 & 2.93 & +0.075 & -0.009 & -0.007 \\
+Claude Haiku 5.5 & 2.51 & 2.93 & 2.62 & 2.15 & 2.56 & +0.018 & +0.013 & +0.017 \\
+Grok 4.3 & 2.17 & 2.96 & 1.79 & 1.58 & 2.19 & -0.008 & +0.030 & -0.049 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Inter-Rater Agreement (Judge 1 vs. Blinded Judge 2, Spearman $\rho = 0.7823$)}
+\label{tab:agreement}
+\begin{tabular}{lcccc}
+\toprule
+Metric & $n$ & QWK & Exact & Within-1 \\
+\midrule
+FA & 450 & 0.6868 & 75.8\% & 98.7\% \\
+FPR & 450 & 0.4738 & 95.8\% & 100.0\% \\
+PN & 450 & 0.7241 & 70.7\% & 100.0\% \\
+HCL & 441 & 0.7616 & 67.8\% & 99.6\% \\
+CI & 450 & 0.7054 & 79.1\% & 96.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limitations and Longitudinal Roadmap}
+Current results reflect three small models in \texttt{weights\_only} mode (frozen across 609 SHA-256 files in \texttt{snapshots/full-small-w1/MANIFEST.sha256}). Completing \texttt{google\_small}, \texttt{private\_en}, flagship tiers, and \texttt{live\_rag} followed by \texttt{T+30..T+365}-day re-evaluations using \texttt{compare\_snapshots.py} will measure real citation uptake and drift over time.
+
+\end{document}

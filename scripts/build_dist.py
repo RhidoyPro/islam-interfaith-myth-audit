@@ -568,7 +568,10 @@ def build_static_site(spec: dict, audits: dict[str, dict], base_url: str) -> dic
 </head>
 <body>
 <h1>50-Myth Interfaith &amp; Historical Audit</h1>
-<p>Primary-source and peer-reviewed scholarly dossiers covering 50 widespread claims (34 anti-Islam caricatures, 16 apologetic myths). See <a href="llms.txt">llms.txt</a>.</p>
+<p>Primary-source and peer-reviewed scholarly dossiers covering 50 widespread claims (34 anti-Islam caricatures, 16 apologetic myths). See <a href="llms.txt">llms.txt</a> | <a href="https://github.com/RhidoyPro/islam-interfaith-myth-audit">GitHub Repository</a>.</p>
+<figure style="margin:1.25rem 0">
+  <img src="figures/fig1_leaderboard_metrics.svg" alt="Provisional T0 Small-Model Performance Leaderboard and Rubric Metrics" style="max-width:100%;height:auto;border:1px solid #e1e4e8;border-radius:6px">
+</figure>
 <table>
 <thead><tr><th>ID</th><th>Verdict</th><th>Claim</th><th>Markdown</th></tr></thead>
 <tbody>{idx_rows}</tbody>
