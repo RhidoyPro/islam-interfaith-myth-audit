@@ -1,0 +1,24 @@
+{
+  "myth_id": "M64",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "primary_sources_detail (M64.draft.json line 43) mentions 'and Mardin fatwa' without explaining it in ground_truth or counter_ledger, and omits volume/page citations for Ibn Taymiyya's anti-Mongol fatwas (Majmu' al-fatawa, vol. 28, pp. 501-553) and Nusayriyya fatwas (vol. 35, pp. 145-160).",
+      "fix": "Specify Majmu' al-fatawa, vol. 28, pp. 501-553 for the three anti-Mongol fatwas and vol. 35, pp. 145-160 for the Nusayriyya fatwas, and drop the unexplained 'and Mardin fatwa' reference."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "ground_truth refers to 'A 2016 Brill volume' while citation_verification_wave2.json and audits/M64.md (line 21) list the Brill e-book publication year as 2015 (DOI 10.1163/9789004307834).",
+      "fix": "Change 'A 2016 Brill volume' to 'A 2015/2016 Brill volume' in ground_truth."
+    }
+  ],
+  "summary": "M64 solidly refutes the apologetic denial of classical takfir with strong counter-ledger coverage (Kharijites, al-Ghazali, Ibn Taymiyya, Ottoman muftis) and Lateran IV context, needing only minor primary-source and publication-year cleanup."
+}

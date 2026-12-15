@@ -1,0 +1,24 @@
+# M94 — history
+
+**Claim:** Al-Ghazali single-handedly killed science in the Islamic world.
+**Verdict:** False
+
+## What the evidence shows
+Abu Hamid al-Ghazali (d. 1111) did not reject mathematics, logic, or empirical sciences, nor did scientific activity end after his lifetime. In al-Munqidh min al-dalal and Ihya' 'ulum al-din, al-Ghazali treated mathematics and logic as demonstrative disciplines free of inherent religious error and classified medicine and arithmetic as communal obligations (fard kifaya) needed by society. His critique in Tahafut al-falasifa (1095) targeted twenty philosophical theses—condemning three metaphysical doctrines (the eternity of the world, denial of God's knowledge of particulars, and denial of bodily resurrection) as unbelief—while Frank Griffel shows that al-Ghazali's discussion of causality left room for regular natural patterns and secondary causes. Historians of science such as George Saliba, F. Jamil Ragep, and Sonja Brentjes demonstrate that major advances in mathematical astronomy, optics, and medicine flourished for centuries after 1111, including Nasir al-Din al-Tusi's Maragha observatory (13th century), Ibn al-Shatir (d. 1375), Ulugh Beg's Samarqand observatory (15th century), and Taqi al-Din's Istanbul observatory (1577). The thesis that al-Ghazali single-handedly extinguished Islamic science stems from 19th-century Orientalist and modernist decline narratives rather than the textual or historical record.
+
+## What the myth gets right, or the context it misses (counter-ledger)
+- Al-Ghazali did impose sharp theological boundaries on philosophy: in Tahafut al-falasifa (1095) he declared philosophers (such as Ibn Sina and al-Farabi) unbelievers (takfir) on three metaphysical claims, challenged necessary causal connection in the Seventeenth Discussion, and in al-Munqidh min al-dalal warned that the precision of mathematics and logic could seduce students into accepting philosophers' metaphysical errors uncritically.
+- Scientific output in Islamicate societies did experience regional shifts and a gradual institutional slowdown in later centuries relative to early modern Europe: many madrasas prioritized jurisprudence and religious sciences, political fragmentation disrupted patronage, and episodes such as the demolition of Taqi al-Din's Istanbul observatory in 1580 amid court rivalries illustrate the vulnerability of state-sponsored scientific institutions—even though none of this was caused single-handedly by al-Ghazali in 1111.
+
+Comparison: In medieval Latin Christendom, ecclesiastical authorities likewise drew doctrinal boundaries around Aristotelian natural philosophy: notably, in 1277 Bishop Etienne Tempier of Paris condemned 219 propositions (including claims for the eternity of the world and limits on divine omnipotence, potentia absoluta). Historians of science Edward Grant (1979) and David C. Lindberg (1995) show that the 1277 condemnation constrained specific metaphysical theses without halting medieval European natural philosophy—a pattern comparable to how al-Ghazali's critique coexisted with centuries of subsequent scientific work in the Islamic world.
+
+## Sources
+**Primary sources:** al-Ghazali, Tahafut al-falasifa (completed 1095): critiques 20 philosophical theses, declaring takfir on three (eternity of the world, denial of God's knowledge of particulars, denial of bodily resurrection) and debating necessary causality in Discussion 17; al-Munqidh min al-dalal: affirms mathematical demonstrations contain no religious contradiction while warning students against uncritically trusting philosophers' metaphysics; Ihya' 'ulum al-din, Kitab al-'Ilm: classifies medicine and arithmetic as praiseworthy worldly sciences and communal obligations (fard kifaya); historical record of post-1111 astronomy (al-Tusi d. 1274 at Maragha, Ibn al-Shatir d. 1375, Ulugh Beg at Samarqand, Taqi al-Din's 1577-1580 Istanbul observatory); Bishop Etienne Tempier's Condemnation of 219 propositions in Paris (1277).
+
+**Verified secondary scholarship:**
+- Frank Griffel, *Al-Ghazali's Philosophical Theology*, *Oxford University Press eBooks* (2009) — Verified (DOI: [10.1093/acprof:oso/9780195331622.001.0001](https://doi.org/10.1093/acprof:oso/9780195331622.001.0001); ISBN: `9780195331622`; citations: 754; retracted: `false`).
+- F. Jamil Ragep, Alī al-Qūshjī, *Freeing Astronomy from Philosophy: An Aspect of Islamic Influence on Science*, *Osiris* (2001) — Verified (DOI: [10.1086/649338](https://doi.org/10.1086/649338); citations: 111; retracted: `false`).
+- Sonja Brentjes, *The Prison of Categories—‘Decline’ and Its Company*, *BRILL eBooks* (2012) — Verified (DOI: [10.1163/9789004217768_008](https://doi.org/10.1163/9789004217768_008); ISBN: `9789004217768`; citations: 14; retracted: `false`).
+
+## Status
+Wave 2 draft (owner approved the M51–M100 list on 2026-12-15). Not yet tested on any model. Not frozen until T0.

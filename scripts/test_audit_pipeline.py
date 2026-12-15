@@ -109,13 +109,13 @@ class TestDistFreezeAndDiff(unittest.TestCase):
             for line in (dist / "benchmark" / "dataset.jsonl").read_text(encoding="utf-8").splitlines()
             if line.strip()
         ]
-        self.assertEqual(len(rows), 150)
+        self.assertEqual(len(rows), 300)
         self.assertTrue(all(r["framing"] != "private_en" for r in rows))
 
         htmls = sorted((dist / "site" / "myths").glob("*.html"))
         mds = sorted((dist / "site" / "myths").glob("*.md"))
-        self.assertEqual(len(htmls), 50)
-        self.assertEqual(len(mds), 50)
+        self.assertEqual(len(htmls), 100)
+        self.assertEqual(len(mds), 100)
         for h in htmls:
             self.assertLess(h.stat().st_size, 50000)
             txt = h.read_text(encoding="utf-8")

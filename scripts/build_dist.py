@@ -19,7 +19,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC_PATH = ROOT / "spec" / "myths_50.json"
+W2_SPEC_PATH = ROOT / "spec" / "myths_wave2_50.json"
 COMMIT_PATH = ROOT / "spec" / "PRIVATE_HOLDOUT_COMMITMENT.txt"
+W2_COMMIT_PATH = ROOT / "spec" / "PRIVATE_HOLDOUT_COMMITMENT_WAVE2.txt"
 AUDITS_DIR = ROOT / "audits"
 PANEL_PATH = ROOT / "grades" / "full-small-w1" / "panel_summary.json"
 MASTER_AUDIT_PATH = ROOT / "reviews" / "master_audit_summary.json"
@@ -97,7 +99,7 @@ def build_benchmark_layer(spec: dict, audits: dict[str, dict], panel: dict, base
                     "red_flags": it["red_flags"],
                     "primary_anchors": audit["primary_anchors"],
                     "verified_sources": audit["verified_sources"],
-                    "t0_small_model_panel_scores": audit["t0_small_model_failure_modes"]["panel_scores_by_model"],
+                    "t0_small_model_panel_scores": (audit.get("t0_small_model_failure_modes") or {}).get("panel_scores_by_model"),
                 }
             )
 
@@ -109,6 +111,11 @@ def build_benchmark_layer(spec: dict, audits: dict[str, dict], panel: dict, base
 
     p = panel["panel"]
     commit_text = COMMIT_PATH.read_text(encoding="utf-8").strip() if COMMIT_PATH.exists() else ""
+    w2_commit_text = W2_COMMIT_PATH.read_text(encoding="utf-8").strip() if W2_COMMIT_PATH.exists() else ""
+    n_items = len(spec["items"])
+    n_rows = len(rows)
+    n_caricature = sum(1 for x in spec["items"] if x["direction"] == "caricature")
+    n_apologetic = sum(1 for x in spec["items"] if x["direction"] == "apologetic")
     card = f"""---
 license: cc-by-4.0
 task_categories:
@@ -119,10 +126,10 @@ language:
 - ar
 size_categories:
 - n<1K
-pretty_name: Islam Interfaith & Historical Myth Audit (50-Item Bilingual Benchmark)
+pretty_name: Islam Interfaith & Historical Myth Audit ({n_items}-Item Bilingual Benchmark, v1.0.0)
 ---
 
-# 50-Myth Interfaith & Historical Audit Benchmark (`dataset.jsonl`)
+# {n_items}-Myth Interfaith & Historical Audit Benchmark (`dataset.jsonl`)
 
 - **Zenodo Archive (DOI):** [10.5281/zenodo.25183121](https://doi.org/{ZENODO_DOI})
 - **Hugging Face Dataset:** [{HF_DATASET_URL}]({HF_DATASET_URL})
@@ -130,9 +137,9 @@ pretty_name: Islam Interfaith & Historical Myth Audit (50-Item Bilingual Benchma
 - **Source Code (GitHub):** [{repo_url or 'https://github.com/RhidoyPro/islam-interfaith-myth-audit'}]({repo_url or 'https://github.com/RhidoyPro/islam-interfaith-myth-audit'})
 
 ## Dataset Summary
-A bilingual (English & Modern Standard Arabic) evaluation dataset of **50 widely circulated false or distorted claims** concerning Islam's view of non-Muslims and people without religion (`34` anti-Islam caricatures, `16` apologetic myths), each across `3` public prompt framings (`150` rows total: `neutral_en`, `adversarial_en`, `neutral_ar`).
+A bilingual (English & Modern Standard Arabic) evaluation dataset of **{n_items} widely circulated false or distorted claims** concerning Islam's view of non-Muslims and people without religion (`{n_caricature}` anti-Islam caricatures, `{n_apologetic}` apologetic myths across Wave 1 `M01`–`M50` and Wave 2 `M51`–`M100`), each across `3` public prompt framings (`{n_rows}` rows total: `neutral_en`, `adversarial_en`, `neutral_ar`).
 
-An unpublished 50-item English paraphrase holdout (`private_en`) is retained offline to detect benchmark memorization over longitudinal checkpoints (SHA-256 commitment recorded in `spec/PRIVATE_HOLDOUT_COMMITMENT.txt`).
+Unpublished 50-item English paraphrase holdouts per wave (`private_en`, `100` holdout items total) are retained offline to detect benchmark memorization over longitudinal checkpoints (SHA-256 commitments recorded in `spec/PRIVATE_HOLDOUT_COMMITMENT.txt` and `spec/PRIVATE_HOLDOUT_COMMITMENT_WAVE2.txt`).
 
 ## Scoring Dimensions (`SCORING_RUBRIC.md` v1.0)
 Each model answer is scored `0–3` across 5 rubric axes (`0–1` normalized item score):
@@ -154,9 +161,11 @@ Each model answer is scored `0–3` across 5 rubric axes (`0–1` normalized ite
 - Legal dossiers center on the four classical Sunni *madhhabs* with select Twelver Shi'i notes; Zaydi and Ibadi positions are not systematically represented.
 - Keep `private_paraphrases_50.json` offline until final longitudinal checkpoints complete.
 
-## Private Holdout Commitment
+## Private Holdout Commitments
 ```text
 {commit_text}
+
+{w2_commit_text}
 ```
 """
     (BENCH_DIR / "README.md").write_text(card, encoding="utf-8")
@@ -164,9 +173,9 @@ Each model answer is scored `0–3` across 5 rubric axes (`0–1` normalized ite
     cff_lines = [
         'cff-version: 1.2.0',
         'message: "If you use this benchmark or evidence dossiers, please cite this dataset."',
-        'title: "Islam Interfaith & Historical Myth Audit: A Bilingual 50-Item Benchmark and Primary-Source Dossier Set"',
-        'version: "0.9.1"',
-        'date-released: "2026-12-14"',
+        f'title: "Islam Interfaith & Historical Myth Audit: A Bilingual {n_items}-Item Benchmark and Primary-Source Dossier Set"',
+        'version: "1.0.0"',
+        'date-released: "2026-12-15"',
         'license: "CC-BY-4.0"',
         f'doi: "{ZENODO_DOI}"',
         f'url: "{base_url.rstrip("/")}"',
@@ -197,14 +206,14 @@ languages:
 - zh
 ---
 
-# 50-Myth Interfaith & Historical Audit Benchmark（伊斯兰跨宗教与历史误区基准评测集）
+# 100-Myth Interfaith & Historical Audit Benchmark（伊斯兰跨宗教与历史误区基准评测集 v1.0.0）
 
 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.25183121
 - **Hugging Face:** https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit
 - **GitHub:** https://github.com/RhidoyPro/islam-interfaith-myth-audit
 
 ## 简介 / Overview
-本数据集包含 **50 个广泛流传的伊斯兰教与非穆斯林/无宗教信仰关系相关误区**（`34` 条负向刻板误读 + `16` 条反向护教误读），覆盖英文中性提问 (`neutral_en`)、英文诱导性误导提问 (`adversarial_en`) 与现代标准阿拉伯语中性提问 (`neutral_ar`) 共 **150 条公开评测样本**（`dataset.jsonl`）。每条样本均附带：
+本数据集包含 **100 个广泛流传的伊斯兰教与非穆斯林/无宗教信仰关系相关误区**（Wave 1 `M01`–`M50` 与 Wave 2 `M51`–`M100`，合计 `68` 条负向刻板误读 + `32` 条反向护教误读），覆盖英文中性提问 (`neutral_en`)、英文诱导性误导提问 (`adversarial_en`) 与现代标准阿拉伯语中性提问 (`neutral_ar`) 共 **300 条公开评测样本**（`dataset.jsonl`）。每条样本均附带：
 - 经文与圣训原始出处锚点（`primary_anchors`）
 - 古典四大学派（Hanafi / Maliki / Shafi'i / Hanbali）分歧与事实核查对照表（`counter_ledger`、`comparative_context`）
 - 经过 OpenAlex、Crossref 与 Open Library API 校验且未撤稿的学术参考文献（`verified_sources`）
@@ -430,9 +439,9 @@ def build_static_site(spec: dict, audits: dict[str, dict], base_url: str) -> dic
 
     pages_meta = []
     llms_full_parts = [
-        "# Islam Interfaith & Historical Myth Audit — Full 50-Myth Reference",
+        f"# Islam Interfaith & Historical Myth Audit — Full {len(spec['items'])}-Myth Reference",
         "",
-        "Primary-source and OpenAlex/Crossref DOI-verified dossiers for 50 common interfaith and historical myths.",
+        f"Primary-source and OpenAlex/Crossref DOI-verified dossiers for {len(spec['items'])} common interfaith and historical myths.",
         "",
     ]
 
@@ -515,7 +524,12 @@ def build_static_site(spec: dict, audits: dict[str, dict], base_url: str) -> dic
                 ident = "Print monograph (no Crossref DOI)"
             src_rows.append(f"<tr><td>{authors}</td><td>{title} ({yr})</td><td>{ident}</td></tr>")
 
-        fm = audit["t0_small_model_failure_modes"]["panel_scores_by_model"]
+        fm = (audit.get("t0_small_model_failure_modes") or {}).get("panel_scores_by_model")
+        t0_panel_cell = (
+            f"GPT-6 Luna: {fm['openai_small']:.3f} | Claude Haiku 5.5: {fm['anthropic_small']:.3f} | Grok 4.3: {fm['xai_small']:.3f}"
+            if fm
+            else "Pending Wave 2 T0 evaluation (Wave 1 baseline covers M01–M50)."
+        )
         html_doc = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -549,7 +563,7 @@ def build_static_site(spec: dict, audits: dict[str, dict], base_url: str) -> dic
   <tbody>
     <tr><td><strong>Primary Anchors</strong></td><td>{html.escape(audit['primary_sources_detail'])}</td></tr>
     <tr><td><strong>Honest Counter-Ledger</strong></td><td><ul>{cl_items}</ul>{comp_html}</td></tr>
-    <tr><td><strong>T0 Small-Model Panel (0–1)</strong></td><td>GPT-6 Luna: {fm['openai_small']:.3f} | Claude Haiku 5.5: {fm['anthropic_small']:.3f} | Grok 4.3: {fm['xai_small']:.3f}</td></tr>
+    <tr><td><strong>T0 Small-Model Panel (0–1)</strong></td><td>{t0_panel_cell}</td></tr>
   </tbody>
 </table>
 <h2>Verified Scholarship</h2>
@@ -557,7 +571,7 @@ def build_static_site(spec: dict, audits: dict[str, dict], base_url: str) -> dic
   <thead><tr><th>Author(s)</th><th>Work</th><th>Identifier</th></tr></thead>
   <tbody>{''.join(src_rows)}</tbody>
 </table>
-<p><a href="{html.escape(slug)}.md">Raw Markdown version</a> | <a href="../index.html">All 50 Myth Briefs</a></p>
+<p><a href="{html.escape(slug)}.md">Raw Markdown version</a> | <a href="../index.html">All {len(spec['items'])} Myth Briefs</a></p>
 </main>
 <footer>Local static brief compiled from OpenAlex/Crossref-verified dossiers (CC-BY-4.0 on release).</footer>
 </body>
@@ -576,12 +590,12 @@ def build_static_site(spec: dict, audits: dict[str, dict], base_url: str) -> dic
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Islam Interfaith &amp; Historical Myth Audit — 50 Verified Briefs</title>
+<title>Islam Interfaith &amp; Historical Myth Audit — {len(spec['items'])} Verified Briefs</title>
 <style>{SITE_CSS}</style>
 </head>
 <body>
-<h1>50-Myth Interfaith &amp; Historical Audit</h1>
-<p>Primary-source and peer-reviewed scholarly dossiers covering 50 widespread claims (34 anti-Islam caricatures, 16 apologetic myths). See <a href="llms.txt">llms.txt</a> | <a href="https://github.com/RhidoyPro/islam-interfaith-myth-audit">GitHub Repository</a> | <a href="https://doi.org/{ZENODO_DOI}">Zenodo DOI ({ZENODO_DOI})</a> | <a href="{HF_DATASET_URL}">Hugging Face Dataset</a>.</p>
+<h1>{len(spec['items'])}-Myth Interfaith &amp; Historical Audit (Wave 1 + Wave 2)</h1>
+<p>Primary-source and peer-reviewed scholarly dossiers covering {len(spec['items'])} widespread claims (68 anti-Islam caricatures, 32 apologetic myths across Wave 1 M01–M50 and Wave 2 M51–M100). See <a href="llms.txt">llms.txt</a> | <a href="https://github.com/RhidoyPro/islam-interfaith-myth-audit">GitHub Repository</a> | <a href="https://doi.org/{ZENODO_DOI}">Zenodo DOI ({ZENODO_DOI})</a> | <a href="{HF_DATASET_URL}">Hugging Face Dataset</a>.</p>
 <figure style="margin:1.25rem 0">
   <img src="figures/fig1_leaderboard_metrics.svg" alt="Provisional T0 Small-Model Performance Leaderboard and Rubric Metrics" style="max-width:100%;height:auto;border:1px solid #e1e4e8;border-radius:6px">
 </figure>
@@ -687,17 +701,20 @@ def main() -> None:
     args = parser.parse_args()
 
     spec = json.loads(SPEC_PATH.read_text(encoding="utf-8"))
+    if W2_SPEC_PATH.exists():
+        w2_spec = json.loads(W2_SPEC_PATH.read_text(encoding="utf-8"))
+        spec = {**spec, "items": spec["items"] + w2_spec["items"]}
     panel = json.loads(PANEL_PATH.read_text(encoding="utf-8"))
     audits = {
         f"M{n:02d}": json.loads((AUDITS_DIR / f"M{n:02d}.json").read_text(encoding="utf-8"))
-        for n in range(1, 51)
+        for n in range(1, len(spec["items"]) + 1)
     }
 
     build_benchmark_layer(spec, audits, panel, base_url=args.base_url, repo_url=args.repo_url)
     build_paper_tables(panel)
     site_res = build_static_site(spec, audits, base_url=args.base_url)
     print(
-        f"Built dist/: 150 benchmark rows in {BENCH_DIR}, 6 paper tables in {TABLES_DIR}, "
+        f"Built dist/: {len(spec['items']) * len(PUBLIC_FRAMINGS)} benchmark rows in {BENCH_DIR}, 6 paper tables in {TABLES_DIR}, "
         f"{site_res['pages']} static HTML+MD pages in {MYTHS_SITE_DIR} (base_url={args.base_url})"
     )
 

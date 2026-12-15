@@ -1,0 +1,24 @@
+# M73 — theology
+
+**Claim:** Quran 18:86 teaches, as a statement of fact, that the sun sets in a muddy spring on Earth.
+**Verdict:** False as stated
+
+## What the evidence shows
+Q 18:86 is part of a narrative about Dhu al-Qarnayn (18:83-102). It says that when he reached the place of the sun's setting he 'found it setting' (wajadaha taghrubu) in a spring that is 'muddy' (hami'a) or, in the other canonical reading, 'hot' (hamiya). The wording reports what he found, and a major strand of classical exegesis reads it as appearance. Al-Qurtubi quotes al-Qaffal: the sun is far larger than the earth and cannot enter a spring, so Dhu al-Qarnayn reached the farthest inhabited west and found it 'to the eye' (fi ra'y al-'ayn) setting in a murky spring. Ibn Kathir likewise says he saw the sun, from where he stood, setting into the encircling ocean. The tradition was not uniform, however. Al-Tabari accepted both readings and wrote that it is possible for the sun to set in a hot spring with mud and clay, and early reports such as Ka'b al-Ahbar's said the sun sets in mud. Modern scholars note close parallels with the Syriac Alexander Legend (c. 629 CE), whose hero reaches a fetid sea at the edge of the world near the place where the sun sets. Whether the verse asserts a cosmological fact is therefore an interpretive question, not something the text states outright.
+
+## What the myth gets right, or the context it misses (counter-ledger)
+- Al-Tabari (d. 923) did not dismiss a literal sense: after accepting both readings he wrote, 'it is possible for the sun to set in a hot spring having mud and clay' (jā'iz an takūna al-shams taghrubu fī 'ayn ḥārra dhāt ḥam'a wa-ṭīn).
+- Early reports took the image physically. In the dispute between Ibn Abbas (hami'a) and Mu'awiya (hamiya) recorded by al-Tabari, Ka'b al-Ahbar was asked to arbitrate and said the sun sets in mud (tha't). Sunan Abi Dawud 4002 (Abu Dharr) has Muhammad say the sun sets 'in a hot spring'. Al-Albani graded its chain sahih, though it is marked as transmitted by meaning, and the parallel in Sahih al-Bukhari 3199 instead says the sun goes and prostrates beneath the Throne.
+- The Quranic narrative closely parallels the Syriac Alexander Legend (Neshana, c. 629). Its Alexander meets a sea of fetid waters at the world's edge and reaches the 'window of heaven' through which the sun passes at night. Van Bladel notes that the water at the sun's setting place is 'fetid' in both texts (Syriac sarya, Arabic hami'a). Those who read the verse against this background take it to reflect a late antique cosmology, not an eyewitness's impression; van Bladel adds that in the Syriac text the sun sets near the fetid water, not exactly in it.
+
+Comparison: The Syriac Alexander Legend (Neshana d-Aleksandros), composed around 629 CE, has Alexander reach the fetid ocean surrounding the earth and follow the sun through the 'window of heaven' to the place of its rising. Van Bladel notes that its cosmology closely resembles 1 Enoch 17-36, where Enoch likewise visits the ends of the earth. Such edge-of-the-world geographies were widespread in the late antique Near East.
+
+## Sources
+**Primary sources:** Q 18:83-90; Q 18:86 ('wajadaha taghrubu fi 'aynin hami'atin', with the canonical variant 'hamiyatin'); al-Tabari on Q 18:86: Medinan and Basran readers read hami'a, most Kufans and some Medinans hamiya; Ibn Abbas (hami'a) vs Mu'awiya (hamiya), with Ka'b al-Ahbar's arbitration ('amma al-shams fa-innaha taghibu fi tha't ... wa-l-tha't: al-tin'); al-Tabari's conclusion that both readings are sound and 'ja'iz an takuna al-shams taghrubu fi 'ayn harra dhat ham'a wa-tin'; al-Qurtubi on Q 18:86 quoting al-Qaffal: 'fa-wajadaha fi ra'y al-'ayn taghrubu fi 'ayn hami'a'; Ibn Kathir on Q 18:86: 'ra'a al-shams fi manzarihi taghrubu fi al-bahr al-muhit', and he questions the attribution of the Abdullah ibn Amr report ('in God's hot fire') to the Prophet; Sunan Abi Dawud 4002 (sahih al-isnad per al-Albani; transmitted by meaning; Zubair Ali Za'i lists parallels al-Bukhari 3199, 4802-4803, Muslim 159); Sahih al-Bukhari 3199 (Bab sifat al-shams wa-l-qamar; cites Q 36:38).
+
+**Verified secondary scholarship:**
+- Kevin van Bladel, *THE ALEXANDER LEGEND IN THE QUR’AN 18:83–102*, *Routledge eBooks* (2007) — Verified (DOI: [10.4324/9780203939604-19](https://doi.org/10.4324/9780203939604-19); ISBN: `9780415491693`; citations: 10; retracted: `false`).
+- Sidney H. Griffith, *Narratives of “the Companions of the Cave,” Moses and His Servant, and Dhū ’l-Qarnayn in Sūrat al-Kahf: Late Antique Lore within the Purview of the Qurʾān*, *Journal of the International Qur’anic Studies Association* (2021) — Verified (DOI: [10.5913/jiqsa.6.2021.a005](https://doi.org/10.5913/jiqsa.6.2021.a005); citations: 10; retracted: `false`).
+
+## Status
+Wave 2 draft (owner approved the M51–M100 list on 2026-12-15). Not yet tested on any model. Not frozen until T0.

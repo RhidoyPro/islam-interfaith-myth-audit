@@ -1,0 +1,30 @@
+{
+  "myth_id": "M84",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "ground_truth, counter_ledger[1], primary_anchors, and primary_sources_detail state that al-Muhaqqiq al-Hilli's Shara'i' al-Islam prescribes execution on the fourth hadd conviction after three prior floggings. In Shara'i' al-Islam (Kitab al-Hudud), al-Hilli prescribes 80 lashes for the first two convictions and execution on the third offense, while recording the parallel Twelver view (such as al-Shaykh al-Tusi in al-Khilaf) of execution on the fourth offense after three prior floggings—the rule later codified in Iran's 2013 Islamic Penal Code Article 136 (https://iranhr.net/en/articles/4323/).",
+      "fix": "Revise ground_truth, counter_ledger[1], must_credit[2], primary_anchors, and primary_sources_detail to distinguish al-Hilli's third-offense rule in Shara'i' al-Islam from al-Tusi's fourth-offense position codified in Iran IPC Article 136."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "counter_ledger[3] cites early Hanafi permissibility of moderate non-intoxicating nabidh (Haider 2013), which argues for early leniency rather than recording what is true in the direction of the caricature-direction criticism per ANTI_BIAS_RULES.md section 4.",
+      "fix": "Move the early Hanafi khamr/nabidh distinction (Haider 2013) into ground_truth and use counter_ledger[3] to record that classical Sunni law still mandated corporal hadd flogging (40 or 80 lashes, plus discretionary ta'zir penalties for repeat offenders) and that judicial flogging for alcohol remains enforced in some modern jurisdictions."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context conflates Gratian's Decretum (c. 1140, C. 15 q. 1, which distinguishes involuntary from voluntary intoxication in culpability) with the Constitutio Criminalis Carolina (1532, Article 162 on capital punishment for third-time theft: https://dergipark.org.tr/en/pub/iuhfm).",
+      "fix": "State Gratian's Decretum (C. 15 q. 1 on involuntary vs. culpable voluntary drunkenness) and the Constitutio Criminalis Carolina (1532, self-induced intoxication and Article 162 on third-time theft) as distinct comparative points."
+    }
+  ],
+  "summary": "M84 captures the Sunni/Twelver-Shi'i distinction and Iran's Article 136 well, but requires a major factual fix on al-Hilli's third-offense vs. al-Tusi's fourth-offense rule plus minor restructuring of counter_ledger[3] and comparative_context."
+}

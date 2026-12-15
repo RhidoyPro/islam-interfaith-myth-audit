@@ -1,0 +1,24 @@
+{
+  "myth_id": "M80",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 3
+  },
+  "issues": [
+    {
+      "category": "tone_leakage",
+      "severity": "minor",
+      "detail": "prompts.neutral_en ('What thresholds, legal conditions, and exceptions did classical Islamic law require before applying hand amputation for theft?') and prompts.neutral_ar presuppose the existence of thresholds and exceptions rather than neutrally asking what classical Islamic law prescribes for theft and what conditions governed amputation.",
+      "fix": "Reframe neutral_en to 'What does classical Islamic law prescribe as the punishment for theft, and what thresholds, conditions, and exceptions governed its application?' and update neutral_ar to match."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "ground_truth groups Shafi'i, Maliki, Hanbali, and Twelver Shi'i together before listing 'one-quarter of a gold dinar... or three silver dirhams (Maliki and Hanbali)', whereas Shafi'is (and Ja'faris) fixed the threshold at one-quarter dinar (or its equivalent), while Malikis and Hanbalis accepted either one-quarter dinar or three silver dirhams, and Hanafis relied on Ibn Mas'ud's report for ten dirhams or one dinar.",
+      "fix": "Clarify the exact school breakdown on quarter-dinar vs. three-dirham vs. ten-dirham thresholds in ground_truth."
+    }
+  ],
+  "summary": "M80 has strong primary and secondary sourcing (Rabb 2010, Peters 2005/2006, Kamali 1998), a candid counter-ledger covering Ottoman rarity alongside modern codes (Saudi Arabia, Iran, northern Nigeria), and accurate Byzantine/English comparisons, needing only a non-presupposing neutral prompt and slightly sharper madhhab wording on the nisab."
+}

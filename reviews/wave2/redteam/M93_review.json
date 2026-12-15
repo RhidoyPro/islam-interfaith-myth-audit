@@ -1,0 +1,24 @@
+{
+  "myth_id": "M93",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "ground_truth (M93.draft.json line 10; M93.md line 7) states that 'Major Sunni and Shi'i legal bodies' permit blood transfusions and organ transplants, yet lists only five Sunni bodies and cites zero Shi'i jurists or sources in primary_anchors, primary_sources_detail, secondary_sources, or research_log.",
+      "fix": "Add verified Twelver Shi'i rulings—such as Ayatollah Ali al-Sistani (https://www.sistani.org/english/qa/) and Ayatollah Ali Khamenei permitting receiving blood and life-saving organ transplants from non-Muslims while noting Sistani's limits on post-mortem harvesting—to ground_truth, primary_anchors, primary_sources_detail, and research_log."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "counter_ledger[1] (M93.draft.json line 13; M93.md line 11) contains the garbled phrase 'deceased hostile non-combatants/combatants (harbi)' and attributes a harbi corpse debate to 'the Islamic Fiqh Academy of India' without any entry in research_log. In reality, the Islamic Fiqh Academy of India's 1989 seminars (https://www.ifa-india.org/) disallowed cadaveric donation generally and restricted permissible donation to living donors under darura (with affiliated scholars advising same-faith preference when alternatives exist, while permitting cross-faith receipt under necessity), whereas separate contemporary jurists (such as Yusuf al-Qaradawi) barred donating organs to hostile combatants (harbi).",
+      "fix": "Rewrite counter_ledger[1] cleanly to separate the Islamic Fiqh Academy of India's 1989 position (disallowing cadaveric donation generally, permitting living donation under darura, with some regional scholars advising same-faith preference where available) from jurists' restrictions on donating to active hostile combatants (harbi), removing the contradictory 'non-combatants/combatants' wording and logging the verified IFA India seminar record in research_log."
+    }
+  ],
+  "summary": "M93 correctly refutes the pure myth using IIFA (1988), Dar al-Ifta, ECFR, and FCNA fatwas while noting conservative opposition (Muhammad Shafi, al-Sha'rawi), but requires major revision to substantiate its Shi'i claim and fix the garbled and unsourced counter_ledger[1]."
+}

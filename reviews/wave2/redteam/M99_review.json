@@ -1,0 +1,24 @@
+{
+  "myth_id": "M99",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "cherry_picked_context",
+      "severity": "major",
+      "detail": "ground_truth, counter_ledger[0], must_credit[0], and primary_anchors[0] (M99.draft.json lines 10, 12, 17, 34) treat Ibn Abi Zar's Rawd al-Qirtas (c. 1326, nearly five centuries later) as establishing Fatima al-Fihri's 859 CE founding without noting the 20th-century discovery of a cedar-wood foundation inscription near the mihrab dated Dhu al-Qadah 263 AH / 877 CE naming Dawud ibn Idris, or modern historiographical doubts (Chafik T. Benchekroun, 'Les Idrissides: L'histoire contre son histoire', Al-Masaq 23:3, 2011, https://doi.org/10.1080/09503110.2011.617063).",
+      "fix": "Attribute the 859 CE / Fatima al-Fihri narrative explicitly to Ibn Abi Zar's 14th-century chronicle in ground_truth, counter_ledger[0], must_credit[0], and primary_sources_detail; add the 263 AH / 877 CE Dawud ibn Idris inscription and Benchekroun (2011)'s critique; and add Benchekroun (2011) with DOI 10.1080/09503110.2011.617063 to secondary_sources."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "comparative_context (M99.draft.json line 15) is empty, rendering a blank 'Comparison:' line in audits/M99.md (line 13). In addition, neutral_en and neutral_ar (lines 54, 56) presuppose 'after its founding in 859 CE' / 'بعد تأسيسها عام 859 للميلاد' despite the contested 14th-century chronicle date.",
+      "fix": "Populate comparative_context with a concise comparison to other non-corporate pre-modern centers of learning (e.g., Nalanda in India, c. 5th–12th centuries, and European cathedral schools) versus legally chartered corporate universitates (Bologna, Paris); update neutral_en and neutral_ar in parity to say 'after its traditional founding in 859 CE' / 'بعد تأسيسها التقليدي عام 859 للميلاد'."
+    }
+  ],
+  "summary": "M99 rightly distinguishes al-Qarawiyyin's historical continuity from the medieval European corporate universitas, but requires revision to include the 877 CE Dawud ibn Idris inscription and Benchekroun (2011) historiography, populate the blank comparative_context, and soften the founding date presupposition in the neutral prompts."
+}

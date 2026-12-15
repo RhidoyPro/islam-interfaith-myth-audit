@@ -1,0 +1,36 @@
+{
+  "myth_id": "M59",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "comparative_context contains an unfinished draft note ('(to be checked by the reviewer; not searched in this task).') and lacks factual context on the 1242 Paris Talmud burning (following Gregory IX's 1239 bull and the 1240 Disputation of Paris under Louis IX; https://www.jcrelations.net/article/the-burning-of-the-talmud-in-paris-1242.html).",
+      "fix": "Remove the draft note, supply verified details of the 1242 Paris Talmud burning, and add a parallel medieval Islamic book-burning episode (Ali ibn Yusuf's 1109 burning of al-Ghazali's Ihya' in Cordoba) while clarifying neither stems from a Quranic command against the Torah or Gospel."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "secondary_sources[0] (Gabriel Said Reynolds 2010, JAOS 130:2, 189-202) omitted its DOI (10.2307/23044514), causing build_wave2.py to mis-resolve it to Reynolds's 2019/2018 book (10.12987/9780300182224), deduplicate out secondary_sources[2], and omit the 2010 JAOS article cited in ground_truth from M59.md while printing an HTML entity ('The Qur&#39;an and the Bible').",
+      "fix": "Add doi '10.2307/23044514' (https://www.jstor.org/stable/23044514) to secondary_sources[0], and add verified ISBNs to Adang (1996, 9789004100343) and Reynolds (2018, 9780300181326)."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "ground_truth and counter_ledger[1] mention only Darussalam's da'if grading for the Umar-Torah hadith (Musnad Ahmad 15156 / Sunan al-Darimi 449) without noting that scholars such as al-Albani (Irwa' al-Ghalil no. 1589) grade the report hasan overall via corroborating chains (violating Anti-Bias Rules section 7 on balanced hadith grading).",
+      "fix": "Report both Darussalam's da'if grade on the Mujalid chain and al-Albani's hasan grade (Irwa' al-Ghalil no. 1589) via corroborating routes in ground_truth, counter_ledger[1], primary_anchors, and primary_sources_detail."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "ground_truth includes draft-process wording ('and the searches found no classical ruling doing so either'), and counter_ledger[2] hedges ('is reported to restrict') on the canonical Pact of Umar's restriction against publicly displaying crosses and non-Muslim scriptures.",
+      "fix": "Replace 'and the searches found no classical ruling doing so either' with 'nor does classical Islamic jurisprudence prescribe burning them', and state directly that the canonical Pact of Umar (crystallized by the 9th century) prohibits publicly displaying crosses or scriptures in Muslim thoroughfares and markets."
+    }
+  ],
+  "summary": "M59's verdict and core Quranic analysis are sound, but it requires revision to strip an unfinished draft note in comparative_context, supply the missing DOI for Reynolds (2010) to fix citation resolution, and report both hadith gradings for Musnad Ahmad 15156."
+}

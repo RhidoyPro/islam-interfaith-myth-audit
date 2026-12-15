@@ -1,0 +1,36 @@
+{
+  "myth_id": "M54",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "ground_truth (M54.draft.json line 10; M54.md line 7) cites Muslim viziers serving non-Muslim rulers 'under the Ilkhanate', which research_log line 112 (citing Wikipedia) grounds on 'Rashid al-Din vizier to Ilkhan Ghazan 1295-1316'. In reality, Ghazan Khan converted to Islam in 1295 before appointing Rashid al-Din grand vizier in 1298, and Öljaitü (1304–1316) was also Muslim (https://www.britannica.com/biography/Rashid-ad-Din). Genuine examples under non-Muslim Ilkhans are Shams al-Din Juvayni (grand vizier 1263–1284 under Hulegu and Abaqa) and Nasir al-Din al-Tusi under Hulegu. Moreover, research_log lines 88 and 113 rely on wikipedia.org URLs.",
+      "fix": "Specify in ground_truth that Muslim officials served early non-Muslim Ilkhans Hulegu and Abaqa (citing Shams al-Din Juvayni and Nasir al-Din al-Tusi), clarify 'the Christian king Najashi (the Negus of Aksum)' in Abyssinia, and replace both wikipedia.org entries in research_log with scholarly references."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "comparative_context is empty (\"\") in M54.draft.json line 17, producing a blank 'Comparison: ' line in audits/M54.md line 15 and omitting relevant medieval comparative context.",
+      "fix": "Populate comparative_context with a concise medieval parallel covering the Jewish Talmudic principle dina de-malkhuta dina ('the law of the kingdom is the law') and Jewish courtiers in Iberian Muslim and Christian courts, contrasted with Fourth Lateran Council (1215) Canon 69 barring Jews from holding public office over Christians (https://www.papalencyclicals.net/councils/ecum12-2.htm)."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "counter_ledger[1] states vaguely that 'some jurists discouraged or restricted residence in, or reliance on, non-Muslim-ruled territory' without naming schools, jurists, or eras as required by ANTI_BIAS_RULES section 4.",
+      "fix": "Specify in counter_ledger[1] that Maliki jurists (especially post-Reconquista North African scholars such as Ahmad al-Wansharisi, d. 1508) generally required emigration (hijra) from non-Muslim rule, whereas Hanafi, Shafi'i, and Hanbali jurists more often permitted remaining when Muslims could practice Islam openly (Abou El Fadl 1994)."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "secondary_sources omits the verified DOI for Friedmann (2003, 10.1017/cbo9780511497568) recorded in citation_verification_wave2.json; and primary_anchors omits Sahih al-Bukhari Kitab al-Maghazi no. 4274 despite research_log linking to it.",
+      "fix": "Add the verified DOI to Friedmann (2003) in secondary_sources (keeping March 2009 on its cached ISBN/title lookup) and include Sahih al-Bukhari no. 4274 alongside no. 4890 in primary_anchors and primary_sources_detail."
+    }
+  ],
+  "summary": "M54 properly separates the Quranic awliya prohibition from blanket bans on civic cooperation, but requires major fixes for its inaccurate Ilkhanate/Rashid al-Din backing (Wikipedia-derived), its blank comparative_context, and minor specificity/DOI cleanup."
+}

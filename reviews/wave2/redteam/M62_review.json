@@ -1,0 +1,30 @@
+{
+  "myth_id": "M62",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "ground_truth, counter_ledger[1], must_credit[2], red_flags.apologetic[1], and primary_sources_detail mischaracterize Hanafi law and al-Sarakhsi's al-Mabsut (Kitab al-Siyar vol. 10; Kitab al-Ikrah vol. 24; https://raw.githubusercontent.com/OpenITI/0500AH/master/data/0483IbnAhmadSarakhsi/0483IbnAhmadSarakhsi.Mabsut/0483IbnAhmadSarakhsi.Mabsut.Shamela0005423-ara1) by claiming broadly that Hanafi doctrine treated coerced conversions as valid—contradicting Ibn Qudama's report that Abu Hanifa agreed coerced dhimmis were not bound. Search verification of al-Mabsut confirms al-Sarakhsi explicitly distinguishes a coerced dhimmi or musta'min (unlawful coercion, ikrah bi-batil, conversion invalid) from a coerced harbi (lawful coercion, ikrah bi-haqq, conversion ruled valid outwardly; if he reverts, spared execution by istihsan due to doubt yet compelled back to Islam), whereas Muhammad al-Shaybani dissented by holding even a coerced dhimmi outwardly Muslim and liable to execution upon refusal.",
+      "fix": "Revise ground_truth, counter_ledger[1], must_credit[2], red_flags.apologetic[1], and primary_sources_detail to state al-Sarakhsi's harbi-versus-dhimmi/musta'min distinction and istihsan ruling accurately alongside al-Shaybani's dissent."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context (M62.draft.json line 17) mentions 'a Visigothic Council of Toledo' without specifying which council or its date.",
+      "fix": "Specify 'the Visigothic Fourth Council of Toledo (633, canon 57)' in comparative_context and primary_sources_detail."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "counter_ledger[3] cites '(... Fierro 2019)' whereas secondary_sources[1] uses the print year '(2020)' (Brill e-book released late 2019, print copyright 2020; DOI 10.1163/9789004416826).",
+      "fix": "Change 'Fierro 2019' in counter_ledger[3] to 'Fierro 2019/2020' while preserving the cached citation string in secondary_sources[1]."
+    }
+  ],
+  "summary": "M62 rightly rejects the apologetic claim and pairs Ibn Qudama with historical forced conversions and Innocent III, but requires a major correction to al-Sarakhsi's harbi/dhimmi distinction in Hanafi law plus minor comparative and citation-year fixes."
+}

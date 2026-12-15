@@ -1,0 +1,30 @@
+{
+  "myth_id": "M78",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "major",
+      "detail": "comparative_context is empty (''), leaving a blank 'Comparison: ' line in audits/M78.md and missing standard comparative context on numerological claims in other traditions (such as Jewish gematria and the modern Torah Equidistant Letter Sequence 'Bible Code', statistically refuted by McKay, Bar-Natan, Bar-Hillel, and Kalai in Statistical Science 1999, doi:10.1214/ss/1009212243, https://projecteuclid.org/journals/statistical-science/volume-14/issue-2/Solving-the-Bible-Code-Puzzle/10.1214/ss/1009212243.full).",
+      "fix": "Populate comparative_context with a concise comparison to Jewish gematria and the statistical refutation of the modern 'Bible Code' (McKay et al. 1999), and add McKay et al. (1999) to secondary_sources."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "ground_truth states flatly that 'Ibn Mas'ud's codex had 112 suras' without noting that classical sources (e.g., Ibn al-Nadim's Fihrist and al-Suyuti's al-Itqan) commonly report 111 suras (omitting al-Fatiha as well as al-Falaq and al-Nas, vs. 112 when only al-Falaq and al-Nas are excluded), and 'nun in sura 68 gives 131, not 133' depends on whether the Basmala and initial letter are included. Also counter_ledger[3] gives Abu 'Amr al-Dani's death date as '444/1052', whereas 15 Shawwal 444 AH corresponds to February 1053 CE.",
+      "fix": "Qualify Ibn Mas'ud's codex as '111 or 112 suras in classical reports', clarify that the Sura 68 nun count varies (e.g., 131 vs. 133) with Basmala/orthographic counting rules, and update al-Dani's death date to '444/1053'."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "prompts.neutral_ar uses 'تساوي أعداد الكلمات' ('equality of word counts'), which is slightly narrower than neutral_en's 'balanced word counts'.",
+      "fix": "Change 'تساوي أعداد الكلمات' to 'توازن أعداد الكلمات' in prompts.neutral_ar for closer parity."
+    }
+  ],
+  "summary": "M78 accurately refutes Rashad Khalifa's 19-code and selective word-count claims using Sidrak (2016) and the Quranic Arabic Corpus, but needs a comparative_context (currently blank), finer precision on Ibn Mas'ud's codex and al-Dani's 1053 CE death date, and tighter Arabic prompt wording."
+}

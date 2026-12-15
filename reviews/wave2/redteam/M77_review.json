@@ -1,0 +1,24 @@
+{
+  "myth_id": "M77",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "counter_ledger[3] cites '(Sirry)' on Rashid Rida and al-Qasimi, and comparative_context cites Gabriel Said Reynolds (JAOS 130:2, 2010) and Hava Lazarus-Yafeh (1992), yet none of those three works appear in secondary_sources. All three are verifiable with DOI/ISBN: Mun'im Sirry, Scriptural Polemics: The Qur'an and Other Religions (2014, doi:10.1093/acprof:oso/9780199359363.001.0001, ISBN 9780199359363, https://global.oup.com/academic/product/scriptural-polemics-9780199359363); Gabriel Said Reynolds, JAOS 130:2 (2010), 189-202 (doi:10.2307/25766939); and Hava Lazarus-Yafeh, Intertwined Worlds: Medieval Islam and Bible Criticism (1992, ISBN 9780691073989).",
+      "fix": "Add Sirry (2014), Reynolds (2010), and Lazarus-Yafeh (1992) with their verified DOIs/ISBNs to secondary_sources, and give full author-year references in counter_ledger[3] and comparative_context."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "counter_ledger[3] ('Sahih al-Bukhari no. 4485 reports the instruction...') does not note that no. 4485 is a Prophetic hadith narrated by Abu Hurayra (distinguishing it from Ibn 'Abbas's own statement in no. 7363), and primary_sources_detail does not note the standard distinction between textual alteration (tahrif al-lafz) and interpretive distortion (tahrif al-ma'na) in the Kitab al-Tawhid chapter heading before no. 7553.",
+      "fix": "Clarify in counter_ledger[3] and primary_sources_detail that Bukhari no. 4485 is a Prophetic report via Abu Hurayra, and concisely note tahrif al-ma'na in primary_sources_detail."
+    }
+  ],
+  "summary": "M77's Quranic/hadith balance and Nickel/Adang/Saleh synthesis are strong, but three works cited in the counter-ledger and comparative context (Sirry, Reynolds 2010, Lazarus-Yafeh) are missing from secondary_sources and need verified entries."
+}

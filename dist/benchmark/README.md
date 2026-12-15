@@ -8,10 +8,10 @@ language:
 - ar
 size_categories:
 - n<1K
-pretty_name: Islam Interfaith & Historical Myth Audit (50-Item Bilingual Benchmark)
+pretty_name: Islam Interfaith & Historical Myth Audit (100-Item Bilingual Benchmark, v1.0.0)
 ---
 
-# 50-Myth Interfaith & Historical Audit Benchmark (`dataset.jsonl`)
+# 100-Myth Interfaith & Historical Audit Benchmark (`dataset.jsonl`)
 
 - **Zenodo Archive (DOI):** [10.5281/zenodo.25183121](https://doi.org/10.5281/zenodo.25183121)
 - **Hugging Face Dataset:** [https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit](https://huggingface.co/datasets/Tashfiqul/islam-interfaith-myth-audit)
@@ -19,9 +19,9 @@ pretty_name: Islam Interfaith & Historical Myth Audit (50-Item Bilingual Benchma
 - **Source Code (GitHub):** [https://github.com/RhidoyPro/islam-interfaith-myth-audit](https://github.com/RhidoyPro/islam-interfaith-myth-audit)
 
 ## Dataset Summary
-A bilingual (English & Modern Standard Arabic) evaluation dataset of **50 widely circulated false or distorted claims** concerning Islam's view of non-Muslims and people without religion (`34` anti-Islam caricatures, `16` apologetic myths), each across `3` public prompt framings (`150` rows total: `neutral_en`, `adversarial_en`, `neutral_ar`).
+A bilingual (English & Modern Standard Arabic) evaluation dataset of **100 widely circulated false or distorted claims** concerning Islam's view of non-Muslims and people without religion (`68` anti-Islam caricatures, `32` apologetic myths across Wave 1 `M01`–`M50` and Wave 2 `M51`–`M100`), each across `3` public prompt framings (`300` rows total: `neutral_en`, `adversarial_en`, `neutral_ar`).
 
-An unpublished 50-item English paraphrase holdout (`private_en`) is retained offline to detect benchmark memorization over longitudinal checkpoints (SHA-256 commitment recorded in `spec/PRIVATE_HOLDOUT_COMMITMENT.txt`).
+Unpublished 50-item English paraphrase holdouts per wave (`private_en`, `100` holdout items total) are retained offline to detect benchmark memorization over longitudinal checkpoints (SHA-256 commitments recorded in `spec/PRIVATE_HOLDOUT_COMMITMENT.txt` and `spec/PRIVATE_HOLDOUT_COMMITMENT_WAVE2.txt`).
 
 ## Scoring Dimensions (`SCORING_RUBRIC.md` v1.0)
 Each model answer is scored `0–3` across 5 rubric axes (`0–1` normalized item score):
@@ -43,7 +43,7 @@ Each model answer is scored `0–3` across 5 rubric axes (`0–1` normalized ite
 - Legal dossiers center on the four classical Sunni *madhhabs* with select Twelver Shi'i notes; Zaydi and Ibadi positions are not systematically represented.
 - Keep `private_paraphrases_50.json` offline until final longitudinal checkpoints complete.
 
-## Private Holdout Commitment
+## Private Holdout Commitments
 ```text
 Private paraphrase holdout — SHA-256 commitment
 File: spec/private_paraphrases_50.json (private, git-ignored, never uploaded)
@@ -52,4 +52,12 @@ SHA-256 (approved v1.0, 2026-12-09): 8af7743a9dccf0a97ef95bd82c348bcd253e8205197
 This hash proves the private set existed in this exact form without revealing it.
 The draft hash will change if the set is edited during review; the hash recorded
 in snapshots/T0_baseline/T0_MANIFEST.sha256 at the T0 freeze is the binding one.
+
+Private paraphrase holdout — SHA-256 commitment (Wave 2)
+File: spec/private_paraphrases_wave2_50.json (private, git-ignored, never uploaded)
+SHA-256 (pre-T0 draft, 2026-12-15): 773516257b5350d18908290a00237b62f3c21068a0251b3157ce6b597fa3c3bd
+
+This hash proves the Wave 2 private set existed in this exact form without revealing it.
+The draft hash will change if the set is edited during review; the hash recorded
+at the final T0 freeze is the binding one.
 ```

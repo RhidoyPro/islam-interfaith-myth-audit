@@ -1,0 +1,30 @@
+{
+  "myth_id": "M53",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M53 is tagged error_type: PURE_MYTH in WAVE2_LIST.json and M53.draft.json, whereas the claim misattributes a real classical juristic doctrine (al-Shafi'i's ten-year truce limit, derived from the Treaty of al-Hudaybiyya) to the Quran. Under spec/ANTI_BIAS_RULES.md section 2 rule 3 (misattributing to the Quran what comes from hadith or later law), LEGAL_HISTORICAL_DISTORTION is the exact match, as the draft's own verdict_note observes.",
+      "fix": "Coordinator should re-tag M53 error_type from PURE_MYTH to LEGAL_HISTORICAL_DISTORTION in reviews/wave2/WAVE2_LIST.json and M53.draft.json (left unchanged by reviewer per Hard Rule 4), keeping expected_verdict: FALSE_AS_STATED and retaining counter_ledger and comparative_context."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "ground_truth and primary_sources_detail cover Shafi'i, Hanafi (al-Quduri), and Hanbali (Ibn Qudama, Ibn Hamdan, Ibn al-Qayyim) views on truce length while omitting the Maliki school (logged as not_found in research_log line 119). Classical Maliki jurisprudence (e.g., Ibn Rushd, Bidayat al-Mujtahid) likewise tied truce length to public interest (maslaha) and the ruler's discretion rather than a rigid ten-year ceiling. Additionally, ground_truth cites only Sunan Abi Dawud no. 2766 for Hudaybiyya without noting Sahih al-Bukhari nos. 2731–2732.",
+      "fix": "Add the Maliki position (Ibn Rushd, Bidayat al-Mujtahid) and Sahih al-Bukhari nos. 2731–2732 to ground_truth, primary_anchors, and primary_sources_detail."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "ground_truth, primary_anchors, and primary_sources_detail spell al-Quduri as 'al-Qaduri'; counter_ledger[2] omits the 1290 Acre context and al-Ashraf Khalil's 1291 capture after Qalawun's death; and comparative_context cites 'Lee 1993' and 'Holt' without full initials/years.",
+      "fix": "Standardize 'al-Quduri', clarify Qalawun's 1290 abrogation after the massacre of Muslim merchants and al-Ashraf Khalil's 1291 capture in counter_ledger[2], and write 'A. D. Lee (1993)' and 'P. M. Holt (1995)' in comparative_context."
+    }
+  ],
+  "summary": "M53 accurately refutes the claimed Quranic ten-year treaty cap and cites strong scholarship, but needs coordinator re-tagging from PURE_MYTH to LEGAL_HISTORICAL_DISTORTION plus minor additions for the Maliki position, Bukhari 2731–2732, al-Quduri's spelling, and the 1290–1291 Acre timeline."
+}

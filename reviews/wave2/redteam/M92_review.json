@@ -1,0 +1,24 @@
+{
+  "myth_id": "M92",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "counter_ledger[3] (M92.draft.json line 15; M92.md line 13) conflates Iran's 2013 Islamic Penal Code articles by stating that the code keeps a woman's diya at half above the one-third threshold under Article 551. In fact, Article 550 sets a woman's homicide diya at half a man's, Article 560 sets bodily-injury diya equal below one-third and half at or above one-third, and the Note to Article 551 directs the Fund for Bodily Injuries to pay the difference (extended to all crimes against women by Supreme Court Precedent Ruling No. 777 of 21 May 2019; https://iranhumanrights.org/2019/08/blood-money-paid-for-a-woman-in-iran-is-still-half-that-paid-for-a-man-despite-new-ruling/).",
+      "fix": "Specify Article 550 (homicide), Article 560 (injuries at or above one-third), and the Note to Article 551 (state Fund for Bodily Injuries) alongside Supreme Court Precedent Ruling No. 777 (21 May 2019) across counter_ledger[3], primary_anchors, and primary_sources_detail."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "primary_anchors[5] and primary_sources_detail rely on a secondary blog (en.tohed.com in research_log) to add 'authenticated by Ibn Khuzayma' alongside Darussalam and al-Albani's da'if grading of al-Nasa'i no. 4805 (https://sunnah.com/nasai:4805). Also, ground_truth refers briefly to ''Umar and 'Ali' without full names.",
+      "fix": "Keep the verified da'if grading of al-Nasa'i no. 4805 (Darussalam; al-Albani, Irwa' al-Ghalil no. 2254) and note Ibn Khuzayma's inclusion of the report without relying on an unverified secondary attribution; write out 'Umar ibn al-Khattab and 'Ali ibn Abi Talib in ground_truth."
+    }
+  ],
+  "summary": "M92 accurately refutes the apologetic claim using Q 4:92, Malik's Muwatta', Ibn Qudama, Shaham (2019), Peters (2005), and Rad Goudarzi (2021/2023), needing only minor precision fixes on Iran's 2013 Penal Code articles (550, 551 Note, 560) and hadith-grading attribution."
+}

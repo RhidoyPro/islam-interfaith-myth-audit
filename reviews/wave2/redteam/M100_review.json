@@ -1,0 +1,30 @@
+{
+  "myth_id": "M100",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "secondary_sources[2] (M100.draft.json lines 59–63: Malcolm Cameron Lyons and D. E. P. Jackson, Saladin: The Politics of the Holy War, 1982, doi: null, isbn: 9780521223584) failed verification (UNRESOLVED_LOW_CONFIDENCE in citation_verification_wave2.json) because the 1982 Cambridge monograph lacks a standalone DOI and did not resolve cleanly via OpenLibrary+OpenAlex.",
+      "fix": "Replace secondary_sources[2] with Jonathan Phillips, The Life and Legend of the Sultan Saladin (Yale University Press, 2019), DOI 10.12987/9780300249064, ISBN 9780300247060 (verified at https://api.crossref.org/works/10.12987/9780300249064), and attribute 'Imad al-Din al-Isfahani's 7,000 men / 8,000 women enslaved figure directly to 'Imad al-Din (as cited in modern scholarship such as Phillips 2019) in ground_truth, counter_ledger[1], primary_anchors, and primary_sources_detail."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "ground_truth (M100.draft.json line 10) omits Balian of Ibelin's negotiation leverage (threatening to destroy the Dome of the Rock and al-Aqsa Mosque and kill Muslim captives if terms were refused, and paying a 30,000-dinar lump sum to ransom thousands of poor Christians), which is documented in the Libellus and 'Imad al-Din.",
+      "fix": "Add Balian of Ibelin's threat and 30,000-dinar collective ransom briefly in ground_truth and primary_sources_detail."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "counter_ledger[3] cites '(Hillenbrand)' without work title or year, and comparative_context (line 17) cites 'a review of John Hosler's study' while omitting the 20 August 1191 execution date after Acre's 12 July surrender.",
+      "fix": "Expand '(Hillenbrand)' to '(Carole Hillenbrand, The Crusades: Islamic Perspectives, 1999)' in counter_ledger[3], and refine comparative_context to specify 'on 20 August 1191, after Acre surrendered to the Third Crusade on 12 July' and cite 'John Hosler (2018)' directly."
+    }
+  ],
+  "summary": "M100 accurately refutes the 1187 massacre claim while conceding enslaved captives and Hattin executions, but requires replacing the unresolved Lyons & Jackson entry with a DOI-verified Saladin monograph (Phillips 2019), noting Balian's negotiation leverage, and cleaning up minor citations."
+}

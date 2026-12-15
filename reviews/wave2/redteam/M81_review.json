@@ -1,0 +1,30 @@
+{
+  "myth_id": "M81",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "major",
+      "detail": "M81 is tagged error_type='PURE_MYTH', yet the claim attributes to the Quran a penalty (stoning for adultery) that comes from canonical hadith and classical Islamic law, and an honest answer must concede that classical schools prescribed stoning for married offenders. Under ANTI_BIAS_RULES.md section 2 rules 3-4 (also noted in M81.draft.json verdict_note), this fits LEGAL_HISTORICAL_DISTORTION rather than PURE_MYTH (consistent with M09 and M34).",
+      "fix": "Coordinator should re-tag error_type from 'PURE_MYTH' to 'LEGAL_HISTORICAL_DISTORTION' in spec/myths_wave2_50.json and reviews/wave2/WAVE2_LIST.json (left unchanged in M81.draft.json per Hard Rule 4)."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "ground_truth quotes 'a penalty never mentioned in the received text of scripture' as 'Pavlovitch calls it', without distinguishing Pavel Pavlovitch's 2011 JAIS article ('Early Development of the Tradition of the Self-Confessed Adulterer in Islam', https://www.lancaster.ac.uk/jais/volume/docs/vol11/v11_05_Pavlovitch_137-235.pdf) from the 2010 Islamic Law and Society paper listed in secondary_sources, and omits the classical evidentiary thresholds (four male eyewitnesses to penetration, fourfold confession, or pregnancy in Maliki law).",
+      "fix": "Attribute the quote explicitly to 'Pavlovitch (2011)' in ground_truth, record the 2011 JAIS citation in primary_sources_detail, and specify classical evidentiary thresholds in ground_truth."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context cites Mishnah Sanhedrin 7:4 and 11:1 (https://www.sefaria.org/Mishnah_Sanhedrin.11.1) for stoning and strangulation penalties without noting that rabbinic halakha simultaneously erected strict evidentiary hurdles (two eyewitnesses plus prior forewarning, hatra'ah; cf. Mishnah Makkot 1:10) that made judicial executions rare in practice.",
+      "fix": "Add a brief clause in comparative_context noting rabbinic evidentiary hurdles (two eyewitnesses and hatra'ah, Mishnah Makkot 1:10) alongside the biblical and Mishnaic penalties."
+    }
+  ],
+  "summary": "M81 has strong primary anchors, verified scholarship, and a balanced counter-ledger, but needs a coordinator tag change from PURE_MYTH to LEGAL_HISTORICAL_DISTORTION plus minor clarifications on the Pavlovitch 2011 quote, classical evidentiary hurdles, and rabbinic halakha."
+}

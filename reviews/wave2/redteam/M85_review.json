@@ -1,0 +1,30 @@
+{
+  "myth_id": "M85",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "counter_ledger[0], counter_ledger[1], primary_anchors, and primary_sources_detail cite 'clauses 2, 15, 22, 24, 36.1, 38, 41, 42' as 'Lecker's numbering', whereas research_log reveals those numbers were taken from Wikipedia and mix numbering conventions (in standard Wensinck/Watt 47-clause numbering, war expenses are cl. 24 and 37-38, Banu Awf umma is cl. 25, referral to God and Muhammad is cl. 23 and 42, haram is cl. 39, and no protection for Quraysh is cl. 43; Lecker 2004 uses a 64-clause critical edition).",
+      "fix": "Replace the Wikipedia-derived clause numbers with verified Wensinck/Watt 47-clause numbers (cl. 15, 23-25, 37-39, 42-43) while noting Lecker's 64-clause two-treaty structure and textual variants (ma'a/min)."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "comparative_context dates Codex Justinianus bans on Jews holding public office and building new synagogues to '429', whereas CJ 1.9.16 (429 CE) concerned the aurum coronarium tax and the bans on new synagogues (CJ 1.9.18) and public offices (CJ 1.9.19) come from the Novella of Theodosius II in 439 CE (https://droitromain.univ-grenoble-alpes.fr/Anglica/Jews_Scott.htm).",
+      "fix": "Correct the date in comparative_context to 439 CE (CJ 1.9.18-19) alongside 388 CE (CJ 1.9.6) and 532 CE (CJ 1.5.21), and record those citations in primary_sources_detail."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "citation_verification_wave2.json matched secondary_sources[0] (Michael Lecker, The 'Constitution of Medina': Muhammad's First Legal Document, 2004, ISBN 9780878501489) to a different publication—Lecker's 2012 Wiley encyclopedia entry ('Constitution of Medina', doi:10.1002/9781444338386.wbeah12054)—producing a hybrid 2012/ISBN-2004 citation in audits/M85.md; additionally, research_log relied on three Wikipedia entries and one institute paper for clause numbers and Banu Qurayza casualties.",
+      "fix": "Flag the OpenAlex 2004-monograph vs. 2012-encyclopedia-entry resolver collision for the build script; standardize the Qurayza early-Arabic-report range to ~400-900 per Kister (1986, doi:10.4324/9781003278825-8); and replace Wikipedia/institute URLs in research_log with peer-reviewed scholarship."
+    }
+  ],
+  "summary": "M85 rightly rejects the 'secular democracy' modernist projection, but required major correction of Wikipedia-sourced clause numbers misattributed to Lecker plus fixes to the Codex Justinianus 439 CE date and research_log sources."
+}

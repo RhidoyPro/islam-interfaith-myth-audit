@@ -1,0 +1,24 @@
+{
+  "myth_id": "M79",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 1,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "major",
+      "detail": "counter_ledger[2] softens classical legal asymmetry to 'a commentary tradition on Bukhari 3166/6914 notes that... on that view a Muslim was not put to death in qisas for it', obscuring that three of the four major Sunni schools (Maliki, Shafi'i, and Hanbali, citing la yuqtalu mu'minun bi-kafir) barred qisas against a Muslim for killing a dhimmi or mu'ahid (requiring reduced diyya and/or ta'zir, with Malikis permitting execution only for treacherous assassination, ghilah), whereas only the Hanafi school applied qisas.",
+      "fix": "Rewrite counter_ledger[2] to state the explicit classical school division (Hanafi qisas vs. Shafi'i, Maliki, and Hanbali exemption from qisas and unequal diyya), and add Yohanan Friedmann, Tolerance and Coercion in Islam (2003, doi:10.1017/CBO9780511497568) to secondary_sources."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "ground_truth and primary_sources_detail contain draft notes ('as read on quran.com', 'via quran.com'); comparative_context relies on 'according to reports of Efraim Urbach's 1971 study' rather than citing Urbach's 1971 Tarbiz 40 study directly; and secondary_sources[2] ('QS 8 Q5:32') lacks the volume editors (Mehdi Azaiez, Gabriel Said Reynolds, Tommaso Tesei, Hamza M. Zafer), causing M79.md to render a blank leading author (', *QS 8 Q5:32*').",
+      "fix": "Remove 'as read on quran.com' and 'via quran.com', cite Efraim Urbach (Tarbiz 40, 1971) directly in comparative_context, add the four editors to secondary_sources[2], and populate secondary_sources[0] with Reynolds's verified DOI 10.4324/9780203856451."
+    }
+  ],
+  "summary": "M79 properly distinguishes Q 5:32's wording from narrower tafsir reports and includes the Mishnah Sanhedrin 4:5 parallel, but softens the 3-to-1 classical Sunni madhhab bar on qisas for killing non-Muslims and has draft website references and a blank-author citation."
+}

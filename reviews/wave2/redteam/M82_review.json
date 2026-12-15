@@ -1,0 +1,36 @@
+{
+  "myth_id": "M82",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "primary_sources_detail cites al-Mutawakkil's 235 AH/850 CE decree via 'trans. N. Stillman, reproduced by the Jewish Virtual Library' instead of citing Norman A. Stillman's published source book (The Jews of Arab Lands, 1979) and Joel L. Kraemer's SUNY translation of al-Tabari vol. 34 (1989); ground_truth also omits that Maimonides served Saladin himself and his son al-Afdal alongside al-Qadi al-Fadil (https://plato.stanford.edu/entries/maimonides/).",
+      "fix": "Replace the Jewish Virtual Library web reference in primary_sources_detail with Stillman (1979) and al-Tabari vol. 34 (trans. Kraemer, 1989), and clarify Maimonides' Ayyubid court service in ground_truth."
+    },
+    {
+      "category": "caricature_drift",
+      "severity": "minor",
+      "detail": "counter_ledger[3] asserts as an unqualified demographic fact that 'most of the city's Jews perished' in the 30 December 1066 Granada attack, flattening contested medieval chronicler reports (e.g., ~1,500 households or up to 4,000 killed, with modern historians such as Mark Cohen noting survivors fled and the community later rebuilt before the Almohad period), and states 'in Fatimid Egypt Jews never rose to vizier' without distinguishing openly practicing Jews from converts such as Ya'qub ibn Killis and influential Jewish courtiers like the Tustari brothers (https://press.princeton.edu/books/ebook/9781400844333/under-crescent-and-cross-0).",
+      "fix": "Revise counter_ledger[3] to give the attributed chronicler range (~1,500 households / up to 4,000 killed) alongside survivor recovery, and clarify that openly practicing Jews never held the formal state vizierate while noting converts like Ya'qub ibn Killis and court influence such as the Tustari brothers."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context refers vaguely to 'an earlier decree of the Council of Toledo' without specifying which council or year (Third Council of Toledo in 589, canon 14; Fourth Council of Toledo in 633, canon 65, renewed in Lateran IV canon 69: https://sourcebooks.fordham.edu/basis/lateran4.asp).",
+      "fix": "Specify the Third Council of Toledo (589, canon 14) and Fourth Council of Toledo (633, canon 65) in comparative_context and primary_sources_detail."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "research_log retains a wikipedia.org entry ('not_found') for the 1066 Granada massacre.",
+      "fix": "Replace the Wikipedia entry in research_log with Mark R. Cohen's Under Crescent and Cross (2008, doi:10.1515/9781400844333)."
+    }
+  ],
+  "summary": "M82 accurately refutes an absolute caricature while documenting real anti-dhimmi decrees, but needs minor fixes to replace a tertiary web citation, qualify the 1066 Granada and Fatimid vizier phrasing, specify the Toledo councils, and clean research_log."
+}

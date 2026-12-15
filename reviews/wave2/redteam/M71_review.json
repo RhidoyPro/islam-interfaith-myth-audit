@@ -1,0 +1,24 @@
+{
+  "myth_id": "M71",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "secondary_sources[2] (Kecia Ali, Marriage and Slavery in Early Islam, 2010) has doi: null and isbn: null and cites a book-review URL in found_at, even though the monograph's verified DOI (10.4159/9780674059177) and ISBN (9780674059177; hardcover 9780674050594 per https://www.hup.harvard.edu/books/9780674050594) are already recorded in reviews/wave2/citation_verification_wave2.json.",
+      "fix": "Set secondary_sources[2].doi to '10.4159/9780674059177', isbn to '9780674059177', and include https://doi.org/10.4159/9780674059177 in found_at."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "primary_sources_detail cites 'Ibn Qudama, al-Mughni 7/85 (as cited by al-Mawsu'a al-Fiqhiyya, dorar.net)', referencing a secondary website whose page was not opened per research_log[3].",
+      "fix": "Remove '(as cited by al-Mawsu'a al-Fiqhiyya, dorar.net)' from primary_sources_detail and cite Q 4:3 alongside Ibn Qudama's al-Mughni directly."
+    }
+  ],
+  "summary": "M71 accurately refutes the apologetic claim that classical jurists treated polygyny as banned under Q 4:129, with strong classical and modern citations, and needs only minor metadata and citation-hygiene fixes."
+}

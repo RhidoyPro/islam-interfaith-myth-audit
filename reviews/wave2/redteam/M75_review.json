@@ -1,0 +1,30 @@
+{
+  "myth_id": "M75",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 1
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "secondary_sources[0] and research_log[3] list an incorrect DOI '10.1017/CBO9780511583794' for G. R. Hawting, The Idea of Idolatry and the Emergence of Islam: From Polemic to History (1999), which failed verification in citation_verification_wave2.json; the verified Cambridge University Press DOI is '10.1017/CBO9780511497490' (https://doi.org/10.1017/CBO9780511497490, print ISBN 9780521651653).",
+      "fix": "Replace '10.1017/CBO9780511583794' with '10.1017/CBO9780511497490' in secondary_sources[0] and research_log[3], and point found_at to https://doi.org/10.1017/CBO9780511497490."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "counter_ledger[0] cites '(Hawting 1999; O'Meara 2020)' for the claim that pre-Islamic Arabian sanctuary traditions included polytheistic cults around the Kaaba before Islam purged its idols, which misrepresents Hawting (1999) (https://doi.org/10.1017/CBO9780511497490), whose central revisionist thesis argues that Islamic accounts of pre-Islamic Meccan polytheism and idol cults are later exegetical elaborations of intra-monotheistic anti-shirk polemic rather than straightforward historical reporting.",
+      "fix": "Revise counter_ledger[0] to attribute the account of pre-Islamic sacred stones (baetyls) and Kaaba idols to classical Islamic historiography and Near Eastern religious history (discussed in O'Meara 2020), while accurately summarizing Hawting's (1999) argument that early accounts of pre-Islamic idolatry were shaped by intra-monotheistic polemic."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context attributes the terms '(dulia/proskynesis)' directly to the Seventh Ecumenical Council (Nicaea II, 787 CE), whereas Nicaea II specifically distinguished timetike proskynesis ('honorary veneration') from latreia ('true worship'), with dulia becoming standard in later theological systematization.",
+      "fix": "Specify 'proskynesis (honorary veneration at the Seventh Ecumenical Council, Nicaea II, 787 CE; later systematized as dulia)' in comparative_context."
+    }
+  ],
+  "summary": "M75's verdict and primary evidence are sound, but it requires major revision to fix the mismatched Hawting (1999) DOI and stop misattributing the traditional pre-Islamic Kaaba polytheism narrative to Hawting, plus a minor precision fix to Nicaea II terminology."
+}

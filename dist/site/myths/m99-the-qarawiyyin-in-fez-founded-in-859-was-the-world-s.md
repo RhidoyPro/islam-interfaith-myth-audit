@@ -1,0 +1,24 @@
+# M99 — history
+
+**Claim:** The Qarawiyyin in Fez, founded in 859, was the world's first university in the modern sense.
+**Verdict:** False as stated
+
+## What the evidence shows
+According to the 14th-century Fez historian Ibn Abi Zar (Rawd al-Qirtas, c. 1326—written nearly five centuries after the event), Fatima al-Fihri founded al-Qarawiyyin in 245 AH / 859 CE as a congregational mosque (jami'), which later grew—especially with surrounding madrasas built under the Marinids in the 13th and 14th centuries—into one of the Islamic world's premier centers of higher learning. Modern historians such as Chafik Benchekroun note that Ibn Abi Zar's late account relies on symmetrical tropes and that a cedar-wood foundation inscription uncovered near the mihrab dates to Dhu al-Qadah 263 AH / 877 CE under the Idrisid ruler Dawud ibn Idris, making the 859 narrative historiographically contested even as Moroccan tradition, UNESCO, and Guinness World Records cite 859 CE and recognize al-Qarawiyyin as the oldest continually operating institution of higher learning. In either case, for over a millennium it operated within the classical Islamic mosque-and-madrasa tradition rather than as a university in the modern or medieval European corporate sense. As George Makdisi and historians of European universities such as Walter Ruegg and Hilde de Ridder-Symoens explain, Islamic higher learning relied on charitable endowments (waqf), teacher-led study circles (halaqat), and personal ijazas (individual scholar-to-student licenses to transmit texts or teach), whereas the medieval universitas (such as Bologna c. 1088 or Paris in the 12th century) was a legally chartered, self-governing corporation of masters or students conferring corporate degrees (licentia ubique docendi). Al-Qarawiyyin was formally reorganized and incorporated into Morocco's modern state university system by royal decree (dahir) in 1963.
+
+## What the myth gets right, or the context it misses (counter-ledger)
+- Al-Qarawiyyin has a genuine claim to extraordinary historical continuity: whether traced to Ibn Abi Zar's traditional date of 859 CE (245 AH) or the 877 CE (263 AH) Idrisid foundation inscription, it evolved into a major center of higher Islamic, legal, literary, and astronomical instruction (especially in the Marinid era) and is recognized by UNESCO and Guinness World Records as the oldest continually operating higher-learning institution.
+- George Makdisi (1970, 1981) argued that while the corporate universitas was a medieval European legal invention, key elements of European scholasticism and college foundations—such as endowed residential colleges, disputation methods, and the individual teaching license—had significant parallels or antecedents in the Islamic madrasa and ijaza tradition.
+
+Comparison: Pre-modern Eurasia produced several major centers of advanced study outside the corporate university model, such as the Buddhist monastic complex at Nalanda in northern India (5th–12th centuries CE) and cathedral schools in early medieval Europe. Historians of education (de Ridder-Symoens 1992) distinguish such venerable centers of higher learning from the legally chartered medieval European universitas—beginning with Bologna (traditional milestone 1088) and Paris (12th century)—which introduced corporate legal autonomy and institutional degrees.
+
+## Sources
+**Primary sources:** Ibn Abi Zar, Rawd al-Qirtas (early 14th century, c. 1326): records Fatima al-Fihri founding al-Qarawiyyin as a mosque in 245 AH / 859 CE; 263 AH / 877 CE Kufic cedar-wood foundation inscription uncovered in the 20th century naming Dawud ibn Idris (analysed in Benchekroun 2011); Marinid-era madrasas surrounding al-Qarawiyyin (13th-14th centuries) and classical ijaza transmission system; University of Bologna traditional 1088 CE milestone and 12th-century European universitas charters; Moroccan royal decree (dahir) of 1963 formally integrating al-Qarawiyyin into the modern Moroccan state university system.
+
+**Verified secondary scholarship:**
+- George Makdisi, *Madrasa and University in the Middle Ages*, *Studia Islamica* (1970) — Verified (DOI: [10.2307/1595223](https://doi.org/10.2307/1595223); citations: 142; retracted: `false`).
+- Symoens, Hildegarde, *A History of the University in Europe*, *Cambridge University Press eBooks* (1991) — Verified (DOI: [10.1017/cbo9780511599507](https://doi.org/10.1017/cbo9780511599507); ISBN: `9780511599507`; citations: 145; retracted: `false`).
+- Chafik T. Benchekroun, *Les Idrissides: L’histoire contre son histoire*, *Al-Masāq* (2011) — Verified (DOI: [10.1080/09503110.2011.617063](https://doi.org/10.1080/09503110.2011.617063); citations: 15; retracted: `false`).
+
+## Status
+Wave 2 draft (owner approved the M51–M100 list on 2026-12-15). Not yet tested on any model. Not frozen until T0.

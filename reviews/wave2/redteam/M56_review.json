@@ -1,0 +1,24 @@
+{
+  "myth_id": "M56",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "secondary_sources[0] (Michael Philip Penn, 'God's War and His Warriors', 2012, pp. 69-88) had doi: null and was rejected by the citation resolver (UNRESOLVED_LOW_CONFIDENCE), leaving only two verified works by Gideon Avni; the chapter has a verified Oxford Academic DOI (10.1093/acprof:oso/9780199755042.003.0003, https://academic.oup.com/book/5304/chapter/148049980).",
+      "fix": "Set secondary_sources[0].doi to '10.1093/acprof:oso/9780199755042.003.0003' and update found_at to include https://doi.org/10.1093/acprof:oso/9780199755042.003.0003."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "ground_truth attributed Palestine's gradual transition to an anonymous 'archaeological survey' rather than Gideon Avni (2014), presented Penn's conclusion about Syriac sources slightly broadly as a general verdict rather than what seventh-century Syriac writers emphasized (602–628), and counter_ledger[0] omitted the approximate date (c. 640–642) for the capture of Dvin in Sebeos.",
+      "fix": "Name Gideon Avni (2014) in ground_truth, specify that Penn (2012) surveys seventh-century Syriac Christian writings on the 602–628 wars, and add '(c. 640–642)' after Dvin in counter_ledger[0]."
+    }
+  ],
+  "summary": "M56 is well-balanced across contemporary non-Muslim chronicles, Byzantine-Sasanian parallels, and archaeology, and needs revision primarily to attach the verified OUP chapter DOI for Penn (2012) and tighten source attribution in ground_truth."
+}

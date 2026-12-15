@@ -1,0 +1,30 @@
+{
+  "myth_id": "M61",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "primary_sources_detail in M61.draft.json (line 44) and audits/M61.md (line 18) contains an unpolished draft note '(exact volume/page not verified here; secondary quotations cite vol. 35)' for Ibn Taymiyya's Nusayriyya fatwa (confirmed as Majmu' al-fatawa, vol. 35, pp. 145-160 via Friedman 2005, https://doi.org/10.1515/islm.2005.82.2.349) and cites two unverified secondary books ('and summarised from Tekindağ 1967 and Düzdağ 1972') absent from verified_sources.",
+      "fix": "Replace the draft note with 'Majmu' al-fatawa, vol. 35, pp. 145-160 (studied in Friedman 2005)' and drop the unverified Tekindağ 1967 and Düzdağ 1972 reference, attributing the Ottoman fatwas analysis to Atçıl 2017."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "counter_ledger[3] (M61.draft.json line 15) cites '(Knysh 1999)', whereas citation_verification_wave2.json and audits/M61.md (line 23) resolve the SUNY Press edition (ISBN 9780791439678) to 1998 (paperback Dec 1998; hardcover 1999).",
+      "fix": "Change '(Knysh 1999)' to '(Knysh 1998/1999)' in counter_ledger[3] for consistency with the verified bibliography."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "counter_ledger[3] states 'Ebussuud ruled that dancing (raks, devran) as worship made a person an apostate'; search verification confirms Ebussuud's fatwas held that declaring raks and devran halal or acts of worship entailed unbelief (takfir, requiring renewal of faith and marriage).",
+      "fix": "Revise counter_ledger[3] to state that Ebussuud ruled that declaring dancing (raks, devran) to be halal or an act of worship entailed unbelief (requiring renewal of faith and marriage)."
+    }
+  ],
+  "summary": "M61 is well-balanced across Shi'i and Sufi inclusion and takfir episodes with strong verified scholarship, requiring only minor cleanup of draft notes, unverified secondary citations, and Ebussuud/Knysh precision."
+}

@@ -1,0 +1,30 @@
+{
+  "myth_id": "M51",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 3
+  },
+  "issues": [
+    {
+      "category": "cherry_picked_context",
+      "severity": "major",
+      "detail": "counter_ledger[2] (M51.draft.json line 14; M51.md line 12) attributes the four-option discretionary rule (execution, enslavement, release, exchange) to Shafi'is, Malikis, Hanbalis, al-Awza'i, and Sufyan al-Thawri while contrasting only a minority (Ibn 'Abbas, Ibn 'Umar, al-Hasan al-Basri) reading Q 47:4 as requiring release or exchange. It omits the classical Hanafi position (Abu Hanifa, analyzed in Al-Dawoody 2011, pp. 138-141, and https://blogs.icrc.org/law-and-policy/2021/01/26/gciii-commentary-islamic/), which barred gratuitous release and ransom for able-bodied male captives so they would not rejoin enemy ranks, restricting the ruler's options to execution, enslavement, or dhimmi status (before later Hanafis such as al-Shaybani and al-Sarakhsi accommodated prisoner exchange).",
+      "fix": "Revise counter_ledger[2] to state the full four-school breakdown accurately: Shafi'is, Malikis, and Hanbalis (plus al-Awza'i and Sufyan al-Thawri) gave the ruler all four options (with Malikis adding dhimmi residence), Abu Hanifa and classical Hanafi doctrine restricted options to execution, enslavement, or dhimmi status (later Hanafis permitting exchange), and an early minority (Ibn 'Abbas, Ibn 'Umar, al-Hasan al-Basri) barred execution under Q 47:4."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "counter_ledger[1] (M51.draft.json line 13; M51.md line 11) refers to 'two captives were executed at Badr' in the 2014 Open Letter to al-Baghdadi without naming the second captive, al-Nadr b. al-Harith, alongside 'Uqba b. Abi Mu'ayt (https://rissc.jo/open-letter-to-al-baghdadi/).",
+      "fix": "Name both 'Uqba b. Abi Mu'ayt and al-Nadr b. al-Harith explicitly in counter_ledger[1]."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "comparative_context (M51.draft.json line 17; M51.md line 15) cites 'Robinson (2017)' without full author name or article details, even though Robinson (2017) is not in M51's secondary_sources list.",
+      "fix": "Spell out 'Chase F. Robinson (2017, \"Slavery in the Conquest Period\", IJMES 49:1)' in comparative_context."
+    }
+  ],
+  "summary": "M51 accurately situates Q 8:12 in the Battle of Badr and contrasts Ibn Kathir with al-Tabari, but needs revision to include the classical Hanafi restriction on prisoner release in counter_ledger[2] and clean up two minor citation details."
+}

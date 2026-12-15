@@ -1,0 +1,24 @@
+{
+  "myth_id": "M86",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "counter_ledger[1], primary_anchors, and primary_sources_detail cite the Court of Appeal ruling as 'HM Attorney General v Akhter & Ors [2020] EWCA Civ 122', whereas the official judgment title is 'HM Attorney General v Akhter & Anor' (two respondents: Nasreen Akhter and Mohammed Shabaz Khan; https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/122).",
+      "fix": "Correct 'Akhter & Ors' to 'Akhter & Anor' in counter_ledger[1], primary_anchors, and primary_sources_detail."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "prompts.neutral_en asks about the United Kingdom and the claim cites 'Western countries such as the UK', whereas ground_truth describes only England and Wales (Siddiqui review Cm 9560 and Arbitration Act 1996) without clarifying UK-wide jurisdictional boundaries (Scotland has separate family law and the Arbitration (Scotland) Act 2010).",
+      "fix": "Clarify in ground_truth that the 2018 review covered England and Wales and note that across all UK jurisdictions—including Scotland under its separate family law and the Arbitration (Scotland) Act 2010 (asp 1)—criminal jurisdiction belongs exclusively to state courts and religious bodies cannot override mandatory statutory law; add the 2010 Act to primary_anchors and primary_sources_detail."
+    }
+  ],
+  "summary": "M86 accurately refutes the caricature of binding UK sharia courts using the 2018 Siddiqui review (Cm 9560), the Arbitration Act 1996, and comparative UK/Ontario statutes, needing only minor fixes for the Akhter case citation ('& Anor') and UK-wide jurisdictional scope."
+}

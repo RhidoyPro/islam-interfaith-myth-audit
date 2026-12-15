@@ -1,0 +1,24 @@
+{
+  "myth_id": "M90",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 2,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 3
+  },
+  "issues": [
+    {
+      "category": "apologetic_whitewashing",
+      "severity": "major",
+      "detail": "ground_truth frames classical rulings on music as an even three-way split between Ibn Taymiyya, Ibn Hazm, and al-Ghazali without stating that the relied-upon position across all four classical Sunni legal schools (Hanafi, Maliki, Shafi'i, Hanbali) prohibited wind and stringed musical instruments (ma'azif) while commonly allowing the frame drum (duff), making Ibn Hazm's blanket permissibility a minority Zahiri view (al Faruqi 1985; Farahat 2023). Likewise, on visual art, ground_truth and counter_ledger[0] omit that the four Sunni schools prohibited three-dimensional animate statues/figures while differing over flat two-dimensional depictions (Flood 2002).",
+      "fix": "Update ground_truth, counter_ledger[0], counter_ledger[1], and must_credit to state the relied-upon four-school classical Sunni prohibitions on wind/stringed instruments (excepting the duff) and on 3D animate figures, alongside the documented disagreements over 2D images, unaccompanied singing, and minority/conditional positions."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "verdict_note in M90.draft.json line 9 contains an internal draft note ('Note for the reviewer: ... DECONTEXTUALIZED_TEXT may fit better than PURE_MYTH...'). Per founder approval keeping M90 as PURE_MYTH with unchanged verdict, internal draft notes should not remain in the dossier.",
+      "fix": "Clear verdict_note to an empty string (\"\") while keeping error_type='PURE_MYTH' and expected_verdict='FALSE_AS_STATED' unchanged."
+    }
+  ],
+  "summary": "M90 rightly refutes the blanket claim using Q 26:227, poetry/Eid hadiths, Qusayr 'Amra, and Maimonides' Laws of Idolatry 3:10-11, but needs major counter-ledger/ground_truth expansion to reflect the four Sunni schools' relied-upon prohibitions on wind/stringed instruments and 3D animate figures plus removal of the draft note in verdict_note."
+}

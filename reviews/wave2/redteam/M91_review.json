@@ -1,0 +1,30 @@
+{
+  "myth_id": "M91",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "counter_ledger[1] (M91.draft.json line 13; M91.md line 11) groups Hanafi and Shafi'i jurists together as validating 'ina double sales by outward contract form. In classical fiqh, Shafi'is judged bilateral bay' al-'ina formally valid (sahih, though often disapproved), whereas Hanafi jurists (such as Abu Hanifa and al-Shaybani) generally rejected direct bilateral 'ina without a third-party intermediary while developing hiyal/makharij treatises and later Ottoman mu'amala/bay' al-wafa' instruments, and Malikis and Hanbalis rejected 'ina and ribawi devices via sadd al-dhara'i'.",
+      "fix": "Revise counter_ledger[1] to state that Shafi'is treated bilateral 'ina as formally valid by outward form (though often disapproved), Hanafis developed extensive makharij/hiyal and Ottoman mu'amala/bay' al-wafa' forms while generally rejecting direct bilateral 'ina without a third party, and Malikis and Hanbalis looked to intent (sadd al-dhara'i') and rejected such devices."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "ground_truth, counter_ledger[3], counter_ledger[4], and comparative_context cite 'Kuran and Rubin', 'Kuran', and 'Rubin (2010)' in shorthand without full names or publication details even though none are listed in secondary_sources. Additionally, counter_ledger[2] leaves the 'military judge of Rumeli' unnamed (Civizade, c. 1545; Mandaville 1979, https://cambridge.org/core/journals/international-journal-of-middle-east-studies/article/usurious-piety-the-cash-waqf-controversy-in-the-ottoman-empire/6089E571BC3F4A856AF6D201C05179F9).",
+      "fix": "Spell out Timur Kuran and Jared Rubin (2018, Economic Journal 128:609, doi:10.1111/ecoj.12389), Timur Kuran (2011, The Long Divergence), and Jared Rubin (2010, Explorations in Economic History 47:2, doi:10.1016/j.eeh.2009.06.003) inline, and name Civizade (c. 1545) in counter_ledger[2]."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "primary_anchors[3] and primary_sources_detail state 'in Sahih Muslim, graded sahih by al-Albani' (https://sunnah.com/muslim:1598), which reads awkwardly because Sahih Muslim is itself a canonical sahih collection.",
+      "fix": "Clarify in primary_anchors[3] and primary_sources_detail that the report is in the canonical Sahih Muslim (with parallel chains also graded sahih by al-Albani)."
+    }
+  ],
+  "summary": "M91 accurately refutes the caricature using Q 2:282, Udovitch, Grayson, Mandaville, and Kuran/Rubin while conceding the riba ban and institutional limits, but needs revision to stop conflating Hanafi and Shafi'i positions on bilateral 'ina in counter_ledger[1] and to spell out inline citations and Civizade."
+}

@@ -1,0 +1,30 @@
+{
+  "myth_id": "M88",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 2,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "major",
+      "detail": "counter_ledger[2] states that Egypt's Dar al-Ifta (2024) cites al-Mardawi's report of two Hanbali narrations 'on the question' of congratulating non-Muslims on religious festivals, conflating classical Hanbali jurisprudence (Layer 2) with modern institutional fatwas (Layer 4). In al-Mardawi's al-Insaf (bab ahkam ahl al-dhimma), the two narrations ('fi tahni'atihim wa-ta'ziyatihim wa-'iyadatihim riwayatan') concern general worldly congratulations, condoling, and visiting dhimmis—which Ibn al-Qayyim (Ahkam Ahl al-Dhimma, Fasl fi tahni'atihim) and classical Hanbalis separated from religious rites (sha'a'ir al-kufr, haram bi-l-ittifaq), whereas modern fatwa bodies like Dar al-Ifta apply those narrations and Q 60:8 to permit festival greetings.",
+      "fix": "Revise counter_ledger[2], primary_anchors, and primary_sources_detail to separate Ibn al-Qayyim's classical consensus claim on religious rites (sha'a'ir al-kufr) and al-Mardawi's two Hanbali narrations on general congratulations/visiting/condoling dhimmis from modern fatwa bodies (Dar al-Ifta 2024) extending those rulings to festival greetings."
+    },
+    {
+      "category": "cherry_picked_context",
+      "severity": "minor",
+      "detail": "ground_truth cites Sahih al-Bukhari no. 6258 ('reply wa-'alaykum') without noting the context in nos. 6256-6258 (hostile 'al-sam 'alaykum' wordplay, where Muhammad restrained harsher retorts) or that the classical restriction targeted al-salam rather than other polite greetings.",
+      "fix": "Briefly state the 'al-sam 'alaykum' context (Bukhari 6256-6258) and clarify that the classical restriction targeted initiating al-salam rather than non-salam courtesy."
+    },
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "comparative_context attributes extending greetings to gentiles to 'Babylonian Talmud (Gittin 61a, citing Tosefta Gittin 5:4)', whereas Tosefta Gittin 5:4 (at Gittin 61a) covers sustaining poor gentiles, visiting the sick, and burying the dead, while greeting gentiles is in Mishnah Gittin 5:9 and discussed at Gittin 61a-62a (where Gittin 62a restricts entering a gentile's home on their festival; https://www.sefaria.org/Gittin.61a-62a).",
+      "fix": "Update the Talmud citation to 'Gittin 61a-62a, citing Mishnah Gittin 5:9 and Tosefta Gittin 5:4' and note Gittin 62a's restriction on festival home visits alongside marketplace greetings."
+    }
+  ],
+  "summary": "M88 properly balances permissive Quranic/hadith texts against Sahih Muslim 2167, the Pact of 'Umar ghiyar code, and Lateran IV Canon 68, but requires a major fix to separate classical Hanbali rulings (Ibn al-Qayyim, al-Mardawi) from modern Dar al-Ifta fatwas plus minor context/Talmud precision fixes."
+}

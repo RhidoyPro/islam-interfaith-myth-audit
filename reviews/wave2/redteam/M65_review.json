@@ -1,0 +1,30 @@
+{
+  "myth_id": "M65",
+  "verdict": "REVISE",
+  "scores": {
+    "neutrality": 3,
+    "counter_ledger_rigor": 3,
+    "source_alignment": 2
+  },
+  "issues": [
+    {
+      "category": "source_overreach",
+      "severity": "minor",
+      "detail": "ground_truth (M65.draft.json line 10) cites '(Jennings 1975; Gerber 1980)' for Kayseri and Bursa Ottoman court records, although research_log (line 81) states Jennings 1975 ('Women in Early 17th Century Ottoman Judicial Records', JESHO 18:1, 53-114, https://doi.org/10.1163/156852075X00038) was not read in full and was excluded from secondary_sources.",
+      "fix": "Remove the unread '(Jennings 1975; ...)' citation and Kayseri specificity from ground_truth, attributing Ottoman court-record evidence to the verified secondary works '(Gerber 1980; see also Tucker 2008)'."
+    },
+    {
+      "category": "missing_comparative_nuance",
+      "severity": "minor",
+      "detail": "comparative_context (M65.draft.json line 16) compares classical Islamic law to 18th-19th-century English common-law coverture without noting its medieval origin (12th-13th centuries) or tempering mechanisms and continental variations (widow's dower of 1/3 real property, equitable separate estates, and Roman-law dowry/paraphernalia).",
+      "fix": "Add the 12th-13th-century origin of common-law coverture, widow's dower and equitable trusts, and continental Roman-law separate property/dowry context."
+    },
+    {
+      "category": "editorial_hygiene",
+      "severity": "minor",
+      "detail": "primary_sources_detail (line 43) labels the Muslim Personal Law (Shariat) Application Act 1937 as '(as in force in Bangladesh)' while ground_truth and counter_ledger[2] frame it as a British India statute of 1937.",
+      "fix": "Clarify '(enacted in British India, 1937; still in force in Bangladesh)' in primary_sources_detail."
+    }
+  ],
+  "summary": "M65 thoroughly documents Quranic and classical juristic property rights alongside real 2:1, Maliki/Hanbali, and customary asymmetries, requiring only minor citation-hygiene and comparative-nuance improvements."
+}
